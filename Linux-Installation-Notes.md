@@ -24,3 +24,10 @@ In addition to copying release files to the user specified location, the install
 {{{
 source .bashrc_fds mpi_path
 }}}
+
+to the .bashrc file where mpi_path is the location of the MPI distribution (if it is present on your system). This source line updates the PATH and LD_LIBRARY_PATH environment variables and allows FDS and Smokeview to be run from the command line.
+
+
+==MPI versions of FDS==
+
+To use the parallel version of FDS on Linux, please view [Running_FDS_MPI_on_Linux this Wiki Page].
