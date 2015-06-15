@@ -1,4 +1,4 @@
-#summary Guide on how to contribute to FDS-SMV development.
+Guide on how to contribute to FDS-SMV development
 
 =How Can I Best Contribute to FDS?=
 
