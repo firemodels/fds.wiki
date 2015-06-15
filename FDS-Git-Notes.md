@@ -1,0 +1,180 @@
+Notes on using git
+
+A summary of tasks we perform now using svn that we will need to perform with git.  
+The information below needs to be verified.  For starters, let's make sure we identify the major components of our work flow.
+
+== Repository Properties ==
+
+  *  setting user name and user email
+
+  Before making a commit you need to tell git your user name and user email.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
+
+{{{
+  git config --global user.name "John Doe"
+  git config --global user.email johndoe@example.com
+}}}
+
+  This information can be also defined in a bash startup shell (on a Linux or MAC system)
+
+  * set the executable file property using a git command
+
+{{{
+  git update-index --chmod +x file
+}}}
+
+  * set the executable file property using a Linux/OSX command
+
+{{{
+  chmod +x file
+}}}
+
+  * Using SSH to access github from a PC
+
+  You need to define the `GIT_SSH` environment variable to point to the ssh application your are using on the PC.  If you are using Putty, define `GIT_SSH` to point to `plink.exe` .
+
+== Examining the Repository ==
+
+
+  * what files have changed (candidates to be committed)
+
+{{{
+  svn status | grep -v '?'
+
+  git status
+
+  git status -u no (do not show untracked files)
+}}}
+
+  * getting log of changes
+
+{{{
+  svn log
+
+  git log path_to_directory  (or . for current directory)
+}}}
+
+== Manipulating the Repository ==
+
+  * bring local repository up to date (with respect to a remote repository)
+
+{{{
+  svn update
+
+  git fetch  (updates the local repository)
+  git merge  (merges changes from local repository into working files
+  git pull   (git fetch + git merge)
+}}}
+
+  * add file to working tree
+
+{{{
+  svn add file
+
+  git add file
+}}}
+
+  * remove file from working tree 
+
+{{{
+  svn remove file
+
+  git remove file
+}}}
+
+  * compare local changes to your last commit
+
+{{{
+  svn diff
+
+  git diff HEAD (what you would be committing if you run "git commit -a")
+}}}
+
+  * reverting changes to working copy of a file(s)
+
+{{{
+  svn revert file(s)
+
+  git checkout file(s)
+}}}
+
+  * cleaning the repository
+
+  To remove all untracked files and revert tracked files that have been modified use:
+
+{{{
+  git clean -dxf
+}}}
+
+  Another way.  This method also reverts files back to previous revision.
+
+{{{
+  git add . 
+  git reset --hard HEAD
+}}}
+
+  * change to a different "revision"
+
+{{{
+  svn -r revision_number update
+
+  git checkout revision_string (do git log to get revision_string blob)
+}}}
+
+  * change back to latest "revision" .  Need to verify this.  Methods used in previous items might be better.
+
+{{{
+  svn update
+
+  git checkout origin
+  git checkout master
+}}}
+
+  * committing files
+
+{{{
+  svn ci -m "commit message"
+
+  git commit files -m "commit message" (commit changes to local repository)
+  git push ("push" changes up to a remote repository on github or some other repository you define)
+}}}
+ 
+        or
+
+{{{
+  git status
+  git add -u (this adds only the modified files seen from git status)
+  git commit -m "commit message"
+  git push
+}}}
+
+== Branching ==
+
+  * What Branches are Present
+
+{{{
+  git branch
+}}}
+
+  *  Creating a Branch
+
+{{{
+  git branch new_branch
+}}}
+
+  *  Pushing New Branch up to Repo
+  ????????  
+
+  * Switching Branches
+
+{{{
+  git checkout branch
+}}}
+
+  * Merging Branches
+
+    to merge changes from branch_from into into branch_to
+
+{{{
+  git checkout branch_to
+  git merge branch_from
+}}}
