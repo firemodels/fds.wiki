@@ -5,7 +5,7 @@ The colors listed to the left can be used in an FDS input file by name exactly a
 For example: COLOR='AQUAMARINE' or RGB=127,255,212
 
 <table cellspacing=5>
-<tr><td><h2>Color name</h2></td><td><h2>Color sample</h2></td><td align="center"><h2>R</h2></td><td align="center"><h2>G</h2></td><td align="center"><h2>B</h2></td></tr>
+<tr><td><h3>Color name</h3></td><td><h3>Color sample</h3></td><td align="center"><h3>R</h3></td><td align="center"><h3>G</h3></td><td align="center"><h3>B</h3></td></tr>
 <tr><td>ALICE BLUE</td><td><font color="#f0f8ff"><b>ALICE BLUE</b></font></td><td>240</td><td>248</td><td>255</td></tr>
 <tr><td>ANTIQUE WHITE</td><td><font color="#faebd7"><b>ANTIQUE WHITE</b></font></td><td>250</td><td>235</td><td>215</td></tr>
 <tr><td>ANTIQUE WHITE 1</td><td><font color="#ffefdb"><b>ANTIQUE WHITE 1</b></font></td><td>255</td><td>239</td><td>219</td></tr>
