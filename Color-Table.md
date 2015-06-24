@@ -1,5 +1,3 @@
-### FDS Color Table
-
 This page lists 500+ color names and RGB values that can be used in FDS Input Files.
 
 The colors listed to the left can be used in an FDS input file by name exactly as they are written here or by using RGB values.
