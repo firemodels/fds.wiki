@@ -1,4 +1,4 @@
-#summary Instruction on using SmartSVN to Connect to the FDS-SMV SVN repository.
+#Instruction on using SmartGit to Connect to the FDS-SMV Git repository.
 
 =Introduction=
 
