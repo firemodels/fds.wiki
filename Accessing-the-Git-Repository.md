@@ -1,8 +1,4 @@
-Git is a powerful tool for community code development.  If you are new to Git, the [Pro Git](https://git-scm.com/book/en/v2) documentation may be helpful. This Wiki page provides instructions on using a GUI called [SmartGit](http://www.syntevo.com/smartgit/) to obtain files from the FDS-SMV Git Repository.
-
-=Using SVN via the Browser SmartSVN=
-
-[http://smartsvn.com SmartSVN] is available as freeware.  A for-purchase version of _SmartSVN_ is available that has additional capabilities, but for most users the free version will suffice.  
+Git is a powerful tool for community code development.  If you are new to Git, the [Pro Git](https://git-scm.com/book/en/v2) documentation may be helpful. This Wiki page also provides instructions on using a freeware GUI called [SmartGit](http://www.syntevo.com/smartgit/) to work with the FDS-SMV Git Repository.
 
 ==Checking out the Repository via SVN==
 
