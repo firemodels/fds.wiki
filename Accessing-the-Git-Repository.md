@@ -1,8 +1,4 @@
-#Instruction on using SmartGit to Connect to the FDS-SMV Git repository.
-
-=Introduction=
-
-[http://code.google.com Google Code] uses [http://subversion.tigris.org Subversion] (SVN) for version control.  Subversion is widely considered as an improved versioning method over CVS.  This Wiki page provides instructions on using a browser called _SmartSVN_ or the command line to obtain files from the FDS-SMV SVN Repository.
+Git is a powerful tool for community code development  If you are new to Git, the [Pro Git](https://git-scm.com/book/en/v2) documentation may be helpful. This Wiki page provides instructions on using a GUI called [SmartGit](http://www.syntevo.com/smartgit/) or the command line to obtain files from the FDS-SMV Git Repository.
 
 =Using SVN via the Browser SmartSVN=
 
