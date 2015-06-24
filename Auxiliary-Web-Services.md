@@ -4,4 +4,4 @@ For shared files such as the FDS-SMV Manuals and FDS Validation Test Reports, th
 
 ### YouTube Channel
 
-Another thing that exists under the control of fds.and.smokeview@gmail.com account is a YouTube channel, which is located at http://www.youtube.com/fdssmokeview. This means that we can upload an unlimited number/amount of videos to this channel without using space on the Google Code repository or Google Drive. These YouTube videos can also be featured on wiki pages on our main website on the Media Gallery page.
+Another thing that exists under the control of fds.and.smokeview@gmail.com account is a YouTube channel, which is located at http://www.youtube.com/fdssmokeview. This means that we can upload an unlimited number/amount of videos to this channel without using space on the Google Code repository or Google Drive. These YouTube videos can also be featured on wiki pages on our main website.
