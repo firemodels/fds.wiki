@@ -1,10 +1,10 @@
 Guide on how to contribute to FDS-SMV development
 
-=How Can I Best Contribute to FDS?=
+## How Can I Best Contribute to FDS?
 
 Historically, FDS development has been the result of the efforts of a small number of people.  With the move towards web based tools for version control and user support, it has become much easier for outside parties to have an opportunity to contribute to FDS.  We, the developers, recognize that this path is a bit of a tightrope.  We never had as much time and resources as we would like for development and user support, so the aid of the user community could be a great benefit.  On the other side is the historical recognition that very few people and organizations are willing or able to work within the existing framework to make a long term concerted effort towards development.  The result is incomplete algorithms which are not validated, too limited in their application, unworkable within the overall FDS framework, or unmaintainable by the core development team. As a result, these efforts never make their way into FDS.  This is of course a frustration both to the developers and to the organization/individual that expended the effort.  The goal of this document is to discuss ways in which interested users can make contributions to the development of FDS that are of lasting value.
 
-==A Few Words on Open Source Development==
+### A Few Words on Open Source Development
 
 Open source development can be a great thing.  The concept of a worldwide pool of software developers working in tandem for the greater good is a noble one.  There are hundreds of thousands of open source projects in existence; however, six months from now 99,999 of 100,000 projects will be for all purposes dead in the water.  Why?
 
@@ -14,21 +14,21 @@ Open source development can be a great thing.  The concept of a worldwide pool o
 
 The successful, long lasting open source projects are few (Linux, Mozilla, and OpenOffice are a few).  They have been those with large enough user+developer bases to survive as project members come and go or have committed, long-term institutional support.  
 
-==What can I do to contribute?==
+### What can I do to contribute?
 
-===User Support===
+#### User Support
 
 If the posting logs of the Discussion Forum and the Issue Tracker are examined, you will find that only a few names represent the bulk of responses to user questions and bug fixes.  A very valuable contribution would be for you to spend time on either.  If you know the answer to a question on the forum, post a response.  If you can compile FDS on your own and have a case that gives an error message, compile a debug version and attempt to locate at least the general source of the error before making an issue report.  Time we don't spend on user support is time we have to spend doing development.
 
-===Documentation===
+#### Documentation
 
 This is an area where you can easily make meaningful contributions and in doing so free up time of the core developers.  We attempt to write clear documentation in both the Theory Manual and in the User's Guide.  However, we do not always explain well concepts that we consider "obvious".  As a result documentation may not be as clear or complete is it should be.  If you have struggled with some FDS concept or had to make multiple tries to get an input to work correctly, then help us by writing changes for that portion of the Theory Manual or User's Guide.  A new LaTeX file is preferred, but even pasting text from the pdf file into a word processor and sending changes as, for example, a Word document would help us.  
 
-===Verification and Validation===
+#### Verification and Validation
 
 More work is always needed in the area of V&V.  You can make valuable contributions.  Here's how.  
 
-====Verification====
+##### Verification
 
 The goal of the Verification guide is to have fairly simple input files that demonstrate that some particular aspect of FDS has been properly implemented.  For example, that specifying a time dependent injection of mass into a sealed compartment results in the correct mass addition and the correct pressure rise.  Ideally every input should have a simple verification case.  Individually creating a simple case and documenting it takes little time.  To do this for all the FDS inputs becomes very time consuming.  To [Verification_Case_Setup_Example contribute to verification]: 
 
@@ -38,7 +38,7 @@ The goal of the Verification guide is to have fairly simple input files that dem
   * Document the test case: What feature is being tested, how to evaluate the outputs, and the result of the evaluation.
   * If FDS outputs require post-processing, write a short Matlab script to do that post-processing and to create any plots
  
-====Validation====
+##### Validation
 
 The goal of the Validation guide is demonstrate the overall predictive performance of FDS, generally by comparing the results of FDS to experimental data or correlations.  To contribute to FDS validation:
 
@@ -51,7 +51,7 @@ The goal of the Validation guide is demonstrate the overall predictive performan
   * Following the approach taking in the Validation Guide, document the experiment and the FDS validation
   * If FDS outputs require post-processing, write a short Matlab script to do that post-processing and create any plots
 
-===Software Development===
+#### Software Development
 
 There are areas of development where you can make valuable contributions.  A good starting place is to read the [http://code.google.com/p/fds-smv/wiki/FDS_Road_Map FDS Road Map].  Since FDS is public domain software, you the users are free to do whatever you desire with the FDS source code.  However, if you wish your efforts to become part of a release you will have to abide by the restrictions in the FDS Road Map.  Key among them are avoid large speed and memory penalties, working within the existing FDS framework, maintaining the broad applicability of FDS, and maintaining the ease of use of FDS, and avoiding the linking to specialized precompiled and/or non-public domain libraries.
 
@@ -65,7 +65,7 @@ What kinds of development is the core development team likely to incorporate int
   * New approaches for physical submodels, for example a new method for computing absorptivities for the radiation solver.  If the new model meets the road map restrictions and is a demonstrable improvement in performance and/or accuracy, then it has a good likelihood of being incorporated.
   * *Changes to the fundamental structure of FDS, such as a compressible flow solver, are highly unlikely to be incorporated.*
 
-=How Do I Make a Contribution?=
+## How Do I Make a Contribution?
 
   * Improvements to the wording in guides and answering questions in the discussion forum.  Please do these at any time.
   * Helping to find bugs, volunteer to aid by posting to the Issue Tracker.  
