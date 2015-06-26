@@ -54,7 +54,29 @@ To confirm a successful installation, close your terminal and open a new one. Ty
 
 `/Users/<username>/FDS/FDS6/bin/fds`
 
+Next, at the type `fds` at the command prompt to confirm the correct version has been installed.
 
+```
+$ fds
+ OpenMP thread   0 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
+ OpenMP thread   2 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
+ OpenMP thread   3 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
+ OpenMP thread   1 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
+
+ Fire Dynamics Simulator
+
+ Compilation Date : Sat, 11 Apr 2015
+ Current Date     : June 26, 2015  10:12:01
+ Version          : FDS 6.2.0
+ SVN Revision No. : 22343
+
+ MPI Enabled; Number of MPI Processes:     1
+ OpenMP Enabled; Number of OpenMP Threads:   4
+
+ Consult FDS Users Guide Chapter, Running FDS, for further instructions.
+
+ Hit Enter to Escape...
+```
 
 In addition to copying release files to the user specified location, the installer adds the following lines
 
