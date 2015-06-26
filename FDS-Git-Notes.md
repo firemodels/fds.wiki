@@ -2,7 +2,7 @@ Notes on using git
 
 A summary of tasks we perform now using svn that we will need to perform with git.  
 The information below needs to be verified.  For starters, let's make sure we identify the major components of our work flow.
-
+__
 ## Repository Properties
 
 **Setting user name and user email**
