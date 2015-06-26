@@ -13,17 +13,17 @@ The header is optional.  If it is present, it contains text between
 
 The header may also contains `DEVICE` entries in order to associate spreadsheet data columns with physical (x,y,z) locations within the Smokeview scene.  The (x,y,z) coordinates use the same coordinate system as the FDS case visualized with Smokeview.  The format of `DEVICE` is:
 
-{{{
+`
 DEVICE
  column_label % type
  x  y  z
-}}}
+`
 
 where column_label is the column label in the spread sheet file, type is the type of data (__e.g.__ `VELOCITY` or `ANGLE`) and x, y, z is the physical location of the device in FDS coordinates.  Note that ___this___ `DEVICE` is identical to the `DEVICE` entry used in the .smv file.
 
 ### Format
 
-{{{
+`
 //HEADER
 
 text describing data contained in this spreadsheet file
@@ -53,4 +53,4 @@ val_11,val_12,...,val_1n
 val_21,val_22,...,val_2n
 ...
 val_m1,val_m2,...,val_mn
-}}}
+`
