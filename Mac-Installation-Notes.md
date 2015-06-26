@@ -22,7 +22,7 @@ Options:
 
 ##### Option 1 (typical)
 
-Press Enter.  You will be prompted to select an installation location.
+Press "Enter".  You will be prompted to select an installation location.
 
 ```
 Where would you like to install FDS?
@@ -31,7 +31,7 @@ Where would you like to install FDS?
   Enter a directory path to install elsewhere
 ```
 
-Make your selection and press Enter.  Note that if you do not have write access to /Applications you either have to sudo bash or install in your local directory (Option 2).  You will be shown the directory locations for FDS and OpenMPI installation.
+Make your selection and press "Enter".  Note that if you do not have write access to /Applications you either have to sudo bash or install in your local directory (Option 2).  You will be shown the directory locations for FDS and OpenMPI installation.  If these are correct, type "yes" to continue with installation.
 
 ```
 Installation directory: /Users/rmcdermo/FDS/FDS6
