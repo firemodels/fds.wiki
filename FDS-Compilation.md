@@ -48,11 +48,11 @@ If you get stuck, take a look at the `make_fds` script to better understand what
 
 Steps to determine where FDS spends its time executing.
 
-  # Build FDS: cd into FDS_Compilation/intel_linux_32_profile and type: 
+  * Build FDS: cd into FDS_Compilation/intel_linux_32_profile and type: 
     ./make_fds.sh
-  # Run FDS:
+  * Run FDS:
      fds_intel_32_profile casename.fds
-  # Generate profiling results:
+  * Generate profiling results:
      gprof fds_intel_32_profile > profile.out
 
 Notes:
