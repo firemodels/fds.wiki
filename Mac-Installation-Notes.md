@@ -104,6 +104,11 @@ extract
 Extracting the file embedded in this installer to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz
 ```
 
+Unzip and untar the the file.
+
+`gunzip FDS_6.2.0-SMV_6.2.2_osx64.tar.gz`
+`tar -xvf FDS_6.2.0-SMV_6.2.2_osx64.tar`
+
 #### FDS and Smokeview Launcher
 
 The drag-and-drop FDS and Smokeview launcher script is available by extracting (double clicking in Finder) the `FDS-SMV_OSX_Launcher.app.zip` archive located in your installation direcory, for example, `/Users/<username>/FDS/FDS6/bin/`. After the launcher script is extracted, you can create a shortcut to the launcher by dragging the icon to the application dock. You can then run FDS or Smokeview cases by dragging the .fds or .smv file to the dock icon in the launcher.
