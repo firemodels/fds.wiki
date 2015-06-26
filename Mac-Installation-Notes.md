@@ -19,10 +19,10 @@ source .bashrc_fds path_to_MPI_dist
 
 to the .bashrc file where path_to_MPI_dist is the location of the MPI distribution (if it exists). This updates the PATH and DYLD_LIBRARY_PATH environment variables and allows FDS and Smokeview to be run from the command line.
 
-### FDS and Smokeview Launcher Script
+#### FDS and Smokeview Launcher
 
 The drag-and-drop FDS and Smokeview launcher script is available by extracting the `FDS-SMV_OSX_Launcher.app.zip` archive located in `/Applications/FDS/FDS6/bin/`. After the launcher script is extracted, you can create a shortcut to the launcher by dragging the icon to the application dock. You can then run FDS or Smokeview cases by dragging the .fds or .smv file to the dock icon in the launcher.
 
-### MPI versions of FDS
+#### MPI versions of FDS
 
 To use the parallel version of FDS (fds_mpi), please view [Running_FDS_MPI_on_OSX this Wiki Page].
