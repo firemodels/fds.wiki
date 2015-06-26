@@ -12,11 +12,11 @@
 
 After typing this bash command you will be prompted to select one of two options for installation.
 
-`Installing 64 bit OSX FDS 6.2.0 and Smokeview 6.2.2
+```Installing 64 bit OSX FDS 6.2.0 and Smokeview 6.2.2
 
 Options:
   1) Press <Enter> to begin installation
-  2) Type "extract" to copy the installation files to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz`
+  2) Type "extract" to copy the installation files to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz```
 
 In addition to copying release files to the user specified location, the installer adds the following lines
 
