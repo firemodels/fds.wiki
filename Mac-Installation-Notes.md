@@ -6,11 +6,17 @@
 
    `$ cd Downloads/`
 
-3. Run the installer script.
+3. Run the installer script (note that the version number for the file that you downloaded might be different).
 
    `$ bash FDS_6.2.0-SMV_6.2.2_osx64.sh`
 
-Note that the version number for the file that you downloaded might be different. Follow the on-screen instructions to install FDS and Smokeview to the desired location.
+After typing this bash command you will be prompted to select one of two options for installation.
+
+> Installing 64 bit OSX FDS 6.2.0 and Smokeview 6.2.2
+
+> Options:
+>   1) Press <Enter> to begin installation
+>   2) Type "extract" to copy the installation files to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz
 
 In addition to copying release files to the user specified location, the installer adds the following lines
 
