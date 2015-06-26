@@ -21,8 +21,7 @@ where column_label is the column label in the spread sheet file, type is the typ
 
 ### Format
 
-`
-//HEADER
+    //HEADER
 
 text describing data contained in this spreadsheet file
 e.g. when, where, how etc. it was collected
@@ -30,25 +29,24 @@ e.g. when, where, how etc. it was collected
 Also, one or more DEVICE entries may be used to specify 
 physical locations of various spreadsheet columns.
 
-DEVICE
- column_label_1 % type
- x  y  z
+    DEVICE
+     column_label_1 % type
+     x  y  z
 
-.
-.
-.
+    .
+    .
+    .
 
-DEVICE
- column_label_n % type
- x  y  z
+    DEVICE
+     column_label_n % type
+     x  y  z
 
 
 
-//DATA
-unit_1,unit_2, ... ,unit_n
-label_1,label_2, ... ,label_n
-val_11,val_12,...,val_1n
-val_21,val_22,...,val_2n
-...
-val_m1,val_m2,...,val_mn
-`
+    //DATA
+    unit_1,unit_2, ... ,unit_n
+    label_1,label_2, ... ,label_n
+    val_11,val_12,...,val_1n
+    val_21,val_22,...,val_2n
+    ...
+    val_m1,val_m2,...,val_mn
