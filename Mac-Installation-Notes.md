@@ -50,9 +50,9 @@ Installation complete.
 
 To confirm a successful installation, close your terminal and open a new one. Type
 
-`$ which fds'
+`$ which fds`
 
-`/Users/rmcdermo/FDS/FDS6/bin/fds'
+`/Users/rmcdermo/FDS/FDS6/bin/fds`
 
 
 
