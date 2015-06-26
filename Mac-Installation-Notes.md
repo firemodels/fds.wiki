@@ -54,7 +54,7 @@ To confirm a successful installation, close your terminal and open a new one. Ty
 
 `/Users/<username>/FDS/FDS6/bin/fds`
 
-Next, at the type `fds` at the command prompt to confirm the correct version has been installed.
+Next, at the type "fds" at the command prompt to confirm the correct version has been installed.
 
 ```
 $ fds
