@@ -1,8 +1,10 @@
 Notes on building Smokeview
 
-  * Install the SVN repository for FDS and Smokeview using the [http://code.google.com/p/fds-smv/wiki/Accessing_Subversion_Repository SVN installation wiki].  The following steps assume that `~/FDS-SMV` is the repository root where `~` is your home directory.
+  * Install the SVN repository for FDS and Smokeview using the [GIT installation wiki](https://github.com/firemodels/fds-smv/wiki/Accessing-the-Git-Repository).  
 
-  * On a Windows PC, install the GNU make utility (http://gnuwin32.sourceforge.net/packages/make.htm).
+The following steps assume that `~/FDS-SMV` is the repository root where `~` is your home directory.
+
+  * On a Windows PC, install the [GNU make utility](http://gnuwin32.sourceforge.net/packages/make.htm).
 
   * The gnu make installer does not add an entry to the PATH variable.  When you run the installer, note where the installer places the make utility executable, then add this directory path to your PATH variable. 
 
