@@ -27,22 +27,22 @@ Press Enter.  You will be prompted to select an installation location.
 ```
 Where would you like to install FDS?
   Press 1 to install in /Applications/FDS/FDS6
-  Press 2 to install in /Users/rmcdermo/FDS/FDS6
+  Press 2 to install in /Users/<username>/FDS/FDS6
   Enter a directory path to install elsewhere
 ```
 
 Make your selection and press Enter.  Note that if you do not have write access to /Applications you either have to sudo bash or install in your local directory (Option 2).  You will be shown the directory locations for FDS and OpenMPI installation.  If these are correct, type "yes" to continue with installation.
 
 ```
-Installation directory: /Users/rmcdermo/FDS/FDS6
+Installation directory: /Users/<username>/FDS/FDS6
          MPI directory: /shared/openmpi_64
 Do you wish to proceed with the installation? (yes/no) yes
 
 Installation beginning
-Creating directory /Users/rmcdermo/FDS/FDS6
-The installation directory, /Users/rmcdermo/FDS/FDS6, has been created.
+Creating directory /Users/<username>/FDS/FDS6
+The installation directory, /Users/<username>/FDS/FDS6, has been created.
 
-Copying FDS installation files to /Users/rmcdermo/FDS/FDS6
+Copying FDS installation files to /Users/<username>/FDS/FDS6
 Copy complete.
 
 Installation complete.
@@ -52,7 +52,7 @@ To confirm a successful installation, close your terminal and open a new one. Ty
 
 `$ which fds`
 
-`/Users/rmcdermo/FDS/FDS6/bin/fds`
+`/Users/<username>/FDS/FDS6/bin/fds`
 
 
 
