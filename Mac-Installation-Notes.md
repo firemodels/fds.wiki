@@ -22,7 +22,7 @@ Options:
 
 ##### Option 1 (typical)
 
-Press `Enter`.  You will be prompted to select an installation location.
+Press Enter.  You will be prompted to select an installation location.
 
 ```
 Where would you like to install FDS?
