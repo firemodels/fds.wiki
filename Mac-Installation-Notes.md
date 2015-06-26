@@ -2,7 +2,7 @@
 
 2. "cd" to the directory where the downloaded bundle is located, for example,
 
-`cd Downloads`
+   `cd Downloads`
 
 3. Run the installer script:
 {{{
