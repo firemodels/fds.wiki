@@ -5,7 +5,7 @@ The information below needs to be verified.  For starters, let's make sure we id
 __
 ## Repository Properties
 
-**Setting user name and user email**
+### Setting user name and user email
 
 Before making a commit you need to tell git your user name and user email.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
 
@@ -15,11 +15,11 @@ Before making a commit you need to tell git your user name and user email.  The 
 
 This information can be also defined in a bash startup shell (on a Linux or MAC system)
 
-**Set the executable file property using a git command**
+### Set the executable file property using a git command
 
 `git update-index --chmod +x file`
 
-**Set the executable file property using a Linux/OSX command**
+### Set the executable file property using a Linux/OSX command
 
 `chmod +x file`
 
@@ -27,148 +27,114 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   You need to define the `GIT_SSH` environment variable to point to the ssh application your are using on the PC.  If you are using Putty, define `GIT_SSH` to point to `plink.exe` .
 
-## Examining the Repository ==
+## Examining the Repository
 
 
   * what files have changed (candidates to be committed)
 
-``  svn status | grep -v '?'
+    svn status | grep -v '?'
 
-  git status
+    git status
 
-  git status -u no (do not show untracked files)
-``
+    git status -u no (do not show untracked files)
 
   * getting log of changes
 
-{{{
-  svn log
+    svn log
 
-  git log path_to_directory  (or . for current directory)
-}}}
+    git log path_to_directory  (or . for current directory)
 
-== Manipulating the Repository ==
+### Manipulating the Repository 
 
   * bring local repository up to date (with respect to a remote repository)
 
-{{{
-  svn update
+    svn update
 
-  git fetch  (updates the local repository)
-  git merge  (merges changes from local repository into working files
-  git pull   (git fetch + git merge)
-}}}
+    git fetch  (updates the local repository)
+    git merge  (merges changes from local repository into working files
+    git pull   (git fetch + git merge)
 
   * add file to working tree
 
-{{{
-  svn add file
+    svn add file
 
-  git add file
-}}}
+    git add file
 
   * remove file from working tree 
 
-{{{
-  svn remove file
+    svn remove file
 
-  git remove file
-}}}
+    git remove file
 
   * compare local changes to your last commit
 
-{{{
-  svn diff
+    svn diff
 
-  git diff HEAD (what you would be committing if you run "git commit -a")
-}}}
+    git diff HEAD (what you would be committing if you run "git commit -a")
 
   * reverting changes to working copy of a file(s)
 
-{{{
-  svn revert file(s)
+    svn revert file(s)
 
-  git checkout file(s)
-}}}
+    git checkout file(s)
 
   * cleaning the repository
 
   To remove all untracked files and revert tracked files that have been modified use:
 
-{{{
-  git clean -dxf
-}}}
+    git clean -dxf
 
   Another way.  This method also reverts files back to previous revision.
 
-{{{
-  git add . 
-  git reset --hard HEAD
-}}}
+    git add . 
+    git reset --hard HEAD
 
   * change to a different "revision"
 
-{{{
-  svn -r revision_number update
+    svn -r revision_number update
 
-  git checkout revision_string (do git log to get revision_string blob)
-}}}
+    git checkout revision_string (do git log to get revision_string blob)
 
   * change back to latest "revision" .  Need to verify this.  Methods used in previous items might be better.
 
-{{{
-  svn update
+    svn update
 
-  git checkout origin
-  git checkout master
-}}}
+    git checkout origin
+    git checkout master
 
   * committing files
 
-{{{
-  svn ci -m "commit message"
+    svn ci -m "commit message"
 
-  git commit files -m "commit message" (commit changes to local repository)
-  git push ("push" changes up to a remote repository on github or some other repository you define)
-}}}
+    git commit files -m "commit message" (commit changes to local repository)
+    git push ("push" changes up to a remote repository on github or some other repository you define)
  
         or
+    git status
+    git add -u (this adds only the modified files seen from git status)
+    git commit -m "commit message"
+    git push
 
-{{{
-  git status
-  git add -u (this adds only the modified files seen from git status)
-  git commit -m "commit message"
-  git push
-}}}
-
-== Branching ==
+### Branching 
 
   * What Branches are Present
 
-{{{
-  git branch
-}}}
+    git branch
 
   *  Creating a Branch
 
-{{{
-  git branch new_branch
-}}}
+    git branch new_branch
 
   *  Pushing New Branch up to Repo
   ????????  
 
   * Switching Branches
 
-{{{
-  git checkout branch
-}}}
+    git checkout branch
 
   * Merging Branches
 
-    to merge changes from branch_from into into branch_to
+to merge changes from branch_from into into branch_to
 
-{{{
-  git checkout branch_to
-  git merge branch_from
-}}}
+    git checkout branch_to
+    git merge branch_from
