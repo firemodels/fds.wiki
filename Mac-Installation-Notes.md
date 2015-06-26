@@ -44,6 +44,8 @@ The installation directory, /Users/rmcdermo/FDS/FDS6, has been created.
 
 Copying FDS installation files to /Users/rmcdermo/FDS/FDS6
 Copy complete.
+
+Installation complete.
 ```
 
 In addition to copying release files to the user specified location, the installer adds the following lines
