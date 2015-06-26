@@ -4,6 +4,8 @@ The Mac OS X and Linux downloads are bash installation scripts that copy the exe
 
 ----
 
-* [Linux_Installation_Notes Linux installation notes]
+[Linux Installation Notes](https://github.com/firemodels/fds-smv/wiki/Linux-Installation-Notes)
+
+* [Linux installation notes]
 
 * [Mac_Installation_Notes Mac OS X installation notes]
