@@ -118,6 +118,8 @@ Move the directory `FDS_6.2.0-SMV_6.2.2_osx64/` to the desired location, for exa
 $ mv FDS_6.2.0-SMV_6.2.2_osx64 /Applications/
 ```
 
+(or simply drag and drop in Finder).
+
 Now set up an alias in your `.bash_profile` to point to fds and smv.
 
 ```
