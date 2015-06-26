@@ -1,3 +1,5 @@
+#### Installing the FDS-SMV Bundle
+
 1. Open the terminal application by clicking the spotlight in the top right corner and typing "terminal", then pressing enter.
 
 2. "cd" to the directory where the downloaded bundle is located, for example,
