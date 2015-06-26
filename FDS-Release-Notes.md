@@ -31,7 +31,7 @@ To address potential realizability violations in species mass fractions (realiza
   * The Windows version of FDS is compiled with Intel MPI, the Linux version is compiled with OpenMPI 1.8.4 and the Mac OSX version is compiled with OpenMPI 1.8.3 .
 
 
-==Inputs==
+###### Inputs
 
   * SPECIFIC_SOURCE_TERM changed to INTERNAL_HEAT_SOURCE.
 
