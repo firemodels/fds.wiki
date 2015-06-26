@@ -2,9 +2,6 @@ Each version number of FDS contains three integers, for example, FDS 6.2.0. The 
 
 Changes in the maintenance release only involve bug fixes, whereas changes to the minor release involve changes in program functionality. It is recommended that you continually update maintenance releases, but update the minor release only with the start of new projects because some results might change.
 
-[#Details_of_FDS_Maintenance_Releases More details of FDS maintenance releases] can be found at the bottom of this page, which lists the SVN revision number that corresponds to each FDS version number. For example, FDS version 6.0.0 corresponds to SVN revision number 17279.
-
-
 #### FDS 6.2.0
 
 ###### Species Mass Density Transport Overhaul
