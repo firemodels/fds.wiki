@@ -1,12 +1,12 @@
 Best practices guidelines for FDS code developers who commit code and content to the repository.
 
-= Introduction =
+## Introduction 
 
 As the FDS developer team grows it is becoming more and more necessary that we follow some ground rules that will allow us to continue to work together efficiently.
 
 As a developer you have edit privileges to this wiki.  Below please add any suggested practices that you feel will help code development.  Give a description of the practice and also briefly state why it will be helpful.
 
-= Responsibilities of a Developer =
+## Responsibilities of a Developer 
 
   # Work with the latest code (trunk or branch).  The developer is responsible for merging branches with the latest trunk, so it is advantageous to merge as often as possible (some of us do this several times a day).
   # Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Technical_Reference_Guide theory manual] as necessary.
@@ -18,7 +18,7 @@ As a developer you have edit privileges to this wiki.  Below please add any sugg
   # Make use of the [https://code.google.com/p/fds-smv/issues/list Issue Tracker] to track progress.
   # A little passion doesn't hurt: We strive to make FDS the best fire code it can be. Our team is dedicated to this goal and works tirelessly in its pursuit.
 
-= Source Code =
+## Source Code 
 
   # IMPLICIT NONE (enough said).
   # Use ALL CAPS in F90 text files (readability and easy searching). 
@@ -43,7 +43,7 @@ As a developer you have edit privileges to this wiki.  Below please add any sugg
   # ENDIF and ENDDO each are one word with no spaces. (consistency)
   # *Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.*
 
-= Manuals =
+## Manuals 
 
   # The mathematical style of the documents should follow [http://www.nist.gov/pml/pubs/sp811/index.cfm A. Thompson and B.N. Taylor. The NIST Guide for the Use of the International System of Units. NIST Special Publication 881, 2008].     
   # Remember to add new input parameters to the [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_User_Guide FDS User's Guide]. If the parameter is not for public viewing yet, just put a comment character in front of it. This helps us keep track of inputs.
@@ -55,7 +55,7 @@ As a developer you have edit privileges to this wiki.  Below please add any sugg
   # Use \textbf, \texttt, etc., instead of \bf, \tt, etc. because [http://www.tex.ac.uk/cgi-bin/texfaq2html?label=2letterfontcmd the latter are deprecated].
 
 
-= Verification and Validation Suites =
+## Verification and Validation Suites 
 
   # Read the wiki pages that describes the process of compiling the V&V Guides. Make sure that you can compile the Guides before making any changes.
   # File naming convention: try not to use a hyphen (causes problems with tab completion in Cygwin).
