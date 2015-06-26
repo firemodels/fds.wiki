@@ -55,14 +55,14 @@ $ which fds
 /Users/<username>/FDS/FDS6/bin/fds
 ```
 
-Next, at the type "fds" at the command prompt to confirm the correct version has been installed.
+Next, type "fds" at the command prompt to confirm the correct version has been installed.
 
 ```
 $ fds
- OpenMP thread   0 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
- OpenMP thread   2 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
- OpenMP thread   3 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
- OpenMP thread   1 of   3 assigned to MPI process   0 of   0 is running on dante.nist.gov
+ OpenMP thread   0 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
+ OpenMP thread   2 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
+ OpenMP thread   3 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
+ OpenMP thread   1 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
 
  Fire Dynamics Simulator
 
