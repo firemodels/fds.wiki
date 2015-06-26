@@ -106,8 +106,11 @@ Extracting the file embedded in this installer to FDS_6.2.0-SMV_6.2.2_osx64.tar.
 
 Unzip and untar the the file.
 
-`gunzip FDS_6.2.0-SMV_6.2.2_osx64.tar.gz`
-`tar -xvf FDS_6.2.0-SMV_6.2.2_osx64.tar`
+`$ gunzip FDS_6.2.0-SMV_6.2.2_osx64.tar.gz`
+
+`$ tar -xvf FDS_6.2.0-SMV_6.2.2_osx64.tar`
+
+(or simply double click in Finder).
 
 #### FDS and Smokeview Launcher
 
