@@ -43,7 +43,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * PR_GAS added as SPEC input to allow user to specify molecular Prandtl number of the gas (default 0.7).
 
-==Outputs==
+###### Outputs
 
   * Can specify a SPEC_ID for wall flow quantities.
 
@@ -51,7 +51,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * MLR_TOTAL added to hrr file.
 
-==FDS 6.1.2==
+#### FDS 6.1.2
 
   * Set CHECK_VN=.TRUE. by default (Von Neumann stability check), helps improve stability.
 
@@ -68,7 +68,7 @@ To address potential realizability violations in species mass fractions (realiza
   * Add RAMP_T_I to specify an initial, in-depth, surface temperature profile.
 
 
-==FDS 6.1.1==
+#### FDS 6.1.1
 
   * Speed up processing of particles and droplets.
 
@@ -83,9 +83,9 @@ To address potential realizability violations in species mass fractions (realiza
   * Allow for creation of new primitive species based on a predefined species using the keyword PRIMITIVE.
   
 
-==FDS 6.1.0==
+#### FDS 6.1.0
 
-===Parallel Computing===
+###### Parallel Computing
 
   * Release OpenMP version as the default.
 
@@ -93,7 +93,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Use MPI_IN_PLACE in MPI_ALLGATHERV calls.
 
-===Species and Combustion===
+###### Species and Combustion
 
   * Fix ability to define a SPEC with a formula and have chemistry picked up by SIMPLE CHEMISTRY.
 
@@ -101,7 +101,7 @@ To address potential realizability violations in species mass fractions (realiza
   
   * Can now define THIRD_BODY reactions (i.e., reactions like A + B + M -> C + M)
 
-===Boundary Conditions===
+###### Boundary Conditions
 
   * Fix vent splitting over meshes for HVAC.
 
@@ -117,11 +117,11 @@ To address potential realizability violations in species mass fractions (realiza
 
   * The default BACKING is changed from 'VOID' to 'EXPOSED'
 
-===Particles===
+###### Particles
 
   * For solid particles with more than one ORIENTATION vector, the radiation heat flux is computed as an integrated average over the appropriate fraction of the surface. Previously, the heat flux was computed to a plate normal to the ORIENTATION vector.
 
-===Output===
+###### Output
 
   * Add MASS FLOW WALL, HEAT FLOW WALL, and VOLUME FLOW WALL as SOLID_PHASE_OUTPUT device quantities.
   
@@ -133,7 +133,7 @@ To address potential realizability violations in species mass fractions (realiza
   
 
 
-==FDS 6.0.1==
+#### FDS 6.0.1
 
   * The MPI version of FDS is now compiled with Open MPI 1.6.5.
 
@@ -151,9 +151,9 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Include FDS User, Technical, Verification, Validation, and Configuration guides in bundle.
 
-==FDS 6.0.0==
+#### FDS 6.0.0
 
-===Hydrodynamics and Turbulence===
+###### Hydrodynamics and Turbulence
 
   * Conservative, total variation diminishing (TVD) scalar transport is implemented: Superbee (LES default) and CHARM (DNS default).  These schemes prevent over-shoots and under-shoots in species concentrations and temperature.
 
@@ -167,7 +167,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Jarrin's Synthetic Eddy Method (SEM) is implemented for turbulent boundary conditions at vents.
 
-===Species and Combustion===
+###### Species and Combustion
 
   * Custom species mixtures ("lumped species") can be defined on the SPEC line.
 
@@ -179,7 +179,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Increased number of predefined species that now include liquid properties.
 
-===Lagrangian Particles===
+###### Lagrangian Particles
 
   * Moving particles can be assigned a SURF_ID.
 
@@ -189,19 +189,19 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Drag effects of thin porous media (i.e., window screens) can be simulated using planes of particles.
 
-===Solid Phase Heat Transfer and Pyrolysis===
+###### Solid Phase Heat Transfer and Pyrolysis
 
   * The basic 1-D heat transfer and pyrolysis model for solid surfaces remains the same, but there has been a change in several of the input parameters to expand functionality and readability of the input file.
 
   * More attention should be paid on the specification of MATL densities for the pyrolysis model. Unlike FDS 5, now the pyrolysis model tries to determine if the surface should shrink or swell, based on the MATL densities.
 
-===HVAC===
+###### HVAC
 
   * Filters, louvered vents, and heating/cooling capability has been added for HVAC systems.
 
   * HVAC now functional with MPI.
 
-===Radiation===
+###### Radiation
 
   * !RadCal database extended to include additional fuel species.
 
@@ -209,17 +209,17 @@ To address potential realizability violations in species mass fractions (realiza
 
   * In cells with heat release, the emission term is based on a corrected sigma T^4^ such that when this term is integrated over the flame volume the specified radiative fraction (default 0.3) is recovered.  This differs from FDS 5 and earlier where the radiative fraction times the heat release rate is applied locally as the emission term.
 
-===Multi-mesh Computations===
+###### Multi-mesh Computations
 
   * By default, FDS now iterates pressure and velocity at mesh and solid boundaries.  The error tolerance and maximum number of iterations may be set by the user.
 
-===Control functions===
+###### Control functions
 
   * CTRL functions have been extended to include math operations.
 
   * The evaluation of RAMPs and DEVCs can be stopped, freezing their value, based upon the activation of a device or control function.
 
-===Devices and Output===
+###### Devices and Output
 
   * Multiple pipe networks can be specified for sprinklers for reduction of flow rate based on the number of operating heads.
 
