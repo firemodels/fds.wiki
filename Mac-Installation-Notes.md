@@ -4,7 +4,7 @@
 
    `cd Downloads`
 
-3. Run the installer script:
+3. Run the installer script.
 
    `bash FDS_6.2.0-SMV_6.2.2_osx64.sh`
 
