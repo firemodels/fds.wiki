@@ -27,4 +27,4 @@ to the .bashrc file where mpi_path is the location of the MPI distribution (if i
 
 ##### Running with MPI (distributed memory computing)
 
-To use the parallel version of FDS on Linux, please view [Running_FDS_MPI_on_Linux](https://github.com/firemodels/fds-smv/wiki/Running-FDS-MPI-on-Linux).
+To use the parallel version of FDS on Linux, please view [Running FDS MPI on Linux](https://github.com/firemodels/fds-smv/wiki/Running-FDS-MPI-on-Linux).
