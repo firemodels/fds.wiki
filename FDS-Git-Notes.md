@@ -3,47 +3,41 @@ Notes on using git
 A summary of tasks we perform now using svn that we will need to perform with git.  
 The information below needs to be verified.  For starters, let's make sure we identify the major components of our work flow.
 
-== Repository Properties ==
+## Repository Properties
 
-  *  setting user name and user email
+**Setting user name and user email**
 
-  Before making a commit you need to tell git your user name and user email.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
+Before making a commit you need to tell git your user name and user email.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
 
-{{{
-  git config --global user.name "John Doe"
-  git config --global user.email johndoe@example.com
-}}}
+`git config --global user.name "John Doe"`
 
-  This information can be also defined in a bash startup shell (on a Linux or MAC system)
+`git config --global user.email johndoe@example.com`
 
-  * set the executable file property using a git command
+This information can be also defined in a bash startup shell (on a Linux or MAC system)
 
-{{{
-  git update-index --chmod +x file
-}}}
+**Set the executable file property using a git command**
 
-  * set the executable file property using a Linux/OSX command
+`git update-index --chmod +x file`
 
-{{{
-  chmod +x file
-}}}
+**Set the executable file property using a Linux/OSX command**
 
-  * Using SSH to access github from a PC
+`chmod +x file`
+
+### Using SSH to access github from a PC
 
   You need to define the `GIT_SSH` environment variable to point to the ssh application your are using on the PC.  If you are using Putty, define `GIT_SSH` to point to `plink.exe` .
 
-== Examining the Repository ==
+## Examining the Repository ==
 
 
   * what files have changed (candidates to be committed)
 
-{{{
-  svn status | grep -v '?'
+``  svn status | grep -v '?'
 
   git status
 
   git status -u no (do not show untracked files)
-}}}
+``
 
   * getting log of changes
 
