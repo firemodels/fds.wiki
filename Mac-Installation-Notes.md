@@ -1,11 +1,8 @@
-To install FDS and Smokeview on Mac, perform the following steps:
-
 1. Open the terminal application by clicking the spotlight in the top right corner and typing "terminal", then pressing enter.
 
 2. "cd" to the directory where the downloaded bundle is located, for example,
-{{{
-cd Downloads
-}}}
+<cd Downloads>
+
 3. Run the installer script:
 {{{
 bash FDS_6.1.0-SMV_6.1.10_osx64.sh
