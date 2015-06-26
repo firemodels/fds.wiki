@@ -5,7 +5,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 [#Details_of_FDS_Maintenance_Releases More details of FDS maintenance releases] can be found at the bottom of this page, which lists the SVN revision number that corresponds to each FDS version number. For example, FDS version 6.0.0 corresponds to SVN revision number 17279.
 
 
-##### FDS 6.2.0
+#### FDS 6.2.0
 
 ###### Species Mass Density Transport Overhaul
 
