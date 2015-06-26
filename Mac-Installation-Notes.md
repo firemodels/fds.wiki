@@ -85,6 +85,12 @@ Note that as of FDS 6.2.0 there is only one executable for both serial and MPI c
 $ export OMP_NUM_THREADS=4
 ```
 
+To confirm or check this setting do
+
+```
+$ echo $OMP_NUM_THREADS
+4
+```
 #### FDS and Smokeview Launcher
 
 The drag-and-drop FDS and Smokeview launcher script is available by extracting the `FDS-SMV_OSX_Launcher.app.zip` archive located in `/Applications/FDS/FDS6/bin/`. After the launcher script is extracted, you can create a shortcut to the launcher by dragging the icon to the application dock. You can then run FDS or Smokeview cases by dragging the .fds or .smv file to the dock icon in the launcher.
