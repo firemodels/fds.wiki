@@ -5,9 +5,8 @@
    `cd Downloads`
 
 3. Run the installer script:
-{{{
-bash FDS_6.1.0-SMV_6.1.10_osx64.sh
-}}}
+
+   `bash FDS_6.2.0-SMV_6.2.2_osx64.sh`
 
 Note that the version number for the file that you downloaded might be different. Follow the on-screen instructions to install FDS and Smokeview to the desired location.
 
