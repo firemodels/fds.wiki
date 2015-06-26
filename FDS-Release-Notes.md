@@ -1,17 +1,13 @@
-Release Notes for Fire Dynamics Simulator (FDS)
-
-=FDS Release Notes=
-
-Each version number of FDS contains three integers, for example, FDS 6.1.0. The number 6 is the _major_ release; the number 1 is the _minor_ release; the number 0 is the _maintenance_ release. This page provides a summary of releases since FDS 5.1. It also provides details of the changes made between maintenance releases and the corresponding SVN revision number.
+Each version number of FDS contains three integers, for example, FDS 6.2.0. The number 6 is the _major_ release; the number 2 is the _minor_ release; the number 0 is the _maintenance_ release. This page provides a summary of releases since FDS 5.1. It also provides details of the changes made between maintenance releases and the corresponding SVN revision number.
 
 Changes in the maintenance release only involve bug fixes, whereas changes to the minor release involve changes in program functionality. It is recommended that you continually update maintenance releases, but update the minor release only with the start of new projects because some results might change.
 
 [#Details_of_FDS_Maintenance_Releases More details of FDS maintenance releases] can be found at the bottom of this page, which lists the SVN revision number that corresponds to each FDS version number. For example, FDS version 6.0.0 corresponds to SVN revision number 17279.
 
 
-==FDS 6.2.0==
+##### FDS 6.2.0
 
-===Species Mass Density Transport Overhaul===
+###### Species Mass Density Transport Overhaul
 
 To address potential realizability violations in species mass fractions (realizability requires Y_i >=0 and sum_i Y_i = 1, for all i), we now solve transport equations for all Ns species and obtain the mass density, rho, from sum_i rhoY_i.  This guarantees realizability provided rhoY_i >=0 (i.e., we enforce boundedness).  An improved boundedness correction is employed that absorbs any errors in the most abundant species locally (the error absorbing species is not specified _a_ _priori_).
 
