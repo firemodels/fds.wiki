@@ -20,6 +20,17 @@ Options:
   2) Type "extract" to copy the installation files to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz
 ```
 
+##### Option 1 (typical)
+
+Press <Enter>.  You will be prompted to select an installation location.
+
+```
+Where would you like to install FDS?
+  Press 1 to install in /Applications/FDS/FDS6
+  Press 2 to install in /Users/rmcdermo/FDS/FDS6
+  Enter a directory path to install elsewhere
+```
+
 In addition to copying release files to the user specified location, the installer adds the following lines
 
 {{{
