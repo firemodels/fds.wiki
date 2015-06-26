@@ -79,13 +79,11 @@ $ fds
  Hit Enter to Escape...
 ```
 
-In addition to copying release files to the user specified location, the installer adds the following lines
+Note that as of FDS 6.2.0 there is only one executable for both serial and MPI calculations (serial is just MPI with one process).  The number of available OpenMP (shared memory parallelization) threads may be set via
 
-{{{
-source .bashrc_fds path_to_MPI_dist
-}}}
-
-to the .bashrc file where path_to_MPI_dist is the location of the MPI distribution (if it exists). This updates the PATH and DYLD_LIBRARY_PATH environment variables and allows FDS and Smokeview to be run from the command line.
+```
+$ export OMP_NUM_THREADS=4
+```
 
 #### FDS and Smokeview Launcher
 
