@@ -8,7 +8,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 To address potential realizability violations in species mass fractions (realizability requires Y_i >=0 and sum_i Y_i = 1, for all i), we now solve transport equations for all Ns species and obtain the mass density, rho, from sum_i rhoY_i.  This guarantees realizability provided rhoY_i >=0 (i.e., we enforce boundedness).  An improved boundedness correction is employed that absorbs any errors in the most abundant species locally (the error absorbing species is not specified _a_ _priori_).
 
-===General Enhancements/Bug Fixes===
+###### General Enhancements/Bug Fixes
 
   * Corrected Deardorff turbulent viscosity at mesh edges, corners, and mirror boundaries.
 
