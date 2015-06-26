@@ -48,6 +48,14 @@ Copy complete.
 Installation complete.
 ```
 
+To confirm a successful installation, close your terminal and open a new one. Type
+
+`$ which fds'
+
+`/Users/rmcdermo/FDS/FDS6/bin/fds'
+
+
+
 In addition to copying release files to the user specified location, the installer adds the following lines
 
 {{{
