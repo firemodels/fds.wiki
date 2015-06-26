@@ -1,6 +1,6 @@
 Good Posting Habits to Discussion Group and Issue Tracker
 
-= Guidelines For Creating Effective Posts =
+## Guidelines For Creating Effective Posts 
 
 The key to getting good answers is doing your homework and then asking good questions.
 
@@ -26,7 +26,7 @@ When you ask a question,
  * If the response you receive does not answer your question, it may be that what you were asking was not clear or was misinterpreted.  Reply to the reply and rephrase your question and/or provide additional information.  Asking the exact same question multiple times does not help but rather frustrates those trying to answer your question.
  * If your question is about an input file you are trying to run, simplify it as much as possible before including as part of your post or as an attachment.  It is much easier to provide assistance with 10 - 20 lines of input vs. 10,000 lines of input.
 
-= Guidelines For Reporting Problems To The Issue Tracker =
+## Guidelines For Reporting Problems To The Issue Tracker 
 
 Before you report a problem to the issue tracker you should:
 
@@ -48,6 +48,6 @@ When you receive email updates on your report:
 
 For guidelines on searching the issue tracker for previous posts related to your problem, see the [http://code.google.com/p/fds-smv/wiki/Issue_Tracker_Search_Tips Issue Tracker Search Tips Wiki]
 
-= Use of Copyrighted Material =
+## Use of Copyrighted Material 
 
 Do not post copyrighted material to either the issue tracker or to the discussion forum unless you personally own the rights to the material.  Should a publisher file a DMCA complaint with Google about FDS, FDS would risk being banned from Google.  If group managers observe copyrighted material being posted, the offending post will be deleted and the user who made the post will warned.  Repeated violations will result in the user being banned.
