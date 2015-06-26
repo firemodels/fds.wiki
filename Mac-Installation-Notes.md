@@ -124,7 +124,7 @@ Now set up an alias in your `.bash_profile` to point to fds and smv.
 $ vi ~/.bash_profile
 ```
 
-```
+```bash
 # aliases
 
 alias fds='/Applications/FDS_6.2.0-SMV_6.2.2_osx64/bin/fds'
