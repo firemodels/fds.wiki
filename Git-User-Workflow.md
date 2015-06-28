@@ -124,4 +124,7 @@ With SVN we would all sit down in the morning with our coffee and type `svn upda
 ```
 $ git checkout development      # make sure you are in your development branch
 $ git pull upstream development # this is the analog of svn update
+From git://github.com/firemodels/fds-smv
+ * branch            development -> FETCH_HEAD
+Already up-to-date.
 ```
