@@ -77,7 +77,7 @@ If you see "upstream" repos in addition to origin, then you need to remove them.
 $ git remote rm upstream
 ```
 
-Add the upstream tracking for firemodels/fds-smv.
+Add upstream tracking for firemodels/fds-smv.
 ```
 $ git remote add upstream git://github.com/firemodels/fds-smv.git
 $ git fetch upstream
@@ -97,4 +97,19 @@ origin	git@github.com:rmcdermo/fds-smv.git (fetch)
 origin	git@github.com:rmcdermo/fds-smv.git (push)
 upstream	git://github.com/firemodels/fds-smv.git (fetch)
 upstream	git://github.com/firemodels/fds-smv.git (push)
+```
+
+Now look at your branches.  remotes/upstream are the branches from the firemodels/fds-smv repo.
+
+```
+$ git branch -a
+* development
+  master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/development
+  remotes/origin/gh-pages
+  remotes/origin/master
+  remotes/upstream/development
+  remotes/upstream/gh-pages
+  remotes/upstream/master
 ```
