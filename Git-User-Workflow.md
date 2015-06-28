@@ -36,3 +36,12 @@ Checking out files: 100% (7446/7446), done.
 ```
 
 where "your_repo_name" is what you want to call this forked repo.  If you leave this off, the cloning process will create a repo called "fds-smv" in the current directory.
+
+Now, let's see what you've got.  Change directories into your repository directory and list your local branches.
+```
+$ cd your_repo_name/
+$ git branch
+* master
+```
+What this tells you is that your local repo has one branch "master" and that this is the branch you are currently on (*).
+
