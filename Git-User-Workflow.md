@@ -63,7 +63,7 @@ $ git checkout -b development origin/development
 Branch development set up to track remote branch development from origin.
 Switched to a new branch 'development'
 ```
-You can now "pull" and "push" to this new branch.  Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
+You can now "pull" from and "push" to this new branch.  Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
 ##### Staying up-to-date with the central repo
 
