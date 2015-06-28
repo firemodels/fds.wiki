@@ -57,3 +57,11 @@ git branch -a
   remotes/origin/development
 ```
 remotes/origin/HEAD is a pointer to your current commit state (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/master is the default branch. This was the branch that was cloned to your machine.
+
+We will assume you will work in the development branch, not master.  To do this, you need to create a local branch that tracks your remote development branch (you can see this branch easily on GitHub).
+```
+git checkout -b development origin/development
+Branch development set up to track remote branch development from origin.
+Switched to a new branch 'development'
+```
+
