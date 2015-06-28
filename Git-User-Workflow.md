@@ -2,6 +2,8 @@
 
 There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  These are guidelines, not laws.  But following this workflow will help ensure a reasonably smooth transition from Subversion to Git.
 
+The Git Guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-scm.com/book/en/v2).  And here is a link to his long [YouTube video Introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY).
+
 ##### Getting Started
 
 ###### Install Git on your local machine
@@ -44,4 +46,13 @@ $ git branch
 * master
 ```
 What this tells you is that your local repo has one branch "master" and that this is the branch you are currently on (*).
+
+Now let's look at what branches exist in your remote repo.
+```
+git branch -a
+* master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/gh-pages
+  remotes/origin/master
+```
 
