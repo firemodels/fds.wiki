@@ -198,3 +198,5 @@ Now your changes are in your repo on GitHub.  Time to submit a pull request.
 
 #### Submit a pull request
 
+Go to your account on GitHub.  Make sure you are on your development branch.
+
