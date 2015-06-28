@@ -99,7 +99,7 @@ upstream	git://github.com/firemodels/fds-smv.git (fetch)
 upstream	git://github.com/firemodels/fds-smv.git (push)
 ```
 
-Now look at your branches.  remotes/upstream are the branches from the firemodels/fds-smv repo.
+Now look at your branches.  remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later.
 
 ```
 $ git branch -a
