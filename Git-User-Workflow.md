@@ -160,7 +160,7 @@ index 3c43257..eee15ad 100644
  
  USE PRECISION_PARAMETERS
 ```
-But you will note that this stage that your repo is still in an unchanged state because you have not committed anything yet.
+But you may note at this stage that your repo is still in an unchanged state because you have not committed anything yet.
 ```
 $ git status
 On branch development
