@@ -24,7 +24,7 @@ The repo you will work from is now in your space on GitHub. To get this repo to 
 To clone the repo, open a terminal and cd to the directory where you want to create your local repository.  This can be your home directory.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
 
 ```
-$ git clone git@github.com:/<username/>/fds-smv.git your_repo_name
+$ git clone git@github.com:<username>/fds-smv.git your_repo_name
 ```
 
 where "your_repo_name" is what you want to call this forked repo.  If you leave this off, the cloning process will create a repo called "fds-smv" in the current directory.
