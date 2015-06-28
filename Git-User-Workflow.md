@@ -115,7 +115,7 @@ $ git branch -a
   remotes/upstream/gh-pages
   remotes/upstream/master
 ```
-remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later. development and master are your LOCAL branches.
+remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later (via pull requests). development and master are your LOCAL branches.
 
 #### Updating your repository
 
@@ -182,7 +182,7 @@ $ git commit -m "username: example pull request"
  1 file changed, 2 insertions(+)
 ```
 
-You are now going to push your commit up to your GitHub repo.  It is good to explicitly say which repo and which branch you are pushing to, else you can forget (if you are say on master instead) and get your repo in a state that you have to untangle.
+You are now going to push your commit up to your GitHub repo.  It is good to explicitly say which repo and which branch you are pushing to, else you can forget where you are (if you are, say, on master instead) and get your repo in a state that you have to untangle.
 ```
 $ git push origin development
 Counting objects: 4, done.
