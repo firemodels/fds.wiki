@@ -7,7 +7,7 @@ There are several ways to contribute to a project with Git.  Since most of the c
 ###### Install Git on your local machine
 Mac and Linux users will likely already have Git installed.  Open a terminal and type
 ```
-$git --version
+$ git --version
 git version 2.4.0
 ```
 To install Git for Windows go [here](https://git-scm.com/download/win).
