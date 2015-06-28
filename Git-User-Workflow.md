@@ -181,3 +181,15 @@ $ git commit -m "rmcdermo: example pull request"
 [development 4887e84] rmcdermo: example pull request
  1 file changed, 2 insertions(+)
 ```
+
+You are now going to push your commit up to your GitHub repo.  It is good to explicitly say which repo and which branch you are pushing to, else you can forget (if you are say on master instead) and get your repo in a state that you have to untangle.
+```
+$ git push origin development
+Counting objects: 4, done.
+Delta compression using up to 2 threads.
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 406 bytes | 0 bytes/s, done.
+Total 4 (delta 3), reused 0 (delta 0)
+To git@github.com:rmcdermo/fds-smv.git
+   02a63b2..4887e84  development -> development
+```
