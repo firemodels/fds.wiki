@@ -60,8 +60,41 @@ remotes/origin/HEAD is a pointer to your current commit state (don't worry about
 
 We will assume you will work in the development branch, not master.  To do this, you need to create a local branch that tracks your remote development branch (you can see this branch easily on GitHub).
 ```
-git checkout -b development origin/development
+$ git checkout -b development origin/development
 Branch development set up to track remote branch development from origin.
 Switched to a new branch 'development'
 ```
+You can now "pull" and "push" to this new branch.  Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
+First, check your remote state. You should see no "upstream" repositories.
+```
+$ git remote -v
+origin	git@github.com:username/fds-smv.git (fetch)
+origin	git@github.com:username/fds-smv.git (push)
+```
+If you see "upstream" repos in addition to origin, then you need to remove them.
+```
+$ git remote rm upstream
+```
+
+Add the upstream tracking for firemodels/fds-smv.
+```
+$ git remote add upstream git://github.com/firemodels/fds-smv.git
+$ git fetch upstream
+remote: Counting objects: 6, done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 6 (delta 4), reused 5 (delta 3), pack-reused 0
+Unpacking objects: 100% (6/6), done.
+From git://github.com/firemodels/fds-smv
+ * [new branch]      development -> upstream/development
+ * [new branch]      gh-pages   -> upstream/gh-pages
+ * [new branch]      master     -> upstream/master
+```
+
+```
+$ git remote -v
+origin	git@github.com:rmcdermo/fds-smv.git (fetch)
+origin	git@github.com:rmcdermo/fds-smv.git (push)
+upstream	git://github.com/firemodels/fds-smv.git (fetch)
+upstream	git://github.com/firemodels/fds-smv.git (push)
+```
