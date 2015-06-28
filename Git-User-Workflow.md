@@ -25,6 +25,14 @@ To clone the repo, open a terminal and cd to the directory where you want to cre
 
 ```
 $ git clone git@github.com:<username>/fds-smv.git your_repo_name
+Cloning into 'your_repo_name'...
+remote: Counting objects: 186629, done.
+remote: Compressing objects: 100% (53537/53537), done.
+remote: Total 186629 (delta 130925), reused 186576 (delta 130872), pack-reused 0
+Receiving objects: 100% (186629/186629), 1020.40 MiB | 6.78 MiB/s, done.
+Resolving deltas: 100% (130925/130925), done.
+Checking connectivity... done.
+Checking out files: 100% (7446/7446), done.
 ```
 
 where "your_repo_name" is what you want to call this forked repo.  If you leave this off, the cloning process will create a repo called "fds-smv" in the current directory.
