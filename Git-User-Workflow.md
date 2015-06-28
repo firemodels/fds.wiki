@@ -2,7 +2,7 @@
 
 There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  These are guidelines, not laws.  But following this workflow will help ensure a reasonably smooth transition from Subversion to Git.
 
-The Git Guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-scm.com/book/en/v2).  And here is a link to his long [YouTube video Introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY).
+The Git guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-scm.com/book/en/v2).  And here is a link to his long [YouTube video Introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY).
 
 ##### Getting Started
 
@@ -54,5 +54,6 @@ git branch -a
   remotes/origin/HEAD -> origin/master
   remotes/origin/gh-pages
   remotes/origin/master
+  remotes/origin/development
 ```
-
+remotes/origin/HEAD is a pointer to your current commit state (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/master is the default branch. This was the branch that was cloned to your machine.
