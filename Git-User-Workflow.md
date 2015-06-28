@@ -8,4 +8,4 @@ There are several ways to contribute to a project with Git.  Since most of the c
 If you do not already have one, create a GitHub account.
 
 ###### Fork the repository
-Next, go to the firemodels/fds-smv project and fork it over to your account by clicking the fork icon on the upper right.
+Next, go to the firemodels/fds-smv project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in <yourname>/fds-smv.
