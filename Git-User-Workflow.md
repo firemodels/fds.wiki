@@ -4,6 +4,13 @@ There are several ways to contribute to a project with Git.  Since most of the c
 
 ##### Getting Started
 
+###### Install Git on your local machine
+Mac and Linux users will likely already have Git installed.  Open a terminal and type
+```
+$git --version
+```
+To install Git for Windows go [here](https://git-scm.com/download/win).
+
 ###### Create a GitHub account
 If you do not already have one, create a GitHub account.
 
@@ -11,4 +18,10 @@ If you do not already have one, create a GitHub account.
 Next, go to the firemodels/fds-smv project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in \<username\>/fds-smv.
 
 ###### Clone the forked repo
-The repo you will work from is now in your space on GitHub. To get this repo to your computer to do work you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your machine.  Go to Settings >> Security
+The repo you will work from is now in your space on GitHub. To get this repo to your computer to do work you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your machine.  Go to Settings >> SSH keys and follow the instructions.
+
+To clone the repo, open a terminal and cd to the directory where you want to create your local repository.  This can be your home directory.
+
+```
+$git clone 
+```
