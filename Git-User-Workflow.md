@@ -128,3 +128,7 @@ From git://github.com/firemodels/fds-smv
  * branch            development -> FETCH_HEAD
 Already up-to-date.
 ```
+Your LOCAL repo will now have changes made to firemodels/fds-smv.  However, your GitHub repo will still be behind.  You need to push the changes up to GitHub.
+```
+$ git push origin development
+```
