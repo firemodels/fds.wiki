@@ -1,7 +1,11 @@
 ##### Introduction
 
-There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  These are guidelines, not laws.  But, like our source code guidelines, following this workflow will help ensure a reasonably smooth transition from Subversion to Git.
+There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  These are guidelines, not laws.  But following this workflow will help ensure a reasonably smooth transition from Subversion to Git.
 
 ##### Getting Started
 
-If you do not already have one, create a GitHub account.  Next, go to the firemodels/fds-smv project and fork it over to your account by clicking the fork icon on the upper right.
+###### Create a GitHub account
+If you do not already have one, create a GitHub account.
+
+###### Fork the repository
+Next, go to the firemodels/fds-smv project and fork it over to your account by clicking the fork icon on the upper right.
