@@ -131,3 +131,16 @@ Your LOCAL repo will now have changes made to firemodels/fds-smv.  However, your
 ```
 $ git push origin development
 ```
+
+#### Making changes
+
+We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo.  Suppose you make a modification to a source file.
+```
+$ cd FDS_Sourece/
+$ vi main.f90
+```
+```Fortran
+PROGRAM FDS
+
+! example pull request
+```
