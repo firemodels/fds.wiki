@@ -52,9 +52,9 @@ Now let's look at what branches exist in your remote repo.
 git branch -a
 * master
   remotes/origin/HEAD -> origin/master
+  remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
-  remotes/origin/development
 ```
 remotes/origin/HEAD is a pointer to your current commit state (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/master is the default branch. This was the branch that was cloned to your machine.
 
