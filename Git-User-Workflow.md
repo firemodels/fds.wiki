@@ -49,7 +49,7 @@ What this tells you is that your local repo has one branch "master" and that thi
 
 Now let's look at what branches exist in your remote repo.
 ```
-git branch -a
+$ git branch -a
 * master
   remotes/origin/HEAD -> origin/master
   remotes/origin/development
@@ -68,7 +68,7 @@ You can now "pull" and "push" to this new branch.  Now the confusing bit: how do
 
 ##### Staying up-to-date with the central repo
 
-I know, I know... the idea of a central repo in Git is blasphemous.  If you're a black belt in Git, have some pity for those of us who are bending our brains from the SVN world.
+I know, I know... the idea of a central repo in Git is blasphemous.  If you're a Git black belt, have some pity for those of us who are bending our brains from the SVN world.
 
 First, check your remote state. You should see no "upstream" repositories.
 ```
