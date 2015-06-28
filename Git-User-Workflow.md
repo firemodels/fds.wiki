@@ -198,4 +198,11 @@ Now your changes are in your repo on GitHub.  Time to submit a pull request.
 
 #### Submit a pull request
 
-Go to your account on GitHub.  Make sure you are on your development branch.  You should see a note saying something like "This branch is 1 commit ahead of firemodels:development" (of course, this will depend on the current state of each repo).  Next, click the "Compare & pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
+Go to your account on GitHub.  Make sure you are on your development branch.  You should see a note saying something like "This branch is 1 commit ahead of firemodels:development" (of course, this will depend on the current state of each repo).  Next, click the "Compare & pull request" button.  Notice you are now on the firemodels/fds-smv account page.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
+
+#### Accept or reject the request
+
+Pull requests are accepted or rejected by project members.  You can accept your own pull request if you are a member of the firemodels organization.
+
+This process is obviously an added step over what we did in Subversion.  But it has as few advantages.  First, it is a layer of quality control.  Second, the graphical diff feature in GitHub is quite nice.  As a former SmartSVN user, I have actually preferred to work from the command line with Git and to use GitHub for the GUI.  For me, the reason is that we really now have three repos to keep track of (local, remote/origin, remote/upstream) and trying to get SmartGit to be happy with all three has seemed problematic to me.  I find I must continuously be checking the GitHub page anyway to ensure everything is as I expect it to be.
+
