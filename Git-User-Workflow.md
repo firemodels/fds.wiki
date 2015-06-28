@@ -136,7 +136,7 @@ $ git push origin development
 
 We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo.  Suppose you make a modification to a source file.
 ```
-$ cd FDS_Sourece/
+$ cd FDS_Source/
 $ vi main.f90
 ```
 ```Fortran
