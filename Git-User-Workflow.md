@@ -1,10 +1,10 @@
-##### Introduction
+#### Introduction
 
 There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  These are guidelines, not laws.  But following this workflow will help ensure a reasonably smooth transition from Subversion to Git.
 
 The Git guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-scm.com/book/en/v2).  And here is a link to his long [YouTube video Introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY).
 
-##### Getting Started
+#### Getting Started
 
 ###### Install Git on your local machine
 Mac and Linux users will likely already have Git installed.  Open a terminal and type
@@ -65,6 +65,10 @@ Branch development set up to track remote branch development from origin.
 Switched to a new branch 'development'
 ```
 You can now "pull" and "push" to this new branch.  Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
+
+##### Staying up-to-date with the central repo
+
+I know, I know... the idea of a central repo in Git is blasphemous.  If you're a black belt in Git, have some pity for those of us who are bending our brains from the SVN world.
 
 First, check your remote state. You should see no "upstream" repositories.
 ```
