@@ -173,3 +173,11 @@ Changes not staged for commit:
 
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
+
+The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.
+```
+$ git add main.f90
+$ git commit -m "rmcdermo: example pull request"
+[development 4887e84] rmcdermo: example pull request
+ 1 file changed, 2 insertions(+)
+```
