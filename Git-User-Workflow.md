@@ -118,10 +118,10 @@ $ git branch -a
 ```
 remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later. development and master are your LOCAL branches.
 
-##### Updating your repository
+#### Updating your repository
 
 With SVN we would all sit down in the morning with our coffee and type `svn update` and watch everyone's changes from the previous day flow down our terminal screens.  Maybe there would be a conflict here or there and we would deal with it and move on.  The analog to this activity now will be to do this:
 ```
-$ git checkout development # make sure you are in your development branch
+$ git checkout development      # make sure you are in your development branch
 $ git pull upstream development # this is the analog of svn update
 ```
