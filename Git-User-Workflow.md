@@ -160,3 +160,16 @@ index 3c43257..eee15ad 100644
  
  USE PRECISION_PARAMETERS
 ```
+But you will note that this stage that your repo is still in an unchanged state because you have not committed anything yet.
+```
+$ git status
+On branch development
+Your branch is up-to-date with 'upstream/development'.
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   main.f90
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
