@@ -40,100 +40,103 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * getting log of changes
 
-    svn log
+    `svn log`
 
-    git log path_to_directory  (or . for current directory)
+    `git log path_to_directory`  (or . for current directory)
+
+    `git log --graph`
 
 ### Manipulating the Repository 
 
   * bring local repository up to date (with respect to a remote repository)
 
-    svn update
+    `svn update`
 
-    git fetch  (updates the local repository)
-    git merge  (merges changes from local repository into working files
-    git pull   (git fetch + git merge)
+    `git fetch`  (updates the local repository)
+    `git merge`  (merges changes from local repository into working files
+    `git pull`   (git fetch + git merge)
 
   * add file to working tree
 
-    svn add file
+    `svn add file`
 
-    git add file
+    `git add file`
 
   * remove file from working tree 
 
-    svn remove file
+    `svn remove file`
 
-    git remove file
+    `git remove file`
 
   * compare local changes to your last commit
 
-    svn diff
+    `svn diff`
 
-    git diff HEAD (what you would be committing if you run "git commit -a")
+    `git diff HEAD` (what you would be committing if you run "git commit -a")
 
   * reverting changes to working copy of a file(s)
 
-    svn revert file(s)
+    `svn revert file(s)`
 
-    git checkout file(s)
+    `git checkout file(s)`
 
   * more generally, suppose you have modified and committed changes to a file but you want to purge these and go back to the version of the file in a different repo/branch, do
 
-    git checkout repo_name/branch_name -- filename
+    `git checkout repo_name/branch_name -- filename`
 
   * cleaning the repository
 
   To remove all untracked files use:
 
-    git clean -dxf
+    `git clean -dxf`
 
   To revert files back to previous revision use:
 
-    git add . 
-    git reset --hard HEAD
+    `git add .` 
+    `git reset --hard HEAD`
 
   * change to a different "revision"
 
-    svn -r revision_number update
+    `svn -r revision_number update`
 
-    git checkout revision_string (do git log to get revision_string blob)
+    `git checkout revision_string` (do git log to get revision_string blob)
 
-  * change back to latest "revision" .  Need to verify this.  Methods used in previous items might be better.
+  * change back to latest "revision".
 
-    svn update
+    `svn update`
 
-    git checkout origin
-    git checkout master
+    `git pull upstream master' (need to have set up upstream tracking branch master)
 
   * committing files
 
-    svn ci -m "commit message"
+    `svn ci -m "commit message"`
 
-    git commit files -m "commit message" (commit changes to local repository)
-    git push ("push" changes up to a remote repository on github or some other repository you define)
+    `git commit files -m "commit message"` (commit changes to local repository)
+    `git push` ("push" changes up to a remote repository on github or some other repository you define)
  
-        or
-    git status
-    git add -u (this adds only the modified files seen from git status)
-    git commit -m "commit message"
-    git push
+    or
+
+    `git status`
+    `git add -u` (this adds only the modified files seen from git status)
+    `git commit -m "commit message"`
+    `git push repo_name branch_name`
 
 ### Branching 
 
   * What Branches are present
-    git branch
 
-  *  Creating a Branch
+    `git branch`
 
-    git branch new_branch
+  * Creating a Branch
+
+    `git branch new_branch` (be careful not to use "branch" to try to switch branches! use "checkout")
 
   *  Pushing New Branch up to Repo
   ????????  
 
   * Switching Branches
 
-    git checkout branch
+    `git checkout branch`
 
   * Merging Branches
 
