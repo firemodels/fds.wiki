@@ -139,13 +139,8 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
 to merge changes from branch_from into into branch_to
 
-    git checkout branch_to
-    git merge branch_from
+    `git checkout branch_to`
+    `git merge branch_from`
 
-### Visualizing commit graph
-
-At some point give this a try:
-
-    git log --graph
 
 
