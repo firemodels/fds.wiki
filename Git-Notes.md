@@ -78,6 +78,10 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     git checkout file(s)
 
+  * more generally, suppose you have modified and committed changes to a file but you want to purge these and go back to the version of the file in a different repo/branch, do
+
+    git checkout repo_name/branch_name -- filename
+
   * cleaning the repository
 
   To remove all untracked files use:
