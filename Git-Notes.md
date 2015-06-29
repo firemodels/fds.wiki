@@ -137,3 +137,14 @@ to merge changes from branch_from into into branch_to
 
     git checkout branch_to
     git merge branch_from
+
+### Visualizing commit graph
+
+At some point give this a try:
+
+    git lg
+
+Here `lg` is an alias for `log --color --graph ...`.  You can find several more shortcuts by typing
+
+    git config --list
+
