@@ -53,7 +53,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
     `svn update`
 
     `git fetch`  (updates the local repository)
-    `git merge`  (merges changes from local repository into working files
+    `git merge`  (merges changes from local repository into working files)
     `git pull`   (git fetch + git merge)
 
   * add file to working tree
@@ -92,7 +92,8 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   To revert files back to previous revision use:
 
-    `git add .` 
+    `git add .`
+
     `git reset --hard HEAD`
 
   * change to a different "revision"
@@ -112,7 +113,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
     `svn ci -m "commit message"`
 
     `git commit files -m "commit message"` (commit changes to local repository)
-    `git push` ("push" changes up to a remote repository on github or some other repository you define)
+    `git push` (push changes up to a remote repository)
  
     or
 
@@ -129,7 +130,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * Creating a Branch
 
-    `git branch new_branch` (be careful not to use "branch" to try to switch branches! use "checkout")
+    `git branch new_branch` (be careful not to use "branch" to try to switch branches!)
 
   *  Pushing New Branch up to Repo
   ????????  
