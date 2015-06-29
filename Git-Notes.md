@@ -137,9 +137,10 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * Merging Branches
 
-to merge changes from branch_from into into branch_to
+    to merge changes from branch_from into branch_to
 
     `git checkout branch_to`
+
     `git merge branch_from`
 
 
