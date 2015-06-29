@@ -2,12 +2,12 @@ Notes on using git
 
 A summary of tasks we perform now using svn that we will need to perform with git.  
 The information below needs to be verified.  For starters, let's make sure we identify the major components of our work flow.
-__
+
 ## Repository Properties
 
-### Setting user name and user email
+### Setting user name and user email address
 
-Before making a commit you need to tell git your user name and user email.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
+Before making a commit you need to tell git your user name and user email address.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
 
 `git config --global user.name "John Doe"`
 
@@ -80,11 +80,11 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * cleaning the repository
 
-  To remove all untracked files and revert tracked files that have been modified use:
+  To remove all untracked files use:
 
     git clean -dxf
 
-  Another way.  This method also reverts files back to previous revision.
+  To revert files back to previous revision use:
 
     git add . 
     git reset --hard HEAD
@@ -117,8 +117,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
 ### Branching 
 
-  * What Branches are Present
-
+  * What Branches are present
     git branch
 
   *  Creating a Branch
