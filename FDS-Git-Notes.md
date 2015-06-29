@@ -5,9 +5,9 @@ The information below needs to be verified.  For starters, let's make sure we id
 
 ## Repository Properties
 
-### Setting user name and user email address
+### Setting user name and email address
 
-Before making a commit you need to tell git your user name and user email address.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
+Before making a commit you need to tell git your user name and email address.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
 
 `git config --global user.name "John Doe"`
 
