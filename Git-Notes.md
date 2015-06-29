@@ -1,4 +1,4 @@
-Notes on using git
+This wiki give explains how to perform various tasks using git.  Notes describing a workflow for using git to manage the FDS-SMV project [may be found here](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow/)
 
 A summary of tasks we perform now using svn that we will need to perform with git.  
 The information below needs to be verified.  For starters, let's make sure we identify the major components of our work flow.
