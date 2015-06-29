@@ -17,6 +17,14 @@ To install Git for Windows go [here](https://git-scm.com/download/win).
 ###### Create a GitHub account
 If you do not already have one, create a [GitHub](https://github.com/) account.
 
+###### Do some local configuration
+You will need to set your Git configuration so that the remote server knows who you are when you are pushing.
+```
+$ git config --global user.name = "My Name"
+$ git config --global user.email = "my.email@xyz.com"
+$ git config --global color.ui true
+```
+
 ###### Fork the repository
 Next, go to the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in \<username\>/fds-smv.  
 
