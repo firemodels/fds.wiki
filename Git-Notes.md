@@ -142,9 +142,6 @@ to merge changes from branch_from into into branch_to
 
 At some point give this a try:
 
-    git lg
+    git log --graph
 
-Here `lg` is an alias for `log --color --graph ...`.  You can find several more shortcuts by typing
-
-    git config --list
 
