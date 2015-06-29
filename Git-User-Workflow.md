@@ -21,7 +21,9 @@ If you do not already have one, create a [GitHub](https://github.com/) account.
 Next, go to the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in \<username\>/fds-smv.  
 
 ###### Clone the forked repo
-The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your machine.  Go to Settings >> SSH keys and follow the instructions. On a PC you can use the PuTTYgen program from the [Putty package](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to get an SSH key. 
+The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your machine.  Go to Settings >> SSH keys and follow the instructions. On a PC you can use the PuTTYgen program from the [Putty package](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to get an SSH key.
+
+Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push. 
 
 To clone the repo, open a terminal and cd to the directory where you want to create your local repository.  This can be your home directory.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
 
