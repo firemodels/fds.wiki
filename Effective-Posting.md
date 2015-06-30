@@ -1,10 +1,6 @@
-Good Posting Habits to Discussion Group and Issue Tracker
-
 ## Guidelines For Creating Effective Posts 
 
-The key to getting good answers is doing your homework and then asking good questions.
-
-Before you ask any questions you should have 
+The key to getting good answers is doing your homework and then asking good questions. Before you ask any questions you should have 
 
  * Read the FDS User's guide.
  * Read the FDS Technical guide.
@@ -15,7 +11,7 @@ Before you ask any questions you should have
 
 When you ask a question, 
 
- * If you are reporting a bug then you should use the [http://code.google.com/p/fds-smv/issues/list issue tracker] not the FDS-Smokeview discussion group.
+ * If you are reporting a bug then you should use the [Issue Tracker](https://github.com/firemodels/fds-smv/issues) not the FDS-SMV Discussion Group.
  * Give some background that indicates what you have done to try and answer the question yourself.
  * Use descriptive subject lines, like "The NFRAMES option not working" - not, *"I need help"*.
  * Reply to our replies and not new posts - It is hard to follow a thread if it is continually broken.
@@ -45,8 +41,6 @@ When you receive email updates on your report:
 
 * If we request additional information from you, please respond promptly.
 * Once we have fixed your report, please verify the fix once we release a new version.
-
-For guidelines on searching the issue tracker for previous posts related to your problem, see the [http://code.google.com/p/fds-smv/wiki/Issue_Tracker_Search_Tips Issue Tracker Search Tips Wiki]
 
 ## Use of Copyrighted Material 
 
