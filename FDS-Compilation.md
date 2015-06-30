@@ -1,5 +1,3 @@
-# Compiling FDS
-
 This page describes how to build FDS. The developers use latest version of the Intel Fortran compiler, but other compilers should work, such as the Gnu Fortran compiler.
 
 You must have an account on GitHub to be able to fork the FDS-SMV Repository. See the [Git User Workflow wiki](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow) for more details.
