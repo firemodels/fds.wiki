@@ -59,3 +59,20 @@ Switched to branch 'development'
 $ git merge issue2440
 Merge made by recursive.
 ```
+
+Delete your remote topic branch:
+
+```
+$ git push origin :issue2440
+To git@github.com:<username>/fds-smv.git
+ - [deleted]         issue2440
+```
+
+Delete your local topic branch:
+
+```
+$ git branch -d issue2440
+Deleted branch issue2440 (was 4b957f6).
+```
+
+Done.
