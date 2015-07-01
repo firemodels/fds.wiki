@@ -47,3 +47,15 @@ To git@github.com:<username>/fds-smv.git
 Branch issue2440 set up to track remote branch issue2440 from origin by rebasing.
 ```
 
+Now you can send a pull request to the development branch on firemodels/fds-smv.  If you are a developer, send the request and merge it yourself.
+
+Once the topic branch has been merged with upstream, you will want to merge it with your local development branch and then delete both your local and remote topic branches.
+
+First, do the merge:
+
+```
+$ git checkout development
+Switched to branch 'development'
+$ git merge issue2440
+Merge made by recursive.
+```
