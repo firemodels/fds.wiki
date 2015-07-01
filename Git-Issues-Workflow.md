@@ -13,7 +13,7 @@ Switched to a new branch 'issue2440'
 Now look at your branches.
 
 ```
-git branch -a
+$ git branch -a
   development
   gh-pages
 * issue2440
