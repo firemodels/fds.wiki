@@ -140,6 +140,12 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git push origin --delete <branchName>'
 
+   * Track a local branch with a remote branch
+    
+    `git branch --set-upstream foo xxxx/foo'
+
+    xxxx can be origin, upstream or some other repo
+
   *  Pushing New Branch up to Repo
   ????????  
 
