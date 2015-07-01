@@ -132,6 +132,14 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git branch new_branch` (be careful not to use "branch" to try to switch branches!)
 
+  * Delete a local branch
+
+    `git branch -delete <branchName>'
+
+  * Delete a remote branch
+
+    `git push origin --delete <branchName>'
+
   *  Pushing New Branch up to Repo
   ????????  
 
