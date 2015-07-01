@@ -132,22 +132,23 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git branch new_branch` (be careful not to use "branch" to try to switch branches!)
 
+  * Checkout and track a remote branch that does not yet exist locally
+
+    `git checkout -b test origin/test`
+
   * Delete a local branch
 
-    `git branch -delete <branchName>'
+    `git branch -delete <branchName>`
 
   * Delete a remote branch
 
-    `git push origin --delete <branchName>'
+    `git push origin --delete <branchName>`
 
    * Track a local branch with a remote branch
     
-    `git branch --set-upstream foo xxxx/foo'
+    `git branch --set-upstream foo xxxx/foo`
 
     xxxx can be origin, upstream or some other repo
-
-  *  Pushing New Branch up to Repo
-  ????????  
 
   * Switching Branches
 
