@@ -1,0 +1,3 @@
+This wiki discusses how to use *feature branches* to address user Issues.
+
+Suppose you are working in your development branch and things are in a pretty rough state, no way you are close to ready to send a pull request to the central repo.  But now you get a minor request from a user via Issues that you want to deal with quickly and send out to the group.  You cannot simply make the fix in your development branch and merge a single file.  The solution is to create a *feature branch*.
