@@ -147,5 +147,9 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git merge branch_from`
 
+  * Find common ancestor of two branches
+    
+    `git merge-base branch_1 branch_2`
+
 
 
