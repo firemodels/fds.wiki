@@ -52,28 +52,23 @@ Now, let's see what you've got.  Change directories into your repository directo
 ```
 $ cd your_repo_name/
 $ git branch
-* master
+* development
 ```
-What this tells you is that your local repo has one branch "master" and that this is the branch you are currently on (*).
+What this tells you is that your local repo has one branch "development" and that this is the branch you are currently on (*).
 
 Now let's look at what branches exist in your remote repo.
 ```
 $ git branch -a
-* master
-  remotes/origin/HEAD -> origin/master
+* development
+  remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
+  remotes/origin/smv_dev
 ```
-remotes/origin/HEAD is a pointer to your current commit state (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/master is the default branch. This was the branch that was cloned to your machine.
+remotes/origin/HEAD is a pointer to your current commit state (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/development is the default branch. This was the branch that was cloned to your machine.  remotes/origin/master is maintained for releases (merges will be done by project owners after passing firebot).  remotes/origin/smv_dev is a separate development branch for Smokeview. We will assume you will work in the development branch.
 
-We will assume you will work in the development branch, not master.  To do this, you need to create a local branch that tracks your remote development branch (you can see this branch easily on GitHub).
-```
-$ git checkout -b development origin/development
-Branch development set up to track remote branch development from origin.
-Switched to a new branch 'development'
-```
-You can now "pull" from and "push" to this new branch.  Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
+Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
 ##### Staying up-to-date with the central repo
 
@@ -102,6 +97,7 @@ From git://github.com/firemodels/fds-smv
  * [new branch]      development -> upstream/development
  * [new branch]      gh-pages   -> upstream/gh-pages
  * [new branch]      master     -> upstream/master
+ * [new branch]      smv_dev    -> upstream/smv_dev
 ```
 
 ```
@@ -116,23 +112,27 @@ Now look at your branches.
 ```
 $ git branch -a
 * development
-  master
-  remotes/origin/HEAD -> origin/master
+  remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
+  remotes/origin/smv_dev
   remotes/upstream/development
   remotes/upstream/gh-pages
   remotes/upstream/master
+  remotes/upstream/smv_dev
 ```
-remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later (via pull requests). development and master are your LOCAL branches.
+remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branche.
 
 #### Updating your repository
 
 With SVN we would all sit down in the morning with our coffee and type `svn update` and watch everyone's changes from the previous day flow down our terminal screens.  Maybe there would be a conflict here or there and we would deal with it and move on.  The analog to this activity now will be to do this:
 ```
-$ git checkout development      # make sure you are in your development branch
-$ git pull upstream development # this is the analog of svn update
+$ git remote update
+Fetching origin
+Fetching upstream
+$ git checkout development       # make sure you are in your development branch
+$ git merge upstream development # merge any changes from the central repo
 From git://github.com/firemodels/fds-smv
  * branch            development -> FETCH_HEAD
 Already up-to-date.
