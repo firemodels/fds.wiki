@@ -2,7 +2,7 @@ This wiki discusses how to use *topic branches* to address user Issues.
 
 Suppose you are working in your development branch and things are in a pretty rough state, no way you are close to ready to send a pull request to the central repo.  But now you get a minor request from a user via Issues that you want to deal with quickly and send out to the group.  You cannot simply make the fix in your development branch and merge a single file.  The solution is to create a *topic* or *feature* branch.
 
-I'll use Issue 2440 as an example and assume you have forked the firemodels/fds-smv repo and set it up for remote tracking as "upstream" (see [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow)).
+We will use Issue 2440 as an example and assume you have forked the firemodels/fds-smv repo and set it up for remote tracking as "upstream" (see [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow)).
 
 First, create a topic branch from the upstream development branch.
 
@@ -42,7 +42,7 @@ Delta compression using up to 12 threads.
 Compressing objects: 100% (5/5), done.
 Writing objects: 100% (5/5), 657 bytes, done.
 Total 5 (delta 4), reused 0 (delta 0)
-To git@github.com:rmcdermo/fds-smv.git
+To git@github.com:<username>/fds-smv.git
  * [new branch]      issue2440 -> issue2440
 Branch issue2440 set up to track remote branch issue2440 from origin by rebasing.
 ```
