@@ -4,7 +4,8 @@ Suppose you are working in your development branch and things are in a pretty ro
 
 I'll use Issue 2440 as an example.  First, create a topic branch from the upstream development branch in the firemodels/fds-smv project repo.
 
-```$ git checkout -b issue2440 upstream/development
+```
+$ git checkout -b issue2440 upstream/development
 Branch issue2440 set up to track remote branch development from upstream by rebasing.
 Switched to a new branch 'issue2440'
 ```
