@@ -13,6 +13,6 @@ These instructions assume that you cloned your repo using https (not ssh).
 
 These instructions assume that you cloned your repo using ssh (not https).
 
-1. Got to your [ssh github settings page](https://github.com/settings/ssh) and add an ssh key ( see [this page](https://help.github.com/articles/generating-ssh-keys/) ) if you haven't set up ssh keys yet.  Your ssh key is typically found in the file `~/.ssh/id_rsa.pub`  .  The key could be in some other `.pub` file in `~/.ssh`
+1. Got to your [ssh github settings page](https://github.com/settings/ssh) and add an ssh key ( [see this page](https://help.github.com/articles/generating-ssh-keys/) ) if you haven't set up ssh keys yet.  Your ssh key is typically found in the file `~/.ssh/id_rsa.pub`  .  The key could be in some other `.pub` file in `~/.ssh`
 
 You will need to do this for each Linux/Mac computer you use to access your github repo
