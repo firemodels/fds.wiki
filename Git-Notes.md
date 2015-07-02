@@ -53,7 +53,9 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
     `svn update`
 
     `git fetch`  (updates the local repository)
+
     `git merge`  (merges changes from local repository into working files)
+
     `git pull`   (git fetch + git merge)
 
   * add file to working tree
@@ -118,8 +120,11 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
     or
 
     `git status`
+
     `git add -u` (this adds only the modified files seen from git status)
+
     `git commit -m "commit message"`
+
     `git push repo_name branch_name`
 
 ### Branching 
