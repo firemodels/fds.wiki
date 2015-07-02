@@ -122,7 +122,7 @@ $ git branch -a
   remotes/upstream/master
   remotes/upstream/smv_dev
 ```
-remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branche.
+remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
 
 #### Updating your repository
 
@@ -140,6 +140,27 @@ Already up-to-date.
 Your LOCAL repo will now have changes made to firemodels/fds-smv.  However, your GitHub repo will still be behind.  You need to push the changes up to GitHub.
 ```
 $ git push origin development
+```
+
+#### Tracking multiple repositories
+
+Central to the philosophy of Git is that no particular repo is special.  Of course, when we release the code we need to have a traceable source tree, hence the firemodels repo.  But there is no reason we cannot view and share code between each other without going through the firemodels hub.  To do this we simply need to add other remote repositories for tracking.  Also, it is handy to have meaningful repo names, instead of, say, upstream1, upstream2, etc.
+
+First, let's rename our "upstream" repo to something more meaningful.
+
+```
+$ git remote rename upstream firemodels
+$ git branch -a
+* development
+  remotes/firemodels/development
+  remotes/firemodels/gh-pages
+  remotes/firemodels/master
+  remotes/firemodels/smv_dev
+  remotes/origin/HEAD -> origin/development
+  remotes/origin/development
+  remotes/origin/gh-pages
+  remotes/origin/master
+  remotes/origin/smv_dev
 ```
 
 #### Making changes
@@ -229,5 +250,3 @@ If you think this workflow is convoluted, welcome to the club.  Git is powerful,
 7. Push your changes to your GitHub repo
 8. Submit a pull request to firemodels/fds-smv
 9. Accept or cancel the pull request (if you are a project member).
-
-Don't shoot the messenger.
