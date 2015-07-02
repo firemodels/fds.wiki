@@ -195,9 +195,10 @@ $ git branch -a
   remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
+  remotes/origin/smv_dev
 ```
 
-You can now easily fetch and merge any changes made by <gituser>.
+You can now easily fetch and merge any changes made by \<gituser\>.
 
 #### Making changes
 
