@@ -163,7 +163,7 @@ $ git branch -a
   remotes/origin/smv_dev
 ```
 
-Next, let's add another member's repo for remote tracking (if you click on Collaborators >> Members you can see a list of other GitHub users who have forked the firemodels/fds-smv repo).  Now do another remote add:
+Next, let's add another member's repo for remote tracking (if you are on the [firemodels/fds-smv GitHub page](https://github.com/firemodels/fds-smv) and click on `contributors` then `Members` you can see a list of other GitHub users who have forked the firemodels/fds-smv repo).  Now do another remote add:
 
 ```
 $ git remote add <gituser> git://github.com/<gituser>/fds-smv.git
