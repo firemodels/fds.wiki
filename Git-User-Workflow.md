@@ -163,6 +163,42 @@ $ git branch -a
   remotes/origin/smv_dev
 ```
 
+Next, let's add another member's repo for remote tracking (if you click on Collaborators >> Members you can see a list of other GitHub users who have forked the firemodels/fds-smv repo).  Now do another remote add:
+
+```
+$ git remote add <gituser> git://github.com/<gituser>/fds-smv.git
+$ git remote update
+Fetching origin
+Fetching firemodels
+Fetching <gituser>
+From git://github.com/<gituser>/fds-smv
+ * [new branch]      development -> <gituser>/development
+ * [new branch]      gh-pages   -> <gituser>/gh-pages
+ * [new branch]      master     -> <gituser>/master
+ * [new branch]      smv_dev    -> <gituser>/smv_dev
+```
+
+Now have a look at your branches.
+
+```
+$ git branch -a
+* development
+  remotes/firemodels/development
+  remotes/firemodels/gh-pages
+  remotes/firemodels/master
+  remotes/firemodels/smv_dev
+  remotes/<gituser>/development
+  remotes/<gituser>/gh-pages
+  remotes/<gituser>/master
+  remotes/<gituser>/smv_dev
+  remotes/origin/HEAD -> origin/development
+  remotes/origin/development
+  remotes/origin/gh-pages
+  remotes/origin/master
+```
+
+You can now easily fetch and merge any changes made by <gituser>.
+
 #### Making changes
 
 We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo.  Suppose you make a modification to a source file.
