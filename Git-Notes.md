@@ -141,6 +141,14 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git checkout -b test origin/test`
 
+  * Comparing two branches - handy before doing a push or pull
+
+    ` git diff repo1\branch1 repo2\branch2`
+
+    For example, to compare development with development on your forked repo
+
+    `git diff development origin\development`
+
   * Delete a local branch
 
     `git branch -d <branchName>`
