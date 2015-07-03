@@ -143,7 +143,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * Delete a local branch
 
-    `git branch -delete <branchName>`
+    `git branch -d <branchName>`
 
   * Delete a remote branch
 
@@ -151,7 +151,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
    * Track a local branch with a remote branch
     
-    `git branch --set-upstream foo xxxx/foo`
+    `git branch --set-upstream foo xxxx foo`
 
     xxxx can be origin, upstream or some other repo
 
