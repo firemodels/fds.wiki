@@ -136,7 +136,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
    * Track a local branch with a remote branch
     
-    `git branch --set-upstream local_branch_name remote_name remote_branch_name`
+    `git branch --track local_branch_name remote_name remote_branch_name`
 
   * Switching Branches
 
