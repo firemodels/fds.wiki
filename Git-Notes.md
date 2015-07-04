@@ -145,9 +145,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     ` git diff repo1\branch1 repo2\branch2`
 
-    For example, to compare development with development on your forked repo
-
-    `git diff development origin\development`
+    `git diff repo1\branch1..repo2\bransh2 path/to/folder`
 
   * Delete a local branch
 
@@ -178,6 +176,5 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
   * Find common ancestor of two branches
     
     `git merge-base branch_1 branch_2`
-
 
 
