@@ -1,8 +1,5 @@
 This wiki give explains how to perform various tasks using git.  Notes giving an overview for how to use git to manage the FDS-SMV project are found [here](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow/).
 
-A summary of tasks we perform now using svn that we will need to perform with git.  
-The information below needs to be verified.  For starters, let's make sure we identify the major components of our work flow.
-
 ## Repository Properties
 
 ### Setting user name and email address
@@ -32,15 +29,11 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * what files have changed (candidates to be committed)
 
-    `svn status | grep -v '?'`
-
     `git status`
 
     `git status -u no (do not show untracked files)`
 
   * getting log of changes
-
-    `svn log`
 
     `git log path_to_directory`  (or . for current directory)
 
@@ -50,8 +43,6 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * bring local repository up to date (with respect to a remote repository)
 
-    `svn update`
-
     `git fetch`  (updates the local repository)
 
     `git merge`  (merges changes from local repository into working files)
@@ -60,25 +51,17 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * add file to working tree
 
-    `svn add file`
-
     `git add file`
 
   * remove file from working tree 
-
-    `svn remove file`
 
     `git remove file`
 
   * compare local changes to your last commit
 
-    `svn diff`
-
     `git diff HEAD` (what you would be committing if you run "git commit -a")
 
   * reverting changes to working copy of a file(s)
-
-    `svn revert file(s)`
 
     `git checkout file(s)`
 
@@ -100,19 +83,13 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * change to a different "revision"
 
-    `svn -r revision_number update`
-
     `git checkout revision_string` (do git log to get revision_string blob)
 
   * change back to latest "revision".
 
-    `svn update`
-
     `git pull upstream master' (need to have set up upstream tracking branch master)
 
   * committing files
-
-    `svn ci -m "commit message"`
 
     `git commit files -m "commit message"` (commit changes to local repository)
     `git push` (push changes up to a remote repository)
@@ -139,31 +116,31 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * Checkout and track a remote branch that does not yet exist locally
 
-    `git checkout -b test origin/test`
+    `git checkout -b test repo_name/test`  (repo name is usually origin)
 
-  * Comparing two branches - handy before doing a push or pull
+  * Compare two branches - handy before doing a push or pull
 
     ` git diff repo1\branch1 repo2\branch2`
 
-    `git diff repo1\branch1..repo2\bransh2 path/to/folder`
+    `git diff repo1\branch1..repo2\bransh2 path/to/directory_or_file`
+
+     Drop repo to compare a local branch.
 
   * Delete a local branch
 
-    `git branch -d <branchName>`
+    `git branch -d <branch_name>`
 
   * Delete a remote branch
 
-    `git push origin --delete <branchName>`
+    `git push remote_name --delete <remote_branch_name>`
 
    * Track a local branch with a remote branch
     
-    `git branch --set-upstream foo xxxx foo`
-
-    xxxx can be origin, upstream or some other repo
+    `git branch --set-upstream local_branch_name remote_name remote_branch_name`
 
   * Switching Branches
 
-    `git checkout branch`
+    `git checkout branch_name`
 
   * Merging Branches
 
@@ -176,5 +153,3 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
   * Find common ancestor of two branches
     
     `git merge-base branch_1 branch_2`
-
-
