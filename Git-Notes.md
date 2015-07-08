@@ -16,6 +16,10 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
 `git update-index --chmod +x file`
 
+### Turn coloring on 
+
+`git config --global --add color.ui true`
+
 ### Set the executable file property using a Linux/OSX command
 
 `chmod +x file`
