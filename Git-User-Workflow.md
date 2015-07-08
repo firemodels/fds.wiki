@@ -132,7 +132,7 @@ $ git remote update
 Fetching origin
 Fetching upstream
 $ git checkout development       # make sure you are in your development branch
-$ git merge upstream development # merge any changes from the central repo
+$ git merge upstream/development # merge any changes from the central repo
 From git://github.com/firemodels/fds-smv
  * branch            development -> FETCH_HEAD
 Already up-to-date.
