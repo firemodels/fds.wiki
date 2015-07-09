@@ -232,7 +232,12 @@ The next step is to "stage" your changes for commit and then to "commit" the cha
 
 ```
 $ git fetch firemodels
+$ git diff firemodels/development # Are these the changes you expect to see?  If not, don't merge.
 $ git merge firemodels/development
+```
+Alternatively, if you know you want to merge, you can do the (fetch + merge) in one step using pull:
+```
+$ git pull firemodels development
 ```
 
 Now do your add and commit.
