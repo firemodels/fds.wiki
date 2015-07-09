@@ -228,7 +228,7 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.  But wait! First, make sure your working branch is up-to-date by fetching and merging (pulling) any last-minute changes from the central repo.  This is the Git equivalent of always doing an "update" before a "commit" in SVN.
+The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.  **But wait! First, make sure your working branch is up-to-date by fetching and merging (pulling) any last-minute changes from the central repo.**  This is the Git equivalent of always doing an "update" before a "commit" in SVN.
 
 ```
 $ git fetch firemodels
