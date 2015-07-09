@@ -270,11 +270,11 @@ This process is obviously an added step over what we did in Subversion.  But it 
 If you think this workflow is convoluted, welcome to the club.  Git is powerful, but we have a long way to go in learning how to wield this tool.  In the mean time, here is the gist of what you need to do:
 
 1. Fork the firemodels/fds-smv repo
-2. Check out the development branch
-3. Set up the remote upstream repo
-4. Make your changes
+2. Checkout the development branch
+3. Setup the remote upstream repo (firemodels)
+4. Make changes in your local repo
 5. Stage your changes (git add)
 6. Commit your changes
-7. Push your changes to your GitHub repo
+7. Push your changes to your GitHub repo (origin)
 8. Submit a pull request to firemodels/fds-smv
 9. Accept or cancel the pull request (if you are a project member).
