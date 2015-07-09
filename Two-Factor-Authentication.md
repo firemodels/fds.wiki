@@ -1,4 +1,4 @@
-## Setting Up 2 Factor Authentication
+## Setting Up Two-Factor Authentication
 
 ### Windows
 
