@@ -263,8 +263,19 @@ Now your changes are in your repo on GitHub.  Time to submit a pull request.
 Go to your account on GitHub.  Make sure you are on your development branch.  You should see a note saying something like "This branch is 1 commit ahead of firemodels:development" (of course, this will depend on the current state of each repo).  Next, click the "Compare & pull request" button.  Notice you are now on the firemodels/fds-smv account page.  Use the compare tool to double check the changes you are submitting are the ones you intend to submit.  It is also possible to just see a list of the files you are touching.  Note that the compare tool is equivalent to the following Git command:
 
 ```
+$ git remote update
 $ git diff firemodels/development...<username>/development # note the "..."
 ```
+
+This command shows the diff between your branch and the last common ancestor with firemodels/development (this is why its critical to do your fetch + merge with firemodels/development before your local commit).  To see the diff between the tips of the two branches you are merging leave out the "..."
+
+```
+$ git remote update
+$ git diff firemodels/development <username>/development
+```
+
+[Project members should sure to check this diff before a major pull request.]
+
 Click the "Create pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
 
 #### Accept or reject the request
