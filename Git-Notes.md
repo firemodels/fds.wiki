@@ -35,7 +35,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git status`
 
-    `git status -u no (do not show untracked files)`
+    `git status -uno (do not show untracked files)`
 
   * getting log of changes
 
