@@ -74,7 +74,7 @@ Now the confusing bit: how does this development branch stay up-to-date with fir
 
 I know, I know... the idea of a central repo in Git is blasphemous.  If you're a Git black belt, have some pity for those of us who are bending our brains from the SVN world.
 
-First, check your remote state. You should see no "upstream" repositories.
+First, check your remote state. You should see no "upstream" repositories.  The only remote repo you should see is origin.
 ```
 $ git remote -v
 origin	git@github.com:username/fds-smv.git (fetch)
@@ -82,30 +82,30 @@ origin	git@github.com:username/fds-smv.git (push)
 ```
 If you see "upstream" repos in addition to origin, then you need to remove them.
 ```
-$ git remote rm upstream
+$ git remote rm <repo-name>
 ```
 
-Add upstream tracking for firemodels/fds-smv.
+Add tracking for firemodels/fds-smv.  Here we will go ahead and name our "upstream" repo "firemodels".
 ```
-$ git remote add upstream git://github.com/firemodels/fds-smv.git
-$ git fetch upstream
+$ git remote add firemodels git://github.com/firemodels/fds-smv.git
+$ git fetch firemodels
 remote: Counting objects: 6, done.
 remote: Compressing objects: 100% (2/2), done.
 remote: Total 6 (delta 4), reused 5 (delta 3), pack-reused 0
 Unpacking objects: 100% (6/6), done.
 From git://github.com/firemodels/fds-smv
- * [new branch]      development -> upstream/development
- * [new branch]      gh-pages   -> upstream/gh-pages
- * [new branch]      master     -> upstream/master
- * [new branch]      smv_dev    -> upstream/smv_dev
+ * [new branch]      development -> firemodels/development
+ * [new branch]      gh-pages   -> firemodels/gh-pages
+ * [new branch]      master     -> firemodels/master
+ * [new branch]      smv_dev    -> firemodels/smv_dev
 ```
 
 ```
 $ git remote -v
 origin	git@github.com:rmcdermo/fds-smv.git (fetch)
 origin	git@github.com:rmcdermo/fds-smv.git (push)
-upstream	git://github.com/firemodels/fds-smv.git (fetch)
-upstream	git://github.com/firemodels/fds-smv.git (push)
+firemodels	git://github.com/firemodels/fds-smv.git (fetch)
+firemodels	git://github.com/firemodels/fds-smv.git (push)
 ```
 
 Now look at your branches.
@@ -117,12 +117,12 @@ $ git branch -a
   remotes/origin/gh-pages
   remotes/origin/master
   remotes/origin/smv_dev
-  remotes/upstream/development
-  remotes/upstream/gh-pages
-  remotes/upstream/master
-  remotes/upstream/smv_dev
+  remotes/firemodels/development
+  remotes/firemodels/gh-pages
+  remotes/firemodels/master
+  remotes/firemodels/smv_dev
 ```
-remotes/upstream are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in your GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
+remotes/firemodels are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
 
 #### Updating your repository
 
@@ -130,9 +130,10 @@ With SVN we would all sit down in the morning with our coffee and type `svn upda
 ```
 $ git remote update
 Fetching origin
-Fetching upstream
-$ git checkout development       # make sure you are in your development branch
-$ git merge upstream/development # merge any changes from the central repo
+Fetching firemodels
+$ git checkout development         # make sure you are in your development branch
+$ git diff firemodels/development  # see what is different in your development branch
+$ git merge firemodels/development # merge any changes from the central repo
 From git://github.com/firemodels/fds-smv
  * branch            development -> FETCH_HEAD
 Already up-to-date.
@@ -144,26 +145,11 @@ $ git push origin development
 
 #### Tracking multiple repositories
 
-Central to the philosophy of Git is that no particular repo is special.  Of course, when we release the code we need to have a traceable source tree, hence the firemodels repo.  But there is no reason we cannot view and share code between each other without going through the firemodels hub.  To do this we simply need to add other remote repositories for tracking.  Also, it is handy to have meaningful repo names, instead of, say, upstream1, upstream2, etc.
+Central to the philosophy of Git is that no particular repo is special.  Of course, when we release the code we need to have a traceable source tree, hence the firemodels repo.  But there is no reason we cannot view and share code between each other without going through the firemodels hub.  To do this we simply need to add other remote repositories for tracking.
 
-First, let's rename our "upstream" repo to something more meaningful.
+If you are on the [firemodels/fds-smv GitHub page](https://github.com/firemodels/fds-smv) and click on `contributors` then `Members` you can see a list of other GitHub users who have forked the firemodels/fds-smv repo.
 
-```
-$ git remote rename upstream firemodels
-$ git branch -a
-* development
-  remotes/firemodels/development
-  remotes/firemodels/gh-pages
-  remotes/firemodels/master
-  remotes/firemodels/smv_dev
-  remotes/origin/HEAD -> origin/development
-  remotes/origin/development
-  remotes/origin/gh-pages
-  remotes/origin/master
-  remotes/origin/smv_dev
-```
-
-Next, let's add another member's repo for remote tracking (if you are on the [firemodels/fds-smv GitHub page](https://github.com/firemodels/fds-smv) and click on `contributors` then `Members` you can see a list of other GitHub users who have forked the firemodels/fds-smv repo).  Now do another remote add:
+Do another remote add:
 
 ```
 $ git remote add <gituser> git://github.com/<gituser>/fds-smv.git
