@@ -102,25 +102,25 @@ From git://github.com/firemodels/fds-smv
 
 ```
 $ git remote -v
-origin	git@github.com:rmcdermo/fds-smv.git (fetch)
-origin	git@github.com:rmcdermo/fds-smv.git (push)
 firemodels	git://github.com/firemodels/fds-smv.git (fetch)
 firemodels	git://github.com/firemodels/fds-smv.git (push)
+origin	git@github.com:rmcdermo/fds-smv.git (fetch)
+origin	git@github.com:rmcdermo/fds-smv.git (push)
 ```
 
 Now look at your branches.
 ```
 $ git branch -a
 * development
+  remotes/firemodels/development
+  remotes/firemodels/gh-pages
+  remotes/firemodels/master
+  remotes/firemodels/smv_dev
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
   remotes/origin/smv_dev
-  remotes/firemodels/development
-  remotes/firemodels/gh-pages
-  remotes/firemodels/master
-  remotes/firemodels/smv_dev
 ```
 remotes/firemodels are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
 
