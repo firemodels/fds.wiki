@@ -279,7 +279,7 @@ $ git remote update
 $ git diff firemodels/development <username>/development
 ```
 
-[Project members should sure to check this diff before a major pull request.]
+[Project members should be sure to check this diff before a major pull request.]
 
 Click the "Create pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
 
