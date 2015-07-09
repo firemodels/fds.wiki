@@ -257,7 +257,7 @@ Go to your account on GitHub.  Make sure you are on your development branch.  Yo
 ```
 $ git diff firemodels/development...<username>/development # note the "..."
 ```
-This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
+Click the "Create pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
 
 #### Accept or reject the request
 
