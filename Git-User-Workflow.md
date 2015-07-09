@@ -188,7 +188,7 @@ You can now easily fetch and merge any changes made by \<gituser\>.
 
 #### Making changes
 
-We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo.  Suppose you make a modification to a source file.
+We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo. Suppose you make a modification to a source file.
 ```
 $ cd FDS_Source/
 $ vi main.f90
@@ -228,7 +228,15 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.
+The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.  But wait! First, make sure your working branch is up-to-date by fetching and merging (pulling) any last-minute changes from the central repo.  This is the Git equivalent of always doing an "update" before a "commit" in SVN.
+
+```
+$ git fetch firemodels
+$ git merge firemodels/development
+```
+
+Now do your add and commit.
+
 ```
 $ git add main.f90
 $ git commit -m "username: example pull request"
