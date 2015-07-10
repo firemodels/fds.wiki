@@ -157,3 +157,19 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
   * Find common ancestor of two branches
     
     `git merge-base branch_1 branch_2`
+
+## Creating Git Aliases
+
+You will eventually get comfortable with the commands you use frequently and may want a shortcut.  For example, if you frequently use
+
+```
+$ git status -uno
+```
+
+you could add a Git alias for that command like so
+
+```
+$ git config --global alias.st 'status -uno'
+```
+
+Now, you can simply type `$ git st` to see the status sans-untracked files.
