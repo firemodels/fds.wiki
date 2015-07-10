@@ -121,7 +121,8 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
   * Pruning branches
 
     `git remote prune origin`     one time
-    `git config fetch.prune true` every time you do a fetch
+
+    `git config fetch.prune true` every time
 
   * Checkout and track a remote branch that does not yet exist locally
 
