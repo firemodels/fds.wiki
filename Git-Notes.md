@@ -2,7 +2,7 @@ This wiki give explains how to perform various tasks using git.  Notes giving an
 
 ## Repository Properties
 
-### Showing Repository Properties
+### Showing repository properties
 
 `git config --list`
 
