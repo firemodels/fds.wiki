@@ -2,6 +2,10 @@ This wiki give explains how to perform various tasks using git.  Notes giving an
 
 ## Repository Properties
 
+### Showing Repository Properties
+
+`git config --list`
+
 ### Setting user name and email address
 
 Before making a commit you need to tell git your user name and email address.  The user name and email address should be what you use at github.com .  Run the following commands on each system where you have a git repository.
