@@ -75,7 +75,7 @@ $ git branch -d issue2440
 Deleted branch issue2440 (was 4b957f6).
 ```
 
-Prune your remote working tree, else your topic branch still shows up under `$ git branch -a`:
+Prune your remote working tree, else your topic branch will show up under `$ git branch -a`:
 
 ```
 $ git remote prune origin
