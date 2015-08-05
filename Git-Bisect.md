@@ -41,6 +41,19 @@ C3 ?
 C2 ?  
 C1 good 
 
-Next we try C3... good!  That means C4 is the culprit.  Below we will show how to go to GitHub to see what files were modified in that commit.
+Next we try C3... good!
+
+C10 bad  
+C9 ?  
+C8 ?  
+C7 ?  
+C6 bad  
+C5 ?  
+C4 bad  <== Culprit! 
+C3 good  
+C2 ?  
+C1 good 
+
+That means C4 is the culprit.  Below we will show how to go to GitHub to see what files were modified in that commit.
 
 OK, now let's get started using git-bisect for real.
