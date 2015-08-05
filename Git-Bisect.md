@@ -49,7 +49,7 @@ C8 ?
 C7 ?  
 C6 bad  
 C5 ?  
-C4 bad  <== Culprit! 
+C4 bad  <== Culprit!   
 C3 good  
 C2 ?  
 C1 good 
