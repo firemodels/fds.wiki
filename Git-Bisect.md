@@ -1,0 +1,1 @@
+Git comes with a powerful tool for identifying a commit failure---the *git bisect* command.
