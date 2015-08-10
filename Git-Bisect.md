@@ -58,7 +58,7 @@ That means C4 is the culprit.  Below we will show how to go to GitHub to see wha
 
 OK, now let's get started using git-bisect for real.
 
-While doing some development in fire, I came across a problem that seemed unrelated to the code I was working on.  I had modified several of the tracked source code files in FDS_Source/.  So, the first thing I did was to "stash" these changes.
+While doing some development in fire.f90, I come across a problem that seems unrelated to the code I am working on.  I ahve modified several of the tracked source code files in FDS_Source/.  So, the first thing I do is to "stash" these changes.
 
 ```
 $ git stash
@@ -66,7 +66,7 @@ Saved working directory and index state WIP on development: cb2e59e Merge pull r
 HEAD is now at cb2e59e Merge pull request #2596 from gforney/development
 ```
 
-I was then working from a clean copy of Git-421-gcb2e59e.
+I am now working from a clean copy of Git-421-gcb2e59e.
 
 ```
 $ git describe
