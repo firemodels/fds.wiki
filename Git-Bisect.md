@@ -93,4 +93,43 @@ git bisect start
 git bisect bad
 ```
 
-The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status]() page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so I made a guess at the revision I thought would work.
+The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](http://firemodels.github.io/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so I made a guess at the revision I thought would work.
+
+```
+$ git bisect good Git-410-g9d6788f
+Bisecting: 6 revisions left to test after this (roughly 3 steps)
+[64d49a0b9535f97fc7a1f7917768071b15b93ba7] FDS Source: Fix undefined variables.
+```
+
+Git-bisect now grabs a commit in between the bad and good commits you just specified.  In this case, it is 64d49a0.  So, I compiled that version (in debug) and ran my test case and got the same error.  Hence, this is a "bad" commit, so now you manually tell git-bisect,
+
+```
+$ git bisect bad
+Bisecting: 1 revision left to test after this (roughly 1 step)
+[2c3689b58843414de0465cc4d285c1715ef0016f] FDS Verification: Replace couch.fds for room_fire.fds.
+```
+
+It then returns the next commit between your last bad and the last good.  In this case, it is 2c3689b.  Again, compile and run the test.  I get another fail, so...
+
+```
+$ git bisect bad
+Bisecting: 0 revisions left to test after this (roughly 0 steps)
+[63112ceb6140682b6f312086bbe05593f26218c7] FDS Source: Issue 2439. Fix problem with EXPOSED surfaces near mesh boundaries.
+```
+
+This is the commit I suspected.  But compile and run again.  It fails.  So, again, I type
+
+```
+$ git bisect bad
+63112ceb6140682b6f312086bbe05593f26218c7 is the first bad commit
+commit 63112ceb6140682b6f312086bbe05593f26218c7
+Author: mcgratta <mcgratta@gmail.com>
+Date:   Fri Aug 7 10:40:47 2015 -0400
+
+    FDS Source: Issue 2439. Fix problem with EXPOSED surfaces near mesh boundaries.
+
+:040000 040000 ca84c0a5d9dd52a02f544902b87effc235bf9959 053003060d2d55e81a0d4476c8350e97c4d8ffdd M	FDS_Source
+:040000 040000 63d9b4bf1e7d04a6270155d45b9cfd9a05601343 01b9bf5d587b244a64ddf9f2457dc4de5f0e81b9 M	Validation
+```
+
+Now email Kevin and ask him to fix the problem :).
