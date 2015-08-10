@@ -73,26 +73,6 @@ $ git describe
 Git-421-gcb2e59e
 ```
 
-Now I want to start `git-bisect`.
-
-```
-$ git bisect start
-fatal: invalid reference: fix_terminal_velocity
-```
-
-It appears I forgot to end my previous bisect session on my topic branch fix_terminal_velocity (we will learn how to correctly end our bisect session below, so hopefully you will not have to deal with this).  To fix this issue do
-
-```
-rm .git/BISECT_* # nospaces between _[and]* !
-```
-
-OK, now we can start.  Do your start command again and then also tell bisect that this commit is "bad".
-
-```
-git bisect start
-git bisect bad
-```
-
 The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](http://firemodels.github.io/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so I made a guess at the revision I thought would work.
 
 In lieu of looking at the build status page, you can always just look at the log.  I like to use the --oneline option for a concise description of the commits.
@@ -110,4 +90,92 @@ d2aef85 firebot: correction to email option in run_firebot
 0a47684 Make the architecture optimization automatic for xlf on power architecture so it doesn't only target power7. Also provide flags for aix.
 34b6d4e Document the BUILD_DATE_XLF variable
 83b9bcf FDS Source: add HRRPUV REAC output quantity (in development)
+...
+```
+
+This keeps going.  But let's try 83b9bcf to see if it works.
+
+```
+$ git checkout 83b9bcf
+Note: checking out '83b9bcf'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by performing another checkout.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -b with the checkout command again. Example:
+
+  git checkout -b new_branch_name
+
+HEAD is now at 83b9bcf... FDS Source: add HRRPUV REAC output quantity (in development)
+```
+
+Compile and run the test case to confirm that 83b9bcf is indeed a "good" commit.  Supposing it is, we are ready to start the bisection.  In this case, since we currently have the "good" commit checked out, we need to explicitly tell git bisect which commit is "bad".
+
+```
+$ git bisect start
+$ git bisect bad cb2e59e
+$ git bisect good 83b9bcf
+Bisecting: 10 revisions left to test after this (roughly 4 steps)
+[9d6788f6ccb5c624057c50e7d60dd74ac169b011] Merge pull request #2591 from gforney/development
+```
+
+Git bisect grabbed the commit roughly in the middle of the good and bad commits we listed and checked out that commit for us (9d6788f).  Now compile and run the test case.  Pass.  So...
+
+```
+$ git bisect good
+Bisecting: 6 revisions left to test after this (roughly 3 steps)
+[64d49a0b9535f97fc7a1f7917768071b15b93ba7] FDS Source: Fix undefined variables.
+```
+
+Fail...
+
+```
+$ git bisect bad
+Bisecting: 1 revision left to test after this (roughly 1 step)
+[2c3689b58843414de0465cc4d285c1715ef0016f] FDS Verification: Replace couch.fds for room_fire.fds.
+```
+
+Fail...
+
+```
+$ git bisect bad
+Bisecting: 0 revisions left to test after this (roughly 0 steps)
+[63112ceb6140682b6f312086bbe05593f26218c7] FDS Source: Issue 2439. Fix problem with EXPOSED surfaces near mesh boundaries.
+```
+
+Fail...
+
+```
+$ git bisect bad
+63112ceb6140682b6f312086bbe05593f26218c7 is the first bad commit
+commit 63112ceb6140682b6f312086bbe05593f26218c7
+Author: mcgratta <mcgratta@gmail.com>
+Date:   Fri Aug 7 10:40:47 2015 -0400
+
+    FDS Source: Issue 2439. Fix problem with EXPOSED surfaces near mesh boundaries.
+
+:040000 040000 ca84c0a5d9dd52a02f544902b87effc235bf9959 053003060d2d55e81a0d4476c8350e97c4d8ffdd M	FDS_Source
+:040000 040000 63d9b4bf1e7d04a6270155d45b9cfd9a05601343 01b9bf5d587b244a64ddf9f2457dc4de5f0e81b9 M	Validation
+```
+
+So, now we email Kevin and ask him to fix the problem :).
+
+Before we go, we need to quit bisect.  Below we will discuss what may happen if we don't.
+
+```
+$ git bisect reset
+```
+
+If you forget to do the reset, the next time you try to run bisect you may get an error of the type
+
+```
+fatal: invalid reference: <branch>
+```
+
+To fix this, do
+
+```
+$ rm .git/BISECT_* # note: NO SPACES between _ and *
 ```
