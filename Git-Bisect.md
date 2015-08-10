@@ -58,7 +58,7 @@ That means C4 is the culprit.  Below we will show how to go to GitHub to see wha
 
 OK, now let's get started using git-bisect for real.
 
-While doing some development in fire.f90, I come across a problem that seems unrelated to the code I are working on.  I have modified several of the tracked source code files in FDS_Source/.  So, the first thing I do is to "stash" these changes.
+While doing some development, you come across a problem that seems unrelated to the code you are working on.  You have modified several of the tracked source code files in FDS_Source/.  So, the first thing to do is to "stash" these changes.
 
 ```
 $ git stash
@@ -66,14 +66,14 @@ Saved working directory and index state WIP on development: cb2e59e Merge pull r
 HEAD is now at cb2e59e Merge pull request #2596 from gforney/development
 ```
 
-I am now working from a clean copy of Git-421-gcb2e59e.
+You are now working from a clean copy of Git-421-gcb2e59e.
 
 ```
 $ git describe
 Git-421-gcb2e59e
 ```
 
-The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](http://firemodels.github.io/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so I made a guess at the revision I thought would work.
+The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](http://firemodels.github.io/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so you guess at the revision that should work.
 
 In lieu of looking at the build status page, you can always just look at the log.  I like to use the --oneline option for a concise description of the commits.
 
@@ -111,7 +111,7 @@ do so (now or later) by using -b with the checkout command again. Example:
 HEAD is now at 83b9bcf... FDS Source: add HRRPUV REAC output quantity (in development)
 ```
 
-Compile and run the test case to confirm that 83b9bcf is indeed a "good" commit.  Supposing it is, we are ready to start the bisection.  In this case, since we currently have the "good" commit checked out, we need to explicitly tell git bisect which commit is "bad".
+Compile and run the test case to confirm that 83b9bcf is indeed a "good" commit.  Supposing it is, you am ready to start the bisection.  In this case, since you currently have the "good" commit checked out, you need to explicitly tell git bisect which commit is "bad".
 
 ```
 $ git bisect start
@@ -121,7 +121,7 @@ Bisecting: 10 revisions left to test after this (roughly 4 steps)
 [9d6788f6ccb5c624057c50e7d60dd74ac169b011] Merge pull request #2591 from gforney/development
 ```
 
-Git bisect grabbed the commit roughly in the middle of the good and bad commits we listed and checked out that commit for us (9d6788f).  Now compile and run the test case.  Pass.  So...
+Git bisect grabbed the commit roughly in the middle of the good and bad commits you listed and checked out that commit for you (9d6788f).  Now compile and run the test case.  Pass.  So...
 
 ```
 $ git bisect good
@@ -160,9 +160,9 @@ Date:   Fri Aug 7 10:40:47 2015 -0400
 :040000 040000 63d9b4bf1e7d04a6270155d45b9cfd9a05601343 01b9bf5d587b244a64ddf9f2457dc4de5f0e81b9 M	Validation
 ```
 
-So, now we email Kevin and ask him to fix the problem :).
+So, now you can email Kevin and ask him to fix the problem :).
 
-Before we go, we need to quit bisect.  Below we will discuss what may happen if we don't.
+Next, you need to quit bisect.
 
 ```
 $ git bisect reset
@@ -180,7 +180,7 @@ To fix this, do
 $ rm .git/BISECT_* # note: NO SPACES between _ and *
 ```
 
-Finally, we need to get back to our development branch and apply our stashed changes.
+Finally, you need to get back to your development branch and apply your stashed changes.
 
 ```
 $ git checkout development
