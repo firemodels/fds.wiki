@@ -133,3 +133,9 @@ Date:   Fri Aug 7 10:40:47 2015 -0400
 ```
 
 Now email Kevin and ask him to fix the problem :).
+
+Before we go, let's reset bisect to avoid future problems.
+
+```
+$ git bisect reset
+```
