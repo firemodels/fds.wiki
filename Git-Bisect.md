@@ -58,7 +58,7 @@ That means C4 is the culprit.  Below we will show how to go to GitHub to see wha
 
 OK, now let's get started using git-bisect for real.
 
-While doing some development in fire.f90, we come across a problem that seems unrelated to the code we are working on.  We have modified several of the tracked source code files in FDS_Source/.  So, the first thing we do is to "stash" these changes.
+While doing some development in fire.f90, I come across a problem that seems unrelated to the code I are working on.  I have modified several of the tracked source code files in FDS_Source/.  So, the first thing I do is to "stash" these changes.
 
 ```
 $ git stash
