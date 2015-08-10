@@ -139,3 +139,5 @@ Before we go, let's reset bisect to avoid future problems.
 ```
 $ git bisect reset
 ```
+
+Also, let's grab the work we stashed.
