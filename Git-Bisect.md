@@ -179,3 +179,15 @@ To fix this, do
 ```
 $ rm .git/BISECT_* # note: NO SPACES between _ and *
 ```
+
+Finally, we need to get back to our development branch and apply our stashed changes.
+
+```
+$ git checkout development
+Previous HEAD position was 83b9bcf... FDS Source: add HRRPUV REAC output quantity (in development)
+Switched to branch 'development'
+```
+
+```
+$ git stash apply -q
+```
