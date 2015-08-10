@@ -66,7 +66,7 @@ Saved working directory and index state WIP on development: cb2e59e Merge pull r
 HEAD is now at cb2e59e Merge pull request #2596 from gforney/development
 ```
 
-I was now working from a clean copy of Git-421-gcb2e59e.
+I was then working from a clean copy of Git-421-gcb2e59e.
 
 ```
 $ git describe
