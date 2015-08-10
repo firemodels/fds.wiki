@@ -95,49 +95,19 @@ git bisect bad
 
 The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](http://firemodels.github.io/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so I made a guess at the revision I thought would work.
 
-```
-$ git bisect good Git-410-g9d6788f
-Bisecting: 6 revisions left to test after this (roughly 3 steps)
-[64d49a0b9535f97fc7a1f7917768071b15b93ba7] FDS Source: Fix undefined variables.
-```
-
-Git-bisect now grabs a commit in between the bad and good commits you just specified.  In this case, it is 64d49a0.  So, I compiled that version (in debug) and ran my test case and got the same error.  Hence, this is a "bad" commit, so now you manually tell git-bisect,
+In lieu of looking at the build status page, you can always just look at the log.  I like to use the --oneline option for a concise description of the commits.
 
 ```
-$ git bisect bad
-Bisecting: 1 revision left to test after this (roughly 1 step)
-[2c3689b58843414de0465cc4d285c1715ef0016f] FDS Verification: Replace couch.fds for room_fire.fds.
+$ git log --oneline
+cb2e59e Merge pull request #2596 from gforney/development
+349a596 Merge branch 'development' of git://github.com/firemodels/fds-smv into development
+9c8ba03 firebot: output timing info for ways that firebot can finish
+784c573 Merge pull request #2593 from mcgratta/development
+ee4fa68 Merge remote branch 'firemodels/development' into development
+9643e80 Merge pull request #2592 from gforney/development
+d2aef85 firebot: correction to email option in run_firebot
+9d6788f Merge pull request #2591 from gforney/development
+0a47684 Make the architecture optimization automatic for xlf on power architecture so it doesn't only target power7. Also provide flags for aix.
+34b6d4e Document the BUILD_DATE_XLF variable
+83b9bcf FDS Source: add HRRPUV REAC output quantity (in development)
 ```
-
-It then returns the next commit between your last bad and the last good.  In this case, it is 2c3689b.  Again, compile and run the test.  I get another fail, so...
-
-```
-$ git bisect bad
-Bisecting: 0 revisions left to test after this (roughly 0 steps)
-[63112ceb6140682b6f312086bbe05593f26218c7] FDS Source: Issue 2439. Fix problem with EXPOSED surfaces near mesh boundaries.
-```
-
-This is the commit I suspected.  But compile and run again.  It fails.  So, again, I type
-
-```
-$ git bisect bad
-63112ceb6140682b6f312086bbe05593f26218c7 is the first bad commit
-commit 63112ceb6140682b6f312086bbe05593f26218c7
-Author: mcgratta <mcgratta@gmail.com>
-Date:   Fri Aug 7 10:40:47 2015 -0400
-
-    FDS Source: Issue 2439. Fix problem with EXPOSED surfaces near mesh boundaries.
-
-:040000 040000 ca84c0a5d9dd52a02f544902b87effc235bf9959 053003060d2d55e81a0d4476c8350e97c4d8ffdd M	FDS_Source
-:040000 040000 63d9b4bf1e7d04a6270155d45b9cfd9a05601343 01b9bf5d587b244a64ddf9f2457dc4de5f0e81b9 M	Validation
-```
-
-Now email Kevin and ask him to fix the problem :).
-
-Before we go, let's reset bisect to avoid future problems.
-
-```
-$ git bisect reset
-```
-
-Also, let's grab the work we stashed.
