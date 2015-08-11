@@ -2,7 +2,7 @@ Starting with the release of FDS 6.1.0 the default version of FDS offers OpenMP 
 
 By default, an OpenMP version of FDS should use all of the available processors or cores on a given machine. The number of available "threads" is indicated by FDS at the start of the run. You can just type the name of the executable if you want to see how many threads are available.
 
-# Limitations and recommended settings
+## Limitations and recommended settings
 
 Most processors today offer virtual threads or so called hyperthreading/SMT. So far all benchmarks performed have shown that hyperthreading is detrimental to OpenMP performance in FDS.
 
@@ -21,35 +21,32 @@ To summarize:
  * beyond four threads you won't see much improvement
  * don't use hyperthreading, it slows things down
 
-# Limiting number of threads for OpenMP
+## Limiting number of threads for OpenMP
 
 To limit the number of threads, you need to set an environment variable `OMP_NUM_THREADS`. See below how this works on Linux and Windows.
 
-To limit the number of threads on Linux just enter
+For Linux, to limit the number of threads to, say, 2, enter
 
-export OMP_NUM_THREADS=2
+`export OMP_NUM_THREADS=2`
 
-on the command prompt if you want to "give" FDS-OpenMP 2 threads. Then start FDS-OpenMP.
+Note that this only affects the given session. If you want to create a default, enter this command in the start up script.
 
-To limit the number of threads on Windows you have to create a new environment variable on your system properties. The name of this new environment variable must be `OMP_NUM_THREADS` and the value of this variable is the number of threads you want to allow. After saving the variable you have to restart your command line environment (normally no reboot is necessary), then it works. Another possibility to set-up the number of threads is just to type
+For Windows, to limit the number of threads you have to create a new environment variable called `OMP_NUM_THREADS`. After saving the variable you have to restart your command line environment (normally no reboot is necessary). For a given session, you can just enter
 
-set OMP_NUM_THREADS=2
-
-(for 2 threads) on your Windows command line before you start FDS.
+`set OMP_NUM_THREADS=2`
 
 
-== Stacksize Issues ==
+## Stacksize Issues
 
-To run the OpenMP version of FDS, you usually have to allocate a certain amount of memory (RAM) to be used by the program. On a Windows computer, go to "System Properties", then "Advanced", then "Environment Variables." Add the new system variable OMP_STACKSIZE with the value of 16M. If FDS-OpenMP does not work, use a higher value for OMP_STACKSIZE (200M seems to be a good value). You can also adjust the OMP_STACKSIZE by typing
+To run the OpenMP version of FDS, you usually have to allocate a certain amount of memory (RAM) to be used by the program. On a Windows computer, go to "System Properties", then "Advanced", then "Environment Variables." Add the new system variable `OMP_STACKSIZE` with the value of 16M. If FDS-OpenMP does not work, use a higher value for `OMP_STACKSIZE` (200M seems to be a good value). You can also adjust the `OMP_STACKSIZE` by typing
 
-{{{
-set OMP_STACKSIZE=16M
-}}}
+`set OMP_STACKSIZE=16M`
 
 (for 16M) on your Windows command line before you start FDS.
 
-=== Error Messages ===
+## Error Messages
+
 If Windows (64-bit System) reports error messages like
   * OMP: Error #136: Cannot create thread.
   * OMP: System error #8: Not enough storage is available to process this command.
-try to reduce your OMP_STACKSIZE value if it is "large" (e. g. 1G). This has solved the problem at some tests.
+try to reduce your `OMP_STACKSIZE` value if it is "large" (e. g. 1G). This has solved the problem for some tests.
