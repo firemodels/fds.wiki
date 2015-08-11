@@ -1,18 +1,8 @@
-Notes regarding use of FDS with OpenMP.
-
-
-= Running FDS with OpenMP =
-
-With the release of FDS 6.1.0 the default version offers OpenMP parallelisation.
-
-Unlike the MPI parallelisation OpenMP does not require the splitting of the computational domain. But since OpenMP is a shared memory parallelisation it is limited to resources of one machine, whereas MPI can take advantage of multiple machines connected over a network.
+Starting with the release of FDS 6.1.0 the default version of FDS offers OpenMP parallelisation. Unlike the MPI parallelisation, OpenMP does not require the splitting of the computational domain. But since OpenMP is a shared memory parallelisation it is limited to the resources of one machine, whereas MPI can take advantage of multiple machines connected over a network.
 
 By default, an OpenMP version of FDS should use all of the available processors or cores on a given machine. The number of available "threads" is indicated by FDS at the start of the run. You can just type the name of the executable if you want to see how many threads are available.
 
-
-== Limitations and recommended settings ==
-
-As of FDS 6.1.0 most of the parallelisation effort has been focused on the divergence, velocity and radiation modules. It has also been limited to the default solvers and common settings. This means that your speedup will vary depending on your simulations settings and settings such as isosurfaces and DNS simulations will experience smaller speedups.
+# Limitations and recommended settings
 
 Most processors today offer virtual threads or so called hyperthreading/SMT. So far all benchmarks performed have shown that hyperthreading is detrimental to OpenMP performance in FDS.
 
@@ -31,27 +21,19 @@ To summarize:
  * beyond four threads you won't see much improvement
  * don't use hyperthreading, it slows things down
 
-== Limiting number of threads for OpenMP ==
+# Limiting number of threads for OpenMP
 
-To limit the number of threads, you need to set an environment variable. The name of the environment variable is `OMP_NUM_THREADS`, the value of this variable is the number of threads FDS-OpenMP should use. See below how this works on Linux and Windows.
-
-==== Limiting number of threads on Linux ====
+To limit the number of threads, you need to set an environment variable `OMP_NUM_THREADS`. See below how this works on Linux and Windows.
 
 To limit the number of threads on Linux just enter
 
-{{{
 export OMP_NUM_THREADS=2
-}}}
 
 on the command prompt if you want to "give" FDS-OpenMP 2 threads. Then start FDS-OpenMP.
 
-==== Limiting number of threads on Windows ====
-
 To limit the number of threads on Windows you have to create a new environment variable on your system properties. The name of this new environment variable must be `OMP_NUM_THREADS` and the value of this variable is the number of threads you want to allow. After saving the variable you have to restart your command line environment (normally no reboot is necessary), then it works. Another possibility to set-up the number of threads is just to type
 
-{{{
 set OMP_NUM_THREADS=2
-}}}
 
 (for 2 threads) on your Windows command line before you start FDS.
 
