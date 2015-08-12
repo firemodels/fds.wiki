@@ -1,10 +1,10 @@
 An example step-by-step procedure for authoring a verification case, from setting up the input files to compiling the FDS Verification Guide.
 
-= Prerequisites =
+### Prerequisites
 
 Before getting started, are you conversant in [http://www.mathworks.com/help/techdoc/ Matlab] and [http://www.latex-project.org/ LaTeX]?  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
 
-= Introduction =
+### Introduction
 
 The purpose of this page is to document, through example, all of the minute steps required to get a verification case from conception to full automation, such that the FDS Verification Guide can be built without error by pressing a single button.  Similar procedures also apply to the FDS Validation Guide.  Here we will follow the development of the "heated channel" test case series developed by Kiyoung Moon of Yonsei University.
 
