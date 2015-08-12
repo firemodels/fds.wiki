@@ -11,9 +11,9 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Update the [verification](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Verification_Guide) and/or [validation](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Validation_Guide) guides as necessary.
   * Update the [users guide](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_User_Guide) as necessary (hide developer hooks with comments, but do still include them!).  
   * Update [release notes](https://github.com/firemodels/fds-smv/wiki/FDS-Release-Notes).
-  * IMPORTANT: Code changes should come with a test case, usually a *verification* test.  Code modifications that do not have a test case have no guarantee of surviving in future development work. All test cases must be added to the guides.  Either modify the [script configuration file](https://github.com/firemodels/fds-smv/blob/development/Utilities/Matlab/FDS_verification_dataplot_inputs.csv) to process plots for the manuals or add your own script to the [master script](https://github.com/firemodels/fds-smv/blob/development/Utilities/Matlab/FDS_verification_script.m).
-  * Monitor [https://groups.google.com/forum/?fromgroups#!forum/fds-smv discussion forum] for topics related to your areas of the code.
-  * Make use of the [https://code.google.com/p/fds-smv/issues/list Issue Tracker] to track progress.
+  * IMPORTANT: Code changes should come with a test case, usually a *verification* test.  **Code modifications that do not have a test case have no guarantee of surviving in future development work.** All test cases must be added to the guides.  Either modify the [script configuration file](https://github.com/firemodels/fds-smv/blob/development/Utilities/Matlab/FDS_verification_dataplot_inputs.csv) to process plots for the manuals or add your own script to the [master script](https://github.com/firemodels/fds-smv/blob/development/Utilities/Matlab/FDS_verification_script.m).
+  * Monitor the [discussion forum](https://groups.google.com/forum/?fromgroups#!forum/fds-smv) for topics related to your areas of the code.
+  * Make use of the GitHub [issues](https://github.com/firemodels/fds-smv/issues) page to track progress of development work or bugs.
   * A little passion doesn't hurt: We strive to make FDS the best fire code it can be. Our team is dedicated to this goal and works tirelessly in its pursuit.
 
 ## Source Code 
