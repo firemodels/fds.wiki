@@ -27,7 +27,7 @@ When you ask a question,
 Before you report a problem to the issue tracker you should:
 
 * Search through current issues to see if someone else has reported the problem.
-* Reproduce the problem with the latest [version of FDS and Smokeview](http://firemodels.github.io/fds-smv/downloads.html).
+* Reproduce the problem with the [latest version of FDS and Smokeview](http://firemodels.github.io/fds-smv/downloads.html).
 * Reproduce your problem with a simplified version of your input file.
 
 When you make a report to Issues:
