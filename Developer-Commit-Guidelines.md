@@ -1,4 +1,4 @@
-Best practices guidelines for FDS code developers.
+This is a set of best practices guidelines for FDS code developers.
 
 ## Introduction 
 
@@ -7,11 +7,11 @@ As the FDS developer team grows it is becoming more and more necessary that we f
 ## Responsibilities of a Developer 
 
   * Stay up-to-date with the latest code.  Generally, this means pulling changes from the central repository branch [firemodels/development](https://github.com/firemodels/fds-smv) on a daily basis.  For more instructions on how to setup remote tracking in Git see the [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow) wiki.
-  * Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Technical_Reference_Guide theory manual] as necessary.
-  * Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide verification] and/or [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Validation_Guide validation] guides as necessary.
-  * Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_User_Guide users guide] as necessary (hide developer hooks).  
-  * Update [https://code.google.com/p/fds-smv/w/edit/FDS_Release_Notes release notes].
-  * Either modify [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/FDS_verification_dataplot_inputs.csv script configuration file] to process plots for manuals or add your own script to the [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/FDS_verification_script.m master script].
+  * Update the [theory manual](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Technical_Reference_Guide) as necessary.
+  * Update the [verification](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Verification_Guide) and/or [validation](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Validation_Guide) guides as necessary.
+  * Update the [users guide](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_User_Guide) as necessary (hide developer hooks with comments, but do still include them!).  
+  * Update [release notes](https://github.com/firemodels/fds-smv/wiki/FDS-Release-Notes).
+  * IMPORTANT: Code changes should come with a test case, usually a *verification* test.  Code modifications that do not have a test case have no guarantee of surviving in future development work. All test cases must be added to the guides.  Either modify the [script configuration file](https://github.com/firemodels/fds-smv/blob/development/Utilities/Matlab/FDS_verification_dataplot_inputs.csv) to process plots for the manuals or add your own script to the [master script](https://github.com/firemodels/fds-smv/blob/development/Utilities/Matlab/FDS_verification_script.m).
   * Monitor [https://groups.google.com/forum/?fromgroups#!forum/fds-smv discussion forum] for topics related to your areas of the code.
   * Make use of the [https://code.google.com/p/fds-smv/issues/list Issue Tracker] to track progress.
   * A little passion doesn't hurt: We strive to make FDS the best fire code it can be. Our team is dedicated to this goal and works tirelessly in its pursuit.
