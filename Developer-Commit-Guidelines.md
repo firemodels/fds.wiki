@@ -26,16 +26,16 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Single space below major block comments (consistency in commenting).
   * Use the Makefile that is in the repository for release and debug versions. *Before committing new source: update your repository just prior to committing and compile in debug mode and make sure there are no errors or warnings*.
   * If an IF block, DO loop, or similar feature is more than a screen length of text, name the section. (helps keep track the start and end of long or complex code structures)
-  * Use a named variable rather than a number, for example: RHO_H2O = 1000._EB rather than just 1000._EB  (improves readability)
+  * Use a named variable rather than a number, for example: `RHO_H2O = 1000._EB` rather than just `1000._EB`  (improves readability)
   * Use integers rather than strings for SELECT CASE, IF blocks, etc. (string comparisons are more costly)
-  * Use >, <, >=, <=, ==, and /= rather than .GT., .LT., .GE., .LE., .EQ., and .NE. Put spaces before and after .AND. and .OR. but no space between .NOT. and the logical variable. (improves readability)
-  * Avoid the use of == and /= for comparing REAL numbers.  Rather than IF (X == 0._EB) use IF (ABS(X) < TWO_EPSILON_EB), and rather than IF (X /= Y) use IF(ABS(X-Y) < TWO_EPSILON_EB).
-  * Explicitly type numbers. Rather than X = 0. do X = 0._EB (or _FB if the appropriate precision is four byte).
+  * Use `>`, `<`, `>=`, `<=`, `==`, and `/=` rather than `.GT.`, `.LT.`, `.GE.`, `.LE.`, `.EQ.`, and `.NE.` Put spaces before and after `.AND.` and `.OR.` but no space between `.NOT.` and the logical variable. (improves readability)
+  * Avoid the use of `==` and `/=` for comparing REAL numbers.  Rather than `IF (X == 0._EB)` use `IF (ABS(X) < TWO_EPSILON_EB)`, and rather than `IF (X /= Y)` use `IF(ABS(X-Y) < TWO_EPSILON_EB)`.
+  * Explicitly type numbers. Rather than `X = 0.` do `X = 0._EB` (or `_FB` if the appropriate precision is four byte).
   * Use descriptive variable names for improved code readability.  For example, EXTERNAL_WALL_CELLS rather than EWC.
   * If you hardwire a number into the code, make it a PARAMETER and give some concise reason.
   * If an input is added to a namelist definition, place it alphabetically.  Seeing which inputs have not been documented in the User Manual is much easier when both the manual and the source is alphabetized.
   * Do not use more than 132 characters per line. (line length limit)
-  * When using IF statements, put a space before and after the brackets, e.g., IF (statement) THEN. (readability)
+  * When using IF statements, put a space before and after the brackets, e.g., `IF (statement) THEN`. (readability)
   * ENDIF and ENDDO each are one word with no spaces. (consistency)
   * **Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.**
 
