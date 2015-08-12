@@ -199,8 +199,8 @@ As with the Matlab script, conforming to the conventions we have established in 
           \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_uplus.pdf} &
           \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_Tplus.pdf}
        \end{tabular*}
-       \caption[Mean velocity and temperature profiles for heated channel flow]{\label{fig_heated_channel} Comparison of $32^3$ FDS (lines with squares) with DNS (circles) for heated channel flow. (Left) Wall-normal velocity profile compared to DNS of Moser \emph{et al.} \cite{Moser:1999}. (Right) Wall-normal mean profiles of temperature for molecular Prandtl numbers (Pr) = 0.10, 0.71, and 2.0, compared to DNS of Kim and Moin \cite{Kim:1987}.}
-\end{figure}
+       \caption[Mean velocity and temperature profiles for heated channel flow]{\label{fig_heated_channel}  Comparison of $32^3$ FDS (lines with squares) with DNS (circles) for heated channel flow. (Left) Wall-normal velocity profile compared to DNS of Moser \emph{et al.} \cite{Moser:1999}. (Right) Wall-normal mean profiles of temperature for molecular Prandtl numbers (Pr) = 0.10, 0.71, and 2.0, compared to DNS of Kim and Moin \cite{Kim:1987}.}
+    \end{figure}
 
  # Use the following rules for captions and short captions (short captions show up in the table of contents):
     * End your actual figure or table caption with a period.
@@ -245,7 +245,7 @@ This script will compile the LaTeX document by running pdflatex, bibtex, pfdlate
 
 If all is not well, you may see something like
 
-`! LaTeX Error: File `SCRIPT_FIGURES/heated_channel_Tplus' not found.`
+`! LaTeX Error: File SCRIPT_FIGURES/heated_channel_Tplus not found.`
 
 
 ### Commit the Document
