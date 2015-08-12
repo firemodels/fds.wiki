@@ -53,9 +53,9 @@ try to reduce your `OMP_STACKSIZE` value if it is "large" (e. g. 1G). This has s
 
 ## Thread Checking
 
-Scripts to perform OpenMP thread checking, inspect_openmp.sh, and to report results, inspect_report.sh, are located in the FDS-SMV repository in the Utilities/Scripts directory.  
+Scripts to perform OpenMP thread checking, `inspect_openmp.sh`, and to report results, `inspect_report.sh`, are located in the FDS-SMV repository in the Utilities/Scripts directory.  
 
-On the blaze and burn clusters, these commands are located in your user path.  To perform thread checking on the input file casename.fds, type type 
+On the blaze and burn linux clusters at NIST, these commands are also located in your user path.  To perform thread checking on the input file casename.fds, type:
 
 `inspect_openmp.sh casename.fds`
 
@@ -63,5 +63,5 @@ This command should only be performed on cases that run for a VERY short time as
 
 `inspect_report.sh`
 
-You may type `inspect_openmp.sh -h` or `inspect_report -h` to output usage information.
+Type `inspect_openmp.sh -h` or `inspect_report -h` to output usage information. 
 
