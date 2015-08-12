@@ -36,7 +36,7 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * If an input is added to a namelist definition, place it alphabetically.  Seeing which inputs have not been documented in the User Manual is much easier when both the manual and the source is alphabetized.
   * Do not use more than 132 characters per line. (line length limit)
   * When using IF statements, put a space before and after the brackets, e.g., `IF (statement) THEN`. (readability)
-  * ENDIF and ENDDO each are one word with no spaces. (consistency)
+  * `ENDIF` and `ENDDO` each are one word with no spaces. (consistency)
   * **Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.**
 
 ## Manuals 
