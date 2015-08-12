@@ -10,23 +10,23 @@ The following list is sorted alphabetically by language.
 
   * Mohamed Aly (Fire Research Student, Cairo University, Egypt) - [mailto:mohamedaly82@gmail.com mohamedaly82@gmail.com]
 
-==Bengali/Bangla==
+### Bengali/Bangla
 
   * Montu Das - [mailto:mfse2006@gmail.com mfse2006@gmail.com]
 
-==Bulgaria==
+### Bulgaria
 
   * Albert Ward - [mailto:albertioward@gmail.com albertioward@gmail.com]
 
-==Chinese==
+### Chinese
 
   * Yang Manjiang - [mailto:ymjf@mail.ustc.edu.cn ymjf@mail.ustc.edu.cn]
 
-==French==
+### French
 
   * Franck Didieux - [mailto:franck.didieux@lne.fr franck.didieux@lne.fr]
 
-==German==
+### German
 
   * Website: http://www.f-sim.de
 
@@ -34,41 +34,41 @@ The following list is sorted alphabetically by language.
 
   * Karl Wallasch - [mailto:karl.wallasch@f-sim.de karl.wallasch@f-sim.de]
 
-==Indonesian==
+### Indonesian
 
   * Johannes - [mailto:jdimyadi@gmail.com jdimyadi@gmail.com]
 
-==Italian==
+### Italian
 
   * Gabriele Vigne - [mailto:gabriele.vigne@jvvafire.com gabriele.vigne@jvvafire.com]
 
-==Japanese==
+### Japanese
 
   * Website: http://www.fluid.co.jp/docs/pyrosim/index.htm
 
   * Masato Otsuki - [mailto:otsuki@cae-sc.com otsuki@cae-sc.com]
 
-==Korean==
+### Korean
 
   * Sung Chan Kim - [mailto:sungkim.phd@gmail.com sungkim.phd@gmail.com]
 
   * Doo Chan Choi - [mailto:dchoi@rjagroup.com dchoi@rjagroup.com]
 
-==Malay==
+### Malay
 
   * Johannes - [mailto:jdimyadi@gmail.com jdimyadi@gmail.com]
 
-==Polish==
+### Polish
 
   * Piotr Smardz - [mailto:piotr@inbepo.pl piotr@inbepo.pl]
   
   * Grzegorz Sztarbala - [mailto:g.sztarbala@itb.pl g.sztarbala@itb.pl]
 
-==Portuguese==
+### Portuguese
 
   * Pedro Gouveia - [mailto:gouveia.p@gmail.com gouveia.p@gmail.com]
 
-==Russian==
+### Russian
 
   * Galina Levintovskaya - [mailto:galina.levintovskaya@gmail.com galina.levintovskaya@gmail.com]
 
@@ -76,7 +76,7 @@ The following list is sorted alphabetically by language.
 
   * Unofficial Discussion Forum: http://www.fds-smv.ru/forum/viewforum.php?f=5
 
-==Spanish==
+### Spanish
 
   * Mariano Lázaro - [mailto:lazarom@unican.es lazarom@unican.es]
 
