@@ -57,9 +57,11 @@ Scripts to perform OpenMP thread checking, inspect_openmp.sh, and to report resu
 
 On the blaze and burn clusters, these commands are located in your user path.  To perform thread checking on the input file casename.fds, type type 
 
-inspect_openmp.sh casename.fds
+`inspect_openmp.sh casename.fds`
 
 This command should only be performed on cases that run for a VERY short time as the inspection process takes a long time.  To output results from the thread checker, type
 
-inspect_report.sh
+`inspect_report.sh`
+
+You may type inspect_openmp.sh -h or inspect_report -h to output usage information.
 
