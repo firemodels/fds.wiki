@@ -2,7 +2,7 @@ An example step-by-step procedure for authoring a verification case, from settin
 
 ### Prerequisites
 
-Before getting started, are you conversant in [http://www.mathworks.com/help/techdoc/ Matlab] and [http://www.latex-project.org/ LaTeX]?  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
+Before getting started, are you conversant in [Matlab](http://www.mathworks.com/help/techdoc/) and [LaTeX](http://www.latex-project.org/).  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
 
 ### Introduction
 
@@ -22,18 +22,18 @@ For this particular test series Kiyoung wants to compare FDS results for the mea
 
 The first thing to think about is what the case names will be.  This is more important than it may seem at first.  The reason is that the names work their way into the depths of the processing scripts through attachments to output data files, etc., and making any changes later can prove to be a nightmare.  So, do all of us a favor and think carefully about the naming convention.  The names ought to be descriptive, but somewhat compact.  Here are a few guidelines:
 
- # Do not use spaces in the names, use underscores instead: heated_channel, not heated channel.
- # If the case is a series, include the variable parameter in the name.
- # Use "p" for a decimal point: 0p71, not 0.71
- # If there are different grid resolutions in the series, include some description in the name.
- # Use "fds" as the filename extension.
+ * Do not use spaces in the names, use underscores instead: heated_channel, not heated channel.
+ * If the case is a series, include the variable parameter in the name.
+ * Use "p" for a decimal point: 0p71, not 0.71
+ * If there are different grid resolutions in the series, include some description in the name.
+ * Use "fds" as the filename extension.
 
 Kiyoung's four cases are named:
 
- * `heated_channel_Pr_0p10_32.fds`
- * `heated_channel_Pr_0p71_32.fds`
- * `heated_channel_Pr_1p00_32.fds`
- * `heated_channel_Pr_2p00_32.fds`
+    heated_channel_Pr_0p10_32.fds
+    heated_channel_Pr_0p71_32.fds
+    heated_channel_Pr_1p00_32.fds
+    heated_channel_Pr_2p00_32.fds
 
 The "32" relates to the number of grid points: these cases are 32^3^.  Later, it will be easy to add 64^3^ cases with the same convention.
 
@@ -47,11 +47,11 @@ Copy all the input files in the test series to the verification subdirectory.
  
 ### Input File Guidelines
 
- # The first issue to discuss about input files is the text editor used to create them.  Be careful not to commit DOS files with "^M" carriage returns.  This happens commonly with Windows-based text editors.  The safe bet is to look at your files in vi before committing.
- # Make sure your CHID is the same as the input filename (minus the extension).
- # Minimize input parameters.  Do not add a parameter to the input file if it is already the FDS default.
- # Minimize comments.  Some users write dissertations inside their input files.  Save this for the guide write up.
- # Minimize the size of the output files.  In most verification cases we do not need many slice files or time history devices.  When possible, use line devices (POINTS=...) to gather statistics.  This both reduces the clutter in the input file and reduces the size of the output.  Note that the device files for verification cases are not committed---this issue is more relevant to validation cases---but it is a good habit to get into.
+ * The first issue to discuss about input files is the text editor used to create them.  Be careful not to commit DOS files with "^M" carriage returns.  This happens commonly with Windows-based text editors.  The safe bet is to look at your files in vi before committing.
+ * Make sure your CHID is the same as the input filename (minus the extension).
+ * Minimize input parameters.  Do not add a parameter to the input file if it is already the FDS default.
+ * Minimize comments.  Some users write dissertations inside their input files.  Save this for the guide write up.
+ * Minimize the size of the output files.  In most verification cases we do not need many slice files or time history devices.  When possible, use line devices (POINTS=...) to gather statistics.  This both reduces the clutter in the input file and reduces the size of the output.  Note that the device files for verification cases are not committed---this issue is more relevant to validation cases---but it is a good habit to get into.
 
 ### Edit FDS_Cases.sh
 
@@ -78,7 +78,7 @@ If you have an analytical solution or data for comparison, it is best to create 
 
 ### Aesthetics of the Plots
 
-Because there are literally thousands of plots in the FDS guides, it is important that there exists some level of continuity for the reader and we are therefore very picky about how the plots look.  All the things you have heard over the years about high quality graphics and good presentations come into play here.  If you are rusty, have a look at [http://www.edwardtufte.com/tufte/ Edward Tufte's web site].
+Because there are literally thousands of plots in the FDS guides, it is important that there exists some level of continuity for the reader and we are therefore very picky about how the plots look.  All the things you have heard over the years about high quality graphics and good presentations come into play here.  If you are rusty, have a look at [Edward Tufte's web site](http://www.edwardtufte.com/tufte/).
 
 ### Using dataplot.m
 
@@ -90,30 +90,47 @@ Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`. 
 
 The following columns in `FDS_verification_dataplot_inputs.csv` are used to generate error information for regression statistics. The inputs that can be used are listed alongside each column name. When the verification script runs, these statistics are output to `FDS_verification_scatterplot_outputs.csv` and placed in an appendix in the FDS Verification Guide.
 
-*Quantity*
+***Quantity***
 
-|| Relative error || Outputs error as abs((x,,i,,-y,,i,,)/y,,i,,,) where x,,i,, is the predicted metric and y,,i,, is the expected metric. ||
-|| Absolute error || Outputs error as abs(x,,i,,-y,,i,,). ||
+ * Relative error: Outputs error as abs((x,,i,,-y,,i,,)/y,,i,,,) where x,,i,, is the predicted metric and y,,i,, is the expected metric. 
 
-*Metric*
+ * Absolute error: Outputs error as abs(x,,i,,-y,,i,,). 
 
-|| all || Compares the values of all points along each curve. ||
-|| area || Compares the value of the area under each curve. ||
-|| end || Compares the value of the last point on each curve. ||
-|| end_x_y || Compares the value of the last point on each specified curve, where x is the number of the expected curve that you want to compare to curve y of the predicted metric. The values x and y correspond to the order that the curves are listed in the d1{{{_}}}!Dep_Col_Name and d2{{{_}}}!Dep_Col_Name columns. For example, to compare the end points of curves 1 and 3, you would specify end_1_3.  ||
-|| max || Compares the maximum (peak) value of each curve. ||
-|| mean || Compares the mean value of each curve. ||
-|| mean_x_y || Compares the mean value on each specified curve, where x is the number of the expected curve that you want to compare to curve y of the predicted metric. For example, to compare the mean of curves 2 and 2, you would specify mean_2_2. ||
-|| min || Compares the minimum value of each curve. ||
-|| threshold || Compares the independent value when the dependent value reaches some threshold. For example, to compare the time to threshold temperature for cables, the d1{{{_}}}!Comp_Start value is set to the threshold temperature, and then the time at which this temperature is attained is reported. ||
+***Metric***
 
-    *Error_Tolerance - Specify the error tolerance that should not be exceeded. For example, for a 1% relative error, this would be 0.01; for an absolute error of 20 degrees C, this would be 20.
+ * all: Compares the values of all points along each curve. 
 
-    *Group_Key_Label - Used to group common verification cases. This should be set to the directory that the verification case resides in (e.g., Pyrolysis).
+ * area: Compares the value of the area under each curve. 
 
-    *Group_Style - Used for scatterplots of validation cases, can be safely ignored for verification cases.
+ * end: Compares the value of the last point on each curve. 
 
-    *Fill_Color - Used for scatterplots of validation cases, can be safely ignored for verification cases.
+ * end_x_y: Compares the value of the last point on each specified curve, where x is the number of the expected curve that you want to compare to curve y of the predicted metric. The values x and y correspond to the order that the curves are listed in the `d1_Dep_Col_Name` and `d2_Dep_Col_Name` columns. For example, to compare the end points of curves 1 and 3, you would specify end_1_3.  
+
+ * max: Compares the maximum (peak) value of each curve. 
+
+ * mean: Compares the mean value of each curve. 
+
+ * mean_x_y: Compares the mean value on each specified curve, where x is the number of the expected curve that you want to compare to curve y of the predicted metric. For example, to compare the mean of curves 2 and 2, you would specify mean_2_2. 
+
+ * min: Compares the minimum value of each curve.
+
+ * threshold: Compares the independent value when the dependent value reaches some threshold. For example, to compare the time to threshold temperature for cables, the `d1_Comp_Start` value is set to the threshold temperature, and then the time at which this temperature is attained is reported.
+
+***Error_Tolerance*** 
+
+Specify the error tolerance that should not be exceeded. For example, for a 1% relative error, this would be 0.01; for an absolute error of 20 degrees C, this would be 20.
+
+***Group_Key_Label*** 
+
+Used to group common verification cases. This should be set to the directory that the verification case resides in (e.g., Pyrolysis).
+ 
+***Group_Style*** 
+
+Used for scatterplots of validation cases, can be safely ignored for verification cases.
+
+***Fill_Color*** 
+
+Used for scatterplots of validation cases, can be safely ignored for verification cases.
 
 ### Adding Matlab Scripts 
 
@@ -160,16 +177,18 @@ In this example, we are going to write our own plotting script because some degr
 
 Here are a few things to remember when creating your own script:
 
- # Add [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/plot_style.m plot_style] at the top of your script.  This sets many of the default Matlab parameters, like !FontSize and !FontName.  Refer to our example script to see how to use these parameters to control the axis fonts and so on.
- # Check to make sure any necessary files exist and exit gracefully if they do not.  This prevents subsequent cases from being omitted if one particular case fails in our nightly build.  Here is a basic example to follow:
+ * Add `Utilities/Matlab/scripts/plot_style.m` at the top of your script.  This sets many of the default Matlab parameters, like `FontSize` and `FontName`.  Refer to our example script to see how to use these parameters to control the axis fonts and so on.
+
+ * Check to make sure any necessary files exist and exit gracefully if they do not.  This prevents subsequent cases from being omitted if one particular case fails in our nightly build.  Here is a basic example to follow:
 
     if ~exist(filename)
        display(['Error: File ' filename ' does not exist. Skipping case.'])
        return
     end
 
- # Add the git number to the top right of the plot.  The X_SVN_Position and Y_SVN_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the `Matlab/scripts` directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the SVN_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
- # Print the plot to pdf.  Here again, find an example in `Matlab/scripts` and copy it.
+ * Add the git number to the top right of the plot.  The X_SVN_Position and Y_SVN_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the `Matlab/scripts` directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the SVN_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
+
+ * Print the plot to pdf.  Here again, find an example in `Matlab/scripts` and copy it.
 
 ### Generating the Plots 
 
@@ -185,40 +204,40 @@ The LaTeX source for the guide is located in `Manuals/FDS_Verification_Guide/FDS
 
 As with the Matlab script, conforming to the conventions we have established in the guide is basically a matter of copying and editing an existing section.  Here are a few things to look out for:
 
- # Follow the [http://www.nist.gov/pml/pubs/sp811/index.cfm NIST Guide for the Guide for the Use of the International System of Units (SI)] for mathematical style.
+ * Follow the [NIST Guide for the Use of the International System of Units (SI)](http://www.nist.gov/pml/pubs/sp811/index.cfm)  for mathematical style.
 
- # When starting the section, first clear the page, then add your section or subsection, and add the `\textorpdfstring` command.
+ * When starting the section, first clear the page, then add your section or subsection, and add the `\textorpdfstring` command.
 
-    \clearpage
-    \subsection{Heated Channel Flow (\texorpdfstring{{\bf heated\_channel}}{heated\_channel})}
+         \clearpage
+         \subsection{Heated Channel Flow (\texorpdfstring{{\bf heated\_channel}}{heated\_channel})}
 
- # Group similar plots with the tabular environment.  Look at other examples within the guide for side-by-side plots; most use a width of 3.2 inches.  Add descriptive figure captions.
+ * Group similar plots with the tabular environment.  Look at other examples within the guide for side-by-side plots; most use a width of 3.2 inches.  Add descriptive figure captions.
 
-    \begin{figure}[h]
-       \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-          \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_uplus.pdf} &
-          \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_Tplus.pdf}
-       \end{tabular*}
-       \caption[Mean velocity and temperature profiles for heated channel flow]{\label{fig_heated_channel}  Comparison of $32^3$ FDS (lines with squares) with DNS (circles) for heated channel flow. (Left) Wall-normal velocity profile compared to DNS of Moser \emph{et al.} \cite{Moser:1999}. (Right) Wall-normal mean profiles of temperature for molecular Prandtl numbers (Pr) = 0.10, 0.71, and 2.0, compared to DNS of Kim and Moin \cite{Kim:1987}.}
-    \end{figure}
+          \begin{figure}[h]
+             \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+                \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_uplus.pdf} &
+                \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_Tplus.pdf}
+             \end{tabular*}
+             \caption[Mean velocity and temperature profiles for heated channel flow]{\label{fig_heated_channel}  Comparison of $32^3$ FDS (lines with squares) with DNS (circles) for heated channel flow. (Left) Wall-normal velocity profile compared to DNS of Moser \emph{et al.} \cite{Moser:1999}. (Right) Wall-normal mean profiles of temperature for molecular Prandtl numbers (Pr) = 0.10, 0.71, and 2.0, compared to DNS of Kim and Moin \cite{Kim:1987}.}
+          \end{figure}
 
- # Use the following rules for captions and short captions (short captions show up in the table of contents):
+ * Use the following rules for captions and short captions (short captions show up in the table of contents):
     * End your actual figure or table caption with a period.
     * Do not use a period at the end of the short caption (this conflicts with the dots to the page number).
     * The short caption should not span more than one line, and it is better not to use the entire line.
     * If you reference a case name in the captions, use {\bf casename}, not {\ct ...}.
- # If you cite references (hard to imagine that you would not have one or two), then be sure to add these (in alphabetical order) to the bibtex database in Manuals/Bibliography/FDS_general.bib *(commit)*.
+ * If you cite references (hard to imagine that you would not have one or two), then be sure to add these (in alphabetical order) to the bibtex database in `Manuals/Bibliography/FDS_general.bib`.
 
-    @TECHREPORT{Kim:1987,
-      author       = {J. Kim and P. Moin},
-      title        = {{Transport of Passive Scalars in Turbulent Channel Flow}},
-      institution  = {National Aeronautics and Space Administration},
-      year         = {1987},
-      month        = {September},
-      type         = {Technical Memorandum},
-      number       = {89463},
-      address      = {Moffet Field, California},
-    }
+        @TECHREPORT{Kim:1987,
+          author       = {J. Kim and P. Moin},
+          title        = {{Transport of Passive Scalars in Turbulent Channel Flow}},
+          institution  = {National Aeronautics and Space Administration},
+          year         = {1987},
+          month        = {September},
+          type         = {Technical Memorandum},
+          number       = {89463},
+          address      = {Moffet Field, California},
+        }
 
 Make sure to double check the reference at the end of the document.  Look for correct capitalization, consistent naming conventions (J. Kim not John Kim), etc.  Sometimes you will need to put curly brackets around acronyms.  For example, NASA might come out as Nasa if you do not use {NASA}.
 
