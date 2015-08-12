@@ -30,22 +30,22 @@ The first thing to think about is what the case names will be.  This is more imp
 
 Kiyoung's four cases are named:
 
- * [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Verification/Turbulence/heated_channel_Pr_0p10_32.fds heated_channel_Pr_0p10_32.fds] *(commit)*
- * [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Verification/Turbulence/heated_channel_Pr_0p71_32.fds heated_channel_Pr_0p71_32.fds] *(commit)*
- * [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Verification/Turbulence/heated_channel_Pr_1p00_32.fds heated_channel_Pr_1p00_32.fds] *(commit)*
- * [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Verification/Turbulence/heated_channel_Pr_2p00_32.fds heated_channel_Pr_2p00_32.fds] *(commit)*
+ * `heated_channel_Pr_0p10_32.fds`
+ * `heated_channel_Pr_0p71_32.fds`
+ * `heated_channel_Pr_1p00_32.fds`
+ * `heated_channel_Pr_2p00_32.fds`
 
 The "32" relates to the number of grid points: these cases are 32^3^.  Later, it will be easy to add 64^3^ cases with the same convention.
 
 ### Choosing a Subdirectory
 
-Next, think about which verification subdirectory should be used to store the input files.  In this example, we could choose [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FVerification%2FHeat_Transfer Verification/Heat_Transfer] or [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FVerification%2FTurbulence Verification/Turbulence].  We choose the latter, since the purpose of the test cases is to verify a new heat flux model for turbulent flow.
+Next, think about which verification subdirectory should be used to store the input files.  In this example, we could choose `Verification/Heat_Transfer` or `Verification/Turbulence`.  We choose the latter, since the purpose of the test cases is to verify a new heat flux model for turbulent flow.
 
 Note that ALL verification cases must live within a directory one level below Verification.  DO NOT create subdirectories under Turbulence, for example, to help organize the cases.  If new directories are needed, put them under Verification.
 
 Copy all the input files in the test series to the verification subdirectory.
  
-== Input File Guidelines ==
+### Input File Guidelines
 
  # The first issue to discuss about input files is the text editor used to create them.  Be careful not to commit DOS files with "^M" carriage returns.  This happens commonly with Windows-based text editors.  The safe bet is to look at your files in vi before committing.
  # Make sure your CHID is the same as the input filename (minus the extension).
@@ -53,42 +53,40 @@ Copy all the input files in the test series to the verification subdirectory.
  # Minimize comments.  Some users write dissertations inside their input files.  Save this for the guide write up.
  # Minimize the size of the output files.  In most verification cases we do not need many slice files or time history devices.  When possible, use line devices (POINTS=...) to gather statistics.  This both reduces the clutter in the input file and reduces the size of the output.  Note that the device files for verification cases are not committed---this issue is more relevant to validation cases---but it is a good habit to get into.
 
-== Edit FDS_Cases.sh ==
+### Edit FDS_Cases.sh
 
-For the cases to run automatically in the verification suite, they must be added to the master list in [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Verification/FDS_Cases.sh Verification/FDS_Cases.sh] *(commit)*.  This list is organized alphabetically by subdirectory name.  Append your cases to the end of the appropriate subdirectory.  In this case, Kiyoung added the following:
+For the cases to run automatically in the verification suite, they must be added to the master list in `Verification/FDS_Cases.sh`.  This list is organized alphabetically by subdirectory name.  Append your cases to the end of the appropriate subdirectory.  In this case, Kiyoung added the following:
 
-{{{
-$QFDS -d Turbulence heated_channel_Pr_0p10_32
-$QFDS -d Turbulence heated_channel_Pr_0p71_32
-$QFDS -d Turbulence heated_channel_Pr_1p00_32
-$QFDS -d Turbulence heated_channel_Pr_2p00_32
-}}}
+    $QFDS -d Turbulence heated_channel_Pr_0p10_32
+    $QFDS -d Turbulence heated_channel_Pr_0p71_32
+    $QFDS -d Turbulence heated_channel_Pr_1p00_32
+    $QFDS -d Turbulence heated_channel_Pr_2p00_32
 
-== Commit the Files ==
+### Commit the Files
 
 Once you are happy with the input files *and they run with the debug version of the latest code*, you are ready to commit them to the repository.  *Do not forget to update your repository just prior to committing*---someone else might be editing the master list.  Commit all input files and the FDS_Cases.sh file.
 
-= Post-processing =
+### Post-processing
 
-In this section we will discuss the process of comparing the FDS results with an expected or (even better) analytical solution.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/dataplot.m dataplot.m] script provided in the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%253Fstate%253Dclosed Utilities/Matlab] directory.  This is usually the case if we are just looking at profiles.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Matlab script to generate the plots for the FDS Verification Guide.  Note that at present Matlab is the standard.  This is the only way we have to make everything look identical throughout the guides.
+In this section we will discuss the process of comparing the FDS results with an expected or (even better) analytical solution.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the `Utilities/Matlab/scripts/dataplot.m` Matlab script. This is usually the case if we are just looking at profiles.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Matlab script to generate the plots for the FDS Verification Guide.  Note that at present Matlab is the standard.  This is the only way we have to make everything look identical throughout the guides.
 
-== Organize the Data File == 
+### Organize the Data File 
 
 If you have an analytical solution or data for comparison, it is best to create a simple, comma-delimited file (.csv) with the data organized into columns with simple, clear header names.  Basically, the same naming conventions follow within the data file as we listed above for input filenames: no decimals, spaces, etc.  Once the data have been organized, you may commit the file to the same verification subdirectory where the input files live.  In this case, we are committing:
 
-[http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FVerification%2FTurbulence FDS-SMV/Verification/Turbulence/heated_channel_dns_data.csv] *(commit)*
+`Verification/Turbulence/heated_channel_dns_data.csv`
 
-== Aesthetics of the Plots ==
+### Aesthetics of the Plots
 
 Because there are literally thousands of plots in the FDS guides, it is important that there exists some level of continuity for the reader and we are therefore very picky about how the plots look.  All the things you have heard over the years about high quality graphics and good presentations come into play here.  If you are rusty, have a look at [http://www.edwardtufte.com/tufte/ Edward Tufte's web site].
 
-== Using dataplot.m ==
+### Using dataplot.m
 
-As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%253Fstate%253Dclosed FDS_verification_dataplot_inputs.csv] *(commit)*.  All the examples you could need are there in the spreadsheet.  Find a logical place to insert a row for your specific plot.  The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Verification directory_.  In our case, the plot should be printed to [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide%2FSCRIPT_FIGURES Manuals/FDS_Verification_Guide/SCRIPT_FIGURES]/plotname.pdf.  Note: DO NOT COMMIT THIS FILE.  It is generated automatically.
+As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv`.  All the examples you could need are there in the spreadsheet. The entries are listed in alphabetical order.  The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Verification directory_.  In our case, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES]/plotname.pdf`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically.
 
-Plots that may change when the code is modified are stored in [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide%2FSCRIPT_FIGURES SCRIPT_FIGURES].  Other images that are needed in the guides are permanently archived in the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide%2FFIGURES FIGURES] directory.
+Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
-== Error statistics in FDS_verification_dataplot_inputs.csv ==
+### Error statistics in FDS_verification_dataplot_inputs.csv
 
 The following columns in `FDS_verification_dataplot_inputs.csv` are used to generate error information for regression statistics. The inputs that can be used are listed alongside each column name. When the verification script runs, these statistics are output to `FDS_verification_scatterplot_outputs.csv` and placed in an appendix in the FDS Verification Guide.
 
