@@ -14,11 +14,11 @@ The reader should take note of the files that need to be committed.  In the text
 
 Let's get started.
 
-= Case Setup =
+### Case Setup 
 
 For this particular test series Kiyoung wants to compare FDS results for the mean streamwise temperature profile in the wall-normal direction to the heated channel flow DNS calculations of Kim and Moin (1987).  He will run four cases at different molecular Prandtl numbers (Pr).  His goal is to verify the implementation of a new wall heat flux model.
 
-== Naming Convention ==
+### Naming Convention
 
 The first thing to think about is what the case names will be.  This is more important than it may seem at first.  The reason is that the names work their way into the depths of the processing scripts through attachments to output data files, etc., and making any changes later can prove to be a nightmare.  So, do all of us a favor and think carefully about the naming convention.  The names ought to be descriptive, but somewhat compact.  Here are a few guidelines:
 
@@ -37,7 +37,7 @@ Kiyoung's four cases are named:
 
 The "32" relates to the number of grid points: these cases are 32^3^.  Later, it will be easy to add 64^3^ cases with the same convention.
 
-== Choosing a Subdirectory ==
+### Choosing a Subdirectory
 
 Next, think about which verification subdirectory should be used to store the input files.  In this example, we could choose [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FVerification%2FHeat_Transfer Verification/Heat_Transfer] or [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FVerification%2FTurbulence Verification/Turbulence].  We choose the latter, since the purpose of the test cases is to verify a new heat flux model for turbulent flow.
 
