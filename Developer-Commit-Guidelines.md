@@ -29,8 +29,8 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Use a named variable rather than a number, for example: RHO_H2O = 1000 rather than just 1000.  (improves readability)
   * Use integers rather than strings for SELECT CASE, IF blocks, etc. (string comparisons are more costly)
   * Use >, <, >=, <=, ==, and /= rather than .GT., .LT., .GE., .LE., .EQ., and .NE. Put spaces before and after .AND. and .OR. but no space between .NOT. and the logical variable. (improves readability)
-  * Avoid the use of == and /= for comparing REAL numbers.  Rather than IF (X == 0.{{{_}}}EB) use IF (ABS(X) < TWO{{{_}}}EPSILON{{{_}}}EB), and rather than IF (X /= Y) use IF(ABS(X-Y) < TWO{{{_}}}EPSILON{{{_}}}EB).
-  * Explicitly type numbers.   Rather than  X = 0. do X = 0.{{{_}}}EB (or {{{_}}}whatever the appropriate precision is)
+  * Avoid the use of == and /= for comparing REAL numbers.  Rather than IF (X == 0._EB) use IF (ABS(X) < TWO_EPSILON_EB), and rather than IF (X /= Y) use IF(ABS(X-Y) < TWO_EPSILON_EB).
+  * Explicitly type numbers. Rather than X = 0. do X = 0._EB (or _FB if the appropriate precision is four byte).
   * Use descriptive variable names for improved code readability.  For example, EXTERNAL_WALL_CELLS rather than EWC.
   * If you hardwire a number into the code, make it a PARAMETER and give some concise reason.
   * If an input is added to a namelist definition, place it alphabetically.  Seeing which inputs have not been documented in the User Manual is much easier when both the manual and the source is alphabetized.
