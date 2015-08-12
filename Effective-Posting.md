@@ -2,16 +2,16 @@
 
 The key to getting good answers is doing your homework and then asking good questions. Before you ask any questions you should have 
 
- * Read the FDS User's guide.
- * Read the FDS Technical guide.
- * Read the Smokeview User's guide (If it is a Smokeview question).
- * Take time to review the example files that are provided with the FDS installation package.  
- * Made sure your documentation and software are up to date.
- * Searched the Discussion Group and Issue Tracker for relevant keywords (has someone else already asked your question, reported your bug?).
+ * Read the [FDS User's Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list).
+ * Read the [FDS Technical Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list).
+ * Read the [Smokeview User's Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list) (If it is a Smokeview question).
+ * Take time to review the example files that are provided with the [FDS installation package](http://firemodels.github.io/fds-smv/downloads.html).  
+ * Made sure your documentation and software are up to date.  See [Downloads](http://firemodels.github.io/fds-smv/downloads.html).
+ * Searched the [Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/fds-smv) and [Issues](https://github.com/firemodels/fds-smv/issues) for relevant keywords (has someone else already asked your question, reported your bug?).
 
 When you ask a question, 
 
- * If you are reporting a bug then you should use the [Issue Tracker](https://github.com/firemodels/fds-smv/issues) not the FDS-SMV Discussion Group.
+ * If you are reporting a bug then you should use [Issues](https://github.com/firemodels/fds-smv/issues) not the [Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/fds-smv).
  * Give some background that indicates what you have done to try and answer the question yourself.
  * Use descriptive subject lines, like "The NFRAMES option not working" - not, *"I need help"*.
  * Reply to our replies and not new posts - It is hard to follow a thread if it is continually broken.
