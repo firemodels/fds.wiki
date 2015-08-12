@@ -30,7 +30,7 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Use integers rather than strings for SELECT CASE, IF blocks, etc. (string comparisons are more costly)
   * Use `>`, `<`, `>=`, `<=`, `==`, and `/=` rather than `.GT.`, `.LT.`, `.GE.`, `.LE.`, `.EQ.`, and `.NE.` Put spaces before and after `.AND.` and `.OR.` but no space between `.NOT.` and the logical variable. (improves readability)
   * Avoid the use of `==` and `/=` for comparing REAL numbers.  Rather than `IF (X == 0._EB)` use `IF (ABS(X) < TWO_EPSILON_EB)`, and rather than `IF (X /= Y)` use `IF(ABS(X-Y) < TWO_EPSILON_EB)`.
-  * Explicitly type numbers. Rather than `X = 0.` do `X = 0._EB` (or `_FB` if the appropriate precision is four byte).
+  * Explicitly type REAL numbers. Rather than `X = 0.` do `X = 0._EB` (or `_FB` if the appropriate precision is four byte).
   * Use descriptive variable names for improved code readability.  For example, EXTERNAL_WALL_CELLS rather than EWC.
   * If you hardwire a number into the code, make it a PARAMETER and give some concise reason.
   * If an input is added to a namelist definition, place it alphabetically.  Seeing which inputs have not been documented in the User Manual is much easier when both the manual and the source is alphabetized.
