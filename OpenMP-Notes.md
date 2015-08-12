@@ -63,5 +63,5 @@ This command should only be performed on cases that run for a VERY short time as
 
 `inspect_report.sh`
 
-You may type inspect_openmp.sh -h or inspect_report -h to output usage information.
+You may type `inspect_openmp.sh -h` or `inspect_report -h` to output usage information.
 
