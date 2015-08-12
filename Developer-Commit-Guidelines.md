@@ -1,14 +1,12 @@
-Best practices guidelines for FDS code developers who commit code and content to the repository.
+Best practices guidelines for FDS code developers.
 
 ## Introduction 
 
 As the FDS developer team grows it is becoming more and more necessary that we follow some ground rules that will allow us to continue to work together efficiently.
 
-As a developer you have edit privileges to this wiki.  Below please add any suggested practices that you feel will help code development.  Give a description of the practice and also briefly state why it will be helpful.
-
 ## Responsibilities of a Developer 
 
-  * Work with the latest code (trunk or branch).  The developer is responsible for merging branches with the latest trunk, so it is advantageous to merge as often as possible (some of us do this several times a day).
+  * Stay up-to-date with the latest code.  Generally, this means pulling changes from the central repository branch [firemodels/development](https://github.com/firemodels/fds-smv) on a daily basis.  For more instructions on how to setup remote tracking in Git see the [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow) wiki.
   * Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Technical_Reference_Guide theory manual] as necessary.
   * Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide verification] and/or [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Validation_Guide validation] guides as necessary.
   * Update [https://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_User_Guide users guide] as necessary (hide developer hooks).  
