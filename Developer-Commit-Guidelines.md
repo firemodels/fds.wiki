@@ -26,7 +26,7 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Single space below major block comments (consistency in commenting).
   * Use the Makefile that is in the repository for release and debug versions. *Before committing new source: update your repository just prior to committing and compile in debug mode and make sure there are no errors or warnings*.
   * If an IF block, DO loop, or similar feature is more than a screen length of text, name the section. (helps keep track the start and end of long or complex code structures)
-  * Use a named variable rather than a number, for example: RHO_H2O = 1000 rather than just 1000.  (improves readability)
+  * Use a named variable rather than a number, for example: RHO_H2O = 1000._EB rather than just 1000._EB  (improves readability)
   * Use integers rather than strings for SELECT CASE, IF blocks, etc. (string comparisons are more costly)
   * Use >, <, >=, <=, ==, and /= rather than .GT., .LT., .GE., .LE., .EQ., and .NE. Put spaces before and after .AND. and .OR. but no space between .NOT. and the logical variable. (improves readability)
   * Avoid the use of == and /= for comparing REAL numbers.  Rather than IF (X == 0._EB) use IF (ABS(X) < TWO_EPSILON_EB), and rather than IF (X /= Y) use IF(ABS(X-Y) < TWO_EPSILON_EB).
