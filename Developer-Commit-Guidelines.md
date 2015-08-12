@@ -21,25 +21,23 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * IMPLICIT NONE (enough said).
   * Use ALL CAPS in F90 text files (readability and easy searching). 
   * Use 3 spaces (NO TABS!) for indention of loops, IF statements, etc. (readability, portability across text editors).
+  * Do not include excess white space.  You can see the spaces with an editor like [Sublime Text](http://www.sublimetext.com/) or [Atom](https://atom.io/).
   * Double space between subroutines and single space within subroutines (readability).
   * Single space below major block comments (consistency in commenting).
-  * When making commits, as a general rule please commit FDS source separately from documentation, scripts, etc.  We want the ability to isolate code changes.  Also, it makes it easier to scan the log messages.
-  * Begin commit message with "FDS Source: message" (helps to quickly identify SVN which may have caused a problem).
   * Use the Makefile that is in the repository for release and debug versions. *Before committing new source: update your repository just prior to committing and compile in debug mode and make sure there are no errors or warnings*.
   * If an IF block, DO loop, or similar feature is more than a screen length of text, name the section. (helps keep track the start and end of long or complex code structures)
-  * If a new file is created (filename.F90), add the version control header to the top of the file (the variables filenameid, filenamerev and filenamedate) and the revision number fetch function (GET_REV_filename) as well as update GET_REVISION_NUMBER in main.f90 (so that the SVN number printed during execution will be accurate)
   * Use a named variable rather than a number, for example: RHO_H2O = 1000 rather than just 1000.  (improves readability)
   * Use integers rather than strings for SELECT CASE, IF blocks, etc. (string comparisons are more costly)
   * Use >, <, >=, <=, ==, and /= rather than .GT., .LT., .GE., .LE., .EQ., and .NE. Put spaces before and after .AND. and .OR. but no space between .NOT. and the logical variable. (improves readability)
   * Avoid the use of == and /= for comparing REAL numbers.  Rather than IF (X == 0.{{{_}}}EB) use IF (ABS(X) < TWO{{{_}}}EPSILON{{{_}}}EB), and rather than IF (X /= Y) use IF(ABS(X-Y) < TWO{{{_}}}EPSILON{{{_}}}EB).
   * Explicitly type numbers.   Rather than  X = 0. do X = 0.{{{_}}}EB (or {{{_}}}whatever the appropriate precision is)
-  * Use descriptive variable names for improved code readability.  For example EXTERNAL_WALL_CELLS rather than EWC.
+  * Use descriptive variable names for improved code readability.  For example, EXTERNAL_WALL_CELLS rather than EWC.
   * If you hardwire a number into the code, make it a PARAMETER and give some concise reason.
   * If an input is added to a namelist definition, place it alphabetically.  Seeing which inputs have not been documented in the User Manual is much easier when both the manual and the source is alphabetized.
   * Do not use more than 132 characters per line. (line length limit)
   * When using IF statements, put a space before and after the brackets, e.g., IF (statement) THEN. (readability)
   * ENDIF and ENDDO each are one word with no spaces. (consistency)
-  * *Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.*
+  * **Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.**
 
 ## Manuals 
 
