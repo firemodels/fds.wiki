@@ -107,168 +107,152 @@ The following columns in `FDS_verification_dataplot_inputs.csv` are used to gene
 || min || Compares the minimum value of each curve. ||
 || threshold || Compares the independent value when the dependent value reaches some threshold. For example, to compare the time to threshold temperature for cables, the d1{{{_}}}!Comp_Start value is set to the threshold temperature, and then the time at which this temperature is attained is reported. ||
 
-*!Error_Tolerance* - Specify the error tolerance that should not be exceeded. For example, for a 1% relative error, this would be 0.01; for an absolute error of 20 degrees C, this would be 20.
+    *Error_Tolerance - Specify the error tolerance that should not be exceeded. For example, for a 1% relative error, this would be 0.01; for an absolute error of 20 degrees C, this would be 20.
 
-*!Group_Key_Label* - Used to group common verification cases. This should be set to the directory that the verification case resides in (e.g., Pyrolysis).
+    *Group_Key_Label - Used to group common verification cases. This should be set to the directory that the verification case resides in (e.g., Pyrolysis).
 
-*!Group_Style* - Used for scatterplots of validation cases, can be safely ignored for verification cases.
+    *Group_Style - Used for scatterplots of validation cases, can be safely ignored for verification cases.
 
-*!Fill_Color* - Used for scatterplots of validation cases, can be safely ignored for verification cases.
+    *Fill_Color - Used for scatterplots of validation cases, can be safely ignored for verification cases.
 
-== Adding Matlab Scripts == 
+### Adding Matlab Scripts 
 
 In this case, since we need to post-process the FDS data (non-dimensionalize) to compare with the DNS results, it makes sense to write a special script.  If you are Matlab savvy, this is not too hard.  If not, it is a great way to learn Matlab!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
 
-[http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%2Fscripts FDS-SMV/Utilities/Matlab/scripts/]
+`Utilities/Matlab/scripts`
 
 But... it will be launched via the master script which lives here:
 
-[http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%253Fstate%253Dclosed FDS-SMV/Utilities/Matlab/]
+`Utilities/Matlab/`
 
 These relative directories can be confusing at first.  But follow this example, and you will get things right from here on.
 
 The first thing to do is read in the analytical (expected) data and the FDS data, perform whatever calculations are necessary, and plot the results.  In the next section we will worry about the details of how the plot looks.
 
-As usual, think of a good name for your script and add it to the master list of special scripts under "Special cases" in [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/FDS_verification_script.m FDS_verification_script.m] *(commit)*.  While you are developing the script, it is usually helpful to comment out all the other calls above your script.  This allows you to run your script in "production mode" from exactly the directory where it will live permanently.  Mark my words: If you decide to do all your development offline in some other directory, you will have all kinds of trouble merging everything in once you _think_ you are finished.  Please, do not think that because you can generate an Excel plot that you are anywhere close to finished.
+As usual, think of a good name for your script and add it to the master list of special scripts under "Special cases" in `FDS_verification_script.m`.  While you are developing the script, it is usually helpful to comment out all the other calls above your script.  This allows you to run your script in "production mode" from exactly the directory where it will live permanently.  Mark my words: If you decide to do all your development offline in some other directory, you will have all kinds of trouble merging everything in once you _think_ you are finished.  Please, do not think that because you can generate an Excel plot that you are anywhere close to finished.
 
-We actually have a couple of options for where we could add the script.  If the type of problem you are working on is completely new, then adding the directly to the master list is probably best.  For example, we could add our new script [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/heated_channel.m heated_channel.m] *(commit)* to the master list as follows:
+We actually have a couple of options for where we could add the script.  If the type of problem you are working on is completely new, then adding the directly to the master list is probably best.  For example, we could add our new script `Utilities/Matlab/scripts/heated_channel.m heated_channel.m` to the master list as follows:
 
-{{{
-% Special cases
+    % Special cases
+    ... (other scripts, comment out during development)
+    run scripts/heated_channel
 
-... (other scripts, comment out during development)
-run scripts/heated_channel
-}}}
+Note how the scripts must be run when launched from within the master script since `heated_channel.m` lives a level below.
 
-Note how the scripts must be run when launched from within the master script since the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/heated_channel.m heated_channel.m] lives a level below.
+Our problem happens to fit nicely with the other scripts that are run in the special script called `wall_model.m`.  Therefore, we choose to add our script there:
 
-Our problem happens to fit nicely with the other scripts that are run in the special script called [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/wall_model.m wall_model.m].  Therefore, we choose to add our script there:
+    % McDermott
+    % 5-20-2009
+    % wall_model.m
+    %
+    % This script generates all plots necessary for the wall model section
+    % of the verification guide.
 
-{{{
-% McDermott
-% 5-20-2009
-% wall_model.m
-%
-% This script generates all plots necessary for the wall model section
-% of the verification guide.
+    law_of_the_wall          % Figure: The law of the wall
+    poiseuille_convergence   % Figure: Convergence for 2D Poiseuille flow
+    fds_moody_chart          % Figure: The FDS Moody chart
+    yplus                    % Figure: Title
+    heated_channel           % Figure: Heated Channel Flow
 
-law_of_the_wall          % Figure: The law of the wall
-poiseuille_convergence   % Figure: Convergence for 2D Poiseuille flow
-fds_moody_chart          % Figure: The FDS Moody chart
-yplus                    % Figure: Title
-heated_channel           % Figure: Heated Channel Flow
-}}}
+### Creating your own script
 
-== Creating your own script ==
-
-In this example, we are going to write our own plotting script because some degree of post-processing calculations are necessary to non-dimensionalize the velocity and temperature results for comparison to the DNS data.  The script we created is [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/heated_channel.m heated_channel.m] *(commit)* and this script is committed to the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%2Fscripts Matlab/scripts] directory.
+In this example, we are going to write our own plotting script because some degree of post-processing calculations are necessary to non-dimensionalize the velocity and temperature results for comparison to the DNS data.  The script we created is `heated_channel.m`.
 
 Here are a few things to remember when creating your own script:
 
  # Add [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk/Utilities/Matlab/scripts/plot_style.m plot_style] at the top of your script.  This sets many of the default Matlab parameters, like !FontSize and !FontName.  Refer to our example script to see how to use these parameters to control the axis fonts and so on.
  # Check to make sure any necessary files exist and exit gracefully if they do not.  This prevents subsequent cases from being omitted if one particular case fails in our nightly build.  Here is a basic example to follow:
-{{{
-if ~exist(filename)
-   display(['Error: File ' filename ' does not exist. Skipping case.'])
-   return
-end
-}}}
- # Add the SVN number to the top right of the plot.  The X_SVN_Position and Y_SVN_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%2Fscripts Matlab/scripts] directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the SVN_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
- # Print the plot to pdf.  Here again, find an example in [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%2Fscripts Matlab/scripts] and copy it.
 
-== Generating the Plots ==
+    if ~exist(filename)
+       display(['Error: File ' filename ' does not exist. Skipping case.'])
+       return
+    end
 
-Before you are done with Matlab, you should be able to delete all the files in the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide%2FSCRIPT_FIGURES SCRIPTS_FIGURES] directory, cd (change directory) into the [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FUtilities%2FMatlab%253Fstate%253Dclosed Utilities/Matlab] directory within the Matlab Command Window
+ # Add the git number to the top right of the plot.  The X_SVN_Position and Y_SVN_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the `Matlab/scripts` directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the SVN_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
+ # Print the plot to pdf.  Here again, find an example in `Matlab/scripts` and copy it.
 
-{{{
->> cd /FDS-SMV/Utilities/Matlab
-}}}
+### Generating the Plots 
 
-and run
+Before you are done with Matlab, you should be able to delete all the files in the `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES` directory, cd (change directory) into the `Utilities/Matlab` directory within the Matlab Command Window and run `FDS_verification_script'.
 
-{{{
->> FDS_verification_script
-}}}
-
-A pdf of your plot should be created in [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide%2FSCRIPT_FIGURES SCRIPTS_FIGURES].  If you have gotten this far, congratulations, time to actually do some writing.
+A pdf of your plot should be created in `Manuals/FDS_Verification_Guide/SCRIPTS_FIGURES`.  If you have gotten this far, congratulations, time to actually do some writing.
 
 If your plot does not show up, or if Matlab chokes, the most likely culprit is the path, either the path you set to the data directory or the path you set to the output plot directory.
 
-= Editing the Verification Guide =
+### Editing the Verification Guide
 
-The LaTeX source for the guide is located in [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex] *(commit)*.  Edit this file with whatever editor you choose (I use TeXShop on a Mac).  Decide where your section should reside.  In our case, we will add a section to the Wall Flows chapter called Heated Channel Flow.
+The LaTeX source for the guide is located in `Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex`.  Edit this file with whatever editor you choose (I use TeXShop on a Mac).  Decide where your section should reside.  In our case, we will add a section to the Wall Flows chapter called Heated Channel Flow.
 
-As with the Matlab script, conforming to the conventions we have established in the guide is basically a matter of copying and editing someone else's section.  Here are a few things to look out for:
+As with the Matlab script, conforming to the conventions we have established in the guide is basically a matter of copying and editing an existing section.  Here are a few things to look out for:
 
  # Follow the [http://www.nist.gov/pml/pubs/sp811/index.cfm NIST Guide for the Guide for the Use of the International System of Units (SI)] for mathematical style.
 
- # When starting the section, first clear the page, then add your section or subsection, and add the \textorpdfstring command.
-{{{
-\clearpage
+ # When starting the section, first clear the page, then add your section or subsection, and add the `\textorpdfstring` command.
 
-\subsection{Heated Channel Flow (\texorpdfstring{{\bf heated\_channel}}{heated\_channel})}
-}}}
+    \clearpage
+    \subsection{Heated Channel Flow (\texorpdfstring{{\bf heated\_channel}}{heated\_channel})}
+
  # Group similar plots with the tabular environment.  Look at other examples within the guide for side-by-side plots; most use a width of 3.2 inches.  Add descriptive figure captions.
-{{{
-\begin{figure}[h]
-   \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-      \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_uplus.pdf} &
-      \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_Tplus.pdf}
-   \end{tabular*}
-   \caption[Mean velocity and temperature profiles for heated channel flow]{\label{fig_heated_channel} Comparison of $32^3$ FDS (lines with squares) with DNS (circles) for heated channel flow. (Left) Wall-normal velocity profile compared to DNS of Moser \emph{et al.} \cite{Moser:1999}. (Right) Wall-normal mean profiles of temperature for molecular Prandtl numbers (Pr) = 0.10, 0.71, and 2.0, compared to DNS of Kim and Moin \cite{Kim:1987}.}
+
+    \begin{figure}[h]
+       \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+          \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_uplus.pdf} &
+          \includegraphics[width=3.2in]{SCRIPT_FIGURES/heated_channel_Tplus.pdf}
+       \end{tabular*}
+       \caption[Mean velocity and temperature profiles for heated channel flow]{\label{fig_heated_channel} Comparison of $32^3$ FDS (lines with squares) with DNS (circles) for heated channel flow. (Left) Wall-normal velocity profile compared to DNS of Moser \emph{et al.} \cite{Moser:1999}. (Right) Wall-normal mean profiles of temperature for molecular Prandtl numbers (Pr) = 0.10, 0.71, and 2.0, compared to DNS of Kim and Moin \cite{Kim:1987}.}
 \end{figure}
-}}}
+
  # Use the following rules for captions and short captions (short captions show up in the table of contents):
     * End your actual figure or table caption with a period.
     * Do not use a period at the end of the short caption (this conflicts with the dots to the page number).
     * The short caption should not span more than one line, and it is better not to use the entire line.
     * If you reference a case name in the captions, use {\bf casename}, not {\ct ...}.
  # If you cite references (hard to imagine that you would not have one or two), then be sure to add these (in alphabetical order) to the bibtex database in Manuals/Bibliography/FDS_general.bib *(commit)*.
-{{{
-@TECHREPORT{Kim:1987,
-  author       = {J. Kim and P. Moin},
-  title        = {{Transport of Passive Scalars in Turbulent Channel Flow}},
-  institution  = {National Aeronautics and Space Administration},
-  year         = {1987},
-  month        = {September},
-  type         = {Technical Memorandum},
-  number       = {89463},
-  address      = {Moffet Field, California},
-}
-}}}
+
+    @TECHREPORT{Kim:1987,
+      author       = {J. Kim and P. Moin},
+      title        = {{Transport of Passive Scalars in Turbulent Channel Flow}},
+      institution  = {National Aeronautics and Space Administration},
+      year         = {1987},
+      month        = {September},
+      type         = {Technical Memorandum},
+      number       = {89463},
+      address      = {Moffet Field, California},
+    }
+
 Make sure to double check the reference at the end of the document.  Look for correct capitalization, consistent naming conventions (J. Kim not John Kim), etc.  Sometimes you will need to put curly brackets around acronyms.  For example, NASA might come out as Nasa if you do not use {NASA}.
 
-== Compile the Document ==
+### Compile the Document
 
 Depending on your computer setup, there are different ways to compile the document.  But the basic sequence of operations is the same.  You have to run LaTeX once, then run BibTeX once, then LaTeX two more times to resolve all references.  In Linux it looks like this (note that you do not include the extension for the bibtex run):
-{{{
- $ pdflatex FDS_Verification_Guide.tex
- $ bibtex FDS_Verification_Guide
- $ pdflatex FDS_Verification_Guide.tex
- $ pdflatex FDS_Verification_Guide.tex
-}}}
+
+     $ pdflatex FDS_Verification_Guide.tex
+     $ bibtex FDS_Verification_Guide
+     $ pdflatex FDS_Verification_Guide.tex
+     $ pdflatex FDS_Verification_Guide.tex
+
 In between each run you will see a bunch of cryptic log messages that fly by too fast to read.  Hence the next step.
 
-== Check for Errors ==
+### Check for Errors
 
-Before you commit your edits to the guide, (of course first update your repository) in a bash shell cd to [http://code.google.com/p/fds-smv/source/browse/trunk/FDS/trunk#trunk%2FManuals%2FFDS_Verification_Guide Manuals/FDS_Verification_Guide] and run
-{{{
- $ ./make_guide.sh
-}}}
+Before you commit your edits to the guide, (of course first update your repository) in a bash shell cd to `Manuals/FDS_Verification_Guide` and run
+
+     $ ./make_guide.sh
+
 This script will compile the LaTeX document by running pdflatex, bibtex, pfdlatex, pdflatex, which is the sequence needed to resolve all references in the document.  The script then checks for warnings or error messages associated with include files (like plots) that are not found.  If all goes well, you will get something like
-{{{
-FDS Verification Guide built successfully!
-}}}
-If all is not well, you may see something like
-{{{
-! LaTeX Error: File `SCRIPT_FIGURES/heated_channel_Tplus' not found.
-}}}
 
-== Commit the Document ==
+`FDS Verification Guide built successfully!`
+
+If all is not well, you may see something like
+
+`! LaTeX Error: File `SCRIPT_FIGURES/heated_channel_Tplus' not found.`
+
+
+### Commit the Document
 
 Once you have compiled the guide without errors or warnings, go ahead and update your repository and commit the .tex and .bib files.
 
-= Review = 
+### Review 
 
 If everything has been done correctly, then our automated user, Firebot, will be able to run your cases, generate your plots, and compile the guide while you slumber.  If something has been missed, we will all wake to the following email: Firebot angry!  Well, mildly upset.  Not to worry.  The great thing about the repository is that we all iterate and fix our errors as soon as possible.  This is not to say we are cavalier about pushing up broken code or documents.  But errors during development are somewhat expected.
 
