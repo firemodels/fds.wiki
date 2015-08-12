@@ -50,3 +50,16 @@ If Windows (64-bit System) reports error messages like
   * OMP: Error #136: Cannot create thread.
   * OMP: System error #8: Not enough storage is available to process this command.
 try to reduce your `OMP_STACKSIZE` value if it is "large" (e. g. 1G). This has solved the problem for some tests.
+
+## Thread Checking
+
+Scripts to perform OpenMP thread checking, inspect_openmp.sh, and to report results, inspect_report.sh, are located in the FDS-SMV repository in the Utilities/Scripts directory.  
+
+On the blaze and burn clusters, these commands are located in your user path.  To perform thread checking on the input file casename.fds, type type 
+
+inspect_openmp.sh casename.fds
+
+This command should only be performed on cases that run for a VERY short time as the inspection process takes a long time.  To output results from the thread checker, type
+
+inspect_report.sh
+
