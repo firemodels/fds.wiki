@@ -111,7 +111,7 @@ do so (now or later) by using -b with the checkout command again. Example:
 HEAD is now at 83b9bcf... FDS Source: add HRRPUV REAC output quantity (in development)
 ```
 
-Compile and run the test case to confirm that 83b9bcf is indeed a "good" commit.  Supposing it is, you am ready to start the bisection.  In this case, since you currently have the "good" commit checked out, you need to explicitly tell git bisect which commit is "bad".
+Compile and run the test case to confirm that 83b9bcf is indeed a "good" commit.  Supposing it is, you are ready to start the bisection.  In this case, since you currently have the "good" commit checked out, you need to explicitly tell git bisect which commit is "bad".
 
 ```
 $ git bisect start
