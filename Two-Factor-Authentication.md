@@ -15,9 +15,9 @@ These instructions assume that you cloned your repo using https (not ssh).
 1. Download and install the [putty software](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 2. Run the PuTTYgen program to generate an SSH key.  Select the SSH-2 RSA option.
 3. Save the public and private keys in a directory.
-4. Load the key using the Pageant program
+4. Load the private key using the Pageant program
 5. Copy the public key (as seen on the PuTTYgen screen ) to github in the [ssh keys menu](https://github.com/settings/ssh)
-6. Verify that the keys work cloning the test repo
+6. Verify that the keys work by cloning the test repo 
 
 ### Linux/Mac
 
