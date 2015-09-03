@@ -6,7 +6,7 @@ Much of the text Smokeview outputs in menus and dialog boxes is contained in sep
 
 ## Viewing Translated Smokeview Menus 
 
-To use this feature, first install the latest test Smokeview located at the [http://code.google.com/p/fds-smv/downloads/list FDS/Smokeview download page] .  Then use the Option>Language menu to select the desired language.  To make the language preference _persist_ across Smokeview invocations, define the environment variable *LANG* to point to the language desired, de for German, fr for French _etc._  or save an .ini file.  You can also type
+To make the language preference _persist_ across Smokeview uses, define the environment variable *LANG* to point to the language desired, de for German, fr for French _etc._  or save an .ini file.  You can also type
 
     smokeview -lang xx casename
 
