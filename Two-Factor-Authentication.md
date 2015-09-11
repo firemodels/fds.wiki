@@ -17,7 +17,7 @@ These instructions assume that you cloned your repo using https (not ssh).
 3. Save the public and private keys in a directory.
 4. Load the private key using the Pageant program
 5. Copy the public key (as seen on the PuTTYgen screen ) to github in the [ssh keys menu](https://github.com/settings/ssh)
-6. Verify that the keys work by cloning the test repo 
+6. Define an environment variable named `GIT_SSH` and give it the value `plink`
 
 ### Linux/Mac
 
