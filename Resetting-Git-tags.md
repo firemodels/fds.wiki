@@ -17,9 +17,11 @@ SMV6.2.4
 
 This will list your current tags.  Now delete them in turn.
 
+```
 $ git tag -d GITV1
 $ git tag -d Git_v0
 $ git tag -d SMV6.2.4
+```
 
 Now you need to delete your remote tags (assuming you have forked your repo).  First, list them.
 
