@@ -34,31 +34,25 @@ aec04713d4e52c3cba3299e3250bab8bc37012c4 refs/tags/Git_v0^{}
 ee24231a58e7b7b1aed9457ca87438cc16776c5b refs/tags/SMV6.2.4^{}
 ```
 I have no idea why you get a ^{} tag as well.  But no matter, it goes away when you delete the other one.  To delete the remote tags do
-
+```
 $ git push origin :refs/tags/GITV1
-
 $ git push origin :refs/tags/Git_v0
-
 $ git push origin :refs/tags/SMV6.2.4
-
+```
 Now, go ahead and do
-
+```
 $ git remote update
-
+```
 You should see a new tag "Git" get fetched from firemodels.
-
+```
 $ git show Git
-
 tag Git
-
 Tagger: rmcdermo <my email>
-
 Date:   Wed Aug 5 12:04:42 2015 -0400
-
 Initial Git revision, equivalent to SVN 23003
-
+```
 Now you need to push this up to your forked repo.
-
+```
 $ git push --tags origin
-
+```
 And that's it.  Let me know if you have problems.  Sorry for the hassle.
