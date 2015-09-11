@@ -8,10 +8,12 @@ Here the "tag" is "Git".  The number 331 tells you that the commit (af9f5f7) is 
 
 OK, now let's delete all your tags.  First, we will do your local tags.  Cd to your repo and type
 
+```
 $ git tag
 GITV1
 Git_v0
 SMV6.2.4
+```
 
 This will list your current tags.  Now delete them in turn.
 
@@ -32,7 +34,9 @@ ee24231a58e7b7b1aed9457ca87438cc16776c5b refs/tags/SMV6.2.4^{}
 I have no idea why you get a ^{} tag as well.  But no matter, it goes away when you delete the other one.  To delete the remote tags do
 
 $ git push origin :refs/tags/GITV1
+
 $ git push origin :refs/tags/Git_v0
+
 $ git push origin :refs/tags/SMV6.2.4
 
 Now, go ahead and do
@@ -42,8 +46,11 @@ $ git remote update
 You should see a new tag "Git" get fetched from firemodels.
 
 $ git show Git
+
 tag Git
+
 Tagger: rmcdermo <my email>
+
 Date:   Wed Aug 5 12:04:42 2015 -0400
 
 Initial Git revision, equivalent to SVN 23003
