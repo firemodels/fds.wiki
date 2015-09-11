@@ -24,7 +24,7 @@ $ git tag -d SMV6.2.4
 ```
 
 Now you need to delete your remote tags (assuming you have forked your repo).  First, list them.
-
+```
 $ git ls-remote --tags origin
 fe56e8b40c452db31172113a0dba81f40a51c5b9 refs/tags/GITV1
 6142ba415d9c366604b98e49e92095ef4783c5e9 refs/tags/GITV1^{}
@@ -32,7 +32,7 @@ fe56e8b40c452db31172113a0dba81f40a51c5b9 refs/tags/GITV1
 aec04713d4e52c3cba3299e3250bab8bc37012c4 refs/tags/Git_v0^{}
 09653c052e9434e5162576a7d665bd57e7fc0f51 refs/tags/SMV6.2.4
 ee24231a58e7b7b1aed9457ca87438cc16776c5b refs/tags/SMV6.2.4^{}
-
+```
 I have no idea why you get a ^{} tag as well.  But no matter, it goes away when you delete the other one.  To delete the remote tags do
 
 $ git push origin :refs/tags/GITV1
