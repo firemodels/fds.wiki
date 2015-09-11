@@ -43,7 +43,7 @@ You should see a new tag "Git" get fetched from firemodels.
 
 $ git show Git
 tag Git
-Tagger: rmcdermo <randy.mcdermott@gmail.com>
+Tagger: rmcdermo <my email>
 Date:   Wed Aug 5 12:04:42 2015 -0400
 
 Initial Git revision, equivalent to SVN 23003
