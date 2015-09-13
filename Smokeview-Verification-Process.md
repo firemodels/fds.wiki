@@ -32,6 +32,7 @@ The input files are located in the Verification\Visualization and Verification\W
 
 ## Compiling the Smokeview User and Verification Guides 
 
+
   * cd to `Manuals/SMV_Users_Guide` 
   * On a Windows PC type: `MAKE_guide` (or double-click on MAKE_guide.bat)
   * On a Linux computer type: `MAKE_guide.sh`
