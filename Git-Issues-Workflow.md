@@ -49,23 +49,44 @@ Branch issue2440 set up to track remote branch issue2440 from origin by rebasing
 
 Now you can send a pull request to the development branch on firemodels/fds-smv.  If you are a developer, send the request and merge it yourself.
 
-Once the topic branch has been merged with upstream, you will want to merge it with your local development branch and then delete both your local and remote topic branches.
+Once the topic branch has been merged with firemodels/development, GitHub will tell you it is OK to delete the topic branch from your forked repo.  Go ahead and do this.
 
-First, do the merge:
-
-```
-$ git checkout development
-Switched to branch 'development'
-$ git merge issue2440
-Merge made by recursive.
-```
-
-Delete your remote topic branch:
-
+If you decide not to let GitHub delete your topic branch, you can do it manually as follows:
 ```
 $ git push origin :issue2440
 To git@github.com:<username>/fds-smv.git
  - [deleted]         issue2440
+```
+
+Next, in your local repo, you need to switch branches back to development:
+
+```
+$ git checkout development
+Switched to branch 'development'
+```
+
+Now do a remote update to fetch the changes from the central repo:
+
+```
+$ git remote update
+Fetching origin
+Fetching firemodels
+remote: Counting objects:, etc.
+```
+
+Merge the changes from the central repo:
+
+```
+$ git merge firemodels/development
+Updating 38b0e3a..8415e02
+Fast-forward, etc.
+```
+
+Push to your forked repo:
+
+```
+$ git push origin development
+Counting objects: etc.
 ```
 
 Delete your local topic branch:
@@ -75,7 +96,7 @@ $ git branch -d issue2440
 Deleted branch issue2440 (was 4b957f6).
 ```
 
-Prune your remote working tree, else your topic branch will show up under `$ git branch -a`:
+Finally, prune your remote working tree, else your topic branch will show up under `$ git branch -a`:
 
 ```
 $ git remote prune origin
