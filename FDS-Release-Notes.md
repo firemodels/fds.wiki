@@ -8,9 +8,15 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Remove heat release rate limiter in combustion model
 
+Discuss removal of Q_UPPER as part of the combustion model.
+
 ###### Set default radiant fraction for various fuels
 
+Let's mention CHI_R references.  If no reference available, CHI_R=0.35.
+
 ###### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
+
+If multiple fuels are present, e.g., one fuel for cardboard and one fuel for polystyrene combustion, then the radiant fraction will be computed locally as a mass-weighted (pre-combustion) value.  Thus CHI_R will vary in space and time.
 
 ###### Modify mu and k calculation for gas mixtures
 
