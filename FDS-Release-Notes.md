@@ -10,9 +10,17 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Set default radiant fraction for various fuels
 
+###### Modify mu and k calculation for gas mixtures
+
+###### Change to NASA polynomial fits for specific heats
+
+###### Allow for fuel specific RADIATIVE_FRACTION when multiple reactions are used
+
 ###### General Enhancements/Bug Fixes
 
   * Do not include molecular viscosity when computing output quantity SUBGRID KINETIC ENERGY
+
+  * Add additional math control functions EXP, LOG, COS, SIN, ACOS, ASIN
 
 #### FDS 6.2.0
 
