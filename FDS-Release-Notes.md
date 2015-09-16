@@ -24,7 +24,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
   * Improvements to energy conservation in droplet evaporation
 
-  * Correct order of H and HS (pseudo-pressure) calculation in BAROCLINIC_CORRECTION (code now achieves second order temporal convergence)
+  * Correct order of H and HS (pseudo-pressure) calculation in BAROCLINIC_CORRECTION (code now achieves second-order temporal convergence for variable density flows)
 
   * Correct VEL_T orientation for synthetic eddy method and particle insertion
 
