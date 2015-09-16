@@ -26,7 +26,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
   * Correct order of H and HS (pseudo-pressure) calculation in BAROCLINIC_CORRECTION (code now achieves second order temporal convergence)
 
-  * Correct VEL_T orientation for Synthetic Eddy Method
+  * Correct VEL_T orientation for synthetic eddy method and particle insertion
 
 #### FDS 6.2.0
 
