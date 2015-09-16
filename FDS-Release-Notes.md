@@ -22,6 +22,8 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
   * Add additional math control functions EXP, LOG, COS, SIN, ACOS, ASIN
 
+  * Improvements to energy conservation in droplet evaporation
+
 #### FDS 6.2.0
 
 ###### Species Mass Density Transport Overhaul
