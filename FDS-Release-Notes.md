@@ -26,6 +26,8 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
   * Correct order of H and HS (pseudo-pressure) calculation in BAROCLINIC_CORRECTION (code now achieves second order temporal convergence)
 
+  * Correct VEL_T orientation for Synthetic Eddy Method
+
 #### FDS 6.2.0
 
 ###### Species Mass Density Transport Overhaul
