@@ -10,6 +10,10 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Set default radiant fraction for various fuels
 
+###### General Enhancements/Bug Fixes
+
+  * Do not include molecular viscosity when computing output quantity SUBGRID KINETIC ENERGY
+
 #### FDS 6.2.0
 
 ###### Species Mass Density Transport Overhaul
