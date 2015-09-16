@@ -10,7 +10,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Set default radiant fraction for various fuels
 
-###### Implement multi-fuel radiant fraction model [A. Gupta et al. FM Global Open Source CFD Fire Modeling Workshop, 2015](https://sites.google.com/site/fmw2015archive/2015-presentations/21.c%20Ankur%20Gupta%20-%20CFD%20MOdeling%20of%20Fire%20Growth%20in%20Rack-Storages%20of%20Cartoned%20Unexpanded%20Plastic%20%28CUP%29%20commodity.pdf?attredirects=0&d=1)
+###### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
 
 ###### Modify mu and k calculation for gas mixtures
 
