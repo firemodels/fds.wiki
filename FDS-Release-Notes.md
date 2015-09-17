@@ -16,7 +16,7 @@ The default radiative fraction in FDS has been 0.35; that is, the fire is assume
 
 ###### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
 
-If multiple fuels are present, e.g., one fuel for cardboard and one fuel for polystyrene combustion, then the radiant fraction will be computed locally as a mass-weighted (pre-combustion) value.  Thus CHI_R will vary in space and time.
+If multiple fuels are present, e.g., one fuel for cardboard and one fuel for polystyrene combustion, then the radiant fraction will be computed locally as reaction weighted value. For example if the two fuels are 20 % and 40 % radiative fraction with respectively 80 % and 20 % of the heat in a grid cell, CHI_R would be 0.8 x 0.2 + 0.2 x 0.4 = 0.24.  Thus CHI_R will vary in space and time.
 
 ###### Modify mu and k calculation for gas mixtures
 
