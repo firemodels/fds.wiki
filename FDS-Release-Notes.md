@@ -8,7 +8,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Remove heat release rate limiter in combustion model
 
-In past versions of FDS, a bound was set to limit the amount of heat that could be released in a given cell over a given time step. The bound was approximately 2000 kW/m<sup>3</sup>. Without this bound, numerical instabilities could occur if too much heat was added to a grid cell too quickly. Physically, it is impossible to for fuel and oxygen to react and produce such large amounts of energy in a given cell, but since we used a simple infinitely fast chemistry model, it could happen in the model. Now, we handle the combustion chemistry in such a way as to control the mixing time and prevent such large releases. Thus, the input parameters HRRPUV_AVERAGE and HRRPUA_SHEET have been removed. These parameters allowed the user to set the upper bound on the maximum HRR of a given cell.
+In past versions of FDS, a bound was set to limit the amount of heat that could be released in a given cell over a given time step. The bound was approximately 2000 kW/m<sup>3</sup>. Without this bound, numerical instabilities could occur if too much heat was added to a grid cell too quickly. Physically, it is impossible to for fuel and oxygen to react and produce such large amounts of energy in a given cell, but since we used a simple infinitely fast chemistry model, it could happen in the model. Now, we handle the combustion chemistry in such a way as to control the mixing time and prevent such large releases. Thus, the input parameters HRRPUV_AVERAGE and HRRPUA_SHEET, allowed the user to set the upper bound on the maximum HRR of a given cell, are not needed and have been removed.
 
 ###### Set default radiant fraction for various fuels
 
@@ -16,7 +16,7 @@ The default radiative fraction in FDS has been 0.35; that is, the fire is assume
 
 ###### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
 
-If multiple fuels are present, e.g., one fuel for cardboard and one fuel for polystyrene combustion, then the radiant fraction will be computed locally as reaction weighted value. For example if the two fuels are 20 % and 40 % radiative fraction with respectively 80 % and 20 % of the heat in a grid cell, CHI_R would be 0.8 x 0.2 + 0.2 x 0.4 = 0.24.  Thus CHI_R will vary in space and time.
+If multiple fuels are present, e.g., one fuel for cardboard and one fuel for polystyrene combustion, then the radiant fraction will be computed locally as reaction-weighted value. For example, if the two fuels are 20 % and 40 % radiative fraction with, respectively, 80 % and 20 % of the heat in a grid cell, CHI_R would be 0.8 x 0.2 + 0.2 x 0.4 = 0.24.  Thus, CHI_R will vary in space and time.
 
 ###### Modify mu and k calculation for gas mixtures
 
