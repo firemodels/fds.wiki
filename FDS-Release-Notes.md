@@ -8,11 +8,11 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Remove heat release rate limiter in combustion model
 
-Discuss removal of Q_UPPER as part of the combustion model.
+In past versions of FDS, a bound was set to limit the amount of heat that could be released in a given cell over a given time step. The bound was approximately 2000 kW/m3. Without this bound, numerical instabilities could occur if too much heat was added to a grid cell too quickly. Physically, it is impossible to for fuel and oxygen to react and produce such large amounts of energy in a given cell, but since we used a simple infinitely fast chemistry model, it could happen in the model. Now, we handle the combustion chemistry in such a way as to control the mixing time and prevent such large releases. Thus, the input parameters HRRPUV_AVERAGE and HRRPUA_SHEET have been removed. These parameter allowed the user to set the upper bound on the maximum HRR of a given cell.
 
 ###### Set default radiant fraction for various fuels
 
-Let's mention CHI_R references.  If no reference available, CHI_R=0.35.
+The default radiative fraction in FDS has been 0.35; that is, the fire is assumed to radiate 35% of its energy. Most users simply accept this value because the literature does not provide an extensive database of these values. Radiative fraction is not an intrinsic property of a fuel; it varies with the size and environment of the fire. However, some fuels, like methane (natural gas), are known to radiate approximately 20%; and some fuels, like heptane and heavier hydrocarbons, radiate approximately 40%. Starting with FDS 6.3.0, certain select fuels like METHANE and HEPTANE will have default values of RADIATIVE_FRACTION other than 35%. METHANE and the alcohols will be 20%; heavier hydrocarbons 40%. Fuels for which we have no traceable reference will remain at 35%. Also, RADIATIVE_FRACTION is now set on the REAC line, not the RADI line. Old input files will be stopped with an ERROR to emphasize the change.
 
 ###### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
 
