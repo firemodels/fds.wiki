@@ -34,6 +34,10 @@ If multiple fuels are present, e.g., one fuel for cardboard and one fuel for pol
 
   * Correct VEL_T orientation for synthetic eddy method and particle insertion
 
+###### Inputs
+
+  * RADIATIVE_FRACTION moved from RADI to REAC
+
 ###### Outputs
 
   * TURBULENCE RESOLUTION and SCALAR RESOLUTION have been removed from SLCF and DEVC output until proper handling of resolved TURBULENT KINETIC ENERGY is achieved "on the fly".  For the time being, TKE and K_SGS must be output independently as discussed in the FDS User Guide (see section on _A Posteriori Mesh Quality Metrics_).
