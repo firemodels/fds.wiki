@@ -34,3 +34,9 @@ Now checkout the new test branch.
 $ git checkout test_2809
 ... (what you see here depends on what you have modified in your local repo; you may want to [stash] your changes before starting this process)
 ```
+
+OK, now run your test to determine if the pull request does what it is supposed to do.  In this case, we go to Manuals/FDS_User_Guide/ and run `$ ./make_guide.sh`, and we should see `FDS User Guide built successfully!` in addition to the correct additions having been made to the guide.
+
+If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and Close and Comment the conversation (the author will need to make another pull request).  Or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there.
+
+Once this is done you will want to fetch and merge the changes into your local development branch (see [Git User Workflow](
