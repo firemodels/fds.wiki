@@ -26,3 +26,11 @@ $ git branch
   test_2809
 ```
 
+You will see that you have fetched the branch test_2809, but you are still on branch development.
+
+Now checkout the new test branch.
+
+```
+$ git checkout test_2809
+... (what you see here depends on what you have modified in your local repo; you may want to [stash] your changes before starting this process)
+```
