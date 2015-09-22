@@ -39,4 +39,43 @@ OK, now run your test to determine if the pull request does what it is supposed 
 
 If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and Close and Comment the conversation (the author will need to make another pull request).  Or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there.
 
-Once this is done you will want to fetch and merge the changes into your local development branch (see [Git User Workflow](
+Once this is done you will want to fetch and merge the changes into your local development branch (see [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow)).
+
+```
+$ git checkout development
+$ git remote update
+Fetching origin
+Fetching firemodels
+remote: Counting objects: 1, done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (1/1), done.
+From git://github.com/firemodels/fds-smv
+   59ab030..0a17223  development -> firemodels/development
+$ git merge firemodels/development
+Updating 59ab030..0a17223
+Fast-forward
+ Manuals/FDS_User_Guide/FDS_User_Guide.tex |   21 +++++++++++++--------
+ 1 files changed, 13 insertions(+), 8 deletions(-)
+$ git push origin development
+Counting objects: 49, done.
+Delta compression using up to 12 threads.
+Compressing objects: 100% (37/37), done.
+Writing objects: 100% (37/37), 4.37 KiB, done.
+Total 37 (delta 28), reused 0 (delta 0)
+To git@github.com:rmcdermo/fds-smv.git
+   59ab030..0a17223  development -> development
+```
+
+And finally you need to delete the test branch from your local repo.
+
+```
+$ git branch -d test_2809
+Deleted branch test_2809 (was 31be744).
+```
+
+Do a git branch to see that the test branch is gone.
+
+```
+$ git branch
+* development
+```
