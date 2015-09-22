@@ -17,3 +17,12 @@ Unpacking objects: 100% (36/36), done.
 From git://github.com/firemodels/fds-smv
  * [new branch]      refs/pull/2809/head -> test_2809
 ```
+
+Now do a git branch to see what branches you have locally.
+
+```
+$ git branch
+* development
+  test_2809
+```
+
