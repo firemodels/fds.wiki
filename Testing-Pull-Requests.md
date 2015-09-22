@@ -3,10 +3,10 @@ As a project member you may be requested to accept a pull request either from an
 Let's follow the procedure for accepting pull request [#2809](https://github.com/firemodels/fds-smv/pull/2809).  The first step is to fetch the commit to your local repo.  The syntax is
 
 ```
-$ git fetch repo pull/_ID_/head:_BRANCHNAME_
+$ git fetch repo pull/ID/head:BRANCHNAME
 ```
 
-Here the _ID_ is the number of the pull request (in this case 2809) and the _BRANCHNAME_ is whatever you want to call it in your local repo.  Here we will call it `test_2809`.
+Here the ID is the number of the pull request (in this case 2809) and the BRANCHNAME is whatever you want to call it in your local repo.  Here we will call it `test_2809`.
 
 ```
 $ git fetch firemodels pull/2809/head:test_2809
