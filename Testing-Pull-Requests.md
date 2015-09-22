@@ -1,4 +1,4 @@
-As a project member you may be requested to accept a pull request either from another member or an outside collaborator.  Here we will show how to test the changes **before** merging them into the central repo.  The basic process is discussed [here](https://help.github.com/articles/checking-out-pull-requests-locally/).  Below we will follow an example for a set of changes to the FDS User Guide, which is fairly easy to test.
+As a project member you may need to accept or reject a pull request either from another member or an outside collaborator.  Here we will show how to test the changes **before** merging them into the central repo.  The basic process is discussed [here](https://help.github.com/articles/checking-out-pull-requests-locally/).  Below we will follow an example for a set of changes to the FDS User Guide, which is fairly easy to test.
 
 Let's follow the procedure for accepting pull request [#2809](https://github.com/firemodels/fds-smv/pull/2809).  The first step is to fetch the commit to your local repo.  The syntax is
 
