@@ -34,7 +34,6 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
 ## Examining the Repository
 
-
   * what files have changed (candidates to be committed)
 
     `git status`
@@ -76,6 +75,10 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
   * more generally, suppose you have modified and committed changes to a file but you want to purge these and go back to the version of the file in a different repo/branch, do
 
     `git checkout repo_name/branch_name -- filename`
+
+  * it is sometimes handy to completely throw out the files in a certain directory, download a clean set of files from the repo, and do a build; we do this often, for example, when testing the manuals.  Suppose you do `rm *` (cautiously) within the manual directory to purge all the auxiliary files, etc.; you can get the clean .tex and .sh files back by
+
+    `git checkout HEAD .`
 
   * cleaning the repository
 
