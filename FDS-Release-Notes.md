@@ -20,7 +20,11 @@ If multiple fuels are present, e.g., one fuel for cardboard and one fuel for pol
 
 ###### Modify mu and k calculation for gas mixtures
 
+Determining mu and k for gas mixtures with high accuracy involves a fairly complex averaging process over all pairs of species in the mixture. Prior to FDS 6.3, this cost was avoided and a simple mole fraction weighting was used. This method works well if the mixture components have similar molecular weights and is reasonable for well-ventilated fires of ordinary combustibles where the mixture in the computational domain is dominated by N2 and O2. In other uses such as using FDS to examine hydrogen dispersion, this simple approach does not work as well. In FDS 6.3 a new weighting approach is implemented using a method developed by the US Bureau of Mines. This approach weights by mole fraction and the square root of the molecular weight. Errors for compositions with large molecular weight differences are reported as under 10 %.
+
 ###### Change to NASA polynomial fits for specific heats
+
+Polynomial fits for specific heats were changed from JANAF data to NASA polynomials where NASA data existed. The main motivation for this was to make it easier to do direct comparisons of FDS predictions of DNS-scale combustion problems to predictions made by Canterra, Chemkin, or other kinetics software where NASA polynomials are typically used. For most users this change will go unnoticed as the differences between the two sets of polynomial fits are small. 
 
 ###### General Enhancements/Bug Fixes
 
