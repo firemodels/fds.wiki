@@ -415,6 +415,4 @@ Version 5.0.1 - October 12, 2007 (SVN Revision 836)
 
 Version 5.0.0 - October 2, 2007 (SVN Revision 721)
 
-#### Log History
 
-Click [here](http://code.google.com/p/fds-smv/source/list) to view a complete list of the revision history.
