@@ -14,11 +14,11 @@ To run the MPI version of FDS, you need to have administrator privileges on the 
     
     `mpiexec -hosts 2 <my_machine> 1 <other_machine> 1 test_mpi`
     
-  * If this command returns a "Hello World" message from your machine and some other machine on your network, proceed to the next step. If this command fails, check that you can "see" the other machine by pinging it, and check that the other machine can "see" your machine as well. Check that the programs `mpiexec.exe` and `test_mpi` were installed correctly in `C:\Program Files\FDS\FDS6\bin`:
+  * If this command returns a "Hello World" message from your machine and some other machine on your network, proceed to the next step. If this command fails, check that you can "see" the other machine by pinging it, and check that the other machine can "see" your machine as well. Check that the programs `mpiexec.exe` and `test_mpi` were installed correctly in `C:\Program Files\firemodels\FDS6\bin`:
 
     `where mpiexec`
 
-and 
+    and 
 
     `where test_mpi`
 
