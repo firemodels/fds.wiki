@@ -96,7 +96,6 @@ From git://github.com/firemodels/fds-smv
  * [new branch]      development -> firemodels/development
  * [new branch]      gh-pages   -> firemodels/gh-pages
  * [new branch]      master     -> firemodels/master
- * [new branch]      smv_dev    -> firemodels/smv_dev
 ```
 
 ```
@@ -114,12 +113,10 @@ $ git branch -a
   remotes/firemodels/development
   remotes/firemodels/gh-pages
   remotes/firemodels/master
-  remotes/firemodels/smv_dev
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
-  remotes/origin/smv_dev
 ```
 remotes/firemodels are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
 
@@ -160,7 +157,6 @@ From git://github.com/<gituser>/fds-smv
  * [new branch]      development -> <gituser>/development
  * [new branch]      gh-pages   -> <gituser>/gh-pages
  * [new branch]      master     -> <gituser>/master
- * [new branch]      smv_dev    -> <gituser>/smv_dev
 ```
 
 Now have a look at your branches.
@@ -171,16 +167,13 @@ $ git branch -a
   remotes/firemodels/development
   remotes/firemodels/gh-pages
   remotes/firemodels/master
-  remotes/firemodels/smv_dev
   remotes/<gituser>/development
   remotes/<gituser>/gh-pages
   remotes/<gituser>/master
-  remotes/<gituser>/smv_dev
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
   remotes/origin/master
-  remotes/origin/smv_dev
 ```
 
 You can now easily fetch and merge any changes made by \<gituser\>.
