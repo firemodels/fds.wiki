@@ -18,6 +18,8 @@ From git://github.com/firemodels/fds-smv
  * [new branch]      refs/pull/2809/head -> test_2809
 ```
 
+Note that `firemodels` is the name of the central repository set up for remote tracking in my forked repository. If I were working directly within a clone of the central repository, I would refer the repo as `origin`.
+
 Now do a git branch to see what branches you have locally.
 
 ```
