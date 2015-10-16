@@ -63,7 +63,6 @@ $ git branch -a
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
-  remotes/origin/master
 ```
 remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/development is the default branch. This was the branch that was cloned to your machine.  remotes/origin/master is maintained for releases (merges will be done by project owners after passing firebot).  remotes/origin/smv_dev is a separate development branch for Smokeview. We will assume you will work in the development branch.
 
@@ -95,7 +94,6 @@ Unpacking objects: 100% (6/6), done.
 From git://github.com/firemodels/fds-smv
  * [new branch]      development -> firemodels/development
  * [new branch]      gh-pages   -> firemodels/gh-pages
- * [new branch]      master     -> firemodels/master
 ```
 
 ```
@@ -112,11 +110,9 @@ $ git branch -a
 * development
   remotes/firemodels/development
   remotes/firemodels/gh-pages
-  remotes/firemodels/master
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
-  remotes/origin/master
 ```
 remotes/firemodels are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
 
@@ -156,7 +152,6 @@ Fetching <gituser>
 From git://github.com/<gituser>/fds-smv
  * [new branch]      development -> <gituser>/development
  * [new branch]      gh-pages   -> <gituser>/gh-pages
- * [new branch]      master     -> <gituser>/master
 ```
 
 Now have a look at your branches.
@@ -166,14 +161,11 @@ $ git branch -a
 * development
   remotes/firemodels/development
   remotes/firemodels/gh-pages
-  remotes/firemodels/master
   remotes/<gituser>/development
   remotes/<gituser>/gh-pages
-  remotes/<gituser>/master
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
   remotes/origin/gh-pages
-  remotes/origin/master
 ```
 
 You can now easily fetch and merge any changes made by \<gituser\>.
