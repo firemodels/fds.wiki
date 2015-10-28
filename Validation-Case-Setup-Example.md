@@ -149,13 +149,13 @@ The best advice for creating your own script is to copy the format of one that a
 ### Generating the Plots 
 
 Before you commit all your new entries to `dataplot.m` or your new scripts, you should run the master Matlab script `FDS_validation_script.m` and inspect the plots. However, running this entire script takes a lot of time. To save time, comment out with a `%` all the scripts you don't need. Leave as is all the directory definitions. Change the line:
-
-`[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Manuals_Dir);`
-
+```
+[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Manuals_Dir);
+```
 to
-
-`[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Manuals_Dir, 'My Tests');`
-
+```
+[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Manuals_Dir, 'My Tests');
+```
 where `My Tests` is the second column of `FDS_validation_dataplot_inputs.csv`, under the header `Dataname`. By doing this, only these plots will be processed.
 
 Remember to restore `FDS_validation_script.m` to its original form before committing.
@@ -169,20 +169,16 @@ As with the Matlab script, conforming to the conventions we have established in 
 ### Compile the Document
 
 Depending on your computer setup, there are different ways to compile the document.  But the basic sequence of operations is the same.  You have to run LaTeX once, then run BibTeX once, then LaTeX two more times to resolve all references.  In Linux it looks like this (note that you do not include the extension for the bibtex run):
-
-     $ pdflatex FDS_Validation_Guide.tex
-     $ bibtex FDS_Validation_Guide
-     $ pdflatex FDS_Validation_Guide.tex
-     $ pdflatex FDS_Validation_Guide.tex
-
-In between each run you will see a bunch of cryptic log messages that fly by too fast to read.  Hence the next step.
-
-### Check for Errors
-
-Before you commit your edits to the guide, (of course first update your repository) in a bash shell cd to `Manuals/FDS_Validation_Guide` and run
-
-     $ ./make_guide.sh
-
+```
+$ pdflatex FDS_Validation_Guide.tex
+$ bibtex FDS_Validation_Guide
+$ pdflatex FDS_Validation_Guide.tex
+$ pdflatex FDS_Validation_Guide.tex
+```
+Alternatively, you can run
+```
+$ ./make_guide.sh
+```
 This script will compile the LaTeX document by running pdflatex, bibtex, pfdlatex, pdflatex, which is the sequence needed to resolve all references in the document.  The script then checks for warnings or error messages associated with include files (like plots) that are not found.  If all goes well, you will get something like
 
 `FDS Validation Guide built successfully!`
