@@ -30,7 +30,7 @@ $ git push firemodels --tags
 
 If you have cloned a fresh repository, you likely will not need to worry about resetting tags.  However, if you get your repo onto a state where the tags are out-of-synch with the central repo, [https://github.com/firemodels/fds-smv](https://github.com/firemodels/fds-smv), you will want to follow the example below to get your tags sorted out.
 
-OK, this is a pain, but I think it will worth it in the long run, so bear with me.  The problem with tags is that they don't just get pushed and merged and deleted like commits.  You could have your own tags in your repo that are different than the tags in the central repo.  But, presumably, we would all like to be in sync.  So, the best way to do this is for you to delete all your tags and then do a fetch from firemodels/fds-smv and you will get the new tag.
+OK, resetting tags is a pain, but it is well worth it in the long run to stay in sync with the central repo, so bear with me.  The problem with tags is that they don't just get pushed and merged and deleted like commits.  You could have your own tags in your repo that are different than the tags in the central repo.  But, presumably, we would all like to be in sync.  So, the best way to do this is for you to delete all your tags and then do a fetch from firemodels/fds-smv and you will get the new tag.
 
 First, why are we doing this?  The rationale is that it would be nice to have a revision number very similar to the old SVN revision number.  And actually we have figured out how to do this with Git.  You get it with git describe and what it gives you is the following, supposing you have a tag "Git" at your very first git commit:
 
