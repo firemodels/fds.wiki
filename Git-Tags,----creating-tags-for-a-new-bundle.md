@@ -19,3 +19,63 @@ git push origin --tags
 git push firemodels --tags
 ```
 
+### Resetting Tags
+
+OK, this is a pain, but I think it will worth it in the long run, so bear with me.  The problem with tags is that they don't just get pushed and merged and deleted like commits.  You could have your own tags in your repo that are different than the tags in the central repo.  But, presumably, we would all like to be in sync.  So, the best way to do this is for you to delete all your tags and then do a fetch from firemodels/fds-smv and you will get the new tag.
+
+First, why are we doing this?  The rationale is that it would be nice to have a revision number very similar to the old SVN revision number.  And actually we have figured out how to do this with Git.  You get it with git describe and what it gives you is the following, supposing you have a tag "Git" at your very first git commit:
+
+Git-331-gaf9f5f7
+
+Here the "tag" is "Git".  The number 331 tells you that the commit (af9f5f7) is 331 commits past the tag Git.  The "g" at the front of the hash stands for "git" too.  The hash af9f5f7 is an abbreviation for the long SHA-1 has of that commit.
+
+OK, now let's delete all your tags.  First, we will do your local tags.  Cd to your repo and type
+
+```
+$ git tag
+GITV1
+Git_v0
+SMV6.2.4
+```
+
+This will list your current tags.  Now delete them in turn.
+
+```
+$ git tag -d GITV1
+$ git tag -d Git_v0
+$ git tag -d SMV6.2.4
+```
+
+Now you need to delete your remote tags (assuming you have forked your repo).  First, list them.
+```
+$ git ls-remote --tags origin
+fe56e8b40c452db31172113a0dba81f40a51c5b9 refs/tags/GITV1
+6142ba415d9c366604b98e49e92095ef4783c5e9 refs/tags/GITV1^{}
+26f4da7de33498a45e76ec6cc0af44e195fd796e refs/tags/Git_v0
+aec04713d4e52c3cba3299e3250bab8bc37012c4 refs/tags/Git_v0^{}
+09653c052e9434e5162576a7d665bd57e7fc0f51 refs/tags/SMV6.2.4
+ee24231a58e7b7b1aed9457ca87438cc16776c5b refs/tags/SMV6.2.4^{}
+```
+I have no idea why you get a ^{} tag as well.  But no matter, it goes away when you delete the other one.  To delete the remote tags do
+```
+$ git push origin :refs/tags/GITV1
+$ git push origin :refs/tags/Git_v0
+$ git push origin :refs/tags/SMV6.2.4
+```
+Now, go ahead and do
+```
+$ git remote update
+```
+You should see a new tag "Git" get fetched from firemodels.
+```
+$ git show Git
+tag Git
+Tagger: rmcdermo <my email>
+Date:   Wed Aug 5 12:04:42 2015 -0400
+Initial Git revision, equivalent to SVN 23003
+```
+Now you need to push this up to your forked repo.
+```
+$ git push --tags origin
+```
+And that's it.  Let me know if you have problems.  Sorry for the hassle.
