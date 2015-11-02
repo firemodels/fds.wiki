@@ -1,3 +1,9 @@
+You might have noticed by now that Git labels commit snapshots with an unintelligible, lengthy mix of letter and numbers called a SHA-1 hash.  Git's answer to human-readable version numbers is to allow commits to be "tagged".  Anything can be used for a tag, but Git recommends a [symantic versioning](http://semver.org/).  Unfortunately, the symantic tagging system is problematic for the FDS-SMV project because either FDS or SMV might be ready for a maintenance release while the other is not.  We therefore use a sequential Git revision index for commit tags, which we discuss below.
+
+For Git tagging basics read the Pro Git discussion on [Git Tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging).  Below we provide guidance on FDS-SMV-specific tagging operations.
+
+### New Tags
+
 A new tag needs to be generated each time a bundle is published.  This tag can be referenced later to checkout out the repository for the version of FDS or Smokview that was released.  
 
 * List tags
