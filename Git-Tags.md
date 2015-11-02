@@ -4,25 +4,26 @@ For Git tagging basics read the Pro Git discussion on [Git Tags](https://git-scm
 
 ### New Tags
 
-A new tag needs to be generated each time a bundle is published.  This tag can be referenced later to checkout out the repository for the version of FDS or Smokview that was released.  
+A new tag needs to be generated each time a bundle is published.  This tag can be referenced later to checkout out the repository for the version of FDS or Smokview that was released.  To list the current tags in your repo do  
 
-* List tags
 ```
-git tag
+$ git tag
 Git
 Git-r1
 Git-r2
 ```
 
-* The latest tag is Git-r2 so we need to create a tag named Git-r3.  Use the git tag command.  Use the -m option to describe the type of bundle being released (FDS-SMV, smokeview, FDS etc).
+The latest tag is Git-r2 so we need to create a tag named Git-r3.  Use the git tag command with -a to create and annotated tag and the -m option to describe the type of bundle being released (FDS-SMV, smokeview, FDS etc).
+
 ```
 git tag -a Git-r3 -m 'tag for bundle xxx/yyy'
 ```
 
-*  The tag Git-r3 has been created but is only in your local repo.  You need to push it up to  the github repos. Use:
+The tag Git-r3 has been created but is only in your local repo.  You need to push it up to the GitHub repos.
+
 ```
-git push origin --tags
-git push firemodels --tags
+$ git push origin --tags
+$ git push firemodels --tags
 ```
 
 ### Resetting Tags
