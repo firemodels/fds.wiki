@@ -51,4 +51,4 @@ These notes provide some basic information about using the computer called [tita
    qsub script
    ```
 
-7. Fetch results from using sftp to the same address that you logged into using ssh. Use `mget` to grab multiple files and bring them back to your computer.
+7. Fetch results using sftp to the same address that you logged into using ssh. Use `mget` to grab multiple files and bring them back to your computer.
