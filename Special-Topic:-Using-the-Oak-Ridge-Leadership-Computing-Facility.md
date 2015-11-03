@@ -6,8 +6,11 @@ These notes provide some basic information about using the computer called [tita
    ```
    module swap PrgEnv-pgi PrgEnv-intel
    ```
-   to the `.bashrc` file. This will change the compiling environment from the default (PGI) to Intel. 
-
+   to the `.bashrc` file. This will change the compiling environment from the default (PGI) to Intel.  Source your `.bashrc`.
+ 
+   ```
+   $ source .bashrc
+   ```
 3. Modify the FDS `makefile` entry as follows:
    ```
    mpi_intel_linux_64 : FFLAGS = -m64 -O2 -ipo -traceback $(GITINFO)
