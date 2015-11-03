@@ -34,7 +34,7 @@ These notes provide some basic information about using the computer called [tita
    ```
    There is no need for any path or environment variables pointing to the compiler or MPI app.
 
-5. To run jobs, prepare a PBS script like this one (in this example, the name of the script is `job_name_script'):
+5. To run jobs, prepare a PBS script like this one (in this example, the name of the script is `job_name_script`):
    ```
    #!/bin/bash
    #PBS -A CMB115
