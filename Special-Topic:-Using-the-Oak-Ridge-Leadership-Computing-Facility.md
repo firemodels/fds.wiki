@@ -34,7 +34,7 @@ These notes provide some basic information about using the computer called [tita
    ```
    There is no need for any path or environment variables pointing to the compiler or MPI app.
 
-5. To run jobs, prepare a PBS script like this one:
+5. To run jobs, prepare a PBS script like this one (in this example, the name of the script is `job_name_script'):
    ```
    #!/bin/bash
    #PBS -A CMB115
@@ -51,7 +51,7 @@ These notes provide some basic information about using the computer called [tita
 
 6. Run the job by submitting the script:
    ```
-   qsub script
+   $ qsub job_name_script
    ```
 
 7. Fetch results using sftp to the same address that you logged into using ssh. Use `mget` to grab multiple files and bring them back to your computer.
