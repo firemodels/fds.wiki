@@ -10,6 +10,12 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 * Fix error in mixing step of combustion model for multiple subtimesteps (does not affect simple chemistry)
 
+###### Inputs
+
+###### Outputs
+
+* Add QUANTITY='HRRPUV REAC' with REAC_ID=... to parse heat release rate from multiple reactions
+
 #### FDS 6.3.0
 
 ###### Remove heat release rate limiter in combustion model
@@ -420,4 +426,3 @@ Version 5.0.2 - November 12, 2007 (SVN Revision 977)
 Version 5.0.1 - October 12, 2007 (SVN Revision 836)
 
 Version 5.0.0 - October 2, 2007 (SVN Revision 721)
-
