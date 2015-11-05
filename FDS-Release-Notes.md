@@ -4,6 +4,12 @@ Note: Prior to SVN 23003 FDS-SMV was maintained using Subversion.  The initial G
 
 Changes in the maintenance release only involve bug fixes, whereas changes to the minor release involve changes in program functionality. It is recommended that you continually update maintenance releases, but update the minor release only with the start of new projects because some results might change.
 
+#### FDS 6.3.1
+
+###### General Enhancements/Bug Fixes
+
+* Fix error in mixing step of combustion model for multiple subtimesteps (does not affect simple chemistry)
+
 #### FDS 6.3.0
 
 ###### Remove heat release rate limiter in combustion model
@@ -414,5 +420,4 @@ Version 5.0.2 - November 12, 2007 (SVN Revision 977)
 Version 5.0.1 - October 12, 2007 (SVN Revision 836)
 
 Version 5.0.0 - October 2, 2007 (SVN Revision 721)
-
 
