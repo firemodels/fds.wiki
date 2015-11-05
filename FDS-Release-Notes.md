@@ -14,7 +14,7 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Outputs
 
-* Add QUANTITY='HRRPUV REAC' with REAC_ID=... to parse heat release rate from multiple reactions
+* Add QUANTITY='HRRPUV REAC' with REAC_ID to parse heat release rate from multiple reactions
 
 #### FDS 6.3.0
 
