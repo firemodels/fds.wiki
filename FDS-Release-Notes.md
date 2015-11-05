@@ -10,15 +10,13 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 * Fix error in mixing step of combustion model for multiple subtimesteps (does not affect simple chemistry)
 
-* Output a file called `CHID_cpu.csv` to record timings of individual routines
+* Output a file called CHID_cpu.csv to record timings of individual routines
 
-* Output the version of the MPI library in the `.out` and `.err` files
-
-* Add an option to `SUPPRESS_DIAGNOSTICS` for large jobs
+* Output the version of the MPI library in the .out and .err files
 
 ###### Inputs
 
-* No input file changes are required with this release
+* Add SUPPRESS_DIAGNOSTICS=.TRUE. on DUMP to reduce output for large jobs
 
 ###### Outputs
 
