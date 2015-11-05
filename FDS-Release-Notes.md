@@ -18,6 +18,8 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 ###### Inputs
 
+* No input file changes are required with this release
+
 ###### Outputs
 
 * Add QUANTITY='HRRPUV REAC' with REAC_ID to parse heat release rate from multiple reactions
