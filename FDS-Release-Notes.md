@@ -14,6 +14,10 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 * Output the version of the MPI library in the .out and .err files
 
+* Add a function call for GET_AVERAGE_SENSIBLE_SPECIFIC_HEAT
+
+* Fix issues involving the heat of formation for user defined fuels
+
 ###### Inputs
 
 * Add SUPPRESS_DIAGNOSTICS=.TRUE. on DUMP to reduce output for large jobs
