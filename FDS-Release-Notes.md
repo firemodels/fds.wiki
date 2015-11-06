@@ -22,6 +22,8 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 * Add SUPPRESS_DIAGNOSTICS=.TRUE. on DUMP to reduce output for large jobs
 
+* Add the keyword HVAC_DT to MISC. If set, it will use the value of HVAC_DT specified in the HVAC solver rather than the FDS timestep. This can dampen oscillations in flow/pressure resulting from the fact that the HVAC pressure solution and the FDS pressure solution are not fully coupled. The downside is one will lose some time resolution for actual transient flows in ducts (the larger the value, the closer the solver will be to computing a steady-state solution at each timestep).
+
 ###### Outputs
 
 * Add QUANTITY='HRRPUV REAC' with REAC_ID to parse heat release rate from multiple reactions
