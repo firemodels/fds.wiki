@@ -4,7 +4,7 @@ Note: Prior to SVN 23003 FDS-SMV was maintained using Subversion.  The initial G
 
 Changes in the maintenance release only involve bug fixes, whereas changes to the minor release involve changes in program functionality. It is recommended that you continually update maintenance releases, but update the minor release only with the start of new projects because some results might change.
 
-Note that the commit corresponding to a certain release is listed to the left of the release message on the [Releases](https://github.com/firemodels/fds-smv/releases) page, where you can download the binaries for the bundles as well as a tar ball of the project for that commit.
+Note that the commit corresponding to a certain release is listed to the left of the release message on the [Releases](https://github.com/firemodels/fds-smv/releases) page, where you can download the binaries for the bundle as well as a tar ball of the project for that commit.
 
 #### FDS 6.3.1
 
