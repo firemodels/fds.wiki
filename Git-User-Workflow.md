@@ -64,7 +64,7 @@ $ git branch -a
   remotes/origin/development
   remotes/origin/gh-pages
 ```
-remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/development is the default branch. This was the branch that was cloned to your machine.  Note that FDS-SMV does not utilize a "master" branch.  A stable snapshot of the project can be found at the bottom of the [Releases](https://github.com/firemodels/fds-smv/releases) download page.
+remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/development is the default branch. This was the branch that was cloned to your machine.  Note that FDS-SMV does not utilize a "master" branch.  A stable snapshot of the project can be found at the bottom of the [Releases](https://github.com/firemodels/fds-smv/releases) download page.  The latest project build status for the development branch can be found [here](http://firemodels.github.io/fds-smv/firebot_status).
 
 Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
