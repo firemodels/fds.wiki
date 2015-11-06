@@ -4,6 +4,8 @@ Note: Prior to SVN 23003 FDS-SMV was maintained using Subversion.  The initial G
 
 Changes in the maintenance release only involve bug fixes, whereas changes to the minor release involve changes in program functionality. It is recommended that you continually update maintenance releases, but update the minor release only with the start of new projects because some results might change.
 
+Note that the commit corresponding to a certain release is listed to the left of the release message on the [Releases] page.
+
 #### FDS 6.3.1
 
 ###### General Enhancements/Bug Fixes
