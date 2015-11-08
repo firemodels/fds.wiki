@@ -16,8 +16,10 @@ Git-r2
 The latest tag is Git-r2 so we need to create a tag named Git-r3.  Use the git tag command with -a to create and annotated tag and the -m option to describe the type of bundle being released (FDS-SMV, smokeview, FDS etc).
 
 ```
-git tag -a Git-r3 -m 'tag for bundle xxx/yyy'
+git tag -a Git-r3 -m "tag for bundle xxx/yyy"
 ```
+
+note git webpages say to use single quotes in above command - but this doesn't work.  have to use double quotes.
 
 The tag Git-r3 has been created but is only in your local repo.  You need to push it up to the GitHub repos.
 
