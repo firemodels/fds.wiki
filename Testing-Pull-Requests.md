@@ -39,7 +39,23 @@ $ git checkout test_2809
 
 OK, now run your test to determine if the pull request does what it is supposed to do.  In this case, we go to Manuals/FDS_User_Guide/ and run `$ ./make_guide.sh`, and we should see `FDS User Guide built successfully!` in addition to the correct additions having been made to the guide.
 
-If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and Close and Comment the conversation (the author will need to make another pull request).  Or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there.
+If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and Close and Comment the conversation (the author will need to make another pull request).
+
+Or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there. Often it is the case that the pull request is 99 % of the way there, but may need a few minor edits in order meet all the [Developer Commit Guidelines]().  In this case, it is usually easier for the developer to make the local changes themselves and then push to their own forked repo.  If you are the developer and if you have followed the instructions to this point you will not have a copy of the new test branch in your GitHub repo.  Once you have made the changes in the test branch (add and commit them) you can push this new branch to GitHub via
+
+```
+$ git push -u origin test_2809
+Counting objects: 13, done.
+Delta compression using up to 12 threads.
+Compressing objects: 100% (9/9), done.
+Writing objects: 100% (9/9), 1.04 KiB, done.
+Total 9 (delta 7), reused 0 (delta 0)
+To git@github.com:rmcdermo/fds-smv.git
+ * [new branch]      test_2809 -> test_2809
+Branch test_2809 set up to track remote branch test_2809 from origin by rebasing.
+```
+
+You can now submit this branch as a pull request to the central repo.  Then accept that request.
 
 Once this is done you will want to fetch and merge the changes into your local development branch (see [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow)).
 
