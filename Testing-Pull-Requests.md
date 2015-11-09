@@ -55,7 +55,7 @@ To git@github.com:rmcdermo/fds-smv.git
 Branch test_2809 set up to track remote branch test_2809 from origin by rebasing.
 ```
 
-You can now submit this branch as a pull request to the central repo.  Then accept that request.  You can then delete your local and remote copies of the test branch.
+You can now submit this branch as a pull request to the central repo.  Then accept that request.
 
 Once this is done you will want to fetch and merge the changes into your local development branch (see [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow)).
 
