@@ -97,3 +97,15 @@ Do a git branch to see that the test branch is gone.
 $ git branch
 * development
 ```
+
+Note that usually GitHub will tell you that you may delete the test branch on your forked repo on GitHub.  Go ahead and click the delete button (it gives you a restore, just in case).  If you forget to do this, you will eventually want to get rid of your remote test branch in your forked repo.  Then you will have to do either
+
+```
+$ git push origin :<branchName>
+```
+
+or
+
+```
+$ git push origin --delete <branchName>
+```
