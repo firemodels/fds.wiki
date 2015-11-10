@@ -4,4 +4,4 @@ Click the link below for your desired platform.
 
 [OS X](https://github.com/firemodels/fds-smv/wiki/Installing-and-Running-FDS-under-Mac-OS-X)
 
-[Linux]()
+[Linux](https://github.com/firemodels/fds-smv/wiki/Installing-and-Running-FDS-on-a-Linux-Cluster)
