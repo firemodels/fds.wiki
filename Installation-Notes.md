@@ -1,6 +1,6 @@
 Click the link below for your desired platform.
 
-[Windows]()
+[Windows](https://github.com/firemodels/fds-smv/wiki/Installing-and-Running-FDS-on-a-Windows-PC)
 
 [OS X]()
 
