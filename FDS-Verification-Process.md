@@ -24,7 +24,7 @@ The process has a number of prerequisite steps:
 
   * cd to the Verification/scripts/ folder of the Repository.
   * (Linux/Unix) Open the text file called `Run_FDS_Cases.sh` and make sure that the various folders and scripts exist.  
-  * (Linux/Unix) At the command prompt, type: `./Run_FDS_Cases.sh`. On a Linux or Mac system without queuing software, type: `./Run_FDS_Cases.sh -q none` 
+  * (Linux/Unix) At the command prompt, type: `./Run_FDS_Cases.sh`. On a Linux or Mac system without queuing software, type: `./Run_FDS_Cases.sh -q none` .  The utility `background` is required when using the `none` queue.  To make this utility available, make sure that FDS and Smokeview are installed.
   * (Windows) Edit `Run_FDS_Cases.bat` and make sure that the various folders and scripts exist. Then type `Run_FDS_Cases` or double-click on the file.
   * Depending on your system, the cases should run overnight. 
   
