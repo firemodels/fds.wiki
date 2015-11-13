@@ -41,13 +41,13 @@ These notes provide some basic information about using the computer called [tita
    #PBS -N job_name
    #PBS -e /ccs/home/mcgratta/FDS-SMV/.../job_name.err
    #PBS -o /ccs/home/mcgratta/FDS-SMV/.../job_name.log
-   #PBS -l nodes=32
+   #PBS -l nodes=2
    #PBS -l walltime=2:0:0
 
    cd $MEMBERWORK/cmb115
    aprun -n 32 /ccs/home/mcgratta/FDS-SMV/FDS_Compilation/mpi_intel_linux_64/fds_mpi_intel_linux_64 job_name.fds
    ```
-   The `-A` option is your project code, used (I assume) for accounting purposes. The `walltime` is required, and you will be told immediately upon submitting the script if a time is not allowed. All jobs must be run from $MEMBERWORK/cmb115, which is your assigned work space. 
+   The `-A` option is your project code, used (I assume) for accounting purposes. The `walltime` is required, and you will be told immediately upon submitting the script if a time is not allowed. All jobs must be run from $MEMBERWORK/cmb115, which is your assigned work space. Each node on Titan has 16 cores, hence to run a job with 32 MPI processes, you need to request 2 nodes.
 
 6. Run the job by submitting the script:
    ```
