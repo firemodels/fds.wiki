@@ -81,7 +81,7 @@ $ git push origin development
 ...
 ```
 
-Now you can delete your local topi branch.
+Now you can delete your local topic branch.
 
 ```
 $ git branch -d fix_massflux_bc
