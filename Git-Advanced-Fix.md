@@ -34,3 +34,23 @@ You can also do a Git log; you should see the commit you just checked out as the
 
 ```
 $ git log --oneline
+8ea379b FDS Validation: Add Bouchair Solar Chimney case.
+...
+```
+
+Now you can begin work on fixing the problem.
+
+Once the problem is fixed, add and commit your changes to the topic branch and push it to your remote fork on GitHub.  But DO NOT just do a `git push`.  Your remote fork does not have your topic branch so you want to do
+
+```
+$ git push -u origin fix_massflux_bc
+Counting objects: 7, done.
+Delta compression using up to 12 threads.
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 506 bytes, done.
+Total 4 (delta 3), reused 0 (delta 0)
+To git@github.com:rmcdermo/fds-smv.git
+ * [new branch]      fix_massflux_bc -> fix_massflux_bc
+Branch fix_massflux_bc set up to track remote branch fix_massflux_bc from origin by rebasing.
+```
+
