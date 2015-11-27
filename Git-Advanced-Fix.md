@@ -11,6 +11,26 @@ da6024f Merge pull request #3160 from drjfloyd/development
 ...
 ```
 
-In this case, `3eccd99` is the offending commit.  But you you are well on your way to adding another feature in your development branch or fixing another problem in a topic_branch.  What to do?
+In this case, `3eccd99` is the offending commit.  But you you are well on your way to adding another feature in your development branch or fixing another problem in a topic_branch.  But you do not ready to push those changes to the central repo.  What to do?
 
 First things first.  Add and commit your current changes to your current branch.
+
+Now, checkout the latest central repo commit to a topic branch.  For this example, `8ea379b` is the latest central repo commit.  If you in doubt about this, go to GitHub and click on "commits" to see the latest.  Note that we are not checking out the offending commit and fixing it directly because if we did that then we would wipe out the changes made by `8ea379b` upon merge. (Hopefully, we can make the fix before someone else makes another commit!  If not, we have to start over.  You might want to send out a note to hold accepting pull requests.) 
+
+```
+$ git checkout 8ea379b -b fix_massflux_bc
+Switched to a new branch 'fix_massflux_bc'
+```
+
+Check that you are on the new branch.
+
+```
+$ git branch
+  development
+* fix_massflux_bc
+```
+
+You can also do a Git log; you should see the commit you just checked out as the latest.
+
+```
+$ git log --oneline
