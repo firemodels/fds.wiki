@@ -108,8 +108,7 @@ At this point I had not committed my fix to development.  So the state of my dev
 
 ```
 $ git stash
-Saved working directory and index state WIP on development: 81dd711 FDS Source: resolve conflicts with rmcdermo fork
-HEAD is now at 81dd711 FDS Source: resolve conflicts with rmcdermo fork
+...
 ```
 
 Then, as above, I checked out the latest central repo commit to a topi branch.
