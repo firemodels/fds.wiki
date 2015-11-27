@@ -1,4 +1,4 @@
-### Modifying an Old Commit ###
+#### Modifying an Old Commit ####
 
 Because it is impractical to do a full test on every single commit (at least for now), it sometimes happens that one commit breaks Firebot but we do not catch the problem until we have merged several other commits into the central repo development branch.  We would like to fix the original problem without undoing all the other work we have already added.  This wiki will explain how to do this.
 
@@ -100,3 +100,4 @@ $ git branch -d fix_massflux_bc
 Deleted branch fix_massflux_bc (was 08fa2e4).
 ```
 
+#### Oops, I edited my development branch ###
