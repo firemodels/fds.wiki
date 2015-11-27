@@ -1,6 +1,6 @@
 #### Modifying an Old Commit ####
 
-Because it is impractical to do a full test on every single commit (at least for now), it sometimes happens that one commit breaks Firebot but we do not catch the problem until we have merged several other commits into the central repo development branch.  We would like to fix the original problem without undoing all the other work we have already added.  This wiki will explain how to do this.
+Because it is impractical to do a full test on every single commit (at least for now), it sometimes happens that one commit breaks Firebot but we do not catch the problem until we have merged several other commits into the central repo development branch.  We would like to fix the original problem without undoing all the other work we have already added.  This wiki will explain how to do this for the case where you have feature changes made to the development branch that are not ready for prime time.
 
 Here will will use a recent problem with the mass flux boundary condition as an example.  Suppose you are up-to-date with the latest changes on the firemodels/development branch (see [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow)).  Do a Git log to see a list of recent commits.
 
