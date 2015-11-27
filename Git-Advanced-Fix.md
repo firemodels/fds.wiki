@@ -100,4 +100,4 @@ $ git branch -d fix_massflux_bc
 Deleted branch fix_massflux_bc (was 08fa2e4).
 ```
 
-#### Oops, I edited my development branch ###
+#### Oops, I fixed the problem in my development branch ###
