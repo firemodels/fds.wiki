@@ -25,7 +25,7 @@ da6024f Merge pull request #3160 from drjfloyd/development
 3eccd99 FDS Source: Fix HVAC BC for leakage vents.
 ```
 
-Now, checkout the latest central repo commit to a topic branch.  For this example, `9b82dff` is the latest central repo commit (it is just a merge commit, so you could just as well checkout `8ea379b` below).  If you in doubt about this, go to GitHub and click on "commits" to see the latest.  Note that we are not checking out the offending commit and fixing it directly because if we did that then we would wipe out the changes made by `8ea379b` upon merge. (Hopefully, we can make the fix before someone else makes another commit!  If not, we have to start over.  You might want to send out a note to hold accepting pull requests.) 
+Now, checkout the latest central repo commit to a topic branch.  For this example, `9b82dff` is the latest central repo commit (it is just a merge commit, so you could just as well checkout `8ea379b` below).  If in doubt about this, go to GitHub and click on "commits" to see the latest.  Note that we are not checking out the offending commit and fixing it directly because if we did that then we would wipe out the changes made by `8ea379b` upon merge. (Hopefully, we can make the fix before someone else makes another commit!  If not, we have to start over.  You might want to send out a note to hold accepting pull requests.) 
 
 ```
 $ git checkout 8ea379b -b fix_massflux_bc
