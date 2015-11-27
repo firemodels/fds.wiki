@@ -11,7 +11,7 @@ da6024f Merge pull request #3160 from drjfloyd/development
 ...
 ```
 
-In this case, `3eccd99` is the offending commit.  But you you are well on your way to adding another feature in your development branch or fixing another problem in a topic_branch.  But you do not ready to push those changes to the central repo.  What to do?
+In this case, `3eccd99` is the offending commit.  But you are well on your way to adding another feature in your development branch or fixing another problem in a topic_branch.  But you do not ready to push those changes to the central repo.  What to do?
 
 First things first.  Add and commit your current changes to your current branch.
 
