@@ -103,3 +103,36 @@ Deleted branch fix_massflux_bc (was 08fa2e4).
 #### Oops, I fixed the problem in my development branch ####
 
 In working on this very example, I made a mistake that I bet is quite common.  I had all my feature work committed, and I just continued working in my current branch to solve the problem.  So, I got to a point where I had the problem solved, but all my edits were to my development branch.  If I had just committed my changes to development and tried to merge with the central repo all my feature changes (which were not ready) would be included in that merge.  No good.
+
+At this point I had not committed my fix to development.  So the state of my development branch was basically a patch of edits on top of my feature commits.  When you are in this situation you can use Git stash to help you out.  First, I did a stash.
+
+```
+$ git stash
+Saved working directory and index state WIP on development: 81dd711 FDS Source: resolve conflicts with rmcdermo fork
+HEAD is now at 81dd711 FDS Source: resolve conflicts with rmcdermo fork
+```
+
+Then, as above, I checked out the latest central repo commit to a topi branch.
+
+```
+$ git checkout 8ea379b -b fix_massflux_bc
+...
+```
+
+Then I applied my stash to the topic branch.
+
+```
+$ git stash apply
+...
+```
+
+The output here is usually verbose do to all the untracked files.  But do a
+
+```
+$ git status -uno
+...
+```
+
+and you should see the modifications you made on your development branch.
+
+At this point I could add and commit my changes to my topic branch and push these to my origin and send a pull request.
