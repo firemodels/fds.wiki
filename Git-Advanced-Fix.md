@@ -54,3 +54,37 @@ To git@github.com:rmcdermo/fds-smv.git
 Branch fix_massflux_bc set up to track remote branch fix_massflux_bc from origin by rebasing.
 ```
 
+You can now send a pull request to the central repo.  The diff should only show your changes to the last clean commit.  GitHub will tell you that you can safely delete your topic branch.  Go ahead and click the button to do that.  Then in your local repo you can checkout your development branch and fetch the changes from the central repo.
+
+```
+$ git checkout development
+Switched to branch 'development'
+$ git remote update
+Fetching origin
+Fetching firemodels
+...
+```
+
+Now merge the changes into your development branch.  These changes should seamlessly merge with the commit you made at the start (remember you were adding a feature that was not ready).  If the changes you made to fix the problem conflict with your previous commit, you will not be allowed to merge.  Try to anticipate this before you push the fix.  For now, we'll assume the merge goes smoothly. 
+
+```
+$ git merge firemodels/development
+Merge made by recursive.
+ FDS_Source/wall.f90 |   20 +++++++++++++++-----
+ 1 files changed, 15 insertions(+), 5 deletions(-)
+```
+
+Push the changes your forked repo.  This contains the fix plus the other features you were developing that have not been merged with the central repo.
+
+```
+$ git push origin development
+...
+```
+
+Now you can delete your local topi branch.
+
+```
+$ git branch -d fix_massflux_bc
+Deleted branch fix_massflux_bc (was 08fa2e4).
+```
+
