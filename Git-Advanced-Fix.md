@@ -104,7 +104,7 @@ Deleted branch fix_massflux_bc (was 08fa2e4).
 
 In working on this very example, I made a mistake that I bet is quite common.  I had all my feature work committed, and I just continued working in my current branch to solve the problem.  So, I got to a point where I had the problem solved, but all my edits were to my development branch.  If I had just committed my changes to development and tried to merge with the central repo all my feature changes (which were not ready) would be included in that merge.  No good.
 
-At this point I had not committed my fix to development.  So the state of my development branch was basically a patch of edits on top of my feature commits.  When you are in this situation you can use Git stash to help you out.  First, I did a stash.
+At this point I had not committed my fix to development (if you have made these commits, revert them).  So the state of my development branch was basically a patch of edits on top of my feature commits.  When you are in this situation you can use Git stash to help you out.  First, I did a stash.
 
 ```
 $ git stash
