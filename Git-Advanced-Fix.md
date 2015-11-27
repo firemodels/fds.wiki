@@ -4,6 +4,7 @@ Here will will use a recent problem with the mass flux boundary condition as an 
 
 ```
 $ git log --oneline
+9b82dff Merge pull request #3161 from mcgratta/development
 8ea379b FDS Validation: Add Bouchair Solar Chimney case.
 da6024f Merge pull request #3160 from drjfloyd/development
 3eccd99 FDS Source: Fix HVAC BC for leakage vents.
@@ -13,9 +14,18 @@ da6024f Merge pull request #3160 from drjfloyd/development
 
 In this case, `3eccd99` is the offending commit.  But you are well on your way to adding another feature in your development branch or fixing another problem in a topic_branch.  But you do not ready to push those changes to the central repo.  What to do?
 
-First things first.  Add and commit your current changes to your current branch.
+First things first.  Add and commit your changes to your current branch.  Your log will look something like this.
 
-Now, checkout the latest central repo commit to a topic branch.  For this example, `8ea379b` is the latest central repo commit.  If you in doubt about this, go to GitHub and click on "commits" to see the latest.  Note that we are not checking out the offending commit and fixing it directly because if we did that then we would wipe out the changes made by `8ea379b` upon merge. (Hopefully, we can make the fix before someone else makes another commit!  If not, we have to start over.  You might want to send out a note to hold accepting pull requests.) 
+```
+$ git log --oneline
+b95f6c4 FDS Source: add local AIT at surface
+9b82dff Merge pull request #3161 from mcgratta/development
+8ea379b FDS Validation: Add Bouchair Solar Chimney case.
+da6024f Merge pull request #3160 from drjfloyd/development
+3eccd99 FDS Source: Fix HVAC BC for leakage vents.
+```
+
+Now, checkout the latest central repo commit to a topic branch.  For this example, `9b82dff` is the latest central repo commit (it is just a merge commit).  If you in doubt about this, go to GitHub and click on "commits" to see the latest.  Note that we are not checking out the offending commit and fixing it directly because if we did that then we would wipe out the changes made by `8ea379b` upon merge. (Hopefully, we can make the fix before someone else makes another commit!  If not, we have to start over.  You might want to send out a note to hold accepting pull requests.) 
 
 ```
 $ git checkout 8ea379b -b fix_massflux_bc
