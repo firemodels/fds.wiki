@@ -134,4 +134,4 @@ $ git status -uno
 
 and you should see the modifications you made on your development branch.
 
-At this point I could add and commit my changes to my topic branch and push these to my origin and send a pull request.
+At this point I could add and commit my changes to my topic branch and push these to my origin and send a pull request (see example above).
