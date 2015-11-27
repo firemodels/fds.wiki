@@ -101,3 +101,5 @@ Deleted branch fix_massflux_bc (was 08fa2e4).
 ```
 
 #### Oops, I fixed the problem in my development branch ####
+
+In working on this very example, I made a mistake that I bet is quite common.  I had all my feature work committed, and I just continued working in my current branch to solve the problem.  So, I got to a point where I had the problem solved, but all my edits were to my development branch.  If I had just committed my changes to development and tried to merge with the central repo all my feature changes (which were not ready) would be included in that merge.  No good.
