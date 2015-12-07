@@ -1,6 +1,6 @@
 ### Google Discussion Forum
 
-The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) is a place for users to ask questions and share their knowledge and experience about fire modeling.  The community is a few thousand strong and growing.  Group members are asked to conform to [Effective Posting Guidelines]() to keep the discussions productive.
+The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) is a place for users to ask questions and share their knowledge and experience about fire modeling.  The community is a few thousand strong and growing.  Group members are asked to conform to [Effective Posting Guidelines](https://github.com/firemodels/fds-smv/wiki/Effective-Posting) to keep the discussions productive.
 
 ### Developer Blog
 
