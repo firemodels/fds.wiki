@@ -12,4 +12,4 @@ Another thing that exists under the control of fds.and.smokeview@gmail.com accou
 
 ### Twitter
 
-The FDS-SMV team maintains a Twitter account @fdssmv.  This account is used to announce code releases or other matters of interest to the fire modeling community.  We also follow other international fire protection engineering groups.
+The FDS-SMV team maintains a Twitter account [@fdssmv](https://twitter.com/fdssmv).  This account is used to announce code releases or other matters of interest to the fire modeling community.  We also follow other international fire protection engineering groups.
