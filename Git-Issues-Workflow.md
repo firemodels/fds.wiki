@@ -19,8 +19,6 @@ $ git branch -a
   development
   gh-pages
 * issue2440
-  master
-  smv_dev
   ...
 ```
 
