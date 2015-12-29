@@ -1,4 +1,4 @@
-This wiki give explains how to perform various tasks using git.  Notes giving an overview for how to use git to manage the FDS-SMV project are found [here](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow/).
+This wiki give explains how to perform various tasks using git.  Notes giving an overview for how to use git to manage the FDS-SMV project are found [here](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started/).
 
 ## Repository Properties
 
