@@ -80,6 +80,8 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
     `git checkout HEAD .`
 
+    The period indicates the current directory and below.
+
   * cleaning the repository
 
   To remove all untracked files use:
