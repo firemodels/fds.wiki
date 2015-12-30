@@ -98,7 +98,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
   * change back to latest "revision".
 
-    `git pull upstream master' (need to have set up upstream tracking branch master)
+    `git pull upstream master` (need to have set up upstream tracking branch master)
 
   * committing files
 
