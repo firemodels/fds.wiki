@@ -193,7 +193,7 @@ Below, we will discuss what to do when you were not the project member who origi
 
 ###Submodule Update Alternative Methods
 
-######foreach command
+#####foreach command
 
 There is a handy submodule command called [foreach](https://git-scm.com/docs/git-submodule) that can be used from the top level of the super project to issue commands to ALL the submodules at once.  In our example submodule, the repo name is "origin" and the branch is "master" (I suspect these conventions have materialized to facilitate this `foreach` command!).  The equivalent to cd'ing into each submodule directory and issuing the fetch and merge commands would be (remember to be at the top level of the super project)
 
@@ -204,7 +204,7 @@ $ git submodule foreach git merge origin/master
 
 The `foreach` command basically looks at the list in `.gitmodules` and performs the commands after "foreach" on those submodule repos.
 
-######Git 1.8+
+#####Git 1.8+
 
 With Git 1.8 and later there is a somewhat more intuitive way to update the remote submodules.  Again, from the top level of the super project do
 
