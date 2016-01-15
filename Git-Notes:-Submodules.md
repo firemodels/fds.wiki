@@ -265,3 +265,14 @@ Fast-forward
  README.md | 1 -
  1 file changed, 1 deletion(-)
 ...
+
+Now do a status.
+
+```
+$ git status -uno
+On branch development
+Your branch is up-to-date with 'origin/development'.
+nothing to commit (use -u to show untracked files)
+```
+
+If the gods are good, everything should be in sync!
