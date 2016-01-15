@@ -189,5 +189,19 @@ To git@github.com:rmcdermo/fds-smv.git
 
 and submit a pull request to the central repo.
 
-Next, we will discuss what to do when you were not the project member who originally updated the submodule.
+Below, we will discuss what to do when you were not the project member who originally updated the submodule.  But first let's look at a couple of alternate ways of doing the submodule update.
+
+#####Submodule Update Alternative Methods
+
+######foreach command
+
+There is a handy submodule command called [foreach](https://git-scm.com/docs/git-submodule) that can be used from the top level of the super project to issue commands to ALL the submodules at once.  In our example submodule, the repo name is "origin" and the branch is "master" (I suspect these conventions have materialized to facilitate this `foreach` command!).  The equivalent to cd'ing into each submodule directory and issuing the fetch and merge commands would be (remember to be at the top level of the super project)
+
+```
+$ git submodule foreach git remote update
+$ git submodule foreach git merge origin/master
+```
+
+The `foreach` command basically looks at the list in `.gitmodules` and performs the commands after "foreach" on those submodule repos.
+
 
