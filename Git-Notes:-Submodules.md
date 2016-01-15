@@ -211,3 +211,5 @@ With Git 1.8 and later there is a somewhat more intuitive way to update the remo
 ```
 $ git submodule update --remote
 ```
+
+###Submodule Updates from the Central Repo
