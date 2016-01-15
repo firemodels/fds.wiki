@@ -4,4 +4,8 @@ It is often the case that two or more projects need to use or link to some other
 
 ####Git Submodules
 
-Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  In some ways, Submodules are fairly intuitive, but in other ways they can be tricky to deal with.  So, in this wiki, we will try to boil down all the documentation and online chatter into some specific commands that will work with the FDS-SMV repo.
+Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  In some ways, Submodules are fairly intuitive, but in other ways they can be tricky.  In this wiki we will try to boil down all the documentation and online chatter into some specific commands that will work with the FDS-SMV repo.
+
+The basic idea is not too difficult to understand.  Somewhere within our repo (the "super project") we will define a directory that will contain another repo (the "submodule").  At the root level of the super project we will have a new file called `.gitmodules` that stores some information about all the submodules in the super project, like the relative path and the URL of the submodule repo. 
+
+####Initial Setup
