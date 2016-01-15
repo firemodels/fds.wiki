@@ -69,6 +69,8 @@ Now cd to the submodule directory and the database will be there.
 
 ###Submodule Updates
 
+**READ THIS FIRST** If you are not the one making the initial changes to the submodules then you can skip down to the section "Submodule Updates from the Central Repo".
+
 In the case of experimental databases, the submodules will likely not need to be updated that often.  But eventually the data may change or more experiments may be added and so periodically we will update the submodules.
 
 When the index of the remote submodule repo moves forward nothing happens to our super project until we fetch the change.  Things can get confusing here, especially since the behavior can depend on the version of Git you are using.  First, we will show how to navigate around using Git 1.7 and earlier and then we will show a simplification that can used with Git 1.8 and later.
