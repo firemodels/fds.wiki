@@ -1,8 +1,8 @@
-####Introduction
+###Introduction
 
 It is often the case that two or more projects need to use or link to some other project or database.  In the case of computational models you could imagine linking to a math library, for example.  In the "firemodels" organization, we maintain two different models, each requiring the same set of experimental data for validation.  It would be handy for both the CFAST and FDS projects to link to one set of data, instead of trying to maintain two copies of the data.  Further, it would be beneficial for many other groups to maintain their own experimental databases, which we could all link to in a network.  This could eventually achieve the long sought after goal of a well-maintained experimental fire database.
 
-####Git Submodules
+###Git Submodules
 
 Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  In some ways, Submodules are fairly intuitive, but in other ways they can be tricky.  In this wiki we will try to boil down all the documentation and online chatter into some specific commands that will work with the FDS-SMV repo.
 
@@ -10,11 +10,11 @@ The basic idea is not too difficult to understand.  Somewhere within our repo (t
 
 For the time being, we are using the Experimental_Data folder for the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is link to the GitHub repo for the [macfp-db](https://github.com/MaCFP/macfp-db) database.  We are going to store the submodule under a new directory called `Validation/Submodules/` within the FDS-SMV repo.
 
-####Initial Setup
+###Initial Setup
 
 How you initially set up the submodule depends on whether you are cloning the FDS-SMV repo for the first time or whether you are adding the submodule to an existing repo.
 
-######Fresh setup
+#####Fresh setup
 
 If you are starting a [brand new repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
 
@@ -26,7 +26,7 @@ Submodule path 'Validation/Submodules/macfp-db': checked out 'b06340dae72dfa9643
 
 At the end of the clone you will see that you have checked out certain commit of the submodule.
 
-######Adding a submodule to an existing repo
+#####Adding a submodule to an existing repo
 
 If your super project repo already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo, as usual.
 
