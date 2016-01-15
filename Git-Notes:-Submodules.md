@@ -158,7 +158,7 @@ $ git ls-tree development:Validation/Submodules
 160000 commit c0ef8166eca8bbddef1c84bc040dc6ed3a1edd0d	macfp-db
 ```
 
-Notice that the development branch is pointing to the prior commit.  So, to make our `git status` command happy we need to add and commit this change.
+Notice that the development branch is pointing to the prior commit.  So, to make our `git status` command happy we need to `add` and `commit` this change.
 
 ```
 $ git add Validation/Submodules/macfp-db
@@ -166,4 +166,28 @@ $ git commit -m "Submodules: new commit"
 [development 11e6148] Submodules: new commit
  1 files changed, 1 insertions(+), 1 deletions(-)
 ```
- 
+
+Now look at the tree again.
+
+```
+$ git ls-tree development:Validation/Submodules
+160000 commit a6e3063923213eac4221b8d3db7c77532d15ea2c	macfp-db
+```
+
+The commits are up-to-date.  But now your local repo is one commit ahead of your origin.  So do
+
+```
+$ git push origin development
+Counting objects: 7, done.
+Delta compression using up to 12 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 367 bytes, done.
+Total 4 (delta 2), reused 0 (delta 0)
+To git@github.com:rmcdermo/fds-smv.git
+   8debd8f..11e6148  development -> development
+```
+
+and submit a pull request to the central repo.
+
+Next, we will discuss what to do when you were not the project member who originally updated the submodule.
+
