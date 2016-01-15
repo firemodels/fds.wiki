@@ -62,4 +62,23 @@ $ git branch
 
 Notice that this is a different branch than the `development` branch of the FDS-SMV repo!
 
+Now if you do a `git branch -a` to see the remotes you get
 
+```
+$ git branch -a
+* master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master
+```
+So, the master branch for the macfp-db submodule is tracking the master branch of the "origin" repo on the MaCFP GitHub site.  As usual, then, you can simply do
+
+```
+$ git remote update
+Fetching origin
+```
+to fetch any changes.  If you see any changes have been fetched, you can merge these into your master branch via
+
+```
+$ git merge origin/master
+...
+```
