@@ -119,7 +119,18 @@ $ git status -uno
 nothing to commit (use -u to show untracked files)
 ```
 
-Here is where things get confusing.  Now, cd back to the top level of the super project repo and do a status:
+Now, do a log report so we know what the SHA-1 (which we will use in a bit).
+
+```
+$ git log
+commit a6e3063923213eac4221b8d3db7c77532d15ea2c
+Author: Randy McDermott <randy.mcdermott@gmail.com>
+Date:   Fri Jan 15 13:31:29 2016 -0500
+
+    Update README.md
+```
+
+Here is where things may get confusing.  Now, cd back to the top level of the super project repo and do a status:
 
 ```
 $ cd ../../../
