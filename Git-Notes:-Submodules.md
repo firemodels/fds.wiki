@@ -24,7 +24,24 @@ $ git clone --recursive git@github.com:<username>/fds-smv.git repo_name
 Submodule path 'Validation/Submodules/macfp-db': checked out 'b06340dae72dfa9643a3b4230a022d02128c4ee2'
 ```
 
-At the end of the clone you will see that you have checked out certain commit of the submodule.
+At the end of the cloning process you will have checked out a certain commit of the submodule.  Change directories into the submodule repo directory and you will see content.
+
+```
+$ cd Validation/Submodules/macfp-db/
+$ ls -1a
+.
+..
+Buoyant_Plumes
+Extinction
+Gaseous_Pool_Fires
+.git
+.gitignore
+LICENSE
+Liquid_Pool_Fires
+README.md
+Utilities
+Wall_Fires
+```
 
 #####Adding a submodule to an existing repo
 
