@@ -218,7 +218,7 @@ Suppose you are not the project member who first updated the submodule.  In your
 
 ```
 $ git remote update
-... bunch of stuff
+...
 $ git merge firemodels/development
 ...
 ```
