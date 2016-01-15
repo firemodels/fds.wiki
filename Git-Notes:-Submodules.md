@@ -204,4 +204,10 @@ $ git submodule foreach git merge origin/master
 
 The `foreach` command basically looks at the list in `.gitmodules` and performs the commands after "foreach" on those submodule repos.
 
+######Git 1.8+
 
+With Git 1.8 and later there is a somewhat more intuitive way to update the remote submodules.  Again, from the top level of the super project do
+
+```
+$ git submodule update --remote
+```
