@@ -191,7 +191,7 @@ and submit a pull request to the central repo.
 
 Below, we will discuss what to do when you were not the project member who originally updated the submodule.  But first let's look at a couple of alternate ways of doing the submodule update.
 
-#####Submodule Update Alternative Methods
+###Submodule Update Alternative Methods
 
 ######foreach command
 
