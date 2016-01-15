@@ -119,15 +119,12 @@ $ git status -uno
 nothing to commit (use -u to show untracked files)
 ```
 
-Now, do a log report so we know what the SHA-1 (which we will use in a bit).
+Now, do a log report so we know what the SHA-1 (which we will use later).
 
 ```
-$ git log
-commit a6e3063923213eac4221b8d3db7c77532d15ea2c
-Author: Randy McDermott <randy.mcdermott@gmail.com>
-Date:   Fri Jan 15 13:31:29 2016 -0500
-
-    Update README.md
+$ git log --oneline
+a6e3063 Update README.md
+c0ef816 Update README.md
 ```
 
 Here is where things may get confusing.  Cd back to the top level of the super project repo and do a status:
@@ -145,3 +142,28 @@ $ git status -uno
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
+This message is warning you that there are commits to the submodule beyond the commit your repo is pointing to.  The practical result of this is that, since your origin (forked repo on GitHub) is up-to-date with your local repo, if someone were to fork your repo from GitHub and clone it with --recursive they would not get the latest commit of the submodule.
+
+Let's see how Git knows there are "new commits".  From the top level (where you are) do a submodule status:
+
+```
+$ git submodule status
++a6e3063923213eac4221b8d3db7c77532d15ea2c Validation/Submodules/macfp-db (heads/master)
+```
+
+Notice that this hash matches the latest commit from log message above.  Now let's see what the `development` branch thinks the submodule is pointing to.
+
+```
+$ git ls-tree development:Validation/Submodules
+160000 commit c0ef8166eca8bbddef1c84bc040dc6ed3a1edd0d	macfp-db
+```
+
+Notice that the development branch is pointing to the prior commit.  So, to make our `git status` command happy we need to add and commit this change.
+
+```
+$ git add Validation/Submodules/macfp-db
+$ git commit -m "Submodules: new commit"
+[development 11e6148] Submodules: new commit
+ 1 files changed, 1 insertions(+), 1 deletions(-)
+```
+ 
