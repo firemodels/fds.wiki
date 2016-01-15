@@ -14,6 +14,8 @@ For the time being, we are using the Experimental_Data folder for the UMD_Line_B
 
 How you initially set up the submodule depends on whether you are cloning the FDS-SMV repo for the first time or whether you are adding the submodule to an existing repo.
 
+*NOTE:* SSH keys will be required because that is how we initially cloned the submodule and that is how the URL is stored in the `.gitmodules` file.  Instructions for generating SSH keys are given [here](https://help.github.com/articles/generating-ssh-keys/).  Make sure to select your specific platform in the upper-left.
+
 ####Fresh setup
 
 If you are starting a [brand new repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
