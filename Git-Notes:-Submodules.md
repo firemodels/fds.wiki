@@ -8,4 +8,6 @@ Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/e
 
 The basic idea is not too difficult to understand.  Somewhere within our repo (the "super project") we will define a directory that will contain another repo (the "submodule").  At the root level of the super project we will have a new file called `.gitmodules` that stores some information about all the submodules in the super project, like the relative path and the URL of the submodule repo. 
 
+For the time being, we are using the Experimental_Data folder for the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is link to the GitHub repo for the [macfp-db](https://github.com/MaCFP/macfp-db) database.  We are going to store the submodule under a new directory called `Validation/Submodules/` within the FDS-SMV repo.
+
 ####Initial Setup
