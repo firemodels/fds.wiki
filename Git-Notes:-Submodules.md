@@ -28,5 +28,14 @@ At the end of the clone you will see that you have checked out certain commit of
 
 ######Adding a submodule to an existing repo
 
-If your super project repo already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo.  But you will be disappointed when you cd to `Validation/Submodules/macfp-db/`.  It will be empty.
+If your super project repo already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo, as usual.
+
+```
+$ git remote update
+...
+$ git merge firemodels/development
+...
+```
+
+But you will be disappointed when you cd to `Validation/Submodules/macfp-db/`.  It will be empty.
 
