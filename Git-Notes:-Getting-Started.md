@@ -36,7 +36,7 @@ Note that if you decide to clone using HTTPS, you will need to create a personal
 To clone the repo, open a terminal and cd to the directory where you want to create your local repository.  This can be your home directory.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
 
 ```
-$ git clone git@github.com:<username>/fds-smv.git your_repo_name
+$ git clone --recursive git@github.com:<username>/fds-smv.git your_repo_name
 Cloning into 'your_repo_name'...
 remote: Counting objects: 186618, done.
 remote: Total 186618 (delta 0), reused 0 (delta 0), pack-reused 186618
@@ -46,7 +46,7 @@ Checking connectivity... done.
 Checking out files: 100% (7446/7446), done.
 ```
 
-where "your_repo_name" is what you want to call this forked repo.  If you leave this off, the cloning process will create a repo called "fds-smv" in the current directory.
+where "your_repo_name" is what you want to call this forked repo.  If you leave this off, the cloning process will create a repo called "fds-smv" in the current directory.  The option `--recursive` tells Git to initialize any [Submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) repositories used by the fds-smv "super project".
 
 Now, let's see what you've got.  Change directories into your repository directory and list your local branches.
 ```
