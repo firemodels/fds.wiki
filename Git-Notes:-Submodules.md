@@ -39,3 +39,11 @@ $ git merge firemodels/development
 
 But you will be disappointed when you cd to `Validation/Submodules/macfp-db/`.  It will be empty.
 
+From the top level of your super project, you need to run
+
+```
+$ git submodule update --init --recursive
+...
+```
+
+Now cd to the submodule directory and the database will be there.
