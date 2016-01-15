@@ -19,9 +19,14 @@ How you initially set up the submodule depends on whether you are cloning the FD
 If you are starting a [brand new repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
 
 ```
-$ git git clone --recursive git@github.com:<username>/fds-smv.git repo_name
+$ git clone --recursive git@github.com:<username>/fds-smv.git repo_name
 ...
 Submodule path 'Validation/Submodules/macfp-db': checked out 'b06340dae72dfa9643a3b4230a022d02128c4ee2'
 ```
 
 At the end of the clone you will see that you have checked out certain commit of the submodule.
+
+######Adding a submodule to an existing repo
+
+If your super project repo already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo.  But you will be disappointed when you cd to `Validation/Submodules/macfp-db/`.  It will be empty.
+
