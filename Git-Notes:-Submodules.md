@@ -94,10 +94,43 @@ So, the master branch for the macfp-db submodule is tracking the master branch o
 ```
 $ git remote update
 Fetching origin
+remote: Counting objects: 3, done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), done.
+From github.com:MaCFP/macfp-db
+   c0ef816..a6e3063  master     -> origin/master
 ```
 to fetch any changes.  If you see any changes have been fetched, you can merge these into your master branch via
 
 ```
 $ git merge origin/master
-...
+Updating c0ef816..a6e3063
+Fast-forward
+ README.md |    1 +
+ 1 files changed, 1 insertions(+), 0 deletions(-)
 ```
+
+In this example, there has been a change to the `README.md` file on origin/master.  Doing a status from the present directory returns
+
+```
+$ git status -uno
+# On branch master
+nothing to commit (use -u to show untracked files)
+```
+
+Here is where things get confusing.  Now, cd back to the top level of the super project repo and do a status:
+
+```
+$ cd ../../../
+$ git status -uno
+# On branch development
+# Changed but not updated:
+#   (use "git add <file>..." to update what will be committed)
+#   (use "git checkout -- <file>..." to discard changes in working directory)
+#
+#	modified:   Validation/Submodules/macfp-db (new commits)
+#
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
