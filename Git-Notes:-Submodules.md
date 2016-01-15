@@ -11,3 +11,17 @@ The basic idea is not too difficult to understand.  Somewhere within our repo (t
 For the time being, we are using the Experimental_Data folder for the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is link to the GitHub repo for the [macfp-db](https://github.com/MaCFP/macfp-db) database.  We are going to store the submodule under a new directory called `Validation/Submodules/` within the FDS-SMV repo.
 
 ####Initial Setup
+
+How you initially set up the submodule depends on whether you are cloning the FDS-SMV repo for the first time or whether you are adding the submodule to an existing repo.
+
+######Fresh setup
+
+If you are starting a [brand new repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
+
+```
+$ git git clone --recursive git@github.com:<username>/fds-smv.git repo_name
+...
+Submodule path 'Validation/Submodules/macfp-db': checked out 'b06340dae72dfa9643a3b4230a022d02128c4ee2'
+```
+
+At the end of the clone you will see that you have checked out certain commit of the submodule.
