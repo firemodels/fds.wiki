@@ -264,7 +264,7 @@ Updating c0ef816..99f3e55
 Fast-forward
  README.md | 1 -
  1 file changed, 1 deletion(-)
-...
+```
 
 Now do a status.
 
