@@ -1,3 +1,7 @@
 ####Introduction
 
 It is often the case that two or more projects need to use or link to some other project or database.  In the case of computational models you could imagine linking to a math library, for example.  In the "firemodels" organization, we maintain two different models, each requiring the same set of experimental data for validation.  It would be handy for both the CFAST and FDS projects to link to one set of data, instead of trying to maintain two copies of the data.  Further, it would be beneficial for many other groups to maintain their own experimental databases, which we could all link to in a network.  This could eventually achieve the long sought after goal of a well-maintained experimental fire database.
+
+####Git Submodules
+
+Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  In some ways, Submodules are fairly intuitive, but in other ways they can be tricky to deal with.  So, in this wiki, we will try to boil down all the documentation and online chatter into some specific commands that will work with the FDS-SMV repo.
