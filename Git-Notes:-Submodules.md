@@ -213,3 +213,36 @@ $ git submodule update --remote
 ```
 
 ###Submodule Updates from the Central Repo
+
+Suppose you are not the project member who first updated the submodule.  In your daily routine you come in and do
+
+```
+$ git remote update
+Fetching origin
+remote: Counting objects: 9, done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 9 (delta 4), reused 7 (delta 2), pack-reused 0
+Unpacking objects: 100% (9/9), done.
+From github.com:rmcdermo/fds-smv
+   8debd8f..4b31b7e  development -> origin/development
+Fetching submodule Validation/Submodules/macfp-db
+remote: Counting objects: 6, done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 6 (delta 4), reused 4 (delta 2), pack-reused 0
+Unpacking objects: 100% (6/6), done.
+From github.com:MaCFP/macfp-db
+   c0ef816..99f3e55  master     -> origin/master
+Fetching firemodels
+From git://github.com/firemodels/fds-smv
+   8debd8f..4b31b7e  development -> firemodels/development
+```
+
+Now merge the central repo.
+
+```
+$ git merge firemodels/development
+Updating 8debd8f..4b31b7e
+Fast-forward
+ Validation/Submodules/macfp-db | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+```
