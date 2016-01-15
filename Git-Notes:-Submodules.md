@@ -222,3 +222,46 @@ $ git remote update
 $ git merge firemodels/development
 ...
 ```
+
+Now do a status.
+
+```
+$ git status -uno
+On branch development
+Your branch is up-to-date with 'origin/development'.
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   Validation/Submodules/macfp-db (new commits)
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+We are back to our (new commits) problem!  But it turns out that we now have the opposite problem as we did above when we were the original submodule updater.  First now check the tree to see where it is pointing.
+
+```
+$ git ls-tree development Validation/Submodules/
+160000 commit 99f3e550c931a8211cc2c8654a601a7702eea470	Validation/Submodules/macfp-db
+```
+
+Now do a submodule status to see where that is.
+
+```
+$ git submodule status
++c0ef8166eca8bbddef1c84bc040dc6ed3a1edd0d Validation/Submodules/macfp-db (heads/master-1-gc0ef816)
+```
+
+The commit hashes are different, but we really can't tell who is ahead of whom until we fetch the submodule.  So, go ahead and do
+
+```
+$ git submodule foreach git remote update
+Entering 'Validation/Submodules/macfp-db'
+Fetching origin
+$ git submodule foreach git merge origin/master
+Entering 'Validation/Submodules/macfp-db'
+Updating c0ef816..99f3e55
+Fast-forward
+ README.md | 1 -
+ 1 file changed, 1 deletion(-)
+...
