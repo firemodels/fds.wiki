@@ -47,3 +47,19 @@ $ git submodule update --init --recursive
 ```
 
 Now cd to the submodule directory and the database will be there.
+
+###Submodule Updates
+
+In the case of experimental databases, the submodules will likely not need to be updated that often.  But eventually the data may change or more experiments may be added and so periodically we will update the submodules.
+
+When the index of the remote submodule repo moves forward nothing happens to our super project until we fetch the change.  Things can get confusing here, but Git fundamentals will prevail.  The way to wrap your head around what is happening is to imagine that the submodule is, in some ways, its own independent repo.  If you simply cd into the `macfp-db` submodule directory, for example, and do a `git branch` you will see
+
+```
+$ cd Validation/Submodules/macfp-db/
+$ git branch
+* master
+```
+
+Notice that this is a different branch than the `development` branch of the FDS-SMV repo!
+
+
