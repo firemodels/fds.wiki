@@ -130,7 +130,7 @@ Date:   Fri Jan 15 13:31:29 2016 -0500
     Update README.md
 ```
 
-Here is where things may get confusing.  Now, cd back to the top level of the super project repo and do a status:
+Here is where things may get confusing.  Cd back to the top level of the super project repo and do a status:
 
 ```
 $ cd ../../../
