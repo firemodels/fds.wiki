@@ -8,9 +8,9 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 #### FDS 6.4.0
 
-###### Enhancements, bug fixes
+###### General Enhancements/Bug Fixes
 
-* Fix bug in reaction divergence causing below ambient temperatures.
+* Fixed bug in reaction divergence causing below ambient temperatures
 
 ###### Inputs
 
