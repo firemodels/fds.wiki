@@ -20,6 +20,8 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * (Kevin) Discuss MPI_FILE_WRITE
 
+* Remove clipping from gas temperature array
+
 ###### Inputs
 
 * IBLANK_SMV logical on MISC.  If .TRUE., Smokeview stores blanking array for obstructions (default is .FALSE.).  This speeds up loading Smokeview significantly, even for moderately sized jobs.
