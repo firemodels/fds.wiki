@@ -28,6 +28,8 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * Add gas phase quantity 'SPECIFIC INTERNAL ENERGY'
 
+* Fixed bug in 'VOLUME FLOW' across multiple meshes
+
 #### FDS 6.3.2 
 
 * Fix an error related to evaporation of fuel droplets. This release is only a minor fix to 6.3.1.
