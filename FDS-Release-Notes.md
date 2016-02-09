@@ -12,6 +12,8 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * Fixed bug in reaction divergence causing below ambient temperatures
 
+* Default Von Neumann stability constraint set to 1 from 0.5.  This should speed up cases where spuriously high turbulent viscosity near edges are causing a severe time step restriction.
+
 ###### Inputs
 
 * IBLANK_SMV logical on MISC.  If .TRUE., Smokeview stores blanking array for obstructions (default is .FALSE.).  This speeds up loading Smokeview significantly, even for moderately sized jobs.
