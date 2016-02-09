@@ -6,6 +6,18 @@ Changes in the maintenance release only involve bug fixes, whereas changes to th
 
 Note that the commit corresponding to a certain release is listed to the left of the release message on the [Releases](https://github.com/firemodels/fds-smv/releases) page, where you can download the binaries for the bundle as well as a tar ball of the project for that commit.
 
+#### FDS 6.4.0
+
+###### Enhancements, bug fixes
+
+* Fix bug in reaction divergence causing below ambient temperatures.
+
+###### Inputs
+
+* IBLANK_SMV logical on MISC.  If .TRUE., Smokeview stores blanking array for obstructions (default is .FALSE.).  This speeds up loading Smokeview significantly, even for moderately sized jobs.
+
+###### Outputs
+
 #### FDS 6.3.2 
 
 * Fix an error related to evaporation of fuel droplets. This release is only a minor fix to 6.3.1.
