@@ -26,6 +26,8 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 ###### Outputs
 
+* Add gas phase quantity 'SPECIFIC INTERNAL ENERGY'
+
 #### FDS 6.3.2 
 
 * Fix an error related to evaporation of fuel droplets. This release is only a minor fix to 6.3.1.
