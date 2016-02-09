@@ -16,7 +16,7 @@
 
 * Remove clipping from gas temperature array
 
-* (Jason) Fixed bug in HVAC bc for leakage vents
+* Fixed bug in HVAC bc for leakage vents. Inflow and outflow boundaries are handled with slightly different logic and the HVAC model was not appropriately selecting the correct set of logic.
 
 ###### Inputs
 
