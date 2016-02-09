@@ -12,7 +12,7 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * Fixed bug in reaction divergence causing below ambient temperatures
 
-* Fixed bug in thermal conductivity for DNS
+* Fixed bugs in thermal conductivity and diffusivity for DNS
 
 * Limit correction to radiative transport equation (RTE_SOURCE_CORRECTION) to 10
 
