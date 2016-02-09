@@ -30,6 +30,8 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * Fixed bug in 'VOLUME FLOW' across multiple meshes
 
+* Fixed bud in 'RADIATIVE HEAT FLUX GAS' across multiple meshes
+
 #### FDS 6.3.2 
 
 * Fix an error related to evaporation of fuel droplets. This release is only a minor fix to 6.3.1.
