@@ -14,7 +14,11 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * Fixed bug in thermal conductivity for DNS
 
+* Limit correction to radiative transport equation (RTE_SOURCE_CORRECTION) to 10
+
 * Default Von Neumann stability constraint set to 1 from 0.5.  This should speed up cases where spuriously high turbulent viscosity near edges are causing a severe time step restriction.
+
+* (Kevin) Discuss MPI_FILE_WRITE
 
 ###### Inputs
 
