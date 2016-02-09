@@ -16,7 +16,7 @@ Note that the commit corresponding to a certain release is listed to the left of
 
 * Limit correction to radiative transport equation (RTE_SOURCE_CORRECTION) to 10
 
-* Default Von Neumann stability constraint set to 1 from 0.5.  This should speed up cases where spuriously high turbulent viscosity near edges are causing a severe time step restriction.
+* Default Von Neumann stability constraint set to 1 from 0.5.  This should speed up cases where spuriously high turbulent viscosity near edges was causing a severe time step restriction.
 
 * (Kevin) Discuss reduction in memory usage for large MPI jobs
 
