@@ -6,33 +6,35 @@
 
 * Fixed bugs in thermal conductivity and diffusivity for DNS
 
-* Limit correction to radiative transport equation (RTE_SOURCE_CORRECTION) to 10
+* Limit correction to radiative transport equation (`RTE_SOURCE_CORRECTION`) to 10
 
 * Default Von Neumann stability constraint set to 1 from 0.5.  This should speed up cases where spuriously high turbulent viscosity near edges was causing a severe time step restriction.
 
-* (Kevin) Discuss reduction in memory usage for large MPI jobs
+* Various structural changes were made to enable FDS to run with thousands of MPI processes. Strong and weak scaling studies were added to the FDS V&V suite and reported in the FDS User's Guide.
 
-* (Kevin) Discuss MPI_FILE_WRITE
+* CPU time usage is no longer reported as part of the diagnostic output in the `CHID.out` file. Instead, wall clock time of the various major subroutines is reported in a new file called `CHID_cpu.csv`. The times are reported as a function of the MPI process, not the mesh. 
 
 * Remove clipping from gas temperature array
 
 * Fixed bug in HVAC bc for leakage vents. Inflow and outflow boundaries are handled with slightly different logic and the HVAC model was not appropriately selecting the correct set of logic.
 
+* Allow `LEAK_AREA` to be a function of compartment pressure via new inputs `LEAK_REFERENCE_PRESSURE` and `LEAK_PRESSURE_EXPONENT`.
+
 ###### Inputs
 
-* Add AUTO_IGNITION_TEMPERATURE to INIT namelist.  This addresses the problem of spurious re-ignition at OPEN boundaries.  You can now set a low AIT near the burner surface to act as an ignition source and set a high AIT elsewhere in the domain to prevent spurious re-ignition.  An example may be found in the [UMD_Line_Burner](https://github.com/firemodels/fds-smv/tree/development/Validation/UMD_Line_Burner/FDS_Input_Files) validation series.
+* Add `AUTO_IGNITION_TEMPERATURE` to `INIT` namelist.  This addresses the problem of spurious re-ignition at OPEN boundaries.  You can now set a low `AIT` near the burner surface to act as an ignition source and set a high AIT elsewhere in the domain to prevent spurious re-ignition.  An example may be found in the [UMD_Line_Burner](https://github.com/firemodels/fds-smv/tree/development/Validation/UMD_Line_Burner/FDS_Input_Files) validation series.
 
-* IBLANK_SMV logical on MISC.  If .FALSE., Smokeview does not store blanking array for obstructions (default is .TRUE.).  IBLANK_SMV=.FALSE. speeds up loading Smokeview significantly, even for moderately sized jobs.
+* `IBLANK_SMV` logical on `MISC`.  If `.FALSE.`, Smokeview does not store blanking array for obstructions (default is `.TRUE.`).  `IBLANK_SMV=.FALSE.` speeds up loading Smokeview significantly, even for moderately sized jobs.
 
 ###### Outputs
 
-* Add gas phase quantity 'SPECIFIC INTERNAL ENERGY'
+* Add gas phase quantity `SPECIFIC INTERNAL ENERGY`
 
-* Fixed bug in 'VOLUME FLOW' across multiple meshes
+* Fixed bug in `VOLUME FLOW` across multiple meshes
 
-* Fixed bug in 'RADIATIVE HEAT FLUX GAS' across multiple meshes
+* Fixed bug in `RADIATIVE HEAT FLUX GAS` across multiple meshes
 
-* Fixed bug in 'HRRPUV REAC'
+* Fixed bug in `HRRPUV REAC`
 
 #### FDS 6.3.2 
 
