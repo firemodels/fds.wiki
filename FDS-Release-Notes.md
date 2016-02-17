@@ -18,7 +18,7 @@
 
 * Fixed bug in HVAC bc for leakage vents. Inflow and outflow boundaries are handled with slightly different logic and the HVAC model was not appropriately selecting the correct set of logic.
 
-* Allow `LEAK_AREA` to be a function of compartment pressure via new inputs `LEAK_REFERENCE_PRESSURE` and `LEAK_PRESSURE_EXPONENT`.
+* Allow `LEAK_AREA` to be a function of compartment pressure via new `ZONE` inputs `LEAK_REFERENCE_PRESSURE` and `LEAK_PRESSURE_EXPONENT`.
 
 ###### Inputs
 
