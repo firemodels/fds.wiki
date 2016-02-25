@@ -80,7 +80,7 @@ $ git checkout HEAD FDS_Source/*.f90 FDS_Compilation/makefile
 
 Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
-##### Staying up-to-date with the central repo
+#### Staying up-to-date with the central repo
 
 I know, I know... the idea of a central repo in Git is blasphemous.  If you're a Git black belt, have some pity for those of us who are bending our brains from the SVN world.
 
