@@ -26,6 +26,8 @@
 
 * `IBLANK_SMV` logical on `MISC`.  If `.FALSE.`, Smokeview does not store blanking array for obstructions (default is `.TRUE.`).  `IBLANK_SMV=.FALSE.` speeds up loading Smokeview significantly, even for moderately sized jobs.
 
+* Add 'RAMP LOSS' to HVAC DUCT input. Multiplies the LOSS by the output of the RAMP. This could be used to specify a variable position damper.
+
 ###### Outputs
 
 * Add gas phase quantity `SPECIFIC INTERNAL ENERGY`
