@@ -8,6 +8,6 @@ Other popular wiki pages include:
 
 [FDS Release Notes](https://github.com/firemodels/fds-smv/wiki/FDS-Release-Notes)
 
-[SMV Release Notes]()
+[SMV Release Notes](https://github.com/firemodels/fds-smv/wiki/Smokeview-Release-Notes)
 
 [Installation Instructions](https://github.com/firemodels/fds-smv/wiki/Installation-Notes)
