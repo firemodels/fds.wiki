@@ -6,7 +6,7 @@ If you are new to the project, a good place to start is [Git Notes: Getting Star
 
 Other popular wiki pages include:
 
-[FDS Release Notes]()
+[FDS Release Notes](https://github.com/firemodels/fds-smv/wiki/FDS-Release-Notes)
 
 [SMV Release Notes]()
 
