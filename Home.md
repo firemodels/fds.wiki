@@ -10,4 +10,4 @@ Other popular wiki pages include:
 
 [SMV Release Notes]()
 
-[Installation Instructions]()
+[Installation Instructions](https://github.com/firemodels/fds-smv/wiki/Installation-Notes)
