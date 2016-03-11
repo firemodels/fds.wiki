@@ -118,7 +118,24 @@ CD into `Utilities/Firebot` and type
 
 ```
 $ nohup ./run_firebot.sh -b branchname &
+[1] 12669
+[rmcdermo@blaze Firebot]$ nohup: appending output to `nohup.out'
+
+```
+
+The terminal will look like it's working and won't give you a command prompt.  Go ahead and hit Enter to get back to a command prompt.  Then type the following and go to lunch.
+
+```
 $ tail -f nohup.out
+Preliminaries:
+     running in: /home/rmcdermo/GitHub/fds-smv_rmcdermo/Utilities/Firebot
+   FDS-SMV repo: /home/rmcdermo/GitHub/fds-smv_rmcdermo
+
+Cleaning
+   run directory
+Building
+   FDS
+      inspection
 ```
 
 Now whenever Firebot completes various stages you will see the results in your terminal window.
