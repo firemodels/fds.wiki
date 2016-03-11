@@ -111,3 +111,14 @@ or
 ```
 $ git push origin --delete test_2809
 ```
+
+#### Running Firebot
+
+CD into `Utilities/Firebot` and type
+
+```
+$ nohup ./run_firebot.sh -b branchname &
+$ tail -f nohup.out
+```
+
+Now whenever Firebot completes various stages you will see the results in your terminal window.
