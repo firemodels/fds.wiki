@@ -5,8 +5,8 @@ The key to getting good answers is doing your homework and then asking good ques
  * Read the [FDS User's Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list).
  * Read the [FDS Technical Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list).
  * Read the [Smokeview User's Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list) (If it is a Smokeview question).
- * Take time to review the example files that are provided with the [FDS installation package](http://firemodels.github.io/fds-smv/downloads.html).  
- * Made sure your documentation and software are up to date.  See [Downloads](http://firemodels.github.io/fds-smv/downloads.html).
+ * Take time to review the example files that are provided with the [FDS installation package](https://pages.nist.gov/fds-smv/downloads.html).  
+ * Made sure your documentation and software are up to date.  See [Downloads](https://pages.nist.gov/fds-smv/downloads.html).
  * Searched the [Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/fds-smv) and [Issues](https://github.com/firemodels/fds-smv/issues) for relevant keywords (has someone else already asked your question, reported your bug?).
 
 When you ask a question, 
@@ -27,7 +27,7 @@ When you ask a question,
 Before you report a problem to the issue tracker you should:
 
 * Search through current issues to see if someone else has reported the problem.
-* Reproduce the problem with the [latest version of FDS and Smokeview](http://firemodels.github.io/fds-smv/downloads.html).
+* Reproduce the problem with the [latest version of FDS and Smokeview](https://pages.nist.gov/fds-smv/downloads.html).
 * Reproduce your problem with a simplified version of your input file.
 
 When you make a report to Issues:
