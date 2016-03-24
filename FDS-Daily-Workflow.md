@@ -182,7 +182,6 @@ export OMP_NUM_THREADS=4
 
 All of the above may look daunting at first, but it will quickly become routine.  You are simply going to do this:
 
-1. ssh into blaze
-2. git remote update
-3. git merge firemodels/development
-4. compile the new code
+1. git remote update
+2. git merge firemodels/development
+3. compile the new code
