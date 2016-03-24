@@ -40,9 +40,9 @@ Close your terminal and reopen it so that new aliases will become active.  Now y
 
 Setting aliases is a one-time thing.  In this section, we will describe what we do on a daily basis.
 
-####Step 0: Get Some Coffee
+####Step 0: Get some coffee
 
-####Step 1: Update Your Repository
+####Step 1: Update your repository
 
 For this example, I will be the user with an account on blaze.
 
@@ -97,4 +97,24 @@ $ git push origin development
 ...
 ```
 
-This is an important step because if and when you find a problem with the code or documentation we would like YOUR help in fixing it.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request (see [Git Notes Topic Branches](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Topic-Branches), which the project maintainers will then evaluate (again, see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
+This is an important step because if and when you find a problem with the code or documentation we would like YOUR help in fixing it.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request (see [Git Notes Topic Branches](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Topic-Branches)), which the project maintainers will then evaluate (again, see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
+
+If all has gone well at this point you can check the status of your repo and see the following:
+
+```
+$ git status -uno
+# On branch development
+nothing to commit (use -u to show untracked files)
+```
+
+Let's now move on to compiling the latest code.
+
+####Step 2: Compile the code
+
+CD into `FDS_Compilation` and do an `ls` (list).  You will see several choices or "platforms" for compiling FDS.
+
+```
+$ cd FDS_Compilation
+$ ls
+...
+```
