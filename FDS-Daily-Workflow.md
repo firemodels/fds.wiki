@@ -17,7 +17,7 @@ $ ssh <hostname>
 Enter password
 ```
 
-Now you are in your home directory.  Open your `.bashrc` file with `vim`.  Type
+Now you are in your home directory.  Open your `.bashrc` file with `vim` (here is a [vi cheat sheet](http://www.lagmonster.org/docs/vi.html)).  Type
 
 ```
 $ vi .bashrc
@@ -31,6 +31,8 @@ alias fds_db="$FDSSMV/FDS_Compilation/intel_linux_64_db/fds_intel_linux_64_db"
 alias fds_dv="$FDSSMV/FDS_Compilation/intel_linux_64_dv/fds_intel_linux_64_dv"
 alias qfds.sh="$FDSSMV/Utilities/Scripts/qfds.sh"
 ```
+
+If you do not have any of these lines, type `i` to enter "insert mode" and copy these lines into your file.  Then type `:wq` to "write" and "quit" the file.
 
 ###Step 0: Get Some Coffee
 
