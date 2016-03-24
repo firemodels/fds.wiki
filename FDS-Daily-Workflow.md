@@ -119,7 +119,7 @@ $ ls
 ...
 ```
 
-If you are no doing development work you probably just want to compile the release target that works by default with `qfds.sh`.  That target is `mpi_intel_linux_64ib`.  The "ib" indicates that you will be running on the "Infiniband" network on blaze.
+If you are not doing development work you probably just want to compile the release target that works by default with `qfds.sh`.  That target is `mpi_intel_linux_64ib`.  The "ib" indicates that you will be running on the "Infiniband" network on blaze.
 
 ```
 $ cd mpi_intel_linux_64ib
