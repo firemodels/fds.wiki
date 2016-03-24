@@ -139,3 +139,5 @@ $ rm *.o *.mod
 $ ./make_fds.sh
 ...
 ```
+
+Note the `./` before `make_fds.sh`.  This says you are running the script from this specific directory.
