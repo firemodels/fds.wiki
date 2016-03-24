@@ -34,6 +34,8 @@ alias qfds.sh="$FDSSMV/Utilities/Scripts/qfds.sh"
 
 If you do not have any of these lines, type `i` to enter "insert mode" and copy these lines into your file.  Then type `:wq` to "write" and "quit" the file.
 
+Close your terminal and reopen it so that new aliases will become active.  Now you will be able to simply type, for example, `fds_db` to run the "debug" version of FDS (once it is compiled, see below).
+
 ###Step 0: Get Some Coffee
 
 ###Step 1: Update Your Repository
