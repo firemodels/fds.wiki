@@ -190,35 +190,7 @@ The options needed to run on multiple cores, etc., can be found by simply typing
 
 ```
 $ qfds.sh
-Usage: qfds.sh [-d directory] [-f repository root] [-n mpi processes per node] [-o nopenmp_threads]
-                 [-q queue] [-p nmpi_processes] [-e fds_command] casename.fds
-
-qfds.sh runs FDS using an executable specified with the -e option or
-from the respository if -e is not specified (the -r option is no longer
-used).  A parallel version of FDS is invoked by using -p to specify the
-number of MPI processes and/or -o to specify the number of OpenMP threads.
-
- -A     - used by timing scripts
- -b     - use debug version of FDS
- -B     - location of background program
- -d dir - specify directory where the case is found [default: .]
- -e exe - full path of FDS used to run case
- -f repository root - name and location of repository where FDS is located
-    [default: /home/rmcdermo/GitHub/fds-smv_rmcdermo]
- -l node1+node2+...+noden - specify which nodes to run job on
- -m m - reserve m processes per node [default: 1]
- -n n - number of MPI processes per node [default: 1]
- -N   - do not use socket or report binding options
- -o o - number of OpenMP threads per process [default: 1]
- -p p - number of MPI processes [default: 1] 
- -q q - name of queue. [default: batch]
-        If queue is terminal then job is run in the foreground on local computer
- -r   - report bindings
- -s   - stop job
- -t   - used for timing studies, run a job alone on a node
- -w time - walltime, where time is hh:mm for PBS and dd-hh:mm:ss for SLURM. [default: 999:0:0]
- -v   - list script used to run case to standard output
-input_file - input file
+...
 ```
 
 ###Summary
