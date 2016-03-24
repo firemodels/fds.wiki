@@ -71,7 +71,7 @@ $ git branch -a
   remotes/origin/development
 ```
 
-If you do not see the output shown above -- most importantly the asterisk next to `development` -- then something in your repo setup.
+If you do not see the output shown above -- most importantly the asterisk next to `development` -- then something went wrong in your repo setup; revisit [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started).
 
 Fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup the development branch firemodels/fds-smv for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).
 
