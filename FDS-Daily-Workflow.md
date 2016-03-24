@@ -4,6 +4,8 @@ In this wiki we will describe how to work within "our system" in the firemodels 
 
 The purpose of this workflow is to keep your repository up-to-date with the latest changes to the development version of FDS.  We expect developers in our group and all collaborators doing research to work with the latest development version of the code.  The build status for the latest version is given here: [Firebot_Build_Staus](https://pages.nist.gov/fds-smv/firebot_status.html).  If the build status is "Build Failure!", you should skip updating for that particular day.
 
+If you are brand new to working on unix/linux systems, it will be very helpful if you do a little homework and get up to speed on some [basic commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).  Note: Be very careful with "rm".  And unless you really know what you are doing, do not type "rm *".  You will be very disappointed.  There is no "undo" from this operation in linux.
+
 ###Step 0: Get Some Coffee
 
 ###Step 1: Update Your Repository
