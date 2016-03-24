@@ -24,3 +24,13 @@ Change directories ("cd") into your repo's directory.  I keep my forked repo in 
 ```
 $ cd GitHub/fds-smv_rmcdermo
 ```
+
+Fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup firemodels/fds-smv for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).
+
+```
+$ git remote update
+Fetching origin
+...
+Fetching firemodels
+...
+```
