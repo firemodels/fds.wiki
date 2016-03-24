@@ -6,6 +6,26 @@ The purpose of this workflow is to keep your repository up-to-date with the late
 
 If you are brand new to working on unix/linux systems, it will be very helpful if you do a little homework and get up to speed on some [basic commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).  Note: Be very careful with `rm`.  And, unless you really know what you are doing, do not type `rm *`.  You will be very disappointed.  There is no "undo" from this operation in linux.
 
+###Adding Aliases to Your .bashrc File
+
+It will be handy to have a couple of aliases established for running different versions of FDS.
+
+If you have not already, open a shell (Terminal on Mac, Putty on Windows) and `ssh` into blaze. Type
+
+```
+$ ssh <hostname>
+Enter password
+```
+
+Now you are in your home directory.  Open your `.bashrc` file with `vim` and make sure your have the following lines.
+
+```
+export FDSSMV=~/<YOUR REPO NAME HERE>
+alias fds_db="$FDSSMV/FDS_Compilation/intel_linux_64_db/fds_intel_linux_64_db"
+alias fds_dv="$FDSSMV/FDS_Compilation/intel_linux_64_dv/fds_intel_linux_64_dv"
+alias qfds.sh="$FDSSMV/Utilities/Scripts/qfds.sh"
+```
+
 ###Step 0: Get Some Coffee
 
 ###Step 1: Update Your Repository
