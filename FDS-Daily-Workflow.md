@@ -111,10 +111,31 @@ Let's now move on to compiling the latest code.
 
 ####Step 2: Compile the code
 
-CD into `FDS_Compilation` and do an `ls` (list).  You will see several choices or "platforms" for compiling FDS.
+CD into `FDS_Compilation` and do an `ls`.  You will see several choices or "platforms" for compiling FDS.
 
 ```
 $ cd FDS_Compilation
 $ ls
+...
+```
+
+If you are no doing development work you probably just want to compile the release target that works by default with `qfds.sh`.  That target is `mpi_intel_linux_64ib`.  The "ib" indicates that you will be running on the "Infiniband" network on blaze.
+
+```
+$ cd mpi_intel_linux_64ib
+```
+
+Now do an `ls` of this directory.  The first time you enter into this directory you will only see this
+
+```
+$ ls
+make_fds.sh
+```
+
+The `make_fds.sh` script is what you run to compile the code.  Once the code is compiled this directory will be populated with object and module files (*.o and *.mod).  To do a "clean" compile of the code on a daily basis you will need to remove these files before compiling.  So, usually you will now type the following two commands.  The `rm` command can be omitted the first time you compile.  But generally it is better to do a clean compile.
+
+```
+$ rm *.o *.mod
+$ ./make_fds.sh
 ...
 ```
