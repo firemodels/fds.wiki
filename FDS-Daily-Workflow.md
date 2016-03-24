@@ -36,9 +36,13 @@ If you do not have any of these lines, type `i` to enter "insert mode" and copy 
 
 Close your terminal and reopen it so that new aliases will become active.  Now you will be able to simply type, for example, `fds_db` to run the "debug" version of FDS (once it is compiled, see below).
 
-###Step 0: Get Some Coffee
+###Daily Workflow
 
-###Step 1: Update Your Repository
+Setting aliases is a one-time thing.  In this section, we will describe what we do on a daily basis.
+
+####Step 0: Get Some Coffee
+
+####Step 1: Update Your Repository
 
 For this example, I will be the user with an account on blaze.
 
