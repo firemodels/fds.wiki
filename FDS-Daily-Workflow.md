@@ -59,7 +59,7 @@ Change directories ("cd") into your repo's directory.  I keep my forked repo in 
 $ cd GitHub/fds-smv_rmcdermo
 ```
 
-Fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup firemodels/fds-smv for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).
+Fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup the development branch firemodels/fds-smv for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).
 
 ```
 $ git remote update
@@ -68,3 +68,12 @@ Fetching origin
 Fetching firemodels
 ...
 ```
+
+Merge any changes from firemodels into your local repo.
+
+```
+$ git merge firemodels/development
+...
+```
+
+Push these changes to your forked repo on GitHub so that this repo also stays up-to-date.  This is important because if and when you find a problem with the code or documentation we would like YOUR help in fixing the problem.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request, which the project maintainers will then evaluate (again, see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
