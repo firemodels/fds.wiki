@@ -3,3 +3,17 @@
 In this wiki we will describe how to work within "our system" in the firemodels group.  As a prerequisite, read the [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started) wiki.  Here we will assume you have forked the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) repository to `<yourname>/fds-smv` and have cloned your repo to your local account on our linux cluster "blaze".
 
 The purpose of this workflow is to keep your repository up-to-date with the latest changes to the development version of FDS.  We expect developers in our group and all collaborators doing research to work with the latest development version of the code.  The build status for the latest version is given here: [Firebot_Build_Staus](https://pages.nist.gov/fds-smv/firebot_status.html).  If the build status is "Build Failure!", you should skip updating for that particular day.
+
+###Step 0: Get Some Coffee
+
+###Step 1: Update Your Repository
+
+For this example, I will be the "user" with an account on blaze.
+
+If you have not already, open a shell (Terminal on Mac, Putty on Windows) and ssh into blaze.
+
+Change directories ("cd") into your repo's directory.  I keep my forked repo in `~/GitHub/fds-smv_rmcdero/`.  So, I type
+
+```
+$ cd GitHub/fds-smv_rmcdermo
+```
