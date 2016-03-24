@@ -10,9 +10,14 @@ If you are brand new to working on unix/linux systems, it will be very helpful i
 
 ###Step 1: Update Your Repository
 
-For this example, I will be the "user" with an account on blaze.
+For this example, I will be the user with an account on blaze.
 
-If you have not already, open a shell (Terminal on Mac, Putty on Windows) and ssh into blaze.
+If you have not already, open a shell (Terminal on Mac, Putty on Windows) and `ssh` into blaze. Type
+
+```
+$ ssh <hostname>
+Enter password
+```
 
 Change directories ("cd") into your repo's directory.  I keep my forked repo in `~/GitHub/fds-smv_rmcdero/`.  So, I type
 
