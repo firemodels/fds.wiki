@@ -171,3 +171,21 @@ Fire Dynamics Simulator
 
  Hit Enter to Escape...
 ```
+
+Notice here that the number of OpenMP threads is set to 4.  If you see a number here you did not explicitly set or if the number of threads is different than you expect, make sure your have the following line in either your `.bashrc` file:
+
+```
+export OMP_NUM_THREADS=4
+```
+
+###Summary
+
+All of the above may look daunting at first, but it will quickly become routine.  You are simply going to do this:
+
+1. ssh into blaze
+
+2. git remote update
+
+3. git merge firemodels/development
+
+4. compile the new code
