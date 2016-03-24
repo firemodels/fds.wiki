@@ -17,7 +17,13 @@ $ ssh <hostname>
 Enter password
 ```
 
-Now you are in your home directory.  Open your `.bashrc` file with `vim` and make sure your have the following lines.
+Now you are in your home directory.  Open your `.bashrc` file with `vim`.  Type
+
+```
+$ vi .bashrc
+```
+
+and make sure your have the following lines.
 
 ```
 export FDSSMV=~/<YOUR REPO NAME HERE>
