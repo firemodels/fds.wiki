@@ -76,4 +76,11 @@ $ git merge firemodels/development
 ...
 ```
 
-Push these changes to your forked repo on GitHub so that this repo also stays up-to-date.  This is important because if and when you find a problem with the code or documentation we would like YOUR help in fixing the problem.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request, which the project maintainers will then evaluate (again, see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
+Push these changes to your forked repo on GitHub so that this repo also stays up-to-date.
+
+```
+$ git push origin development
+...
+```
+
+This is an important step because if and when you find a problem with the code or documentation we would like YOUR help in fixing it.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request, which the project maintainers will then evaluate (again, see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
