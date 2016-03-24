@@ -186,12 +186,7 @@ One both blaze and burn you can submit jobs to the queueing system via
 $ qfds.sh [options] job_name.fds
 ```
 
-The options needed to run on multiple cores, etc., can be found by simply typing `qfds.sh` at the command line:
-
-```
-$ qfds.sh
-...
-```
+The options needed to run on multiple cores, etc., can be found by simply typing `qfds.sh` without any arguments at the command line.
 
 ###Summary
 
