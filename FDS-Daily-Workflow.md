@@ -19,7 +19,7 @@ $ ssh <hostname>
 Enter password
 ```
 
-Change directories ("cd") into your repo's directory.  I keep my forked repo in `~/GitHub/fds-smv_rmcdero/`.  So, I type
+Change directories ("cd") into your repo's directory.  I keep my forked repo in `~/GitHub/fds-smv_rmcdermo/`.  So, I type
 
 ```
 $ cd GitHub/fds-smv_rmcdermo
