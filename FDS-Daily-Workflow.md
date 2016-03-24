@@ -59,6 +59,20 @@ Change directories ("cd") into your repo's directory.  I keep my forked repo in 
 $ cd GitHub/fds-smv_rmcdermo
 ```
 
+First, make sure you are on the development branch of your repo.  Type
+
+```
+$ git branch -a
+* development
+  remotes/firemodels/development
+  remotes/firemodels/gh-pages
+  remotes/firemodels/nist-pages
+  remotes/origin/HEAD -> origin/development
+  remotes/origin/development
+```
+
+If you do not see the output shown above---most importantly the asterisk next to `development`---then something is wrong.  Get help.
+
 Fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup the development branch firemodels/fds-smv for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).
 
 ```
