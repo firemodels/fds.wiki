@@ -141,3 +141,33 @@ $ ./make_fds.sh
 ```
 
 Note the `./` before `make_fds.sh`.  This says you are running the script from this specific directory.
+
+If you need to do any development or debug work, you will have to compile the debug (_db) or development (_dv) versions of the code.  CD up one level, `cd ..`, and back down into whichever target you want to compile.  I usually work with the (_dv) version because this version compiles reasonably fast and yet still runs reasonably fast.  If I am debugging pesky errors that I cannot find with fds_dv then I will resort to the _db version.  The process for compiling each of these versions is the same:
+
+```
+$ cd intel_linux_64_dv
+$ rm *.o *.mod
+$ ./make_fds.sh
+...
+```
+
+Now, because of the alias we set up, you can run `fds_dv` in the foreground:
+
+```
+$ fds_dv
+
+Fire Dynamics Simulator
+
+ Current Date     : March 24, 2016  11:07:23
+ Version          : FDS 6.4.0
+ Revision         : Git-r8-483-gaf5fec1
+ Revision Date    : Thu Mar 24 10:25:02 2016 -0400
+ Compilation Date : Mar 24, 2016  11:03:09
+
+ MPI Disabled
+ OpenMP Enabled; Number of OpenMP Threads:   4
+
+ Consult FDS Users Guide Chapter, Running FDS, for further instructions.
+
+ Hit Enter to Escape...
+```
