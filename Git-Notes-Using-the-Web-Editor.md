@@ -1,3 +1,3 @@
-This is a link to a video tutorial on using GitHub's web-based editor to generate a pull request for files in the FDS-SMV project.
+This is a link to a video by [Bryan Klein]() of [Thunderhead Engineering]() on using GitHub's web-based editor to generate a pull request for files in the FDS-SMV project.
 
-[Video](https://www.youtube.com/watch?v=wAwekQwZP4U&feature=youtu.be)
+[How To Quickly Make Changes to FDS-SMV Manuals on GitHub](https://www.youtube.com/watch?v=wAwekQwZP4U&feature=youtu.be)
