@@ -32,7 +32,7 @@
 
 * Add `RAMP LOSS` to HVAC DUCT input. Multiplies the LOSS by the output of the RAMP. This could be used to specify a variable position damper.
 
-* Add `RAMP_CHI_R` on `REAC` line to time variation of radiative fraction
+* Add `RAMP_CHI_R` on `REAC` line for time variation of radiative fraction
 
 ###### Outputs
 
