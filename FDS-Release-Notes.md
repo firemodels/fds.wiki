@@ -8,6 +8,8 @@
 
 * Limit correction to radiative transport equation (`RTE_SOURCE_CORRECTION`) to 10
 
+* `RTE_SOURCE_CORRECTION` has been made global, so there is a single value, even for multi-mesh calculations (previously RTE correction was done mesh by mesh)
+
 * Default Von Neumann stability constraint set to 1 from 0.5.  This should speed up cases where spuriously high turbulent viscosity near edges was causing a severe time step restriction.
 
 * Various structural changes were made to enable FDS to run with thousands of MPI processes. Strong and weak scaling studies were added to the FDS V&V suite and reported in the FDS User's Guide.
