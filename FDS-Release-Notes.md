@@ -4,6 +4,8 @@
 
 * Fixed bug in reaction divergence causing below ambient temperatures
 
+* Fixed bug in species boundedness correction for complex chemistry; this bug was affecting the simple CO mechanism used for Smyth Slot Burner and NIST RSE 1994 validation cases
+
 * Fixed bugs in thermal conductivity and diffusivity for DNS
 
 * Limit correction to radiative transport equation (`RTE_SOURCE_CORRECTION`) to 10
