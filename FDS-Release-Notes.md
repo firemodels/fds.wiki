@@ -4,7 +4,7 @@
 
 * Fixed bug in reaction divergence causing below ambient temperatures
 
-* Fixed bug in species boundedness correction for complex chemistry; this bug was affecting the simple CO mechanism used for Smyth Slot Burner and NIST RSE 1994 validation cases
+* Fixed bug in species boundedness correction for complex chemistry; this bug was affecting the simple CO mechanism used for Smyth Slot Burner and NIST RSE 1994 validation cases; the Arrhenius constant for the forward CO reaction in the modified Andersen mechanism was recalibrated against the Smyth DNS case with multiple grid resolutions
 
 * Fixed bugs in thermal conductivity and diffusivity for DNS
 
