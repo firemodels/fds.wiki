@@ -1,4 +1,4 @@
-## Notes on how to set up and run the MPI version of FDS on Mac OS X.
+## Notes on how to install Open MPI on Mac OS X.
 
 ### Option 1: Installing Open MPI from precompiled binaries
 
