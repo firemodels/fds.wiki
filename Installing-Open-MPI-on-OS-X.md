@@ -1,5 +1,3 @@
-## Notes on how to install Open MPI on Mac OS X.
-
 ### Option 1: Installing Open MPI from precompiled binaries
 
 1. [Download](https://bintray.com/nist-fire-research/releases/Open_MPI) the latest 64-bit compiled version of the Open MPI libraries for OS X ( version 1.8.3 ).
