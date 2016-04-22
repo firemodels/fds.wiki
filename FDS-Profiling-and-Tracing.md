@@ -35,7 +35,7 @@ cd /home/mcgratta/.../working_directory
 export SCOREP_ENABLE_TRACING=false
 export SCOREP_ENABLE_PROFILING=true
 export SCOREP_EXPERIMENT_DIRECTORY=my_profile
-export SCOREP_FILTERING_FILE=$FDSSMV/Utilities/Profiling/scorep_include.filt
+export SCOREP_FILTERING_FILE=''
 export SCOREP_TOTAL_MEMORY=500MB
 echo `date`
 echo "Input file: case_name.fds"
@@ -43,7 +43,7 @@ echo " Directory: `pwd`"
 echo "      Host: `hostname`"
 /shared/openmpi_64ib/bin/mpirun --report-bindings --bind-to socket --map-by socket -np 8 /home/mcgratta/FDS-SMV/FDS_Compilation/mpi_intel_linux_64ib_scorep/fds_mpi_intel_linux_64ib_scorep case_name.fds
 ```
-The `SCOREP` environment variables indicate whether to do a profile or a trace, the name of the directory (under the working directory) to store the results, a filter file, and the amount of memory required to perform the operation. The `SCOREP_FILTERING_FILE` contains a list of the FDS routines to include in the profile or trace. Currently, the list includes the major subroutines called from the main routine.
+The `SCOREP` environment variables indicate whether to do a profile or a trace, the name of the directory (under the working directory) to store the results, a filter file, and the amount of memory required to perform the operation. The `SCOREP_FILTERING_FILE` contains a list of the FDS routines to include in the profile or trace.  However, when you first do a profile, leave out the 
 
 Execute the script
 ```
@@ -53,7 +53,11 @@ and after the job finishes, type
 ```
 scorep-score -r my_profile/profile.cubex
 ```
-and you will see a summary of the CPU time usage. In particular, you will see the `SCOREP_TOTAL_MEMORY` required to perform a trace, which is described next.
+and you will see a summary of the CPU time usage for all routines. Issue the command
+```
+scorep-score -f $FDSSMV/Utilities/Profiling/scorep_include.filt profile/profile.cubex
+```
+and you will see a profile of only those routines listed in the file `$FDSSMV/Utilities/Profiling/scorep_include.filt`. In particular, you will see the `SCOREP_TOTAL_MEMORY` required to perform a trace of those same routines, which is described next.
 
 ### Tracing
 
@@ -65,5 +69,5 @@ export SCOREP_EXPERIMENT_DIRECTORY=my_trace
 export SCOREP_FILTERING_FILE=$FDSSMV/Utilities/Profiling/scorep_include.filt
 export SCOREP_TOTAL_MEMORY=27MB
 ```
-The total memory required is obtained from the profiling. Run the case again, and now you will have a file in the directory `my_trace` called `traces.otf2`. The suffix `otf2` (Open Trace Format 2) is a commonly used file format for event traces. There are a variety of visualization tools available that can read and graphically display the event timeline which helps identify bottlenecks in the code execution.
+The `SCOREP_FILTERING_FILE` contains a list of the major subroutines called from the main routine. These are the routines that we want to trace; that is, get a time history of when each MPI process begins and ends that particular routine. The total memory required is obtained from the profiling. Run the case again, and now you will have a file in the directory `my_trace` called `traces.otf2`. The suffix `otf2` (Open Trace Format 2) is a commonly used file format for event traces. There are a variety of visualization tools available that can read and graphically display the event timeline which helps identify bottlenecks in the code execution.
 
