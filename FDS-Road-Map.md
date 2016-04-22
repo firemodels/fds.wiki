@@ -168,7 +168,7 @@ FDS is written in Fortran 2003. Both OpenMP and MPI are implemented in a single 
 
 The International Forum of Fire Research Directors (FORUM) has identified  the ability to determine the relationship between aspects of a buildings design and the safety of building occupants as one of the top five research priorities.  For whole building analysis, environmental control systems are a major contributor to the movement of toxic combustion products through a building.  FDS 6 will be released with a first generation HVAC model as a first step in assessing the impact of HVAC systems on smoke movement.  Further development will be needed to account for control system behavior, transport delay of species, combustion within HVAC systems, deposition of aerosols, and to support modeling of in-duct, fire detection systems.
 
-*Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks. Priority: Medium.*
+*Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks, accounting for transport delays and mass storage in ducts. Priority: Medium.*
 
 *Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks.*
 
