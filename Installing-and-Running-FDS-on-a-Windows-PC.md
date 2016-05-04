@@ -27,7 +27,7 @@ To run the MPI version of FDS, you need to have administrator privileges on the 
    mpiexec -hosts 2 <my_machine> 1 <other_machine> 1 test_mpi
    ```
 
-   If you get a message like "credentials  for user-PC\username rejected connecting to userPC" tey running the following command:
+   If you get a message like "credentials  for user-PC\username rejected connecting to userPC", run the following command:
    ```
    mpiexec -register
    ```
