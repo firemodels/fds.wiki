@@ -158,3 +158,14 @@ $ ./make_fds.sh
 ```
 
 Obviously, if the code does not compile, fix the errors and repeat.  But in debug you may also get unused variable warnings.  Make sure you fix these too before going on.
+
+Next, compile the MPI release version.  Again, from the top level do
+
+```
+$ cd FDS_Compilation/mpi_intel_linux_64ib
+$ rm *.o *.mod
+$ ./make_fds.sh
+...
+```
+
+This will take a little longer to compile.  Notice that we are compiling the "infiniband" (ib) version of the code.  The network must be the same as the network in `/Utilities/Scripts/qfds.sh`.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
