@@ -169,3 +169,15 @@ $ ./make_fds.sh
 ```
 
 This will take a little longer to compile.  Notice that we are compiling the "infiniband" (ib) version of the code.  The network must be the same as the network in `/Utilities/Scripts/qfds.sh`.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
+
+Step 2: Check queue status and launch cases.
+
+To check queue status do `qstat` at the terminal command line.  If the cluster looks reasonably open go ahead and launch cases.  CD into the Verification/scripts directory and type
+
+```
+$ cd Verification/scripts/
+$ ./Run_FDS_Cases.sh
+...
+```
+
+Now do another `qstat` and you should see all the cases either in Q status or R status for "running".
