@@ -145,3 +145,14 @@ Now whenever Firebot completes various stages you will see the results in your t
 #### Running FDS_Cases.sh
 
 The list of cases in the FDS verification suite is in `Verification/FDS_Cases.sh`.  There are a few reasons why you may want to utilize this list for testing your pull request.  First, if you do your development on a machine other than `blaze` (I use `burn` or my laptop most of the time), it is a hassle to migrate your branch over to `blaze` for a full Firebot session.  Next, if your changes would pass a build, FDS run, and Matlab plot, then it should be reasonable to merge and let the full Firebot run overnight.  Last, it may be that you only want to run a subset of the cases, in which case you could comment out other cases in `FDS_Case.sh`, or modify `scripts/Run_FDS_Cases.sh` (which we will talk about next) to run your select cases.
+
+The downside of using `Run_FDS_Cases.sh` is that there are few things you must do manually, but these are really not too onerous.
+
+Step 1: Do a clean compile of both debug and MPI release versions of the code.  From the top level of the repo do
+
+```
+$ cd FDS_Compilation/intel_linux_64_db
+$ rm *.o *.mod
+$ ./make_fds.sh
+...
+```
