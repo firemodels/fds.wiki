@@ -156,3 +156,5 @@ $ rm *.o *.mod
 $ ./make_fds.sh
 ...
 ```
+
+Obviously, if the code does not compile, fix the errors are repeat.  But in debug you may also catch unused variable warnings.  Make sure you fix these too before going on.
