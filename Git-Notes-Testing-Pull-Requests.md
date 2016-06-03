@@ -181,3 +181,7 @@ $ ./Run_FDS_Cases.sh
 ```
 
 Now do another `qstat` and you should see all the cases either in Q status or R status for "running".
+
+Step 3: Check for errors and numerical instabilities.
+
+Once all the cases have cleared the queue (this may take an hour or several hours, depending on your system and how full the queue was to start with) you need to check for "forrtl" errors and "Numerical Instability" stops.
