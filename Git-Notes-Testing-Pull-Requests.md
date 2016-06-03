@@ -157,4 +157,4 @@ $ ./make_fds.sh
 ...
 ```
 
-Obviously, if the code does not compile, fix the errors are repeat.  But in debug you may also catch unused variable warnings.  Make sure you fix these too before going on.
+Obviously, if the code does not compile, fix the errors and repeat.  But in debug you may also get unused variable warnings.  Make sure you fix these too before going on.
