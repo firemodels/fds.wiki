@@ -222,7 +222,8 @@ Step 5. Check verification error tolerances
 The output for each quantitative verification check is documented in a table that gets printed in the FDS Verification Guide.  There is a "Yes" or "No" column telling you whether the case passed the error tolerance metric.  You can either visually scan the file or grep for "No" in the last column of the table.  From the top level of the repo do
 
 ```
-$ grep ' No ' Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/Scatterplots/verification_statistics.tex
+$ cd Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/Scatterplots/
+$ grep ' No ' verification_statistics.tex
 ```
 
 If everything has passed, you are OK to merge the pull request!
