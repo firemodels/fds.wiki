@@ -5,7 +5,7 @@
 These instructions assume that you cloned your repo using https (not ssh).
 
 #### Using A Personal Access Token
-1. Download and install the [windows credential store software](http://gitcredentialstore.codeplex.com/) .  
+1. Download and install the [windows credential store software](https://github.com/Microsoft/Git-Credential-Manager-for-Windows) .  
 2. Run the software you just installed.  You only need to do this once.
 3. Go to your github settings page and [create a personal access token](https://github.com/settings/tokens) . Make sure you save this token for when you need to set up 2 factor authentication on other computers.
 4. The first time you need to authenticate with your git repo (typically when you do a push) the credential software will ask you for your user name and password.  Use the access token you created in step 3 for the password.  From now on you should not need to enter your user name or password.
