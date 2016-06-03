@@ -114,7 +114,7 @@ $ git push origin --delete test_2809
 
 #### Running Firebot
 
-I have only successfully run a *complete* Firebot session from the machine `blaze.el.nist.gov`.  In the next section, we will discuss a truncated run script for only testing FDS cases, which might be sufficient for testing the pull request.
+I have only successfully run a *complete* Firebot session from the machine `blaze.el.nist.gov`.  In the next section, we will discuss a truncated run script for only testing FDS cases, which might be sufficient for testing the pull request.  In the mean time, I assume you are on `blaze` and within your FDS-SMV repo.
 
 CD into `Utilities/Firebot` and type
 
