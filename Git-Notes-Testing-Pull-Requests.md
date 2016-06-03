@@ -223,7 +223,7 @@ The output for each quantitative verification check is documented in a table tha
 
 ```
 $ cd Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/Scatterplots/
-$ grep ' No ' verification_statistics.tex
+$ grep ' No ' ./verification_statistics.tex
 ```
 
 If everything has passed, you are OK to merge the pull request!
