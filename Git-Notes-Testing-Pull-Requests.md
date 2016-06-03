@@ -184,4 +184,15 @@ Now do another `qstat` and you should see all the cases either in Q status or R 
 
 Step 3: Check for errors and numerical instabilities.
 
-Once all the cases have cleared the queue (this may take an hour or several hours, depending on your system and how full the queue was to start with) you need to check for "forrtl" errors and "Numerical Instability" stops.
+Once all the cases have cleared the queue (this may take an hour or several hours, depending on your system and how full the queue was to start with) you need to check for "forrtl" errors and "Numerical Instability" stops.  Assuming you are in the `Verification/scripts/` directory, do
+
+```
+$ cd ..
+$ grep forrtl */*.err
+$ grep Numerical */*.out
+```
+
+Hopefully, you don't get any messages.  If you do, obviously, fix those cases before you proceed.
+
+Step 4: Run Matlab verification script
+
