@@ -8,6 +8,10 @@
 
 * Fix bug related to discontinuity of HRR after restart.
 
+* Fix bug related to specific location leakage where LEAK_ENTHALPY=.TRUE.
+
+* Add HVAC quantities to the restart file
+
 #### FDS 6.4.0
 
 ###### General Enhancements/Bug Fixes
