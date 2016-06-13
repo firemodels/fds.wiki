@@ -1,3 +1,13 @@
+#### FDS 6.5.0
+
+###### General Enhancements/Bug Fixes
+
+* Include computation of baroclinic torque term in the pressure iteration scheme. A number of users have reported numerical instabilities when simulating fires in long, sealed tunnels. The cause of the instabilities has been a mismatch in the pressure field that is solved for in the Poisson equation and the lagged pressure of the baroclinic term. 
+
+* Input parameters added to iterate the radiation solver for multiple mesh cases, but no change in functionality has been made.
+
+* Fix bug related to discontinuity of HRR after restart.
+
 #### FDS 6.4.0
 
 ###### General Enhancements/Bug Fixes
