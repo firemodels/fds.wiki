@@ -75,15 +75,161 @@ You only need to commit these `_HGL.input` scripts to the repository. The `layer
 
 As we mentioned before, the easiest thing to do when adding validation cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_validation_dataplot_inputs.csv`.  All the examples you could need are there in the spreadsheet. The entries are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. 
 
-To best understand all of the columns in the file `FDS_validation_dataplot_inputs.csv`, just use an existing line as an example. Each line names the experimental data file, the FDS data file, and the various plot parameters. 
+To best understand all of the columns in the file `FDS_validation_dataplot_inputs.csv`, just use an existing line as an example. Each line names the experimental data file, the FDS data file, and the various plot parameters. A short explanation of the columns is listed below.
 
 The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Validation directory_.  In our case, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically by scripts that run each night.
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
-### Accuracy Metrics
-
 Each line of the `FDS_validation_dataplot_inputs.csv` file produces a single plot with one or more pairs of curves that are to be compared. The difference between each pair of curves produces a single point on a single scatter plot for the given output quantity of interest.
+
+***switch_id***
+
+Code that indicates whether the row is to skipped (s), processed (d), or is a follow-up to the previous row (f).
+
+***Dataname***
+
+A text string that would appear in the legend of the scatter plots.
+
+***d1_Filename*** 
+
+Name of the file where the experimental data is stored.
+
+***d1_Col_Name_Row***
+
+Row in the experimental data file where the column names are listed.
+
+***d1_Data_Row***
+
+Row in the experimental data file where the data values start.
+
+***d1_Ind_Col_Name***
+
+Column name of the independent variable for the plot.
+
+***d1_Dep_Col_Name***
+
+Column name of the dependent variable for the plot.
+
+***d1_Key***
+
+Text string for the experimental data in the plot legend.
+
+***d1_Style***
+
+Matlab symbol indicating the style of the plot curve for the experimental data.
+
+***d1_Start and d1_End***
+
+Time to start and stop plotting the experimental curve.
+
+***d1_Tick***
+
+Rarely used, leave blank.
+
+***d1_Comp_Start and d1_Comp_End***
+
+Time to start and stop compiling accuracy statistics for experimental data.
+
+***d1_Initial_Value***
+
+The initial value of the experimental data, usually 0.
+
+***d2_Filename*** 
+
+Name of the file where the FDS data is stored.
+
+***d2_Col_Name_Row***
+
+Row in the FDS output file where the column names are listed.
+
+***d2_Data_Row***
+
+Row in the FDS output file where the data values start.
+
+***d2_Ind_Col_Name***
+
+Column name of the independent variable for the plot.
+
+***d2_Dep_Col_Name***
+
+Column name of the dependent variable for the plot.
+
+***d2_Key***
+
+Text string for the FDS output in the plot legend.
+
+***d2_Style***
+
+Matlab symbol indicating the style of the plot curve for the FDS output.
+
+***d2_Start and d2_End***
+
+Time to start and stop plotting the FDS curve.
+
+***d2_Tick***
+
+Rarely used, leave blank.
+
+***d2_Comp_Start and d2_Comp_End***
+
+Time to start and stop compiling accuracy statistics for FDS output.
+
+***d2_Initial_Value***
+
+The initial value of the FDS output, usually 0.
+
+***Plot_Title***
+
+Text string that appears on the plot.
+
+***Ind_Title***
+
+Label for independent axis of the plot.
+
+***Dep_Title***
+
+Lable for dependent axis of the plot.
+
+***Min_Ind, Max_Ind, Scale_Ind***
+
+Minimum, maximum value and scaling factor for independent axis.
+
+***Min_Dep, Max_Dep, Scale_Dep***
+
+Minimum, maximum value and scaling factor for dependent axis.
+
+***Flip_Axis***
+
+yes or no as to whether to put the independent variable on the vertical axis.
+
+***Title_Position***
+
+Relative x,y position of the start of the title string on the plot.
+
+***Key_Position***
+
+Location of the plot legend, in terms of compass settings.
+
+***Legend_XYWidthHeight***
+
+Leave blank
+
+***Paper_Width_Factor***
+
+Usually 1, but larger for cases where the plot legend is placed outside the plot.
+
+***VerStr_Filename***
+
+Name of the file containing the FDS version string. 0 if no file exists.
+
+***Plot_Type***
+
+linear, semilogx, semilogy, loglog
+
+***Plot_Filename***
+
+Name and directory of the PDF plot file.
 
 ***Quantity***
 
