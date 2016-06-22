@@ -12,6 +12,8 @@
 
 * Add HVAC quantities to the restart file
 
+* Improve method of interpolating particle drag onto grid for use in momentum equation. In the past, the drag was applied at the nearest cell face, whereas now the drag is linearly interpolated onto two nearest cell faces.
+
 #### FDS 6.4.0
 
 ###### General Enhancements/Bug Fixes
