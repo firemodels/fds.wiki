@@ -1,5 +1,5 @@
 Release notes for Smokeview
 
-[Smokeview 6.3.7 release notes - June 13, 2016 (Git-r11-0-g8be864b)](https://pages.nist.gov/fds-smv/smv_readme.html)
+[Smokeview 6.3.8 release notes - June 22, 2016 (Git-r13-5-gec73757)](https://pages.nist.gov/fds-smv/smv_readme.html)
 
 [downloads](https://pages.nist.gov/fds-smv/downloads.html)
