@@ -47,14 +47,7 @@ Wall_Fires
 
 ####Adding a submodule to an existing repo
 
-If you are the first to add the submodule to the project, follow the instructions in [Pro Git on adding submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  Basically, you need to be at the root level of the repo and do
-
-```
-$git submodule add git@github.com:<username>/<reponame>.git Path-To-Submodule-Directory
-...
-```
-
-For example, suppose we are adding the MaCFP submodule for the first time to the FDS super project.  We would do
+If you are the first to add the submodule to the project, follow the instructions in [Pro Git on adding submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  One of the tricks is that you need to be at the root level of the super project.  Then, suppose we are adding the MaCFP submodule for the first time to the FDS super project, for example.  We would do
 
 ```
 $git submodule add git@github.com:MaCFP/macfp-db.git Validation/Submodules/macfp-db
