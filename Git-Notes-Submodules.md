@@ -16,9 +16,9 @@ How you initially set up the submodule depends on whether you are cloning the FD
 
 **NOTE:** SSH keys will be required because that is how we initially cloned the submodule and that is how the URL is stored in the `.gitmodules` file.  Instructions for generating SSH keys are given [here](https://help.github.com/articles/generating-ssh-keys/).  Make sure to select your specific platform in the upper-left.  If using SmartGit on Windows, you may need to skip Step 3 (reported by Jason Floyd).
 
-####Fresh setup
+####Fresh FDS setup
 
-If you are starting a [brand new repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
+If you are starting a [brand new FDS repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
 
 ```
 $ git clone --recursive git@github.com:<username>/fds-smv.git repo_name
@@ -46,6 +46,20 @@ Wall_Fires
 ```
 
 ####Adding a submodule to an existing repo
+
+If you are the first to add the submodule to the project, follow the instructions in [Pro Git on adding submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  Basically, you need to be at the root level of the repo and do
+
+```
+$git submodule add git@github.com:<username>/<reponame>.git Path-To-Submodule-Directory
+...
+```
+
+For example, suppose we are adding the MaCFP submodule for the first time to the FDS super project.  We would do
+
+```
+$git submodule add git@github.com:MaCFP/macfp-db.git Validation/Submodules/macfp-db
+...
+```
 
 If your super project repo already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo, as usual.
 
