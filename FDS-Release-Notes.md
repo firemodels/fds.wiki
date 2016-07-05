@@ -1,3 +1,9 @@
+#### FDS 6.5.1 
+
+* Eliminate spurious motion at mesh boundary where grid resolution changes.
+
+* Ensure VOLUME_FLOW consistent with PARABOLIC profile.
+
 #### FDS 6.5.0
 
 ###### General Enhancements/Bug Fixes
