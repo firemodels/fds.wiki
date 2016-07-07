@@ -1,5 +1,7 @@
 #### FDS 6.5.1 
 
+* Fix bug in Windows installation which fails on non-English versions of Windows.
+
 * Eliminate spurious motion at mesh boundary where grid resolution changes.
 
 * Ensure VOLUME_FLOW consistent with PARABOLIC profile.
