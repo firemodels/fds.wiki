@@ -4,12 +4,12 @@ $ git log --grep='adding time average'
 commit a5d22ac75bc4ded09ce26007efb2e7a6d026d540
 Author: RIO4FDS <arquitetojulio@gmail.com>
 Date:   Fri Jun 26 13:44:45 2015 +0000|
-|    adding time average output option in fds2ftmi
+    adding time average output option in fds2ftmi
 ```
 Then you can checkout that particular revision of the repository:
 ```
 $ git checkout a5d22ac
-``
+```
 
 | SVN Rev | user | date | commit message |
 | ------- | ---- | ---- | -------------- |
@@ -20612,4 +20612,3 @@ $ git checkout a5d22ac
 | r11 | bryanwklein | 2007-05-01 17:26:47 -0400 (Tue, 01 May 2007) | 1 line  Initial Commit of FDS_4 Source. |
 | r10 | bryanwklein | 2007-05-01 17:24:19 -0400 (Tue, 01 May 2007) | 1 line  Initial Commit of FDS_5 Source. |
 | r7 | bryanwklein | 2007-05-01 17:17:11 -0400 (Tue, 01 May 2007) | 1 line  Created directory FDS/trunk |
-| |
