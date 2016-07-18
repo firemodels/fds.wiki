@@ -11,7 +11,7 @@ Then you can checkout that particular revision of the repository:
 $ git checkout a5d22ac
 ```
 
-| svn    | user | date | commit message |
+| svn    | user        | date                                         | commit message                                                  |
 | ------ | ----------- | -------------------------------------------- | --------------------------------------------------------------- |
 | r23003 | fds.firebot | 2015-06-28 21:56:39 -0400 (Sun, 28 Jun 2015) | 1 line  Firebot: Bump SVN revision of FDS guides and FDS source |
 | r23001 | fds.firebot | 2015-06-27 21:56:19 -0400 (Sat, 27 Jun 2015) | 1 line  Firebot: Bump SVN revision of FDS guides and FDS source |
