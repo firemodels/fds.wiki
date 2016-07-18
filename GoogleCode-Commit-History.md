@@ -10,9 +10,8 @@ Then you can checkout that particular revision of the repository:
 ```
 $ git checkout a5d22ac
 ```
-
+```
 | svn    | user        | date                                         | commit message                                                  |
-| ------ | ----------- | -------------------------------------------- | --------------------------------------------------------------- |
 | r23003 | fds.firebot | 2015-06-28 21:56:39 -0400 (Sun, 28 Jun 2015) | 1 line  Firebot: Bump SVN revision of FDS guides and FDS source |
 | r23001 | fds.firebot | 2015-06-27 21:56:19 -0400 (Sat, 27 Jun 2015) | 1 line  Firebot: Bump SVN revision of FDS guides and FDS source |
 | r23000 | randy.mcdermott | 2015-06-26 17:11:13 -0400 (Fri, 26 Jun 2015) | 1 line  Good-bye Subversion!!! |
@@ -20612,3 +20611,4 @@ $ git checkout a5d22ac
 | r11 | bryanwklein | 2007-05-01 17:26:47 -0400 (Tue, 01 May 2007) | 1 line  Initial Commit of FDS_4 Source. |
 | r10 | bryanwklein | 2007-05-01 17:24:19 -0400 (Tue, 01 May 2007) | 1 line  Initial Commit of FDS_5 Source. |
 | r7 | bryanwklein | 2007-05-01 17:17:11 -0400 (Tue, 01 May 2007) | 1 line  Created directory FDS/trunk |
+```
