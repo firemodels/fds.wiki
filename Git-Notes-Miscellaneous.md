@@ -188,3 +188,19 @@ $ git config --global alias.st 'status -uno'
 ```
 
 Now, you can simply type `$ git st` to see the status sans-untracked files.
+
+## Checking Out Revisions of the Repository Prior to its Hosting under GitHub
+
+In June 2015, the FDS-SMV project moved from GoogleCode to GitHub, and switched from svn to git as its revision control system. The commit log of the project while it was hosted under GoogleCode from January 2007 to June 2015 is stored in a text file located [here](https://github.com/firemodels/fds-smv/blob/development/Utilities/Miscellaneous/GoogleCode_Commit_Log.txt). Note that the file might be too large to display in the GitHub browser. To determine the git hash corresponding to a particular SVN revision number, first find the commit message corresponding to the SVN revision number in the GoogleCode commit log. For example, the commit message for r22995 is "adding time average output option in fds2ftmi". The git hash corresponding to this SVN commit can be found by:
+```
+$ git log --grep='adding time average'
+commit a5d22ac75bc4ded09ce26007efb2e7a6d026d540
+Author: RIO4FDS <arquitetojulio@gmail.com>
+Date:   Fri Jun 26 13:44:45 2015 +0000|
+    adding time average output option in fds2ftmi 
+``` 
+You can now checkout that particular revision of the repository:
+```
+$ git checkout a5d22ac
+```
+Note that it is sufficient to use as few as 7 characters to uniquely identify the hash. 
