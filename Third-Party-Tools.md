@@ -1,4 +1,4 @@
-The links and information below are provided as a convenience to the user community. Anyone who has a tool that can be used to help users of FDS is welcome to submit information and links to the webmaster for inclusion in this list. Any mention of computer hardware, software or services here does not constitute endorsement by NIST, nor does it indicate that the products are necessarily those best suited for the intended purpose. The descriptions below were submitted by the third party providers.
+The links and information below are provided as a convenience to the user community. Anyone who has a tool or training opportunity that can be of benefit to users of FDS is welcome to submit information and links to the webmaster for inclusion in this list. Any mention of computer hardware, software or services here does not constitute endorsement by NIST, nor does it indicate that the products are necessarily those best suited for the intended purpose. The descriptions below were submitted by the third party providers.
 
 ## FDS Graphical User Interfaces (GUIs)
 
@@ -18,9 +18,9 @@ _BlenderFDS_ is an open source, cross-platform graphical user interface for FDS,
 
 CYPE Building Services is a GUI designed for architects and engineers. The software is BIM field orientated (exports and imports IFC, DWG and DXF format files). It designs HVAC systems, carries out an acoustic and thermal analysis (using FEM analysis and exporting to _EnergyPlus_). It also designs other building services such as lighting, solar power, electricity, etc. The program designs fire protection systems and automatically generates the model to export to FDS. Several fire scenarios can be analyzed to aid in the design of the building. The FDS input file is generated automatically, optimizing each element depending on the cell size and available number of processors. The results output can be seen using Smokeview or CYPE-Building Services with established control points at detectors, sprinklers and evacuation paths, providing information on the activation of each element.
 
-### [Project Scorch](https://beta.autodesk.com/callout/?callid=918F56ECC9684EC284991E1E1EBDA49F) - Autodesk
+### [Project Scorch](http://labs.blogs.com/its_alive_in_the_lab/2016/05/project-scorch-retires-from-autodesk-labs.html) - Autodesk Labs
 
-Autodesk’s Simulation Emerging Products & Technology team have released a free pre and post processor for FDS. _Project Scorch_, and is available for both Microsoft Windows and Mac OS X and it provides a Graphical User Interface (GUI) for both pre-processing and post-processing, and is able to import 46 CAD and Geometry Interchange file formats, with best-in-class automated geometry clean up and healing features, that removes the need to manually create FDS input files for geometry representation. Only a small subset of FDS features have been implemented at this stage, and the developers are seeking feedback from the FDS community to help direct any future direction for this project. 
+Autodesk’s Simulation Emerging Products & Technology team developed a trial GUI for FDS, but this project has been retired. Follow the link above for details.
 
 ## CAD File Conversion Tools
 
@@ -77,3 +77,17 @@ _FDS2FTMI_ is an automated code to do one-way coupling between FDS and FEM using
 ### [FIM, Fire Integral Model](https://groups.google.com/forum/#!msg/fds-smv/1BODGUaSK0U/HAJoh3SFYf0J)  - Ilya Karkin
 
 In solving problems of fire safety, it is often necessary to perform a series of calculations with different initial conditions. In such cases using FDS becomes difficult because each calculation requires significant time and computing resources. In practice, this limits the number of scenarios under consideration, which may affect the quality of the study. FIM implements calculation of the dynamics of fire hazards by using a one-zone integral model, using the input file format of FDS. If the the building topology corresponds to the definition of the integral model, the FIM significantly speeds estimation, before launching into a lengthy calculation FDS. There is no need to create a new model of the building in any other format - the program reads the source FDS file, calculates the dynamics of the fire hazards and generates output files similar to FDS, which can be analyzed in programs like Smokeview. 
+
+## FDS/Smokeview Training
+
+### [FDS Distance Education Supervised Project](http://www.senecacollege.ca/school/fireprotection/programs/part-time/fire-dynamics-simulator/) - Seneca College, Ontario, Canada, 
+
+The School of Fire Protection at Seneca College offers a distance education course on FDS. The Supervised Project is for fire protection practitioners with an understanding of fire dynamics. The course comprises a number of discrete topics that isolate the features that must be considered when simulating fires with FDS. There are small exercises to illustrate the important feature of each topic. In addition, you will gradually incorporate each feature into a more complicated model of your own choosing. A 6-month license for PyroSim is provided. This is a self-paced non-credit course.
+
+email: david.mcgill@senecacollege.ca
+
+### [FDS/PyroSim Workshops](https://www.thunderheadeng.com/training) - Thunderhead Engineering
+
+Thunderhead Engineering offers a 2-day Introduction to FDS/PyroSim Workshop and a 2-day Advanced FDS/PyroSim Workshop. These workshops are offered at various locations throughout the world. These are hands-on workshops combining  a mixture of FDS theory and PyroSim practical skills. Participants bring their own laptops and the workshops are limited to ~ 20 participants. The fee includes a 3 month license for PyroSim. 
+
+email: training@thunderheadeng.com
