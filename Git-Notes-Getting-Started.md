@@ -184,6 +184,8 @@ You can now easily fetch and merge any changes made by \<gituser\>.
 
 #### Making changes
 
+** What follows is only an example.  Please do not submit a real pull request to the firemodels project based on this example. **
+
 We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo. Suppose you make a modification to a source file.
 ```
 $ cd FDS_Source/
