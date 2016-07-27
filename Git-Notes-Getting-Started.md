@@ -6,7 +6,7 @@ The Git guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-
 
 #### Getting Started
 
-###### Install Git on your local machine
+##### Install Git on your local machine
 Mac and Linux users will likely already have Git installed.  To confirm this, open a terminal and type
 ```
 $ git --version
@@ -14,10 +14,10 @@ git version 2.4.0
 ```
 To install Git for Windows go [here](https://git-scm.com/download/win).
 
-###### Create a GitHub account
+##### Create a GitHub account
 If you do not already have one, create a [GitHub](https://github.com/) account.
 
-###### Do some local configuration
+##### Do some local configuration
 You will need to set your Git configuration so that the remote server knows who you are when you are pushing.
 ```
 $ git config --global user.name = "John Doe"              # need not be GitHub username
@@ -25,10 +25,10 @@ $ git config --global user.email = "john.doe@example.com" # same as GitHub accou
 $ git config --global color.ui true
 ```
 
-###### Fork the repository
+##### Fork the repository
 Next, go to the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in \<username\>/fds-smv.  
 
-###### Clone the forked repo
+##### Clone the forked repo
 The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your computer.  Under the personal profile tab on the GitHub page, go to Settings >> SSH keys and follow the instructions. On a Windows-based computer you can use the instructions found on the [Two Factor Authentication Wiki](https://github.com/firemodels/fds-smv/wiki/Two-Factor-Authentication).
 
 Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push. 
@@ -184,7 +184,7 @@ You can now easily fetch and merge any changes made by \<gituser\>.
 
 #### Making changes
 
-** What follows is only an example.  Please do not submit a real pull request to the firemodels project based on this example. **
+**What follows is only an example.  Please do not submit a real pull request to the firemodels project based on this example.**
 
 We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo. Suppose you make a modification to a source file.
 ```
@@ -263,7 +263,7 @@ Now your changes are in your repo on GitHub.  Time to submit a pull request.
 
 #### Submit a pull request
 
-**(Please do not submit a real pull request to the official repo (firemodels) based on this example.  This only an example.  We look forward to actual project enhancements from you!)**
+**This only an example. Please do not submit a real pull request to the firemodels repo based on this example.**
 
 Go to your account on GitHub.  Make sure you are on your development branch.  You should see a note saying something like "This branch is 1 commit ahead of firemodels:development" (of course, this will depend on the current state of each repo).  Next, click the "Compare & pull request" button.  Notice you are now on the firemodels/fds-smv account page.  Use the compare tool to double check the changes you are submitting are the ones you intend to submit.  It is also possible to just see a list of the files you are touching.  Note that the compare tool is equivalent to the following Git command:
 
