@@ -1,12 +1,12 @@
-#### Introduction
+### Introduction
 
 There are several ways to contribute to a project with Git.  Since most of the current collaborators on this project are "newbies" to Git, the purpose of this Wiki is to prevent "wild west" code slinging by setting some guidelines for workflow.  These are guidelines, not laws.  But following this workflow will help ensure a reasonably smooth transition from Subversion to Git. Notes describing how to perform specific tasks using Git are given [here](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Miscellaneous-Features).
 
 The Git guru is Scott Chacon.  Here is a link to his [Pro Git book](https://git-scm.com/book/en/v2). Chapter 2 on Git basics and chapter 3 on branching are especially useful.  And here is a link to his long [YouTube video Introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY).  There is a ton of information here.  The step-by-step instructions below are meant to distill most of this down to a workflow we can all follow.  Let us know if something does not work right.
 
-#### Getting Started
+### Getting Started
 
-##### Install Git on your local machine
+#### Install Git on your local machine
 Mac and Linux users will likely already have Git installed.  To confirm this, open a terminal and type
 ```
 $ git --version
@@ -14,10 +14,10 @@ git version 2.4.0
 ```
 To install Git for Windows go [here](https://git-scm.com/download/win).
 
-##### Create a GitHub account
+#### Create a GitHub account
 If you do not already have one, create a [GitHub](https://github.com/) account.
 
-##### Do some local configuration
+#### Do some local configuration
 You will need to set your Git configuration so that the remote server knows who you are when you are pushing.
 ```
 $ git config --global user.name = "John Doe"              # need not be GitHub username
@@ -25,10 +25,10 @@ $ git config --global user.email = "john.doe@example.com" # same as GitHub accou
 $ git config --global color.ui true
 ```
 
-##### Fork the repository
+#### Fork the repository
 Next, go to the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in \<username\>/fds-smv.  
 
-##### Clone the forked repo
+#### Clone the forked repo
 The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your computer.  Under the personal profile tab on the GitHub page, go to Settings >> SSH keys and follow the instructions. On a Windows-based computer you can use the instructions found on the [Two Factor Authentication Wiki](https://github.com/firemodels/fds-smv/wiki/Two-Factor-Authentication).
 
 Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push. 
@@ -80,7 +80,7 @@ $ git checkout HEAD FDS_Source/*.f90 FDS_Compilation/makefile
 
 Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
-#### Staying up-to-date with the central repo
+### Staying up-to-date with the central repo
 
 I know, I know... the idea of a central repo in Git is blasphemous.  If you're a Git black belt, have some pity for those of us who are bending our brains from the SVN world.
 
@@ -128,7 +128,7 @@ $ git branch -a
 ```
 remotes/firemodels are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
 
-#### Updating your repository
+### Updating your repository
 
 With SVN we would all sit down in the morning with our coffee and type `svn update` and watch everyone's changes from the previous day flow down our terminal screens.  Maybe there would be a conflict here or there and we would deal with it and move on.  The analog to this activity now will be to do this:
 ```
@@ -147,7 +147,7 @@ Your LOCAL repo will now have changes made to firemodels/fds-smv.  However, your
 $ git push origin development
 ```
 
-#### Tracking multiple repositories
+### Tracking multiple repositories
 
 Central to the philosophy of Git is that no particular repo is special.  Of course, when we release the code we need to have a traceable source tree, hence the firemodels repo.  But there is no reason we cannot view and share code between each other without going through the firemodels hub.  To do this we simply need to add other remote repositories for tracking.
 
@@ -182,7 +182,7 @@ $ git branch -a
 
 You can now easily fetch and merge any changes made by \<gituser\>.
 
-#### Making changes
+### Making changes
 
 **What follows is only an example.  Please do not submit a real pull request to the firemodels project based on this example.**
 
@@ -261,7 +261,7 @@ To git@github.com:username/fds-smv.git
 
 Now your changes are in your repo on GitHub.  Time to submit a pull request.
 
-#### Submit a pull request
+### Submit a pull request
 
 **This only an example. Please do not submit a real pull request to the firemodels repo based on this example.**
 
@@ -283,13 +283,13 @@ $ git diff firemodels/development <username>/development
 
 Click the "Create pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
 
-#### Accept or reject the request
+### Accept or reject the request
 
 Pull requests are accepted or rejected by project members.  You can accept your own pull request if you are a member of the firemodels organization.
 
 This process is obviously an added step over what we did in Subversion.  But it has as few advantages.  First, it is a layer of quality control.  Second, the graphical diff feature in GitHub is quite nice.  As a former SmartSVN user, I have actually preferred to work from the command line with Git and to use GitHub for the GUI.  Lastly, it is hard to untangle the state of a repo that has gotten out of sync (at least until we get more Git savvy) and the pull request is a good way to prevent unintended consequences of commands like `$ git push`, which may push ALL commits accidentally.
 
-#### Summary
+### Summary
 
 If you think this workflow is convoluted, welcome to the club.  Git is powerful, but we have a long way to go in learning how to wield this tool.  In the mean time, here is the gist of what you need to do:
 
