@@ -159,10 +159,10 @@ The list of cases in the FDS verification suite is in `Verification/FDS_Cases.sh
 
 The downside of using `Run_FDS_Cases.sh` is that there are few things you must do manually, but these are really not too onerous.
 
-Step 1: Do a clean compile of both debug and MPI release versions of the code.  From the top level of the repo do
+Step 1: Do a clean compile of both MPI debug and MPI release versions of the code.  From the top level of the repo do
 
 ```
-$ cd FDS_Compilation/intel_linux_64_db
+$ cd FDS_Compilation/mpi_intel_linux_64_db
 $ rm *.o *.mod
 $ ./make_fds.sh
 ...
