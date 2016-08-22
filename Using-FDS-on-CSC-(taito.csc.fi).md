@@ -53,7 +53,7 @@ These notes provide basic information about using FDS on taito.csc.fi, one of th
    ```
    This script allocates 18 tasks (18 mesh) and three OpenMP threads for each task. It allows up to 15 tasks per node, i.e. up to 5 meshes would be assigned into one node. The `-t` sets the required walltime, and you will be told immediately upon submitting the script if a time is not allowed.  Taito has two types of nodes: those with 16 cores, and those with 24 cores. 
 
-   Add the following command to the end of ´job_name_script.sh´ to print out the maximum memory requirement during the job:
+   Add the following command to the end of job_name_script.sh to print out the maximum memory requirement during the job:
    ```
    sacct -o reqmem,maxrss -j $SLURM_JOBID
    ``` 
