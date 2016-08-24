@@ -1,8 +1,8 @@
 #### FDS 6.5.2
 
-* Add QUANTITY='ADIABATIC SURFACE TEMPERATURE GAS' to get AST away from a solid wall.
-
 * Fix bug in particle transport algorithm where sub-time step procedure sometimes did not work properly.
+
+* Add QUANTITY='ADIABATIC SURFACE TEMPERATURE GAS' to get AST away from a solid wall.
 
 * Simplify discussion and implementation of output related to heat flux.
 
