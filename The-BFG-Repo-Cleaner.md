@@ -1,0 +1,7 @@
+There are generally two reasons why you might need to "clean" your repo:
+
+* it has grown too large
+
+* someone committed sensitive information
+
+The Git functionality to handle these problems is the utility called [git-filter-branch](https://git-scm.com/docs/git-filter-branch).  However, unless you are a real expert with Git, git-filter-branch is pretty difficult to use.
