@@ -6,7 +6,7 @@ There are generally two reasons why you might need to "clean" your repo:
 
 The Git functionality to handle these problems is the utility called [git-filter-branch](https://git-scm.com/docs/git-filter-branch).  However, unless you are a real expert with Git, git-filter-branch is pretty difficult to use.  Thankfully, there is an amazing alternative called [The BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/) by Roberto Tyley.
 
-To use BFG you need to have command-line Java installed.  Download and install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for you platform.  To test your installation, open a terminal and type
+To use BFG you need to have command-line Java installed.  Download and install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) for your platform.  To test your installation, open a terminal and type
 
 ```
 $ java -version
