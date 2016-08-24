@@ -1,6 +1,6 @@
 There are generally two reasons why you might need to "clean" your repo:
 
-* It has grown too large
+* The repo has grown too large
 
 * Someone committed sensitive information
 
