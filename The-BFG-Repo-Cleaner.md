@@ -72,3 +72,22 @@ $ bfg --delete-folders dir2
 $ git reflog expire --expire=now --all && git gc --prune=now --aggressive
 ```
 
+###Removing Large Blobs
+
+Another common mistake made in a repo is that someone accidentally commits a large binary or image file (be careful with `git add .` and `git push`).  If you want to remove all files larger than a certain size, say 10 Megabytes, just do
+
+```
+$ cd reponame
+$ bfg -b 10M
+...
+$ git reflog expire --expire=now --all && git gc --prune=now --aggressive
+```
+
+Now go checkout the size of the repo.
+
+```
+$ cd ..
+$ du -sk reponame
+```
+
+You should notice a substantial decrease in disk usage.
