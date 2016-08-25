@@ -21,5 +21,5 @@ Once Java has successfully installed, move on to installing (really just downloa
 alias bfg="java -jar /Applications/bfg-1.12.13.jar"
 ```
 
-Of course, if you do not want to create an alias you can just substitute "java -jar \<bfg.jar\>" everywhere I have "bfg" below, where <bfg.jar> is the full path to the version of BFG you downloaded.
+Of course, if you do not want to create an alias you can just substitute "java -jar \<bfg.jar\>" everywhere I have "bfg" below, where \<bfg.jar\> is the full path to the version of BFG you downloaded.
 
