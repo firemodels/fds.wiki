@@ -24,3 +24,10 @@ alias bfg="java -jar /Applications/bfg-1.12.13.jar"
 Of course, if you do not want to create an alias you can just substitute "java -jar \<bfg.jar\>" everywhere I have "bfg" below, where \<bfg.jar\> is the full path to the version of BFG you downloaded.
 
 ###Usage
+
+The BFG is more of a hatchet than a scalpel.  It is not possible, for example, to go in and clean a specific commit from the history of a repo.  Below we show how to: (1) remove files, (2) remove folders, (3) remove blobs (files) larger than a certain size.
+
+*IMPORTANT* First, backup your repo!  Mistakes cannot be undone.
+
+
+
