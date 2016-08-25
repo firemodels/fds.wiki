@@ -31,7 +31,7 @@ The BFG is more of a hatchet than a scalpel.  It is not possible, for example, t
 
 First, backup your repo!  Mistakes cannot be undone.
 
-Second, if this is a public repo, realize that running BFG will rewrite the history.  This means that all your collaborators will need to basically start from scratch with the new repo.  They should be given advance warning so they can organize their changes and be ready to migrate to the new repo.
+Second, if this is a public repo, realize that running BFG will rewrite the history.  This means that all your collaborators will need to basically start from scratch with the new repo.  They should be given advanced warning so they can organize their changes and be ready to migrate to the new repo.
 
 ###Removing Specific Files
 
