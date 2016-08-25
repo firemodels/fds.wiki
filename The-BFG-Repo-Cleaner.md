@@ -51,7 +51,7 @@ $ bfg --delete-files password.txt
 ...
 ```
 
-BFG will do a bunch of stuff and show output in your terminal.  Finally, it will tell you when you are finished to expire the reflog and compression the repo.
+BFG will do a bunch of stuff and show output in your terminal.  Finally, when you are finished it will tell you to do the following:
 
 ```
 $ git reflog expire --expire=now --all && git gc --prune=now --aggressive
