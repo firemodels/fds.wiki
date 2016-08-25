@@ -23,11 +23,41 @@ alias bfg="java -jar /Applications/bfg-1.12.13.jar"
 
 Of course, if you do not want to create an alias you can just substitute "java -jar \<bfg.jar\>" everywhere I have "bfg" below, where \<bfg.jar\> is the full path to the version of BFG you downloaded.
 
-###Usage
+##Usage
 
 The BFG is more of a hatchet than a scalpel.  It is not possible, for example, to go in and clean a specific commit from the history of a repo.  Below we show how to: (1) remove files, (2) remove folders, (3) remove blobs (files) larger than a certain size.
 
 **IMPORTANT** First, backup your repo!  Mistakes cannot be undone.
+
+###Removing Specific Files
+
+Suppose someone commits a password file called `password.txt`.  To get rid of this file you need to do two things: First, you need to either revert the commit or git rm the file and commit this change to the repo.  The reason for this step is that by default BFG leaves the current commit intact and only cleans the history of file.  There is a way around this behavior, but it is recommended that if you do not want the file in the working tree that you explicitly remove it before cleaning the repo.
+
+Step 1:
+
+```
+$ git rm password.txt
+$ git commit -m "remove password file"
+```
+
+Step 2:
+
+Now we run BFG on the repo to remove the file from the history.  At the top level of the repo, do
+
+```
+$ bfg --delete-files password.txt
+...
+```
+
+BFG will do a bunch of stuff and show output in your terminal.  Finally, it will tell you when you are finished to expire the reflog and compression the repo.
+
+```
+$ git reflog expire --expire=now --all && git gc --prune=now --aggressive
+```
+
+Your repo is now clean of the password file.
+
+Note that you could remove different file types as well, e.g., *.png, *.pdf, etc.  But you cannot give *paths* to the files.  For example, /dir1/dir2/*.png will *not* tease out only the png files in the subdirectory.  This is why I said BFG is not a scalpel.  You can, however, get rid of certain directory names, which we will do next.
 
 
 
