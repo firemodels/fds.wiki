@@ -31,6 +31,8 @@ The BFG is more of a hatchet than a scalpel.  It is not possible, for example, t
 
 First, backup your repo!  Mistakes cannot be undone.
 
+Second, if this is a public repo, realize that running BFG will rewrite the history.  This means that all your collaborators will need to basically start from scratch with the new repo.  They should be given advance warning so they can organize their changes and be ready to migrate to the new repo.
+
 ###Removing Specific Files
 
 Suppose someone commits a password file called `password.txt`.  To get rid of this file you need to do two things: First, you need to either revert the commit or git rm the file and commit this change to the repo.  The reason for this step is that by default BFG leaves the current commit intact and only cleans the history of file.  There is a way around this behavior, but it is recommended that if you do not want the file in the working tree that you explicitly remove it before cleaning the repo.
