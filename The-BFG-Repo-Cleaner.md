@@ -59,7 +59,7 @@ $ git reflog expire --expire=now --all && git gc --prune=now --aggressive
 
 Your repo is now clean of the password file.
 
-Note that you could remove different file types as well, e.g., \*.png, \*.pdf, etc.  But you cannot give *paths* to the files.  For example, /dir1/dir2/*.png will *not* tease out only the png files in the subdirectory.  This is why I said BFG is not a scalpel.  You can, however, get rid of certain directory names, which we will do next.
+Note that you could remove different file types as well, e.g., \*.png, \*.pdf, etc.  But you cannot give *paths* to the files.  For example, /dir1/dir2/\*.png will *not* tease out only the png files in the subdirectory.  This is why I said BFG is not a scalpel.  You can, however, get rid of certain directory names, which we will do next.
 
 
 
