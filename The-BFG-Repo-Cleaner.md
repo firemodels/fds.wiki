@@ -27,7 +27,9 @@ Of course, if you do not want to create an alias you can just substitute "java -
 
 The BFG is more of a hatchet than a scalpel.  It is not possible, for example, to go in and clean a specific commit from the history of a repo.  Below we show how to: (1) remove files, (2) remove folders, (3) remove blobs (files) larger than a certain size.
 
-**IMPORTANT** First, backup your repo!  Mistakes cannot be undone.
+###IMPORTANT
+
+First, backup your repo!  Mistakes cannot be undone.
 
 ###Removing Specific Files
 
