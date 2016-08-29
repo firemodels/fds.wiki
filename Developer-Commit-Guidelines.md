@@ -6,7 +6,7 @@ As the FDS developer team grows it is becoming more and more necessary that we f
 
 ## Responsibilities of a Developer 
 
-  * Stay up-to-date with the latest code.  Generally, this means pulling changes from the central repository branch [firemodels/development](https://github.com/firemodels/fds-smv) on a daily basis.  For more instructions on how to setup remote tracking in Git see the [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow) wiki.
+  * Stay up-to-date with the latest code.  Generally, this means pulling changes from the central repository branch [firemodels/development](https://github.com/firemodels/fds-smv) on a daily basis.  For more instructions on how to setup remote tracking in Git see the [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started) wiki.
   * Update the [theory manual](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Technical_Reference_Guide) as necessary.
   * Update the [verification](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Verification_Guide) and/or [validation](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_Validation_Guide) guides as necessary.
   * Update the [users guide](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_User_Guide) as necessary (hide developer hooks with comments, but do still include them!).  
