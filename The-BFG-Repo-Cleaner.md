@@ -74,6 +74,15 @@ $ bfg --delete-folders dir2
 $ git reflog expire --expire=now --all && git gc --prune=now --aggressive
 ```
 
+Note that you can remove multiple directories at a time.  Suppose you want to remove dir\_a and dir\_b in one step.
+
+```
+$ cd repo1
+$ bfg --delete-folders "{dir_a,dir_b}"
+...
+$ git reflog expire --expire=now --all && git gc --prune=now --aggressive
+```
+
 ###Removing Large Blobs
 
 Another common mistake made in a repo is that someone accidentally commits a large binary or image file (be careful with `git add .` and `git push`).  If you want to remove all files larger than a certain size, say 10 Megabytes, just do
