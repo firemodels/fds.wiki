@@ -68,6 +68,7 @@ But you **can** remove multiple file types at one time.  For example, to remove 
 ```
 $ bfg --delete-files "{*.a,*.b}"
 ...
+$ git reflog expire --expire=now --all && git gc --prune=now --aggressive
 ```
 
 ###Removing Folders
