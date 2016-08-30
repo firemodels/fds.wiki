@@ -63,6 +63,13 @@ Your repo is now clean of the password file.
 
 Note that you could remove different file types as well, e.g., \*.png, \*.pdf, etc.  But you cannot give *paths* to the files.  For example, /dir1/dir2/\*.png will *not* tease out only the png files in the subdirectory.  This is why I said BFG is not a scalpel.  You can, however, get rid of certain directory names, which we will do next.
 
+But you **can** remove multiple file types at one time.  For example, to remove *.a and *.b at the same time do
+
+```
+$ bfg --delete-files "{*.a,*.b}"
+...
+```
+
 ###Removing Folders
 
 Suppose a repo has two subdirectories, dir1 and dir2, and you want to split this repo into two new smaller repos.  First, copy the repo so that you have two identical repos.  Of course, now you have used up twice the disk space.  Next, you can go into each repo separately and clean out the subdirectory you no longer want.  Just do the following:
