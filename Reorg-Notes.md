@@ -95,6 +95,21 @@ $ git merge firmodels/master
 
 If you are running validation scripts from within fds/Utilities/Matlab, remember that these scripts access both the exp and out repos, so you will want to make sure these are also up-to-date with firemodels.
 
+```
+$ cd FireModels_fork/exp
+$ git remote update
+$ git merge firemodels/master
+...
+```
+```
+$ cd FireModels_fork/out
+$ git remote update
+$ git merge firemodels/master
+...
+```
+
+Note that it is not expected that exp will change that often, but you should check periodically.  The out repo may change more often; as we get "Validation_Bot" up and running we may be pushing changes to output files on a regular basis.
+
 ###Validation
 
 The post-processing scripts for validation will now copy your "Current_Results" to out/CASENAME/FDS_Output_Files/.  Remember that this is now a *separate repository*.  To commit these results, cd into FireModels_fork/out; do a remote update and merge to make sure you capture any updates to out from the central repo; then add, commit, and push your changes to your fork; then send a pull request to Fire Models.  Suppose you are in fds/Validation/CASENAME/.  After running your validation case, the results are in the local Current_Results directory.  Run the Process_Output.sh script to copy the results to the out repo, then commit the results.
