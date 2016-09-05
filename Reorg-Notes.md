@@ -29,7 +29,7 @@ You will need to make new forks of any repo you plan to make pull requests on.  
 
 ###4. Clone the forked repos
 
-Next, you need to clone each repo locally.  We recommend you create a directory that identifies your repos as being forked.  *The repo names need to stay the same*, as many scripts rely on relative paths between the new repos.
+Next, you need to clone each repo locally.  We recommend you create a directory that identifies your repos as being forked.  **The repo names need to stay the same**, as many scripts rely on relative paths between the new repos.
 
 ```
 $ mkdir FireModels_fork
