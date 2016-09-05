@@ -10,3 +10,11 @@ The downside of this strategy is that your forked fds-smv repos now track the ne
 
 ###1. Backup your fork
 
+If you have any outstanding commits relative to when we froze the fds-smv repo, make sure you save these.  If you were not up-to-date with fds-smv as of 9-2-2016, you will need to add the new fds-smv_deprecated repo to track as a remote.  Then you can merge any changes to your local fds-smv repo.  Below I assume the local repo is named fds-smv_fork and that you are currently on the development branch.
+
+```
+$ git remote add deprecated git@github.com:firemodels/fds-smv_deprecated.git
+$ git remote udpate
+$ git merge deprecated/development
+...
+```
