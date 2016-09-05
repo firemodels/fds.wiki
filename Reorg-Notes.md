@@ -1,0 +1,1 @@
+We recently reorganized the original fds-smv GitHub repo.  We did this for two reasons: (1) the repo had grown to over 2 GB in size and (2) we wanted the flexibility to allow CFAST and FDS to utilize the same experimental data repository.
