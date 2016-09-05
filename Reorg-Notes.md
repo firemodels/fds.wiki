@@ -44,7 +44,7 @@ $ git clone git@github.com:firemodels/out.git
 ...
 ```
 
-You can now check the disk usage to see that fds has been drastically reduced in size:
+You can now check the disk usage to see that fds has been drastically reduced in size (KB):
 
 ```
 $ du -sk *
