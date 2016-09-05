@@ -90,4 +90,16 @@ If you are running validation scripts from within fds/Utilities/Matlab, remember
 
 ###Validation
 
-The post-processing scripts for validation will now copy your "Current_Results" to out/CASENAME/FDS_Output_Files/.  Remember that this is now a *separate repository*.  To commit these results, cd into FireModels_fork/out; do a remote update and merge to make sure you capture any updates to out from the central repo; then add, commit, and push your changes to your fork; then send a pull request to Fire Models:
+The post-processing scripts for validation will now copy your "Current_Results" to out/CASENAME/FDS_Output_Files/.  Remember that this is now a *separate repository*.  To commit these results, cd into FireModels_fork/out; do a remote update and merge to make sure you capture any updates to out from the central repo; then add, commit, and push your changes to your fork; then send a pull request to Fire Models.  Suppose you are in fds/Validation/CASENAME/.  After running your validation case, the results are in the local Current_Results directory.  Run the Process_Output.sh script to copy the results to the out repo, then commit the results.
+
+```
+$ cd FireModels_fork/fds/Validation/CASENAME
+$ ./Process_Output.sh
+$ cd FireModels_fork/out/CASENAME
+$ git status -uno  # you should see modified files
+$ git add -u       # stage the files for commit
+$ git commit -m "FDS Validation: updates to CASENAME"
+$ git push origin master  # note default branch names are now "master"
+```
+
+Now go to GitHub and send a pull request to firemodels.
