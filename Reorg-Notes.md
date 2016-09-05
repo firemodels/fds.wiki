@@ -4,7 +4,7 @@ One of the most difficult issues in reorganizing is maintaining the project hist
 
 We first cloned the fds-smv repo to fds-smv_deprecated and froze development as of 9-2-2016.  This repo can still be accessed via the [Fire Models](https://github.com/firemodels) organization.  We then created new repos to hold Smokeview (smv), Experimental_Data (exp), FDS_Output_Files (out), and FPE Empirical Correlations (cor).  Files from the old repo were transitioned to the new repos while, as best we could, maintaining history of the files.  Note that, because of the new directory structure, may files look as though they have a short commit history on the GitHub site.  But this history is only for the current directory structure.  If you checkout an old commit (on a clean repo)---if you are doing a bisect, for example---then you will get back the old directory structure.  Last, we cleaned fds-smv and renamed it fds.  In this way, fds maintained its issue history and also its wiki repo (though the wikis could have been migrated more easily).
 
-The downside of this strategy is that your forked fds-smv repos now track the new, cleaned fds repo.  You do not want to merge the new repo into your old fork.  Here is what you need to do to get going again.
+The downside of this strategy is that your forked fds-smv repos now track the new, cleaned fds repo.  *You DO NOT want to merge the new repo into your old fork*.  Here is what you need to do to get going again.
 
 ##Reorg Checklist
 
