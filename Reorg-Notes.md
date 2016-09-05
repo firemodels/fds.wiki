@@ -81,10 +81,17 @@ Unless you are committing new validation results or add new experimental data, y
 
 ```
 $ cd FireModels_fork/fds
+$ git branch -a
+* master  # NOTE: NEW DEFAULT BRANCH IS "master"!
+  remotes/firemodels/master
+  remotes/firemodels/nist-pages
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master
 $ git remote update
-$ git merge firmodels/fds
+$ git merge firmodels/master
 ...
 ```
+**Notice that the new default branch name is *master*.**
 
 If you are running validation scripts from within fds/Utilities/Matlab, remember that these scripts access both the exp and out repos, so you will want to make sure these are also up-to-date with firemodels.
 
