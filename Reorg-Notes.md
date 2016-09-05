@@ -43,3 +43,13 @@ $ git clone --recursive git@github.com:firemodels/exp.git
 $ git clone git@github.com:firemodels/out.git
 ...
 ```
+
+You can now check the disk usage to see that fds has been drastically reduced in size:
+
+```
+$ du -sk *
+187472	exp
+204876	fds
+109976	out
+84768	smv
+```
