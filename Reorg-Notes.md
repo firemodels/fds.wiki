@@ -8,3 +8,5 @@ The downside of this strategy is that your forked fds-smv repos now track the ne
 
 ##Reorg Checklist
 
+###1. Backup your fork
+
