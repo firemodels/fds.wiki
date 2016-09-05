@@ -18,3 +18,28 @@ $ git remote udpate
 $ git merge deprecated/development
 ...
 ```
+
+###2. Delete your forked repo
+
+Now go to your GitHub account and delete the repo that currently says `forked from firemodels/fds`.
+
+###3. Fork the new repos
+
+You will need to make new forks of any repo you plan to make pull requests on.  If you are working with fds, you will also need exp and out.  To fork the repos, go to the specific repo on the GitHub site and click the "fork" button (upper right).
+
+###4. Clone the forked repos
+
+Next, you need to clone each repo locally.  We recommend you create a directory that identifies your repos as being forked.  *The repo names need to stay the same*, as many scripts rely on relative paths between the new repos.
+
+```
+$ mkdir FireModels_fork
+$ cd FireModels_fork
+$ git clone git@github.com:firemodels/fds.git
+...
+$ git clone git@github.com:firemodels/smv.git
+...
+$ git clone --recursive git@github.com:firemodels/exp.git
+...
+$ git clone git@github.com:firemodels/out.git
+...
+```
