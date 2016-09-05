@@ -54,3 +54,11 @@ $ du -sk *
 109976	out
 84768	smv
 ```
+
+##Workflow for New FDS Repos
+
+If you are working on FDS, you will now be juggling three *separate* repositories: fds, exp, and out.  As mentioned above, **the names of these repositories cannot be changed**, because many relative paths are hardwired in the process scripts.  We suggest you create a folder (name it whatever you want) that indicates that these are your forked repos.
+
+###Validation
+
+The post-processing scripts for validation will now copy your "Current_Results" to out/CASENAME/FDS_Output_Files/.  Remember that this is now a *separate repository*.  To commit these results...
