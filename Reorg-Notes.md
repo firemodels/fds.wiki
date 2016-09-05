@@ -73,9 +73,20 @@ origin	git@github.com:<username>/fds.git (push)
 
 If you are working on FDS, you will now be juggling three *separate* repositories: fds, exp, and out.  As mentioned above, **the names of these repositories cannot be changed**, because many relative paths are hardwired in the process scripts.  We suggest you create a folder (name it whatever you want) that indicates that these are your forked repos.  Below I will assume you have created a folder called "FireModels_fork" to hold your forked repos.
 
-###Verification
+###Merging changes from firemodels
 
-The verification process has not changed.  All the cases still live under fds/Verification/ and can be processed as usual.
+The process for staying up-to-date with the central repo is more or less the same as before, you just have a couple more repos to deal with.  If you like, Glenn has created scripts that will do some of the repetitive work for you.  Below I will go a bit slower.
+
+Unless you are committing new validation results or add new experimental data, you can do most of your work from within the fds repo.  To update fds from firemodels, as usual, do
+
+```
+$ cd FireModels_fork/fds
+$ git remote update
+$ git merge firmodels/fds
+...
+```
+
+If you are running validation scripts from within fds/Utilities/Matlab, remember that these scripts access both the exp and out repos, so you will want to make sure these are also up-to-date with firemodels.
 
 ###Validation
 
