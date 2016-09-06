@@ -22,7 +22,7 @@ The process has a number of prerequisite steps:
 
 ## Organization
 
-Each sub-directory under Validation represents an experimental test series. The experimental data is kept under version control in a neighboring repository with the same sub-directory structure called "exp".  In the fds repo under Validation/CASENAME/ you will see a folder called FDS_Input_Files.  It is suggested that you not run the cases within this folders because if you run the cases again and again, you will end up over-writing previous results that you might want to consult later on. Instead, create a folder called `Current_Results` at the same level as the original three. On a linux or unix platform you can link `Current_Results` to whatever other folder you'd like. The name `Current_Results` is important in the automation process.
+Each sub-directory under Validation represents an experimental test series. The experimental data is kept under version control in a neighboring repository with the same sub-directory structure called "exp".  In the fds repo under Validation/CASENAME/ you will see a folder called FDS_Input_Files.  It is suggested that you not run the cases within this folders because if you run the cases again and again, you will end up over-writing previous results that you might want to consult later on. Instead, create a folder called Current_Results at the same level as the original three. On a linux or unix platform you can link Current_Results to whatever other folder you'd like. The name Current_Results is important in the automation process.
 
 ## Running the Cases
 
