@@ -77,7 +77,7 @@ If you are working on FDS, you will now be juggling three *separate* repositorie
 
 The process for staying up-to-date with the central repo is more or less the same as before, you just have a couple more repos to deal with.  If you like, Glenn has created scripts that will do some of the repetitive work for you.  Below I will go a bit slower.
 
-Unless you are committing new validation results or add new experimental data, you can do most of your work from within the fds repo.  To update fds from firemodels, as usual, do
+Unless you are committing new validation results or adding new experimental data, you can do most of your work from within the fds repo.  To update fds from firemodels, as usual, do
 
 ```
 $ cd FireModels_fork/fds
