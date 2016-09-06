@@ -14,7 +14,7 @@ All of the case input files are located in the Verification folder of the [FDS R
 ## Initial Tasks
 
 The process has a number of prerequisite steps:
-  * Check out the [FDS](https://github.com/firemodels/fds) and SMV(https://github.com/firemodels/smv) repositories, or update your current repositories. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow).
+  * Check out the [FDS](https://github.com/firemodels/fds) and [SMV](https://github.com/firemodels/smv) repositories, or update your current repositories. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow).
   * Compile FDS by running the `make_fds` script in the appropriate folder under `Build`. You may have to modify the automated scripts if the path to your executable is different.
   * Compile the release version of Smokeview by running the `make_smv` script in the appropriate folder under `SMV/Build`. If you cannot compile Smokeview because you lack a C compiler, install the latest version of Smokeview onto your machine.
   * (Linux/Unix) Make sure that the file in the Verification folder of the Repository called `Run_FDS_Cases.sh` is an exectuable. Otherwise, just type: `chmod +x *sh`
