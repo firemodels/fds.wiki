@@ -16,7 +16,7 @@
 
 ### FDS 6.5.0
 
-##### General Enhancements/Bug Fixes
+#### General Enhancements/Bug Fixes
 
 * Include computation of baroclinic torque term in the pressure iteration scheme. A number of users have reported numerical instabilities when simulating fires in long, sealed tunnels. The cause of the instabilities has been a mismatch in the pressure field that is solved for in the Poisson equation and the lagged pressure of the baroclinic term. 
 
@@ -80,7 +80,7 @@
 
 * Fix an error related to evaporation of fuel droplets. This release is only a minor fix to 6.3.1.
 
-#### FDS 6.3.1
+### FDS 6.3.1
 
 ##### General Enhancements/Bug Fixes
 
