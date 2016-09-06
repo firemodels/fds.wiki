@@ -2,7 +2,7 @@ This is a summary of how to run the FDS Verification cases. These cases are desi
 
 *You must run the entire FDS Verification Suite to compile either the FDS Verification or User's Guide. These Guides contain plots and Smokeview pictures that are not committed to the Repository and must be generated after running the cases.*
 
-All of the case input files are located in the Verification folder of the [FDS-SMV Repository](https://github.com/firemodels/fds-smv). The routines used to automate this process are either shell scripts that are appropriate for a unix or linux operating system or ".bat" files for a Windows/DOS machine. You may need to modify these scripts to conform to your specific environment.
+All of the case input files are located in the Verification folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are either shell scripts that are appropriate for a unix or linux operating system or ".bat" files for a Windows/DOS machine. You may need to modify these scripts to conform to your specific environment.
 
 ## Required Software
 
@@ -14,8 +14,8 @@ All of the case input files are located in the Verification folder of the [FDS-S
 ## Initial Tasks
 
 The process has a number of prerequisite steps:
-  * Check out the entire FDS-SMV Repository, or update your current repository. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow).
-  * Compile FDS by running the `make_fds` script in the appropriate folder under `FDS_Compilation`. You may have to modify the automated scripts if the path to your executable is different.
+  * Check out the [FDS](https://github.com/firemodels/fds) and SMV(https://github.com/firemodels/smv) repositories, or update your current repositories. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow).
+  * Compile FDS by running the `make_fds` script in the appropriate folder under `Build`. You may have to modify the automated scripts if the path to your executable is different.
   * Compile the release version of Smokeview by running the `make_smv` script in the appropriate folder under `SMV/Build`. If you cannot compile Smokeview because you lack a C compiler, install the latest version of Smokeview onto your machine.
   * (Linux/Unix) Make sure that the file in the Verification folder of the Repository called `Run_FDS_Cases.sh` is an exectuable. Otherwise, just type: `chmod +x *sh`
   * (Linux/Unix) Make sure you have the `MPIDIST` environment variable pointing to the folder of the MPI software. An example of necessary .bashrc line could be 'export MPIDIST=/share/apps/openmpi-1.3.2'
