@@ -1,4 +1,4 @@
-This wiki give explains how to perform various tasks using git.  Notes giving an overview for how to use git to manage the FDS-SMV project are found [here](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started/).
+This wiki give explains how to perform various tasks using git.  Notes giving an overview for how to use git to manage the FDS-SMV project are found [here](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started/).
 
 ## Repository Properties
 
@@ -191,7 +191,7 @@ Now, you can simply type `$ git st` to see the status sans-untracked files.
 
 ## Checking Out GoogleCode Subversion Revisions
 
-In June 2015, the FDS-SMV project moved from GoogleCode to GitHub, and switched from SVN to Git as its revision control system. The commit log of the project while it was hosted under GoogleCode from January 2007 to June 2015 is stored in a text file located [here](https://github.com/firemodels/fds-smv/blob/development/Utilities/Misc/GoogleCode_Commit_Log.txt). Note that the file might be too large to display in the GitHub browser (the easiest way to get this file is to [clone the repo](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)). To determine the Git hash corresponding to a particular SVN revision number, first find the commit message corresponding to the SVN revision number in the GoogleCode commit log. For example, the commit message for r22995 is "adding time average output option in fds2ftmi". The Git hash corresponding to this SVN commit can be found as follows:
+In June 2015, the FDS-SMV project moved from GoogleCode to GitHub, and switched from SVN to Git as its revision control system. The commit log of the project while it was hosted under GoogleCode from January 2007 to June 2015 is stored in a text file located [here](https://github.com/firemodels/fds-smv/blob/master/Utilities/Misc/GoogleCode_Commit_Log.txt). Note that the file might be too large to display in the GitHub browser (the easiest way to get this file is to [clone the repo](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)). To determine the Git hash corresponding to a particular SVN revision number, first find the commit message corresponding to the SVN revision number in the GoogleCode commit log. For example, the commit message for r22995 is "adding time average output option in fds2ftmi". The Git hash corresponding to this SVN commit can be found as follows:
 ```
 $ git log --grep='adding time average'
 commit a5d22ac75bc4ded09ce26007efb2e7a6d026d540
