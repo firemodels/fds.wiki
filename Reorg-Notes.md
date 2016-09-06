@@ -115,7 +115,7 @@ Note that it is not expected that exp will change that often, but you should che
 The post-processing scripts for validation will now copy your "Current_Results" to out/CASENAME/FDS_Output_Files/.  Remember that this is now a *separate repository*.  To commit these results, cd into FireModels_fork/out; do a remote update and merge to make sure you capture any updates to out from the central repo; then add, commit, and push your changes to your fork; then send a pull request to Fire Models.  Suppose you are in fds/Validation/CASENAME/.  After running your validation case, the results are in the local Current_Results directory.  Run the Process_Output.sh script to copy the results to the out repo, then commit the results.
 
 ```
-# make sure out is uo-to-date with firemodels, see above
+# make sure out is up-to-date with firemodels, see above
 $ cd FireModels_fork/fds/Validation/CASENAME
 $ ./Process_Output.sh
 $ cd FireModels_fork/out/CASENAME
