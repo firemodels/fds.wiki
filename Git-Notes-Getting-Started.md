@@ -34,30 +34,33 @@ Go to the [Fire Models](https://github.com/firemodels) organization GitHub page.
 #### Clone the forked repos
 The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your computer.  Under the personal profile tab on the GitHub page, go to Settings >> SSH keys and follow the instructions. On a Windows-based computer you can use the instructions found on the [Two Factor Authentication Wiki](https://github.com/firemodels/fds/wiki/Two-Factor-Authentication).
 
-Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push. 
+Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push.
 
-To clone the repo, open a terminal and cd to the directory where you want to create your local repository.  This can be your home directory.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
+**IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called "FireModels_fork" to hold all the Fire Models repos.
+
+To clone the repo, open a terminal and cd to FireModels_fork.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
 
 ```
-$ git clone --recursive git@github.com:<username>/fds-smv.git your_repo_name
-Cloning into 'your_repo_name'...
-remote: Counting objects: 186618, done.
-remote: Total 186618 (delta 0), reused 0 (delta 0), pack-reused 186618
-Receiving objects: 100% (186618/186618), 1020.41 MiB | 6.79 MiB/s, done.
-Resolving deltas: 100% (130909/130909), done.
-Checking connectivity... done.
-Checking out files: 100% (7446/7446), done.
+$ git clone git@github.com:<username>/fds.git
+...
+$ git clone git@github.com:<username>/smv.git
+...
+# exp uses macfp-db as a submodule
+$ git clone --recursive git@github.com:<username>/exp.git
+...
+$ git clone git@github.com:<username>/out.git
+...
 ```
 
-where "your_repo_name" is what you want to call this forked repo.  If you leave this off, the cloning process will create a repo called "fds-smv" in the current directory.  The option `--recursive` tells Git to initialize any [Submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) repositories used by the fds-smv "super project".
+The option `--recursive` tells Git to initialize any [Submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) repositories used by the "super project".  Here, the [exp](https://github.com/firemodels/exp) repo uses the [macfp-db](https://github.com/MaCFP/macfp-db) repo as a submodule.
 
 Now, let's see what you've got.  Change directories into your repository directory and list your local branches.
 ```
-$ cd your_repo_name/
+$ cd fds/
 $ git branch
-* development
+* master
 ```
-What this tells you is that your local repo has one branch "development" and that this is the branch you are currently on (*).
+What this tells you is that your local fds repo has one branch "master" and that this is the branch you are currently on (*).
 
 Now let's look at what branches exist in your remote repo.
 ```
