@@ -1,6 +1,6 @@
 This is a summary of how to run and process the FDS validation cases. These cases are simulations of a variety of experiments. These cases are run and processed with each _minor_ release of FDS. 
 
-*Note that if all you want to do is compile the FDS Validation Guide, make sure you have all the software except the Fortran compiler, check out the FDS Repository using subversion, and skip to the last step, "Compiling the FDS Validation Guide."*
+**Note that if all you want to do is compile the FDS Validation Guide, make sure you have all the software except the Fortran compiler, [check out the FDS Repository](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started), and skip to the last step, "Compiling the FDS Validation Guide."**
 
 All of the input files are located in the Validation folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are mainly shell scripts that are appropriate for a unix or linux operating system. Running and processing the Validation Suite on a Windows PC would require the various scripts to be converted to ".bat" files.
 
