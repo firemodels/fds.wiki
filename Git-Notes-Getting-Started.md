@@ -65,12 +65,11 @@ What this tells you is that your local fds repo has one branch "master" and that
 Now let's look at what branches exist in your remote repo.
 ```
 $ git branch -a
-* development
-  remotes/origin/HEAD -> origin/development
-  remotes/origin/development
-  remotes/origin/gh-pages
+* master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master
 ```
-remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now).  remotes/origin/gh-pages is the website branch hosted by GitHub (also, don't worry about this unless you want to contribute to the website).  remotes/origin/development is the default branch. This was the branch that was cloned to your machine.  Note that FDS-SMV does not utilize a "master" branch.  A stable snapshot of the project can be found at the bottom of the [Releases](https://github.com/firemodels/fds-smv/releases) download page.  The latest project build status for the development branch can be found [here](https://pages.nist.gov/fds-smv/firebot_status).
+remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now). remotes/origin/origin is the default branch. This was the branch that was cloned to your machine.  A stable snapshot of the project can be found at the [Releases](https://github.com/firemodels/fds/releases) download page.  The latest project build status for the master branch can be found [here](https://pages.nist.gov/fds/firebot_status).
 
 After cloning the repo, you can checkout the source code for a specific commit via
 
