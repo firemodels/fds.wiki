@@ -17,14 +17,14 @@ in your `.tcsh` start up file.  (Of course put in your own compiler location)
 
 ## Building FDS
 
-There is a general purpose makefile for FDS compilation in the [FDS-SMV Repository](https://github.com/firemodels/fds-smv) directory called `FDS_Compilation`. To compile FDS for your particular OS, do the following:
+There is a general purpose makefile for FDS compilation in the [FDS Repository](https://github.com/firemodels/fds) directory called `Build`. To compile FDS for your particular OS, do the following:
 
-  * Open a command shell and cd to the appropriate folder within `FDS_Compilation`, such as `mpi_intel_linux_64` for the Intel compiler or `mpi_gnu_linux` and for the GNU compiler.
+  * Open a command shell and cd to the appropriate folder within `Build`, such as `mpi_intel_linux_64` for the Intel compiler or `mpi_gnu_linux` and for the GNU compiler.
   * Type `make_fds.bat` or `make_fds.sh`, depending on your OS.
 
 Alternatively on a Windows PC you may
 
-  * Open the directory `FDS_Compilation\mpi_intel_win_64` directory within using the Windows Explorer interface
+  * Open the directory `Build\mpi_intel_win_64` directory within using the Windows Explorer interface
   * Double-click on the `make_fds.bat` batch file
 
 If you get stuck, take a look at the `make_fds` script to better understand what is actually happening. Chances are that there a different path name or compiler version number installed on your machine.
@@ -33,7 +33,7 @@ If you get stuck, take a look at the `make_fds` script to better understand what
 
 Steps to determine where FDS spends its time executing.
 
-  * Build FDS: cd into FDS_Compilation/intel_linux_64_profile and type `./make_fds.sh`
+  * Build FDS: cd into Build/intel_linux_64_profile and type `./make_fds.sh`
   * Run FDS:    
     `fds_intel_64_profile casename.fds`    
   * Generate profiling results:   
