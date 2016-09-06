@@ -20,7 +20,7 @@ Notice that `scorep --mpp=mpi` has been added in front of the compiler `mpifort`
 
 The first thing to do after compiling the instrumented executable is to perform a profile. Use the `qfds.sh` script in `Utilities/Scripts` to generate a PBS batch script:
 ```
-qfds.sh -p 8 -v -e /home/mcgratta/FDS-SMV/FDS_Compilation/mpi_intel_linux_64ib_scorep/fds_mpi_intel_linux_64ib_scorep case_name.fds
+qfds.sh -p 8 -v -e /home/mcgratta/FireModels_fork/fds/Build/mpi_intel_linux_64ib_scorep/fds_mpi_intel_linux_64ib_scorep case_name.fds
 ```
 The `-v` directs FDS to simply write out the script. Save it to a file. It will look something like the following:
 ```
@@ -41,7 +41,7 @@ echo `date`
 echo "Input file: case_name.fds"
 echo " Directory: `pwd`"
 echo "      Host: `hostname`"
-/shared/openmpi_64ib/bin/mpirun --report-bindings --bind-to socket --map-by socket -np 8 /home/mcgratta/FDS-SMV/FDS_Compilation/mpi_intel_linux_64ib_scorep/fds_mpi_intel_linux_64ib_scorep case_name.fds
+/shared/openmpi_64ib/bin/mpirun --report-bindings --bind-to socket --map-by socket -np 8 /home/mcgratta/FireModels_fork/fds/Build/mpi_intel_linux_64ib_scorep/fds_mpi_intel_linux_64ib_scorep case_name.fds
 ```
 The `SCOREP` environment variables indicate whether to do a profile or a trace, the name of the directory (under the working directory) to store the results, a filter file, and the amount of memory required to perform the operation. The `SCOREP_FILTERING_FILE` contains a list of the FDS routines to include in the profile or trace.  However, when you first do a profile, leave out the 
 
