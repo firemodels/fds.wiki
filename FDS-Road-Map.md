@@ -190,9 +190,9 @@ Irritants: HCL, HBr, HF, SO2, NO2, CH2CHO (acrolein), CH2O (formaldehyde), X(use
 
 ## User Support
 
-Current Activities: FDS is developed and maintained using fairly common software development tools. The source code and manuals are stored in an external repository and can be accessed by all members of the team. User support is provided via a [Discussion Group](https://github.com/firemodels/fds-smv) hosted by GoogleGroups and an [Issue Tracker](https://github.com/firemodels/fds-smv/issues) hosted by GitHub. 
+Current Activities: FDS is developed and maintained using fairly common software development tools. The source code and manuals are stored in an external repository and can be accessed by all members of the team. User support is provided via a [Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/fds-smv) hosted by Google Groups and an [Issues](https://github.com/firemodels/fds/issues) page hosted by GitHub. 
 
-Contributions to FDS and Smokeview can be made by forking the [FDS-SMV Repository](https://github.com/firemodels/fds-smv) and submitting pull requests to the code developers.
+Contributions to FDS and Smokeview can be made by forking the [FDS](https://github.com/firemodels/fds) and [Smokeview](https://github.com/firemodels/smv) repositories and submitting pull requests to the code developers.
 
 
 # Going Our Way?
