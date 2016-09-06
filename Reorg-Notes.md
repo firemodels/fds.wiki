@@ -21,7 +21,7 @@ $ git merge deprecated/development
 
 ###2. Delete your forked repo
 
-Now go to your GitHub account and delete the repo that currently says `forked from firemodels/fds`.
+Now go to your GitHub account and delete the repo that currently says `forked from firemodels/fds`.  It may take some time (10 min or so) for this change to register on GitHub.  If you get an error in step 3 (next) you may need to wait a little longer.
 
 ###3. Fork the new repos
 
