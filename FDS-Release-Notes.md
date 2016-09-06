@@ -32,7 +32,7 @@
 
 ### FDS 6.4.0
 
-##### General Enhancements/Bug Fixes
+#### General Enhancements/Bug Fixes
 
 * Fixed bug in reaction divergence causing below ambient temperatures
 
@@ -56,7 +56,7 @@
 
 * Allow `LEAK_AREA` to be a function of compartment pressure via new `ZONE` inputs `LEAK_REFERENCE_PRESSURE` and `LEAK_PRESSURE_EXPONENT`.
 
-##### Inputs
+#### Inputs
 
 * Add `AUTO_IGNITION_TEMPERATURE` to `INIT` namelist.  This addresses the problem of spurious re-ignition at OPEN boundaries.  You can now set a low `AIT` near the burner surface to act as an ignition source and set a high AIT elsewhere in the domain to prevent spurious re-ignition.  An example may be found in the [UMD_Line_Burner](https://github.com/firemodels/fds-smv/tree/development/Validation/UMD_Line_Burner/FDS_Input_Files) validation series.
 
@@ -66,7 +66,7 @@
 
 * Add `RAMP_CHI_R` on `REAC` line for time variation of radiative fraction
 
-##### Outputs
+#### Outputs
 
 * Add gas phase quantity `SPECIFIC INTERNAL ENERGY`
 
@@ -82,7 +82,7 @@
 
 ### FDS 6.3.1
 
-##### General Enhancements/Bug Fixes
+#### General Enhancements/Bug Fixes
 
 * Fix error in mixing step of combustion model for multiple subtimesteps (does not affect simple chemistry)
 
@@ -94,39 +94,39 @@
 
 * Fix issues involving the heat of formation for user defined fuels
 
-##### Inputs
+#### Inputs
 
 * Add SUPPRESS_DIAGNOSTICS=.TRUE. on DUMP to reduce output for large jobs
 
 * Add the keyword DT_HVAC to MISC. If set, it will use the value of DT_HVAC specified in the HVAC solver rather than the FDS timestep. This can dampen oscillations in flow/pressure resulting from the fact that the HVAC pressure solution and the FDS pressure solution are not fully coupled. The downside is one will lose some time resolution for actual transient flows in ducts (the larger the value, the closer the solver will be to computing a steady-state solution at each timestep).
 
-##### Outputs
+#### Outputs
 
 * Add QUANTITY='HRRPUV REAC' with REAC_ID to parse heat release rate from multiple reactions
 
 ### FDS 6.3.0
 
-##### Remove heat release rate limiter in combustion model
+#### Remove heat release rate limiter in combustion model
 
 In past versions of FDS, a bound was set to limit the amount of heat that could be released in a given cell over a given time step. The bound was approximately 2000 kW/m<sup>3</sup>. Without this bound, numerical instabilities could occur if too much heat was added to a grid cell too quickly. Physically, it is impossible to for fuel and oxygen to react and produce such large amounts of energy in a given cell, but since we used a simple infinitely fast chemistry model, it could happen in the model. Now, we handle the combustion chemistry in such a way as to control the mixing time and prevent such large releases. Thus, the input parameters HRRPUV_AVERAGE and HRRPUA_SHEET, which allowed the user to set the upper bound on the heat release rate of a given cell, are not needed and have been removed.
 
-##### Set default radiant fraction for various fuels
+#### Set default radiant fraction for various fuels
 
 The default radiative fraction in FDS has been 0.35; that is, the fire is assumed to radiate 35% of its energy. Most users simply accept this value because the literature does not provide an extensive database of these values. Radiative fraction is not an intrinsic property of a fuel; it varies with the size and environment of the fire. However, some fuels, like methane (natural gas), are known to radiate approximately 20%; and some fuels, like heptane and heavier hydrocarbons, radiate approximately 40%. Starting with FDS 6.3.0, certain select fuels like METHANE and HEPTANE will have default values of RADIATIVE_FRACTION other than 35%. METHANE and the alcohols will be 20%; heavier hydrocarbons 40%. Fuels for which we have no traceable reference will remain at 35%. Also, RADIATIVE_FRACTION is now set on the REAC line, not the RADI line. Old input files will be stopped with an ERROR to emphasize the change.
 
-##### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
+#### Implement multi-fuel radiant fraction model [[A. Gupta et al. FM Global 2015](https://sites.google.com/site/fmw2015archive/2015-presentations)]
 
 If multiple fuels are present, e.g., one fuel for cardboard and one fuel for polystyrene combustion, then the radiant fraction will be computed locally as reaction-weighted value. For example, if the two fuels are 20% and 40% radiative fraction with, respectively, 80% and 20% of the heat in a grid cell, CHI_R would be 0.8 x 0.2 + 0.2 x 0.4 = 0.24.  Thus, CHI_R will vary in space and time.
 
-##### Modify mu and k calculation for gas mixtures
+#### Modify mu and k calculation for gas mixtures
 
 Determining mu (dynamic viscosity) and k (thermal conductivity) for gas mixtures with high accuracy involves a fairly complex averaging process over all pairs of species in the mixture. Prior to FDS 6.3, this cost was avoided by using a simple mole fraction weighting. This method works well if the mixture components have similar molecular weights. For well-ventilated fires of ordinary combustibles, where the mixture in the computational domain is dominated by N2, O2, CO2, and H2O, this limitation is appropriate. In other uses, such as using FDS to examine hydrogen dispersion, this simple approach does not work as well. In FDS 6.3, a new weighting approach has been implemented using a method developed by the US Bureau of Mines. This approach weights by mole fraction and the square root of the molecular weight. Errors for compositions with large molecular weight differences have been reported as under 10 %.
 
-##### Change to NASA polynomial fits for specific heats
+#### Change to NASA polynomial fits for specific heats
 
 Polynomial fits for specific heats were changed from JANAF data to NASA polynomials where NASA data is available. The main motivation for this change was to make it easier to do direct comparisons between FDS and Cantera, Chemkin, or other kinetics software where NASA polynomials are typically used. For most users this change will go unnoticed as the differences between the two sets of polynomial fits are small. 
 
-##### General Enhancements/Bug Fixes
+#### General Enhancements/Bug Fixes
 
   * Do not include molecular viscosity when computing output quantity SUBGRID KINETIC ENERGY
 
@@ -138,21 +138,21 @@ Polynomial fits for specific heats were changed from JANAF data to NASA polynomi
 
   * Correct VEL_T orientation for synthetic eddy method and particle insertion
 
-##### Inputs
+#### Inputs
 
   * RADIATIVE_FRACTION moved from RADI to REAC
 
-##### Outputs
+#### Outputs
 
   * TURBULENCE RESOLUTION and SCALAR RESOLUTION have been removed from SLCF and DEVC output until proper handling of resolved TURBULENT KINETIC ENERGY is achieved "on the fly".  For the time being, TKE and K_SGS must be output independently as discussed in the FDS User Guide (see section on _A Posteriori Mesh Quality Metrics_).
 
 ### FDS 6.2.0
 
-##### Species Mass Density Transport Overhaul
+#### Species Mass Density Transport Overhaul
 
 To address potential realizability violations in species mass fractions (realizability requires Y_i >=0 and sum_i Y_i = 1, for all i), we now solve transport equations for all Ns species and obtain the mass density, rho, from sum_i rhoY_i.  This guarantees realizability provided rhoY_i >=0 (i.e., we enforce boundedness).  An improved boundedness correction is employed that absorbs any errors in the most abundant species locally (the error absorbing species is not specified _a_ _priori_).
 
-##### General Enhancements/Bug Fixes
+#### General Enhancements/Bug Fixes
 
   * Corrected Deardorff turbulent viscosity at mesh edges, corners, and mirror boundaries.
 
@@ -175,7 +175,7 @@ To address potential realizability violations in species mass fractions (realiza
   * The Windows version of FDS is compiled with Intel MPI, the Linux version is compiled with OpenMPI 1.8.4 and the Mac OSX version is compiled with OpenMPI 1.8.3 .
 
 
-##### Inputs
+#### Inputs
 
   * SPECIFIC_SOURCE_TERM changed to INTERNAL_HEAT_SOURCE.
 
@@ -187,7 +187,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * PR_GAS added as SPEC input to allow user to specify molecular Prandtl number of the gas (default 0.7).
 
-##### Outputs
+#### Outputs
 
   * Can specify a SPEC_ID for wall flow quantities.
 
@@ -229,7 +229,7 @@ To address potential realizability violations in species mass fractions (realiza
 
 ### FDS 6.1.0
 
-##### Parallel Computing
+#### Parallel Computing
 
   * Release OpenMP version as the default.
 
@@ -237,7 +237,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Use MPI_IN_PLACE in MPI_ALLGATHERV calls.
 
-##### Species and Combustion
+#### Species and Combustion
 
   * Fix ability to define a SPEC with a formula and have chemistry picked up by SIMPLE CHEMISTRY.
 
@@ -245,7 +245,7 @@ To address potential realizability violations in species mass fractions (realiza
   
   * Can now define THIRD_BODY reactions (i.e., reactions like A + B + M -> C + M)
 
-##### Boundary Conditions
+#### Boundary Conditions
 
   * Fix vent splitting over meshes for HVAC.
 
@@ -261,11 +261,11 @@ To address potential realizability violations in species mass fractions (realiza
 
   * The default BACKING is changed from 'VOID' to 'EXPOSED'
 
-##### Particles
+#### Particles
 
   * For solid particles with more than one ORIENTATION vector, the radiation heat flux is computed as an integrated average over the appropriate fraction of the surface. Previously, the heat flux was computed to a plate normal to the ORIENTATION vector.
 
-##### Output
+#### Output
 
   * Add MASS FLOW WALL, HEAT FLOW WALL, and VOLUME FLOW WALL as SOLID_PHASE_OUTPUT device quantities.
   
@@ -297,7 +297,7 @@ To address potential realizability violations in species mass fractions (realiza
 
 ### FDS 6.0.0
 
-##### Hydrodynamics and Turbulence
+#### Hydrodynamics and Turbulence
 
   * Conservative, total variation diminishing (TVD) scalar transport is implemented: Superbee (LES default) and CHARM (DNS default).  These schemes prevent over-shoots and under-shoots in species concentrations and temperature.
 
@@ -311,7 +311,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Jarrin's Synthetic Eddy Method (SEM) is implemented for turbulent boundary conditions at vents.
 
-##### Species and Combustion
+#### Species and Combustion
 
   * Custom species mixtures ("lumped species") can be defined on the SPEC line.
 
@@ -323,7 +323,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Increased number of predefined species that now include liquid properties.
 
-##### Lagrangian Particles
+#### Lagrangian Particles
 
   * Moving particles can be assigned a SURF_ID.
 
@@ -333,19 +333,19 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Drag effects of thin porous media (i.e., window screens) can be simulated using planes of particles.
 
-##### Solid Phase Heat Transfer and Pyrolysis
+#### Solid Phase Heat Transfer and Pyrolysis
 
   * The basic 1-D heat transfer and pyrolysis model for solid surfaces remains the same, but there has been a change in several of the input parameters to expand functionality and readability of the input file.
 
   * More attention should be paid on the specification of MATL densities for the pyrolysis model. Unlike FDS 5, now the pyrolysis model tries to determine if the surface should shrink or swell, based on the MATL densities.
 
-##### HVAC
+#### HVAC
 
   * Filters, louvered vents, and heating/cooling capability has been added for HVAC systems.
 
   * HVAC now functional with MPI.
 
-##### Radiation
+#### Radiation
 
   * !RadCal database extended to include additional fuel species.
 
@@ -353,17 +353,17 @@ To address potential realizability violations in species mass fractions (realiza
 
   * In cells with heat release, the emission term is based on a corrected sigma T^4^ such that when this term is integrated over the flame volume the specified radiative fraction (default 0.3) is recovered.  This differs from FDS 5 and earlier where the radiative fraction times the heat release rate is applied locally as the emission term.
 
-##### Multi-mesh Computations
+#### Multi-mesh Computations
 
   * By default, FDS now iterates pressure and velocity at mesh and solid boundaries.  The error tolerance and maximum number of iterations may be set by the user.
 
-##### Control functions
+#### Control functions
 
   * CTRL functions have been extended to include math operations.
 
   * The evaluation of RAMPs and DEVCs can be stopped, freezing their value, based upon the activation of a device or control function.
 
-##### Devices and Output
+#### Devices and Output
 
   * Multiple pipe networks can be specified for sprinklers for reduction of flow rate based on the number of operating heads.
 
