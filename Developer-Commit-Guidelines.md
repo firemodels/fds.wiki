@@ -47,7 +47,7 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Do not commit the PDF version of a manual to the 'All PDFs' folder in the Repository until we do a release. Sometimes, input parameters get introduced in the guides before an actual release version of the code.
   * Avoid HTML links in the manuals. They too often break.
   * Use conventional (soft) wrapping! This means that there are no hard character returns embedded in your paragraphs.  Currently, the FDS documentation is riddled with this problem and we are slowly getting around to cleaning it up.  Please help us by reformatting any sections that you find yourself working on. (portability across text editors)
-  * Add any custom commands or latex variables to [Bibliography/commoncommands.tex](https://github.com/firemodels/fds-smv/blob/development/Manuals/Bibliography/commoncommands.tex).
+  * Add any custom commands or latex variables to [Bibliography/commoncommands.tex](https://github.com/firemodels/fds/blob/master/Manuals/Bibliography/commoncommands.tex).
   * Use \textbf, \texttt, etc., instead of \bf, \tt, etc. because [the latter are deprecated](http://www.tex.ac.uk/cgi-bin/texfaq2html?label=2letterfontcmd).
 
 
