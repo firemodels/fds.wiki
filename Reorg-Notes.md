@@ -25,7 +25,7 @@ Now go to your GitHub account and delete the repo that currently says `forked fr
 
 ###3. Fork the new repos
 
-You will need to make new forks of any repo you plan to make pull requests on.  If you are working with fds, you will also need exp and out.  To fork the repos, go to the specific repo on the GitHub site and click the "fork" button (upper right).
+You will need to make new forks of any repo you plan to make pull requests on.  If you are working with fds, you will also need exp and out.  To fork the repos, go to the specific repo on the GitHub site and click the "fork" button (upper right).  GitHub will ask you where you want to fork the repo to (if you are a member of other organizations, you may have several options).  It will also tell you that you have forked this repo before (you did, when it was called fds-smv).  Just select your GitHub space and continue.
 
 ###4. Clone your forked repos
 
