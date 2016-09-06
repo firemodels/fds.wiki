@@ -36,7 +36,9 @@ The repo you will work from is now in your space on GitHub. To get this repo to 
 
 Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push.
 
-**IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called "FireModels_fork" to hold all the Fire Models repos.
+**IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** 
+
+Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called "FireModels_fork" to hold all the Fire Models repos.
 
 To clone the repo, open a terminal and cd to FireModels_fork.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
 
@@ -71,7 +73,7 @@ $ git branch -a
 ```
 remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now). remotes/origin/origin is the default branch. This was the branch that was cloned to your machine.  A stable snapshot of the project can be found at the [Releases](https://github.com/firemodels/fds/releases) download page.  The latest project build status for the master branch can be found [here](https://pages.nist.gov/fds/firebot_status).
 
-After cloning the repo, you can checkout the source code for a specific commit via
+After cloning the repo, you can checkout the source code for a specific commit. For example, you could do
 
 ```
 $ git checkout e611aa1 Source/*.f90 Build/makefile
@@ -85,34 +87,31 @@ $ git checkout HEAD Source/*.f90 Build/makefile
 
 **NOTE: If you checkout commits prior to the [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes), the directory structure was different.  See the [fds-smv_deprecated](https://github.com/firemodels/fds-smv_deprecated) repo for the old structure.**
 
-Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
+Now the confusing bit: how does your local master branch stay up-to-date with the firemodels/fds master branch?  We have to do one more thing: add an upstream tracking branch to pull from.
 
 ### Staying up-to-date with the central repo
-
-I know, I know... the idea of a central repo in Git is blasphemous.  If you're a Git black belt, have some pity for those of us who are bending our brains from the SVN world.
 
 First, check your remote state. You should see no "upstream" repositories.  The only remote repo you should see is origin.
 ```
 $ git remote -v
-origin	git@github.com:username/fds-smv.git (fetch)
-origin	git@github.com:username/fds-smv.git (push)
+origin	git@github.com:username/fds.git (fetch)
+origin	git@github.com:username/fds.git (push)
 ```
 If you see "upstream" repos in addition to origin, then you need to remove them.
 ```
 $ git remote rm <repo-name>
 ```
 
-Add tracking for firemodels/fds-smv.  Here we will go ahead and name our "upstream" repo "firemodels".
+Add tracking for firemodels/fds.  Here we will go ahead and name our "upstream" repo "firemodels".
 ```
-$ git remote add firemodels git://github.com/firemodels/fds-smv.git
-$ git fetch firemodels
+$ git remote add firemodels git://github.com/firemodels/fds.git
+$ git fetch firemodles
 remote: Counting objects: 6, done.
 remote: Compressing objects: 100% (2/2), done.
 remote: Total 6 (delta 4), reused 5 (delta 3), pack-reused 0
 Unpacking objects: 100% (6/6), done.
-From git://github.com/firemodels/fds-smv
- * [new branch]      development -> firemodels/development
- * [new branch]      gh-pages   -> firemodels/gh-pages
+From git://github.com/firemodels/fds
+ * [new branch]      master -> firemodels/master
 ```
 
 ```
@@ -126,65 +125,61 @@ origin	git@github.com:rmcdermo/fds-smv.git (push)
 Now look at your branches.
 ```
 $ git branch -a
-* development
-  remotes/firemodels/development
-  remotes/firemodels/gh-pages
+* master
+  remotes/firemodels/master
+  remotes/firemodels/nist-pages
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
-  remotes/origin/gh-pages
 ```
-remotes/firemodels are the branches from the firemodels/fds-smv repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). development is your LOCAL branch.
+remotes/firemodels are the branches from the firemodels/fds repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). master is your LOCAL branch.
 
 ### Updating your repository
 
-With SVN we would all sit down in the morning with our coffee and type `svn update` and watch everyone's changes from the previous day flow down our terminal screens.  Maybe there would be a conflict here or there and we would deal with it and move on.  The analog to this activity now will be to do this:
+To get all the changes committed by other project members to the central repo, do the following:
 ```
 $ git remote update
 Fetching origin
 Fetching firemodels
-$ git checkout development         # make sure you are in your development branch
-$ git diff firemodels/development  # see what is different in your development branch
-$ git merge firemodels/development # merge any changes from the central repo
-From git://github.com/firemodels/fds-smv
- * branch            development -> FETCH_HEAD
+$ git checkout master              # make sure you are in your master branch
+$ git diff firemodels/master       # see what is different in your development branch
+$ git merge firemodels/master      # merge any changes from the central repo
+From git://github.com/firemodels/fds
+ * branch            master -> FETCH_HEAD
 Already up-to-date.
 ```
-Your LOCAL repo will now have changes made to firemodels/fds-smv.  However, your GitHub repo will still be behind.  You need to push the changes up to GitHub.
+Your LOCAL repo will now have changes made to firemodels/fds.  However, your GitHub repo will still be behind.  You need to push the changes up to GitHub.
 ```
-$ git push origin development
+$ git push origin master
 ```
 
 ### Tracking multiple repositories
 
 Central to the philosophy of Git is that no particular repo is special.  Of course, when we release the code we need to have a traceable source tree, hence the firemodels repo.  But there is no reason we cannot view and share code between each other without going through the firemodels hub.  To do this we simply need to add other remote repositories for tracking.
 
-If you are on the [firemodels/fds-smv GitHub page](https://github.com/firemodels/fds-smv) and click on `contributors` then `Members` you can see a list of other GitHub users who have forked the firemodels/fds-smv repo.
+If you are on the [firemodels/fds GitHub page](https://github.com/firemodels/fds) and click on `contributors` then `Members` you can see a list of other GitHub users who have forked the firemodels/fds repo.
 
 Do another remote add:
 
 ```
-$ git remote add <gituser> git://github.com/<gituser>/fds-smv.git
+$ git remote add <gituser> git://github.com/<gituser>/fds.git
 $ git remote update
 Fetching origin
 Fetching firemodels
 Fetching <gituser>
-From git://github.com/<gituser>/fds-smv
- * [new branch]      development -> <gituser>/development
- * [new branch]      gh-pages   -> <gituser>/gh-pages
+From git://github.com/<gituser>/fds
+ * [new branch]      master -> <gituser>/master
 ```
 
 Now have a look at your branches.
 
 ```
 $ git branch -a
-* development
-  remotes/firemodels/development
-  remotes/firemodels/gh-pages
-  remotes/<gituser>/development
-  remotes/<gituser>/gh-pages
-  remotes/origin/HEAD -> origin/development
-  remotes/origin/development
-  remotes/origin/gh-pages
+* master
+  remotes/firemodels/master
+  remotes/firemodels/nist-pages
+  remotes/<gituser>/master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master
 ```
 
 You can now easily fetch and merge any changes made by \<gituser\>.
@@ -195,7 +190,7 @@ You can now easily fetch and merge any changes made by \<gituser\>.
 
 We can now finally start talking about how to make changes to project files and how to get these changes incorporated into the central project repo. Suppose you make a modification to a source file.
 ```
-$ cd FDS_Source/
+$ cd Source/
 $ vi main.f90
 ```
 ```Fortran
@@ -205,11 +200,11 @@ PROGRAM FDS
 ```
 You can see that the file main.f90 is now different than the current state of your development branch.
 ```
-$ git diff origin/development
-diff --git a/FDS_Source/main.f90 b/FDS_Source/main.f90
+$ git diff origin/master
+diff --git a/Source/main.f90 b/Source/main.f90
 index 3c43257..eee15ad 100644
---- a/FDS_Source/main.f90
-+++ b/FDS_Source/main.f90
+--- a/Source/main.f90
++++ b/Source/main.f90
 @@ -1,5 +1,7 @@
  PROGRAM FDS  
  
@@ -223,7 +218,7 @@ But note that, at this stage, your local repo is still in an unchanged state bec
 ```
 $ git status
 On branch development
-Your branch is up-to-date with 'origin/development'.
+Your branch is up-to-date with 'origin/master'.
 Changes not staged for commit:
   (use "git add <file>..." to update what will be committed)
   (use "git checkout -- <file>..." to discard changes in working directory)
@@ -233,16 +228,16 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.  **But wait! First, make sure your working branch is up-to-date by fetching and merging (pulling) any last-minute changes from the central repo.**  This is the Git equivalent of always doing an "update" before a "commit" in SVN.
+The next step is to "stage" your changes for commit and then to "commit" the changes to your local repo.  **But wait! First, make sure your working branch is up-to-date by fetching and merging (pulling) any last-minute changes from the central repo.**
 
 ```
 $ git fetch firemodels
-$ git diff firemodels/development # Are these the changes you expect to see?  If not, don't merge.
-$ git merge firemodels/development
+$ git diff firemodels/master # Are these the changes you expect to see?  If not, don't merge.
+$ git merge firemodels/master
 ```
 Alternatively, if you know you want to merge, you can do the (fetch + merge) in one step using pull:
 ```
-$ git pull firemodels development
+$ git pull firemodels master
 ```
 
 Now do your add and commit.
@@ -250,20 +245,20 @@ Now do your add and commit.
 ```
 $ git add main.f90
 $ git commit -m "username: example pull request"
-[development 4887e84] username: example pull request
+[master 4887e84] username: example pull request
  1 file changed, 2 insertions(+)
 ```
 
-You are now going to push your commit up to your GitHub repo.  It is good to explicitly say which repo and which branch you are pushing to, else you can forget where you are (if you are, say, on master instead) and get your repo in a state that you have to untangle.
+You are now going to push your commit up to your GitHub repo.  It is good to explicitly say which repo and which branch you are pushing to, else you can forget where you are (if you are, say, a topic branch instead) and get your repo in a state that you have to untangle.
 ```
-$ git push origin development
+$ git push origin master
 Counting objects: 4, done.
 Delta compression using up to 2 threads.
 Compressing objects: 100% (4/4), done.
 Writing objects: 100% (4/4), 406 bytes | 0 bytes/s, done.
 Total 4 (delta 3), reused 0 (delta 0)
-To git@github.com:username/fds-smv.git
-   02a63b2..4887e84  development -> development
+To git@github.com:username/fds.git
+   02a63b2..4887e84  master -> master
 ```
 
 Now your changes are in your repo on GitHub.  Time to submit a pull request.
@@ -272,40 +267,40 @@ Now your changes are in your repo on GitHub.  Time to submit a pull request.
 
 **This only an example. Please do not submit a real pull request to the firemodels repo based on this example.**
 
-Go to your account on GitHub.  Make sure you are on your development branch.  You should see a note saying something like "This branch is 1 commit ahead of firemodels:development" (of course, this will depend on the current state of each repo).  Next, click the "Compare & pull request" button.  Notice you are now on the firemodels/fds-smv account page.  Use the compare tool to double check the changes you are submitting are the ones you intend to submit.  It is also possible to just see a list of the files you are touching.  Note that the compare tool is equivalent to the following Git command:
+Go to your account on GitHub.  Make sure you are on your master branch.  You should see a note saying something like "This branch is 1 commit ahead of firemodels:master" (of course, this will depend on the current state of each repo).  Next, click the "Compare & pull request" button.  Notice you are now on the firemodels/fds account page.  Use the compare tool to double check the changes you are submitting are the ones you intend to submit.  It is also possible to just see a list of the files you are touching.  Note that the compare tool is equivalent to the following Git command:
 
 ```
 $ git remote update
-$ git diff firemodels/development...<username>/development # note the "..."
+$ git diff firemodels/master...<username>/master # note the "..."
 ```
 
-This command shows the diff between your branch and the last common ancestor with firemodels/development (this is why its critical to do your fetch + merge with firemodels/development before your local commit).  To see the diff between the tips of the two branches you are merging leave out the "..."
+This command shows the diff between your branch and the last common ancestor with firemodels/master (this is why its critical to do your fetch + merge with firemodels/master before your local commit).  To see the diff between the tips of the two branches you are merging leave out the "..."
 
 ```
 $ git remote update
-$ git diff firemodels/development <username>/development
+$ git diff firemodels/master <username>/master
 ```
 
 [Project members should be sure to check this diff before a major pull request.]
 
-Click the "Create pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:development` from `username:development`".
+Click the "Create pull request" button.  This will create a message "**username** wants to merge 1 commit into `firemodels:master` from `username:master`".
 
 ### Accept or reject the request
 
 Pull requests are accepted or rejected by project members.  You can accept your own pull request if you are a member of the firemodels organization.
 
-This process is obviously an added step over what we did in Subversion.  But it has as few advantages.  First, it is a layer of quality control.  Second, the graphical diff feature in GitHub is quite nice.  As a former SmartSVN user, I have actually preferred to work from the command line with Git and to use GitHub for the GUI.  Lastly, it is hard to untangle the state of a repo that has gotten out of sync (at least until we get more Git savvy) and the pull request is a good way to prevent unintended consequences of commands like `$ git push`, which may push ALL commits accidentally.
+This process has advantages.  First, it is a layer of quality control.  Second, the graphical diff feature in GitHub is quite nice.  As a former SmartSVN user, I have actually preferred to work from the command line with Git and to use GitHub for the GUI.  Lastly, it is hard to untangle the state of a repo that has gotten out of sync (at least until we get more Git savvy) and the pull request is a good way to prevent unintended consequences of commands like `$ git push`, which may push ALL commits accidentally.
 
 ### Summary
 
-If you think this workflow is convoluted, welcome to the club.  Git is powerful, but we have a long way to go in learning how to wield this tool.  In the mean time, here is the gist of what you need to do:
+Here is the gist of what you need to do:
 
-1. Fork the firemodels/fds-smv repo
-2. Checkout the development branch
+1. Fork the firemodels/fds repo
+2. Checkout the master branch
 3. Setup the remote upstream repo (firemodels)
 4. Make changes in your local repo
 5. Stage your changes (git add)
 6. Commit your changes
 7. Push your changes to your GitHub repo (origin)
-8. Submit a pull request to firemodels/fds-smv
+8. Submit a pull request to firemodels/fds
 9. Accept or cancel the pull request (if you are a project member).
