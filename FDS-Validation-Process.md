@@ -2,7 +2,7 @@ This is a summary of how to run and process the FDS validation cases. These case
 
 *Note that if all you want to do is compile the FDS Validation Guide, make sure you have all the software except the Fortran compiler, check out the FDS Repository using subversion, and skip to the last step, "Compiling the FDS Validation Guide."*
 
-All of the input files are located in the Validation folder of the [FDS-SMV Repository](https://github.com/firemodels/fds-smv). The routines used to automate this process are mainly shell scripts that are appropriate for a unix or linux operating system. Running and processing the Validation Suite on a Windows PC would require the various scripts to be converted to ".bat" files.
+All of the input files are located in the Validation folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are mainly shell scripts that are appropriate for a unix or linux operating system. Running and processing the Validation Suite on a Windows PC would require the various scripts to be converted to ".bat" files.
 
 ## Required Software
 
@@ -16,13 +16,13 @@ All of the input files are located in the Validation folder of the [FDS-SMV Repo
 
 The process has a number of prerequisite steps:
 
-  * Check out the entire FDS-SMV Repository. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow).
+  * Check out the [fds](git@github.com:firemodels/fds.git), [exp](git@github.com:firemodels/exp.git), and [out](git@github.com:firemodels/out.git) repositories under the [Fire Models](https://github.com/firemodels/fds) organization. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow).
   * If you plan to run the validation cases, compile FDS by running the script `make_fds.sh` in the appropriate folder of the FDS_Compilation directory. You may have to modify the run scripts if your executable is different than that which is set. The default is currently for 64 bit linux. 
   
 
 ## Organization
 
-Each sub-directory under the Validation directory of the Repository represents an experimental test series. Within each folder, you will find folders called `Experimental_Data`, `FDS_Input_Files`, and `FDS_Output_Files`. As their names imply, this is where the experimental data and FDS inputs and outputs are kept under version control. It is suggested that you not run the cases within these folders because if you run the cases again and again, you will end up over-writing previous results that you might want to consult later on. Instead, create a folder called `Current_Results` at the same level as the original three. On a linux or unix platform you can link `Current_Results` to whatever other folder you'd like. The name `Current_Results` is important in the automation process.
+Each sub-directory under Validation represents an experimental test series. The experimental data is kept under version control in a neighboring repository with the same sub-directory structure called "exp".  In the fds repo under Validation/CASENAME/ you will see a folder called FDS_Input_Files.  It is suggested that you not run the cases within this folders because if you run the cases again and again, you will end up over-writing previous results that you might want to consult later on. Instead, create a folder called `Current_Results` at the same level as the original three. On a linux or unix platform you can link `Current_Results` to whatever other folder you'd like. The name `Current_Results` is important in the automation process.
 
 ## Running the Cases
 
@@ -33,7 +33,7 @@ Unlike the Verification Suite, there is no single script that runs all the Valid
 ## Processing the Output
 
   * cd to the Validation folder of the Repository.
-  * Type: `./Process_All_Output.csh` **or** process individual cases by descending into the sub-folders called `FDS_Output_Files` and type `./Process_Output.csh` within each one. Make sure that the file is executable. Otherwise, just type: `chmod +x *csh`
+  * Type: `./Process_All_Output.csh` **or** process individual cases by running `./Process_Output.sh`. Make sure that the file is executable. Otherwise, just type: `chmod +x *sh`.  The Process_Outpus.sh script will copy the output files from Current_Results into the corresponding sub-directory in the neighboring "out" repository (where output files are kept under version control).
 
 ## Compiling the FDS Validation Guide
 
