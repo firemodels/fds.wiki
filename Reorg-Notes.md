@@ -108,7 +108,7 @@ $ git merge firemodels/master
 ...
 ```
 
-Note that it is not expected that exp will change that often, but you should check periodically.  The out repo may change more often; as we get "Validation_Bot" up and running we may be pushing changes to output files on a regular basis.
+We do not expect exp to change that often, but you should check periodically.  The out repo may change more often; as we get "Validation_Bot" up and running we may be pushing changes to output files on a regular basis.
 
 ###Validation
 
