@@ -61,7 +61,7 @@ You now need to go into each repo and add the central firemodels repo for remote
 
 ```
 $ cd FireModels_fork/fds
-$ git remote add firemodels git@github.com:firemodels/out.git
+$ git remote add firemodels git@github.com:firemodels/fds.git
 $ git remote -v
 firemodels	git@github.com:firemodels/fds.git (fetch)
 firemodels	git@github.com:firemodels/fds.git (push)
