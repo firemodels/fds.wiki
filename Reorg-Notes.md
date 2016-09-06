@@ -88,7 +88,7 @@ $ git branch -a
   remotes/origin/HEAD -> origin/master
   remotes/origin/master
 $ git remote update
-$ git merge firmodels/master
+$ git merge firemodels/master
 ...
 ```
 **Notice that the new default branch name is *master*.**
