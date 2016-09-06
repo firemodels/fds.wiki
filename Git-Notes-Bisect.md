@@ -75,6 +75,8 @@ $ git describe
 Git-421-gcb2e59e
 ```
 
+You may also want to work from a repo with no "untracked" files, since, due to the recent [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes), the directory structure is likely to change upon checkout of old commits for testing.
+
 The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](https://pages.nist.gov/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so you guess at the revision that should work.
 
 In lieu of looking at the build status page, you can always just look at the log.  I like to use the --oneline option for a concise description of the commits.
