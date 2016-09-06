@@ -6,10 +6,10 @@ All of the case input files are located in the Verification folder of the [FDS R
 
 ## Required Software
 
-  * Git client and an account on GitHub
-  * Fortran 2008 compliant compiler and Open MPI libraries
-  * Matlab
-  * LaTeX, preferably PDF-LaTeX.
+  * Git client and an account on [GitHub](https://github.com/)
+  * [Fortran 2008](http://fortranwiki.org/fortran/show/Fortran+2008+status) compliant compiler (You need this only if you are going to run cases)
+  * [Matlab](http://www.mathworks.com/products/matlab/)
+  * [LaTeX](https://www.latex-project.org/), preferably PDF-LaTeX.
 
 ## Initial Tasks
 
