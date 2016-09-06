@@ -1,6 +1,6 @@
 ###Introduction
 
-In this wiki we will describe how to work within "our system" in the firemodels group.  As a prerequisite, read the [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started) wiki.  Here we will assume you have forked the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) repository to `<your GitHub username>/fds-smv` and have cloned your repo to your local account on our linux cluster "blaze".
+In this wiki we will describe how to work within "our system" in the firemodels group.  As a prerequisite, read the [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) wiki.  Here we will assume you have forked the [firemodels/fds](https://github.com/firemodels/fds) repository to `<your GitHub username>/fds` and have cloned your repo to your local account on our linux cluster "blaze".
 
 The purpose of this workflow is to keep your repository up-to-date with the latest changes to the development version of FDS.  We expect developers in our group and all collaborators doing research to work with the latest development version of the code.  The build status for the latest version is given here: [Firebot_Build_Staus](https://pages.nist.gov/fds-smv/firebot_status.html).  If the build status is "Build Failure!", you should skip updating for that particular day.
 
@@ -26,10 +26,10 @@ $ vi .bashrc
 and make sure your have the following lines.
 
 ```
-export FDSSMV=~/<YOUR REPO NAME HERE>
-alias fds_db="$FDSSMV/FDS_Compilation/intel_linux_64_db/fds_intel_linux_64_db"
-alias fds_dv="$FDSSMV/FDS_Compilation/intel_linux_64_dv/fds_intel_linux_64_dv"
-alias qfds.sh="$FDSSMV/Utilities/Scripts/qfds.sh"
+export FDS_Repo=/<PATTH TO YOUR REPO>/<YOUR REPO NAME>
+alias fds_db="$FDS_Repo/Build/intel_linux_64_db/fds_intel_linux_64_db"
+alias fds_dv="$FDS_Repo/Build/intel_linux_64_dv/fds_intel_linux_64_dv"
+alias qfds.sh="$FDS_Repo/Utilities/Scripts/qfds.sh"
 ```
 
 If you do not have any of these lines, type `i` to enter "insert mode" and copy these lines into your file.  Then type `:wq` to "write" and "quit" the file.
@@ -53,27 +53,27 @@ $ ssh <hostname>
 Enter password
 ```
 
-Change directories ("cd") into your repo's directory.  I keep my forked repo in `~/GitHub/fds-smv_rmcdermo/`.  So, I type
+Change directories ("cd") into your repo's directory.  I keep my forked repo in `~/GitHub/FireModels_rmcdermo/fds/`.  So, I type
 
 ```
-$ cd GitHub/fds-smv_rmcdermo
+$ cd GitHub/FireModels_rmcdermo/fds
 ```
 
-First, make sure you are on the development branch of your repo.  Type
+First, make sure you are on the master branch of your repo.  Type
 
 ```
 $ git branch -a
-* development
-  remotes/firemodels/development
+* master
+  remotes/firemodels/master
   remotes/firemodels/gh-pages
   remotes/firemodels/nist-pages
   remotes/origin/HEAD -> origin/development
-  remotes/origin/development
+  remotes/origin/master
 ```
 
-If you do not see the output shown above -- most importantly the asterisk next to `development` -- then something went wrong in your repo setup; revisit [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started).
+If you do not see the output shown above -- most importantly the asterisk next to `master` -- then something went wrong in your repo setup; revisit [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
 
-Next, fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup the development branch firemodels/fds-smv for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started)).
+Next, fetch changes from the firemodels central repository.  Again, this assumes you have correctly setup the development branch firemodels/fds for remote tracking (see [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)).
 
 ```
 $ git remote update
@@ -86,18 +86,18 @@ Fetching firemodels
 Merge any changes from firemodels into your local repo.
 
 ```
-$ git merge firemodels/development
+$ git merge firemodels/master
 ...
 ```
 
 Push these changes to your forked repo on GitHub so that this repo also stays up-to-date.
 
 ```
-$ git push origin development
+$ git push origin master
 ...
 ```
 
-This is an important step because if and when you find a problem with the code or documentation we would like YOUR help in fixing it.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request (see [Git Notes Topic Branches](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Topic-Branches)), which the project maintainers will then evaluate.  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
+This is an important step because if and when you find a problem with the code or documentation we would like YOUR help in fixing it.  This involves your making changes, committing those changes, pushing the changes to your forked repo, and sending a pull request (see [Git Notes Topic Branches](https://github.com/firemodels/fds/wiki/Git-Notes-Topic-Branches)), which the project maintainers will then evaluate.  If your forked repo is not up-to-date with the firemodels central repo, your pull request will be impossible to accept.
 
 If all has gone well at this point you can check the status of your repo and see the following:
 
@@ -111,10 +111,10 @@ Let's now move on to compiling the latest code.
 
 ####Step 2: Compile the code
 
-CD into `FDS_Compilation` and do an `ls`.  You will see several choices or "platforms" for compiling FDS.
+CD into `Build` and do an `ls`.  You will see several choices or "platforms" for compiling FDS.
 
 ```
-$ cd FDS_Compilation
+$ cd Build
 $ ls
 ...
 ```
@@ -193,5 +193,5 @@ The options needed to run on multiple cores, etc., can be found by simply typing
 All of the above may look daunting at first, but it will quickly become routine.  You are simply going to do this:
 
 1. git remote update
-2. git merge firemodels/development
+2. git merge firemodels/master
 3. compile the new code
