@@ -25,8 +25,8 @@ $ git config --global user.email = "john.doe@example.com" # same as GitHub accou
 $ git config --global color.ui true
 ```
 
-#### Fork the repository
-Next, go to the [firemodels/fds-smv](https://github.com/firemodels/fds-smv) project and fork it over to your account by clicking the fork icon on the upper right.  You will now have a copy of the project in \<username\>/fds-smv.  
+#### Fork repos from Fire Models
+Next, go to the [Fire Models](https://github.com/firemodels) organization GitHub page.  For each project you want to work with, fork the corresponding repo(s) over to *your* GitHub account by clicking the fork icon on the upper right.  Note that for FDS you will need three repos: fds, exp, and out.  For Smokeview, you need both fds and smv. You will now have copies of the repos in \<username\>/\<repo\> on GitHub.  
 
 #### Clone the forked repo
 The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your computer.  Under the personal profile tab on the GitHub page, go to Settings >> SSH keys and follow the instructions. On a Windows-based computer you can use the instructions found on the [Two Factor Authentication Wiki](https://github.com/firemodels/fds-smv/wiki/Two-Factor-Authentication).
