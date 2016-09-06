@@ -6,11 +6,11 @@ All of the input files are located in the Validation folder of the [FDS Reposito
 
 ## Required Software
 
-  * Git client and an account on GitHub
-  * Fortran 2008 compliant compiler (You need this only if you are going to run cases)
-  * Open MPI or other MPI libraries (You need this only if you are going to run cases)
-  * Matlab
-  * LaTeX, preferably PDF-LaTeX.
+  * Git client and an account on [GitHub](https://github.com/)
+  * [Fortran 2008](http://fortranwiki.org/fortran/show/Fortran+2008+status) compliant compiler (You need this only if you are going to run cases)
+  * [Open MPI](https://www.open-mpi.org/) or other MPI libraries (You need this only if you are going to run cases)
+  * [Matlab](http://www.mathworks.com/products/matlab/)
+  * [LaTeX](https://www.latex-project.org/), preferably PDF-LaTeX.
 
 ## Initial Tasks
 
