@@ -1,3 +1,5 @@
+**NOTE: This wiki was written prior to the Fire Models [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes).  So, much of what is discussed below in terms of repo structure, etc., is now out-of-date.  However, the general discussion on submodules is worth keeping around.  Just take the details with a grain of salt.**
+
 ###Introduction
 
 It is often the case that two or more projects need to use or link to some other project or database.  In the case of computational models you could imagine linking to a math library, for example.  In the "firemodels" organization, we maintain two different models, each requiring the same set of experimental data for validation.  It would be handy for both the CFAST and FDS projects to link to one set of data, instead of trying to maintain two copies of the data.  Further, it would be beneficial for many other groups to maintain their own experimental databases, which we could all link to in a network.  This could eventually achieve the long sought after goal of a well-maintained experimental fire database.
