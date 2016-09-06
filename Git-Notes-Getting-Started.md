@@ -74,14 +74,16 @@ remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry 
 After cloning the repo, you can checkout the source code for a specific commit via
 
 ```
-$ git checkout e6ca47c FDS_Source/*.f90 FDS_Compilation/makefile
+$ git checkout e611aa1 Source/*.f90 Build/makefile
 ```
 
-Here e6ca47c is the abbreviated commit hash I found on the Releases page corresponding to v6.3.0. In general, it may also be necessary to checkout the makefile if major changes have been made.  To get back the original source you can checkout HEAD:
+Here e611aa1 is the abbreviated commit hash I found on the Releases page corresponding to v6.5.2. In general, it may also be necessary to checkout the makefile if major changes have been made.  To get back the original source you can checkout HEAD:
 
 ```
-$ git checkout HEAD FDS_Source/*.f90 FDS_Compilation/makefile
+$ git checkout HEAD Source/*.f90 Build/makefile
 ```
+
+**NOTE: If you checkout commits prior to the [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes), the directory structure was different.  See the [fds-smv_deprecated](https://github.com/firemodels/fds-smv_deprecated) repo for the old structure.**
 
 Now the confusing bit: how does this development branch stay up-to-date with firemodels/fds-smv development?  We have to do one more thing: add an upstream tracking branch to pull from (which will be more or less analogous to the svn update you used to do).
 
