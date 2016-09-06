@@ -42,7 +42,7 @@ As the FDS developer team grows it is becoming more and more necessary that we f
 ## Manuals 
 
   * The mathematical style of the documents should follow [A. Thompson and B.N. Taylor. The NIST Guide for the Use of the International System of Units. NIST Special Publication 881, 2008](http://www.nist.gov/pml/pubs/sp811/index.cfm).     
-  * Remember to add new input parameters to the [FDS User's Guide](https://github.com/firemodels/fds-smv/tree/development/Manuals/FDS_User_Guide). If the parameter is not for public viewing yet, just put a comment character in front of it. This helps us keep track of inputs.
+  * Remember to add new input parameters to the [FDS User's Guide](https://github.com/firemodels/fds/tree/master/Manuals/FDS_User_Guide). If the parameter is not for public viewing yet, just put a comment character in front of it. This helps us keep track of inputs.
   * Before committing a change to a manual, pdflatex it and make sure nothing is broken.  You should be able to run the `make_guide.sh` script in the guide directory and get the message `<guide> built successfully!`.  If you don't, then firebot will get errors or warning messages that someone will have to clean up. 
   * Do not commit the PDF version of a manual to the 'All PDFs' folder in the Repository until we do a release. Sometimes, input parameters get introduced in the guides before an actual release version of the code.
   * Avoid HTML links in the manuals. They too often break.
