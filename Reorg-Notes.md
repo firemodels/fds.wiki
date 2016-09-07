@@ -14,7 +14,7 @@ If you have any outstanding commits relative to when we froze the fds-smv repo, 
 
 ```
 $ git remote add deprecated git@github.com:firemodels/fds-smv_deprecated.git
-$ git remote udpate
+$ git remote update
 $ git merge deprecated/development
 ...
 ```
