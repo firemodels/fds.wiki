@@ -58,7 +58,7 @@
 
 #### Inputs
 
-* Add `AUTO_IGNITION_TEMPERATURE` to `INIT` namelist.  This addresses the problem of spurious re-ignition at OPEN boundaries.  You can now set a low `AIT` near the burner surface to act as an ignition source and set a high AIT elsewhere in the domain to prevent spurious re-ignition.  An example may be found in the [UMD_Line_Burner](https://github.com/firemodels/fds-smv/tree/development/Validation/UMD_Line_Burner/FDS_Input_Files) validation series.
+* Add `AUTO_IGNITION_TEMPERATURE` to `INIT` namelist.  This addresses the problem of spurious re-ignition at OPEN boundaries.  You can now set a low `AIT` near the burner surface to act as an ignition source and set a high AIT elsewhere in the domain to prevent spurious re-ignition.  An example may be found in the [UMD_Line_Burner](https://github.com/firemodels/fds/tree/master/Validation/UMD_Line_Burner/FDS_Input_Files) validation series.
 
 * `IBLANK_SMV` logical on `MISC`.  If `.FALSE.`, Smokeview does not store blanking array for obstructions (default is `.TRUE.`).  `IBLANK_SMV=.FALSE.` speeds up loading Smokeview significantly, even for moderately sized jobs.
 
