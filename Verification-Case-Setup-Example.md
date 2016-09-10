@@ -35,7 +35,7 @@ Kiyoung's four cases are named:
     heated_channel_Pr_1p00_32.fds
     heated_channel_Pr_2p00_32.fds
 
-The "32" relates to the number of grid points: these cases are 32^3^.  Later, it will be easy to add 64^3^ cases with the same convention.
+The "32" relates to the number of grid points: these cases are 32<sup>3</sup>.  Later, it will be easy to add 64^3^ cases with the same convention.
 
 ### Choosing a Subdirectory
 
