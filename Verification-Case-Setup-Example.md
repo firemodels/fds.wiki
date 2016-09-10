@@ -186,7 +186,7 @@ Here are a few things to remember when creating your own script:
        return
     end
 
- * Add the git number to the top right of the plot.  The X_SVN_Position and Y_SVN_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the `Matlab/scripts` directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the SVN_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
+ * Add the git number to the top right of the plot.  The X_VerStr_Position and Y_VerStr_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the `Matlab/scripts` directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the Git_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
 
  * Print the plot to pdf.  Here again, find an example in `Matlab/scripts` and copy it.
 
