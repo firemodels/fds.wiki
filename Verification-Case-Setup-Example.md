@@ -47,7 +47,7 @@ Copy all the input files in the test series to the verification subdirectory.
  
 ### Input File Guidelines
 
- * The first issue to discuss about input files is the text editor used to create them.  Be careful not to commit DOS files with "^M" carriage returns.  This happens commonly with Windows-based text editors.  The safe bet is to look at your files in vi before committing.
+ * The first issue to discuss about input files is the text editor used to create them.  Be careful not to commit DOS files with "^M" carriage returns.  This happens commonly with Windows-based text editors.  The safe bet is to look at your files in vi [-b option] before committing.
  * Make sure your CHID is the same as the input filename (minus the extension).
  * Minimize input parameters.  Do not add a parameter to the input file if it is already the FDS default.
  * Minimize comments.  Some users write dissertations inside their input files.  Save this for the guide write up.
