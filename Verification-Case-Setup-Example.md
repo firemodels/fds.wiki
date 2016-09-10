@@ -82,7 +82,7 @@ Because there are literally thousands of plots in the FDS guides, it is importan
 
 ### Using dataplot.m
 
-As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv`.  All the examples you could need are there in the spreadsheet. The entries are listed in alphabetical order.  The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Verification directory_.  In our case, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES]/plotname.pdf`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically.
+As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv`.  All the examples you could need are there in the spreadsheet. The entries are listed in alphabetical order.  The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Verification directory_.  In our case, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically.
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
@@ -276,12 +276,12 @@ Once you have compiled the guide without errors or warnings, go ahead and update
 If everything has been done correctly, then our automated user, Firebot, will be able to run your cases, generate your plots, and compile the guide while you slumber.  If something has been missed, we will all wake to the following email: Firebot angry!  Well, mildly upset.  Not to worry.  The great thing about the repository is that we all iterate and fix our errors as soon as possible.  This is not to say we are cavalier about pushing up broken code or documents.  But errors during development are somewhat expected.
 
 Here is a checklist of the files we committed for this example:
- * FDS input files, e.g., FDS-SMV/Verification/Turbulence/heated_channel_Pr_1p00_32.fds
+ * FDS input files, e.g., fds/Verification/Turbulence/heated_channel_Pr_1p00_32.fds
  * Experimental or analytical data files, e.g., FDS-SMV/Verification/Turbulence/heated_channel_dns_data.csv
- * FDS-SMV/Verification/FDS_Cases.sh
- * FDS-SMV/Utilities/Matlab/scripts/heated_channel.m (or add line to FDS-SMV/Utilities/Matlab/FDS_verification_dataplot_inputs.csv)
- * FDS-SMV/Utilities/Matlab/scripts/wall_model.m (or add to master list in FDS-SMV/Utilities/Matlab/FDS_verification_script.m)
- * FDS-SMV/Manuals/FDS{{{_}}}!Verification_Guide/FDS{{{_}}}!Verification_Guide.tex
- * FDS-SMV/Manuals/Bibliography/FDS_general.bib
+ * fds/Verification/FDS_Cases.sh
+ * fds/Utilities/Matlab/scripts/heated_channel.m (or add line to fds/Utilities/Matlab/FDS_verification_dataplot_inputs.csv)
+ * fds/Utilities/Matlab/scripts/wall_model.m (or add to master list in fds/Utilities/Matlab/FDS_verification_script.m)
+ * fds/Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex
+ * fds/Manuals/Bibliography/FDS_general.bib
 
 Thanks for your contribution!
