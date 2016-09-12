@@ -10,7 +10,7 @@ The purpose of this page is to document, through example, all of the minute step
 
 One difference between the verification suite and the validation suite is that the user is expected to run all the verification cases in order to compile the guide.  That is, from a pristine download of the FDS code project, the output files necessary to generate the plots in the guide are not committed to the repository.  For validation this is not the case.  All necessary output files are committed and just need to be processed by the appropriate Matlab scripts.
 
-The reader should take note of the files that need to be committed.  In the text below, these files will be highlighted with a *(commit)* tag.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
+Take note of the files that need to be committed.  In the text below, these files will be highlighted with a *(commit)* tag.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
 
 Let's get started.
 
@@ -57,10 +57,10 @@ Copy all the input files in the test series to the verification subdirectory.
 
 For the cases to run automatically in the verification suite, they must be added to the master list in `Verification/FDS_Cases.sh`.  This list is organized alphabetically by subdirectory name.  Append your cases to the end of the appropriate subdirectory.  In this case, Kiyoung added the following:
 
-    $QFDS -d Turbulence heated_channel_Pr_0p10_32
-    $QFDS -d Turbulence heated_channel_Pr_0p71_32
-    $QFDS -d Turbulence heated_channel_Pr_1p00_32
-    $QFDS -d Turbulence heated_channel_Pr_2p00_32
+    $QFDS -d Turbulence heated_channel_Pr_0p10_32.fds
+    $QFDS -d Turbulence heated_channel_Pr_0p71_32.fds
+    $QFDS -d Turbulence heated_channel_Pr_1p00_32.fds
+    $QFDS -d Turbulence heated_channel_Pr_2p00_32.fds
 
 ### Commit the Files
 
@@ -82,7 +82,7 @@ Because there are literally thousands of plots in the FDS guides, it is importan
 
 ### Using dataplot.m
 
-As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv`.  All the examples you could need are there in the spreadsheet. The entries are listed in alphabetical order.  The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Verification directory_.  In our case, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically.
+As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv`.  All the examples you could need are there in the spreadsheet. The entries are listed in alphabetical order.  The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Verification directory_.  In our case, the plot should be printed to `FDS_Verification_Guide/SCRIPT_FIGURES/plotname`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically.
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
@@ -206,10 +206,14 @@ As with the Matlab script, conforming to the conventions we have established in 
 
  * Follow the [NIST Guide for the Use of the International System of Units (SI)](http://www.nist.gov/pml/pubs/sp811/index.cfm)  for mathematical style.
 
- * When starting the section, first clear the page, then add your section or subsection, and add the `\textorpdfstring` command.
+ * When starting the section, first clear the page, then add your section or subsection, and add the `\textorpdfstring` command. Note that you should add a section label for each case described in that section because the results of these cases are listed in a long table in the appendix of the FDS Verification Guide, and the LaTeX section link is automatically added to the table.
 
          \clearpage
          \subsection{Heated Channel Flow (\texorpdfstring{{\bf heated\_channel}}{heated\_channel})}
+         \label{heated_channel_Pr_0p10_32}
+         \label{heated_channel_Pr_0p71_32}
+         \label{heated_channel_Pr_1p00_32}
+         \label{heated_channel_Pr_2p00_32} 
 
  * Group similar plots with the tabular environment.  Look at other examples within the guide for side-by-side plots; most use a width of 3.2 inches.  Add descriptive figure captions.
 
@@ -225,7 +229,7 @@ As with the Matlab script, conforming to the conventions we have established in 
     * End your actual figure or table caption with a period.
     * Do not use a period at the end of the short caption (this conflicts with the dots to the page number).
     * The short caption should not span more than one line, and it is better not to use the entire line.
-    * If you reference a case name in the captions, use {\bf casename}, not {\ct ...}.
+    * If you reference a case name in the captions, use {\ct casename} to invoke Courier font.
  * If you cite references (hard to imagine that you would not have one or two), then be sure to add these (in alphabetical order) to the bibtex database in `Manuals/Bibliography/FDS_general.bib`.
 
         @TECHREPORT{Kim:1987,
@@ -236,7 +240,7 @@ As with the Matlab script, conforming to the conventions we have established in 
           month        = {September},
           type         = {Technical Memorandum},
           number       = {89463},
-          address      = {Moffet Field, California},
+          address      = {Moffet Field, California}
         }
 
 Make sure to double check the reference at the end of the document.  Look for correct capitalization, consistent naming conventions (J. Kim not John Kim), etc.  Sometimes you will need to put curly brackets around acronyms.  For example, NASA might come out as Nasa if you do not use {NASA}.
@@ -276,12 +280,12 @@ Once you have compiled the guide without errors or warnings, go ahead and update
 If everything has been done correctly, then our automated user, Firebot, will be able to run your cases, generate your plots, and compile the guide while you slumber.  If something has been missed, we will all wake to the following email: Firebot angry!  Well, mildly upset.  Not to worry.  The great thing about the repository is that we all iterate and fix our errors as soon as possible.  This is not to say we are cavalier about pushing up broken code or documents.  But errors during development are somewhat expected.
 
 Here is a checklist of the files we committed for this example:
- * FDS input files, e.g., fds/Verification/Turbulence/heated_channel_Pr_1p00_32.fds
- * Experimental or analytical data files, e.g., FDS-SMV/Verification/Turbulence/heated_channel_dns_data.csv
- * fds/Verification/FDS_Cases.sh
- * fds/Utilities/Matlab/scripts/heated_channel.m (or add line to fds/Utilities/Matlab/FDS_verification_dataplot_inputs.csv)
- * fds/Utilities/Matlab/scripts/wall_model.m (or add to master list in fds/Utilities/Matlab/FDS_verification_script.m)
- * fds/Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex
- * fds/Manuals/Bibliography/FDS_general.bib
+ * FDS input files, e.g., `fds/Verification/Turbulence/heated_channel_Pr_1p00_32.fds`
+ * Experimental or analytical data files, e.g., `fds/Verification/Turbulence/heated_channel_dns_data.csv`
+ * `fds/Verification/FDS_Cases.sh`
+ * `fds/Utilities/Matlab/scripts/heated_channel.m` (or add line to `fds/Utilities/Matlab/FDS_verification_dataplot_inputs.csv`)
+ * `fds/Utilities/Matlab/scripts/wall_model.m` (or add to master list in `fds/Utilities/Matlab/FDS_verification_script.m`)
+ * `fds/Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex`
+ * `fds/Manuals/Bibliography/FDS_general.bib`
 
 Thanks for your contribution!
