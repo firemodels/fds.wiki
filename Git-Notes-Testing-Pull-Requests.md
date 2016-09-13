@@ -26,11 +26,11 @@ Now do a git branch to see what branches you have locally.
 
 ```
 $ git branch
-* development
+* master
   test_2809
 ```
 
-You will see that you have fetched the branch test_2809, but you are still on branch development.
+You will see that you have fetched the branch test_2809, but you are still on branch master.
 
 Now checkout the new test branch.
 
@@ -62,28 +62,28 @@ You can now submit this branch as a pull request to the central repo.  Then acce
 Once this is done you will want to fetch and merge the changes into your local development branch (see [Git Notes: Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes:-Getting-Started)).
 
 ```
-$ git checkout development
+$ git checkout master
 $ git remote update
 Fetching origin
 Fetching firemodels
 remote: Counting objects: 1, done.
 remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0
 Unpacking objects: 100% (1/1), done.
-From git://github.com/firemodels/fds-smv
-   59ab030..0a17223  development -> firemodels/development
-$ git merge firemodels/development
+From git://github.com/firemodels/fds
+   59ab030..0a17223  master -> firemodels/master
+$ git merge firemodels/master
 Updating 59ab030..0a17223
 Fast-forward
  Manuals/FDS_User_Guide/FDS_User_Guide.tex |   21 +++++++++++++--------
  1 files changed, 13 insertions(+), 8 deletions(-)
-$ git push origin development
+$ git push origin master
 Counting objects: 49, done.
 Delta compression using up to 12 threads.
 Compressing objects: 100% (37/37), done.
 Writing objects: 100% (37/37), 4.37 KiB, done.
 Total 37 (delta 28), reused 0 (delta 0)
-To git@github.com:rmcdermo/fds-smv.git
-   59ab030..0a17223  development -> development
+To git@github.com:rmcdermo/fds.git
+   59ab030..0a17223  master -> master
 ```
 
 And finally you need to delete the test branch from your local repo.
@@ -97,7 +97,7 @@ Do a git branch to see that the test branch is gone.
 
 ```
 $ git branch
-* development
+* master
 ```
 
 Note that usually GitHub will tell you that you may delete the test branch on your forked repo on GitHub.  Go ahead and click the delete button (it gives you a restore, just in case).  If you forget to do this, you will eventually want to get rid of your remote test branch in your forked repo.  Then you will have to do either
@@ -129,8 +129,8 @@ The terminal will look like it's working and won't give you a command prompt.  G
 ```
 $ tail -f nohup.out
 Preliminaries:
-     running in: /home/rmcdermo/GitHub/fds-smv_rmcdermo/Utilities/Firebot
-   FDS-SMV repo: /home/rmcdermo/GitHub/fds-smv_rmcdermo
+     running in: /home/rmcdermo/GitHub/FireModels_rmcdermo/fds/Utilities/Firebot
+   FDS-SMV repo: /home/rmcdermo/GitHub/FireModels_rmcdermo/fds
 
 Cleaning
    run directory
@@ -162,7 +162,7 @@ The downside of using `Run_FDS_Cases.sh` is that there are few things you must d
 Step 1: Do a clean compile of both MPI debug and MPI release versions of the code.  From the top level of the repo do
 
 ```
-$ cd FDS_Compilation/mpi_intel_linux_64_db
+$ cd Build/mpi_intel_linux_64ib_db
 $ rm *.o *.mod
 $ ./make_fds.sh
 ...
@@ -173,7 +173,7 @@ Obviously, if the code does not compile, fix the errors and repeat.  But in debu
 Next, compile the MPI release version.  Again, from the top level do
 
 ```
-$ cd FDS_Compilation/mpi_intel_linux_64ib
+$ cd Build/mpi_intel_linux_64ib
 $ rm *.o *.mod
 $ ./make_fds.sh
 ...
