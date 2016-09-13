@@ -1,4 +1,4 @@
-Welcome to the fds-smv wiki!
+Welcome to the fds-smv wiki! Test message.
 
 Please select a wiki from the list on the right.  You may need to expand the list to find the wiki you are after.
 
