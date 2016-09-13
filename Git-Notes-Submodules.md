@@ -20,7 +20,7 @@ How you initially set up the submodule depends on whether you are cloning the FD
 
 ####Fresh FDS setup
 
-If you are starting a [brand new FDS repo](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
+If you are starting a [brand new FDS repo](https://github.com/firemodels/fds/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
 
 ```
 $ git clone --recursive git@github.com:<username>/fds-smv.git repo_name

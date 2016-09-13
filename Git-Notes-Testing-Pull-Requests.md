@@ -43,7 +43,7 @@ OK, now run your test to determine if the pull request does what it is supposed 
 
 If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and Close and Comment the conversation (the author will need to make another pull request) or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there. We discuss this option next.
 
-Often it is the case that the pull request is 99 % of the way there, but may need a few minor edits in order meet all the [Developer Commit Guidelines](https://github.com/firemodels/fds-smv/wiki/Developer-Commit-Guidelines).  In this case, it is usually easier for the developer to make the local changes themselves and then push to their own forked repo.  If you are the developer and if you have followed the instructions to this point you will not have a copy of the new test branch in your GitHub repo.  Once you have made the changes in the test branch (add and commit them) you can push this new branch to GitHub via
+Often it is the case that the pull request is 99 % of the way there, but may need a few minor edits in order meet all the [Developer Commit Guidelines](https://github.com/firemodels/fds/wiki/Developer-Commit-Guidelines).  In this case, it is usually easier for the developer to make the local changes themselves and then push to their own forked repo.  If you are the developer and if you have followed the instructions to this point you will not have a copy of the new test branch in your GitHub repo.  Once you have made the changes in the test branch (add and commit them) you can push this new branch to GitHub via
 
 ```
 $ git push -u origin test_2809
@@ -59,7 +59,7 @@ Branch test_2809 set up to track remote branch test_2809 from origin by rebasing
 
 You can now submit this branch as a pull request to the central repo.  Then accept that request.
 
-Once this is done you will want to fetch and merge the changes into your local development branch (see [Git Notes: Getting Started](https://github.com/firemodels/fds-smv/wiki/Git-Notes:-Getting-Started)).
+Once this is done you will want to fetch and merge the changes into your local development branch (see [Git Notes: Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes:-Getting-Started)).
 
 ```
 $ git checkout development

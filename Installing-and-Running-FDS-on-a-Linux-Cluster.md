@@ -1,6 +1,6 @@
 A common platform for running FDS simulations is a Linux cluster which consists of multiple computers referred to as "slave nodes" which are controlled by a single "master node." You typically login to the master node and launch jobs on the various slave nodes using a batch queuing system. 
 
-There are two ways that you can use FDS on a Linux cluster. You can either download and install the pre-compiled FDS and Smokeview binaries, or you can clone the FDS-SMV repository following [these instructions](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow). If you are just interested in running FDS, you probably want to do the former. If, however, you are interested in doing research, or working with the FDS developers, you should do the latter. 
+There are two ways that you can use FDS on a Linux cluster. You can either download and install the pre-compiled FDS and Smokeview binaries, or you can clone the FDS-SMV repository following [these instructions](https://github.com/firemodels/fds/wiki/Git-User-Workflow). If you are just interested in running FDS, you probably want to do the former. If, however, you are interested in doing research, or working with the FDS developers, you should do the latter. 
 
 #### Installing the Pre-Compiled FDS and Smokeview Programs
 
@@ -33,7 +33,7 @@ It is more than likely, however, that you are working on a Linux cluster, and if
 
 ##### Running with MPI (distributed memory computing)
 
-We assume that if you have downloaded the pre-compiled binaries of FDS and Smokeview that your cluster has Open MPI installed. If not, you or the system administrator should load it following the instructions given in this wiki [Running FDS MPI on Linux](https://github.com/firemodels/fds-smv/wiki/Installing-Open-MPI-on-a-Linux-Cluster). The important part of Open MPI is that your version needs to be in the same series as the version we used to compile FDS. To find out what your version is, type
+We assume that if you have downloaded the pre-compiled binaries of FDS and Smokeview that your cluster has Open MPI installed. If not, you or the system administrator should load it following the instructions given in this wiki [Running FDS MPI on Linux](https://github.com/firemodels/fds/wiki/Installing-Open-MPI-on-a-Linux-Cluster). The important part of Open MPI is that your version needs to be in the same series as the version we used to compile FDS. To find out what your version is, type
 ```
 mpirun --version
 ```

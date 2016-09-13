@@ -15,7 +15,7 @@ The input files are located in the Verification\Visualization and Verification\W
 
 ## Initial Task 
 
-  * Check out the FDS-SMV Repository using instructions found here: http://code.google.com/p/fds-smv/wiki/Accessing_Subversion_Repository
+  * Check out the FDS-SMV Repository using instructions found here: http://code.google.com/p/fds/wiki/Accessing_Subversion_Repository
   * Check out the CFAST Repository using instructions found here: http://code.google.com/p/cfast/wiki/AccessingSubversionRepository
 
 ## Running the Cases 

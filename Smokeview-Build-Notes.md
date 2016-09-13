@@ -1,6 +1,6 @@
 Notes on building Smokeview
 
-  * Install the GITrepository for FDS and Smokeview using the [GIT getting started wiki](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started).  
+  * Install the GITrepository for FDS and Smokeview using the [GIT getting started wiki](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).  
 
 The following steps assume that `~/FDS-SMV` is the repository root where `~` is your home directory.
 

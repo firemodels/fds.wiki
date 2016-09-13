@@ -1,10 +1,10 @@
 ### Google Discussion Forum
 
-The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) is a place for users to ask questions and share their knowledge and experience about fire modeling.  The community is a few thousand strong and growing.  Group members are asked to conform to [Effective Posting Guidelines](https://github.com/firemodels/fds-smv/wiki/Effective-Posting) to keep the discussions productive.  To join the group, members must pass a Turing test to prove they are not a malicious bot.  The group is moderated by the FDS-SMV development team.
+The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) is a place for users to ask questions and share their knowledge and experience about fire modeling.  The community is a few thousand strong and growing.  Group members are asked to conform to [Effective Posting Guidelines](https://github.com/firemodels/fds/wiki/Effective-Posting) to keep the discussions productive.  To join the group, members must pass a Turing test to prove they are not a malicious bot.  The group is moderated by the FDS-SMV development team.
 
 ### Developer Blog
 
-The [FDS-SMV Developer Blog](http://fds-smv.blogspot.com/) is used to provide updates on code release and may elaborate on [FDS Release Notes](https://github.com/firemodels/fds-smv/wiki/FDS-Release-Notes) or [Smokeview Release Notes](https://github.com/firemodels/fds-smv/wiki/Smokeview-Release-Notes), if necessary.  The blog is linked to the discussion forum and posts as a new discussion thread whenever a developer publishes a blog.
+The [FDS-SMV Developer Blog](http://fds-smv.blogspot.com/) is used to provide updates on code release and may elaborate on [FDS Release Notes](https://github.com/firemodels/fds/wiki/FDS-Release-Notes) or [Smokeview Release Notes](https://github.com/firemodels/fds/wiki/Smokeview-Release-Notes), if necessary.  The blog is linked to the discussion forum and posts as a new discussion thread whenever a developer publishes a blog.
 
 ### Google Drive
 

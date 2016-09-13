@@ -6,7 +6,7 @@ These notes provide basic information about using FDS on taito.csc.fi, one of th
     ```
    
 
-2. Clone the [firemodels/fds-smv repo](https://github.com/firemodels/fds-smv) to your `$USERAPPL` folder as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds-smv/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
+2. Clone the [firemodels/fds-smv repo](https://github.com/firemodels/fds-smv) to your `$USERAPPL` folder as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
 3. Make sure your environment contains both Intel MPI and Fortran:
    ```

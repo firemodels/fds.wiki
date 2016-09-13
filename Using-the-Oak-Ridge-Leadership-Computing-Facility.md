@@ -1,6 +1,6 @@
 These notes provide some basic information about using the computer called [titan](https://www.olcf.ornl.gov/titan/) at Oak Ridge National Labs. It is assumed you have an account and have logged in for the first time. Here are the basics for compiling and running an FDS job:
 
-1. Clone the [firemodels/fds-smv repo](https://github.com/firemodels/fds-smv) as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
+1. Clone the [firemodels/fds-smv repo](https://github.com/firemodels/fds-smv) as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds/wiki/Git-User-Workflow). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
 2. Add the line
    ```

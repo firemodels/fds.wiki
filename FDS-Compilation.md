@@ -1,6 +1,6 @@
 This page describes how to compile FDS, a computational fluid dynamics program written in Fortran (2008 standard). We use the latest version of the Intel Fortran compiler, but other compilers should work, such as the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
 
-To get started, we recommend that you get an account on GitHub and fork the FDS-SMV Repository. See the [Git User Workflow wiki](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow) for more details. We also recommend that you use a computer with a linux operating system. We compile under linux, Windows, and Mac OS X, but you will find the instructions below are aimed at linux.
+To get started, we recommend that you get an account on GitHub and fork the FDS-SMV Repository. See the [Git User Workflow wiki](https://github.com/firemodels/fds/wiki/Git-User-Workflow) for more details. We also recommend that you use a computer with a linux operating system. We compile under linux, Windows, and Mac OS X, but you will find the instructions below are aimed at linux.
 
 ## Preliminaries
 
