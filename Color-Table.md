@@ -537,4 +537,5 @@ For example: COLOR='AQUAMARINE' or RGB=127,255,212
 <tr><td>YELLOW 1</td><td><font color="#eeee00"><b>YELLOW 1</b></font></td><td>238</td><td>238</td><td>0</td></tr>
 <tr><td>YELLOW 2</td><td><font color="#cdcd00"><b>YELLOW 2</b></font></td><td>205</td><td>205</td><td>0</td></tr>
 <tr><td>YELLOW 3</td><td><font color="#8b8b00"><b>YELLOW 3</b></font></td><td>139</td><td>139</td><td>0</td></tr>
+
 </table>
