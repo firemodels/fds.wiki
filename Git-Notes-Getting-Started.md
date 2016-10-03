@@ -105,7 +105,7 @@ $ git remote rm <repo-name>
 Add tracking for firemodels/fds.  Here we will go ahead and name our "upstream" repo "firemodels".
 ```
 $ git remote add firemodels git://github.com/firemodels/fds.git
-$ git fetch firemodles
+$ git fetch firemodels
 remote: Counting objects: 6, done.
 remote: Compressing objects: 100% (2/2), done.
 remote: Total 6 (delta 4), reused 5 (delta 3), pack-reused 0
