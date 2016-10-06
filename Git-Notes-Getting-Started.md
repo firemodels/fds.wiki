@@ -20,8 +20,8 @@ If you do not already have one, create a [GitHub](https://github.com/) account.
 #### Do some local configuration
 You will need to set your Git configuration so that the remote server knows who you are when you are pushing.
 ```
-$ git config --global user.name = "John Doe"              # need not be GitHub username
-$ git config --global user.email = "john.doe@example.com" # same as GitHub account
+$ git config --global user.name "John Doe"              # need not be GitHub username
+$ git config --global user.email "john.doe@example.com" # same as GitHub account
 $ git config --global color.ui true
 ```
 
