@@ -1,3 +1,17 @@
+### FDS 6.5.3
+
+* Fix undefined heat of formation for unlisted species.
+
+* Fix bug in OPEN bc at mesh corners.
+
+* Fix bug in PARABOLIC profiles for VENTs that span multiple meshes.
+
+* Add PERIODIC_MESH_IDS as a parameter on the MESH line. The ability to use periodic boundaries for multi-mesh cases was broken by the changes made to improve scalability of the code (see FDS 6.4.0 notes).  Now the user must specify which boundary meshes are connected.
+
+* A new variant on the OPEN boundary condition, called a WIND boundary, is implemented by default when MEAN_FORCING=T.  This boundary condition takes the tangential component of velocity from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).
+
+* Solid Heat Transfer 3D (HT3D) is in beta testing.  See FDS User, Tech, and Verification Guides.
+
 ### FDS 6.5.2
 
 * Fix bug in particle transport algorithm sub-time step procedure.
