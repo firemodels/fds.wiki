@@ -10,7 +10,7 @@
 
 * A new variant on the OPEN boundary condition, called a WIND boundary, is implemented by default when MEAN_FORCING=T.  This boundary condition takes the tangential component of velocity from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).
 
-* Solid Heat Transfer 3D (HT3D) is in beta testing.  See FDS User, Tech, and Verification Guides.
+* Solid Heat Transfer 3D (HT3D) is in beta testing.
 
 ### FDS 6.5.2
 
