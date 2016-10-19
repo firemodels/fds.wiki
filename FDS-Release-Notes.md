@@ -12,6 +12,8 @@
 
 * Solid Heat Transfer 3D (HT3D) is in beta testing.
 
+* Add HVAC_MASS_TRANSPORT=T,[F] to MISC line to enable transient species and energy transfer in the HVAC sub-model (in beta testing).
+
 ### FDS 6.5.2
 
 * Fix bug in particle transport algorithm sub-time step procedure.
