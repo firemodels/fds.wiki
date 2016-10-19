@@ -8,11 +8,11 @@
 
 * Add PERIODIC_MESH_IDS as a parameter on the MESH line. The ability to use periodic boundaries for multi-mesh cases was broken by the changes made to improve scalability of the code (FDS 6.4.0).  Now the user must specify which boundary meshes are connected.
 
-* The OPEN boundary condition is altered when MEAN_FORCING=T.  The tangential component of velocity is taken from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).
+* The OPEN boundary condition is altered when MEAN_FORCING = T.  The tangential component of velocity is taken from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).
 
 * Solid Heat Transfer 3D (HT3D) is in beta testing.
 
-* Add HVAC_MASS_TRANSPORT=T,[F] to MISC line to enable transient species and energy transfer in the HVAC sub-model (in beta testing).
+* Add HVAC_MASS_TRANSPORT= T, [F] to MISC line to enable transient species and energy transfer in the HVAC sub-model (in beta testing).
 
 ### FDS 6.5.2
 
