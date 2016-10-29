@@ -2,6 +2,14 @@ This wiki give explains how to perform various tasks using git.  Notes giving an
 
 ## Repository Properties
 
+### Showing repository state
+
+Make sure index is up to date
+`git update-index --refresh`
+
+Get git hash.  The string dirty is appended if a repo file has been modified.
+git describe --dirty
+
 ### Showing repository properties
 
 `git config --list`
