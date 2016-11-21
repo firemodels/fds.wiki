@@ -30,9 +30,12 @@ These notes provide basic information about using FDS on taito.csc.fi, one of th
    target=${dir##*/}
 
    echo Building $target
-   make -j4 VPATH="../../FDS_Source" -f ../makefile $target
+   make -j4 VPATH="../../Source" -f ../makefile $target
    ```
-   There is no need for any path or environment variables pointing to the compiler or MPI app. Run the script to compile.
+   There is no need for any path or environment variables pointing to the compiler or MPI app. Run the script to compile  
+   ```
+   ./make_fds.sh
+   ```
 
 6. Prepare a SLURM script like this in a folder under your $WRKDIR (in this example, the name of the script is `job_name_script.sh`):
    ```
