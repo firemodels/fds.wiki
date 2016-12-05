@@ -4,7 +4,7 @@ Suppose you have pushed changes to the master branch of your forked repository, 
 
 Let's assume you have forked the firemodels/fds repo and set it up for remote tracking as "firemodels" (see [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow)).
 
-First, create a topic branch from the upstream master branch.
+First, create a topic branch from the upstream master branch. Call the topic branch whatever you want; in this case, issue2440 because this is the name of the GitHub issue you happen to be working on.
 
 ```
 $ git checkout -b issue2440 firemodels/master
