@@ -4,13 +4,18 @@ To get started, we recommend that you get an account on GitHub and fork the `fir
 
 ## Preliminaries
 
+  * Install the official FDS-SMV package onto your computer. The installation process will add certain environment variables needed for compiling.
   * Install the Fortran compiler on your computer. This is already done on the NIST linux clusters.
   * Fork the `firemodels/fds` repository and clone it on your computer. 
-  * For the Intel compiler, define the `IFORT_COMPILER` environment variable to point to where your compiler  resides. For example, if you use the bash shell place the following line:   
-`export IFORT_COMPILER=/opt/intel16`   
-    in your `.bashrc` (Linux) or `.bash_profile` (Mac OS X) start up file. For the tcsh shell, place the following line:     
-`setenv IFORT_COMPILER /opt/intel16`    
-in your `.tcsh` start up file.  (Of course put in your own compiler location)
+  * For the Intel compiler, define the `IFORT_COMPILER` environment variable to point to where your compiler resides. For example, if you use the bash shell add the following lines in your `.bashrc` (Linux) or `.bash_profile` (Mac OS X) start up file.  (Of course put in your own compiler location):
+```   
+   export IFORT_COMPILER=/opt/intel16
+   export IFORT_COMPILER_LIB=$IFORT_COMPILER/lib
+   source $IFORT_COMPILER/bin/compilervars.sh intel64
+   export MPIDIST_ETH=/shared/openmpi_64
+   export MPIDIST_IB=/shared/openmpi_64ib
+   source ~/.bashrc_fds $MPIDIST_IB
+```   
   * If you are working on a Windows PC, install the [Gnu make utility](http://gnuwin32.sourceforge.net/downlinks/make.php). If the make command doesn't work, add the location of the make application to your PATH.
   * If you are working under Linux, OSX, or some other form of Unix, install OpenMPI. This is already installed on the NIST linux clusters. 
   * If you are working under Windows, you must purchase and install the Intel MPI libraries.
