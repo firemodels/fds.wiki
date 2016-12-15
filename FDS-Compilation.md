@@ -1,18 +1,18 @@
 This page describes how to compile FDS, a computational fluid dynamics program written in Fortran (2008 standard). We use the latest version of the Intel Fortran compiler, but other compilers should work, such as the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
 
-To get started, we recommend that you get an account on GitHub and fork the FDS-SMV Repository. See the [Git User Workflow wiki](https://github.com/firemodels/fds/wiki/Git-User-Workflow) for more details. We also recommend that you use a computer with a linux operating system. We compile under linux, Windows, and Mac OS X, but you will find the instructions below are aimed at linux.
+To get started, we recommend that you get an account on GitHub and fork the `firemodels/fds` Repository. See the [Git User Workflow wiki](https://github.com/firemodels/fds/wiki/Git-User-Workflow) for more details. We also recommend that you use a computer with a linux operating system. We compile under linux, Windows, and Mac OS X, but you will find the instructions below are aimed at linux.
 
 ## Preliminaries
 
-  * Install the Fortran compiler on your computer.
-  * Fork the FDS-SMV Repository and clone it on your computer. 
+  * Install the Fortran compiler on your computer. This is already done on the NIST linux clusters.
+  * Fork the `firemodels/fds` repository and clone it on your computer. 
   * For the Intel compiler, define the `IFORT_COMPILER` environment variable to point to where your compiler  resides. For example, if you use the bash shell place the following line:   
-`export IFORT_COMPILER=/opt/intel/composerxe`   
+`export IFORT_COMPILER=/opt/intel16`   
     in your `.bashrc` (Linux) or `.bash_profile` (Mac OS X) start up file. For the tcsh shell, place the following line:     
-`setenv IFORT_COMPILER /opt/intel/composerxe`    
+`setenv IFORT_COMPILER /opt/intel16`    
 in your `.tcsh` start up file.  (Of course put in your own compiler location)
   * If you are working on a Windows PC, install the [Gnu make utility](http://gnuwin32.sourceforge.net/downlinks/make.php). If the make command doesn't work, add the location of the make application to your PATH.
-  * If you are working under Linux, OSX, or some other form of Unix, install OpenMPI. 
+  * If you are working under Linux, OSX, or some other form of Unix, install OpenMPI. This is already installed on the NIST linux clusters. 
   * If you are working under Windows, you must purchase and install the Intel MPI libraries.
 
 ## Building FDS
