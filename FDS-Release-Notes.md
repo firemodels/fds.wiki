@@ -12,6 +12,8 @@
 
 * The OPEN boundary condition is altered when MEAN_FORCING=T.  The tangential component of velocity is taken from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).  In the abscence of MEAN_FORCING, the user may invoke the new OPEN bc on a specific VENT with SURF_ID='OPEN', WIND=T.
 
+* Add new chapter to FDS User's Guide to address atmospheric boundary layer parameters.
+
 * Solid Heat Transfer 3D (HT3D) is in beta testing.
 
 * Add HVAC_MASS_TRANSPORT (T/[F]) to MISC line to enable transient species and energy transfer in the HVAC sub-model (in beta testing).
