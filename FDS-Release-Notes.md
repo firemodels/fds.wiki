@@ -4,7 +4,7 @@
 
 * Fix undefined heat of formation for unlisted species.
 
-* Fix bug in OPEN bc at mesh corners.
+* Fix bug in OPEN boundary condition at mesh corners.
 
 * Fix bug in PARABOLIC profiles for VENTs that span multiple meshes.
 
