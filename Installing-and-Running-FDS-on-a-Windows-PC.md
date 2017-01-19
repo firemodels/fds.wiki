@@ -1,4 +1,4 @@
-The Windows download is a WinZip Self-Extracting Zip file that installs FDS and Smokeview in the `Program Files\firemodels` directory, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
+The Windows download is a WinZip Self-Extracting Zip file that by default installs FDS and Smokeview into the folder called `C:\Program Files\firemodels`, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
 
 ### Running a Single or Multiple-Mesh Job on a Single Computer
 
@@ -14,7 +14,7 @@ MPI (Message Passing Interface) can speed up an FDS job by exploiting multiple p
 
 The Windows 6.1.2 version of FDS and later uses the Intel MPI distribution for parallel computations. MPICH, used in earlier versions for this purpose, is no longer supported. Files needed to run an FDS MPI calculation across a Windows domain network are included with the FDS installer. There is no need to install the Intel MPI distribution separately.
 
-The following procedure is intended for a Windows domain network.  This is a network where user accounts are centrally managed so that any user can log in to any computer using the same credentials. If you are not on a domain network, then you should ensure that your account credentials are the same on all machines.
+If you want to run FDS with multiple cores on multiple computers, your computer should be on a Windows domain network.  This is a network where user accounts are centrally managed so that any user can log in to any computer using the same credentials. If you are not on a domain network, then you should ensure that your account credentials are the same on all machines, but even then, there is no guarantee that FDS will work because it has not been tested outside of a Windows domain network.
 
 To run the MPI version of FDS, you need to have administrator privileges on the machine that launches the job, but not necessarily on the machines that run the job. We have designed the FDS installation script to set up the necessary firewall exceptions and system environment variables automatically so that you only need to install FDS as you normally would to make this work. You do not have to download and install the MPI software separately. Everything you need is in the FDS installation package. 
 
@@ -39,7 +39,7 @@ To run the MPI version of FDS, you need to have administrator privileges on the 
    where test_mpi
    ```
 
-5. Share (with both read and write privilege) a working directory on your machine. Do not put this directory within the Program Files path. Share the working directory with everybody so that all other machines can see it. Note how this directory is defined on the other machines. Sometimes it is `\\<my_machine>\<my_shared_directory>\` and sometimes it is defined via the numerical IP address, like `\\129.6.129.87\<my_shared_directory>\`. The definition depends on the way your domain name server (DNS) works. In any case, *do not leave blank spaces within any directory or file names.* We have found that blanks create all sorts of trouble. Unless you are a DOS/Windows expert, avoid them.
+5. Share (with both read and write privilege) a working directory on your machine. Do not put this directory within the Program Files path because writing to this folder is restricted. Share the working directory with everybody so that all other machines can see it. Note how this directory is defined on the other machines. Sometimes it is `\\<my_machine>\<my_shared_directory>\` and sometimes it is defined via the numerical IP address, like `\\129.6.129.87\<my_shared_directory>\`. The definition depends on the way your domain name server (DNS) works. In any case, *do not leave blank spaces within any directory or file names.* We have found that blanks create all sorts of trouble. Unless you are a DOS/Windows expert, avoid them.
 
 6. Within the command prompt, `cd` to the working directory. Find or create within the working directory a relatively small, simple, two mesh FDS input file that you know runs with the serial version of FDS. At the command prompt, type: 
    ```
