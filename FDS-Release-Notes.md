@@ -1,6 +1,6 @@
 ### FDS 6.5.3
 
-* Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user).
+* Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
 
 * Fix undefined heat of formation for unlisted species.
 
