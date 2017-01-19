@@ -6,13 +6,13 @@
 
 * Fix bug in OPEN boundary condition at mesh corners.
 
+* The OPEN boundary condition is altered when MEAN_FORCING=T.  The tangential component of velocity is taken from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).  In the abscence of MEAN_FORCING, the user may invoke the new OPEN bc on a specific VENT with SURF_ID='OPEN', WIND=T.
+
 * Fix bug in PARABOLIC profiles for VENTs that span multiple meshes.
 
 * Fix bug in MIXTURE FRACTION output.
 
 * Add PERIODIC_MESH_IDS as a parameter on the MESH line. The ability to use periodic boundaries for multi-mesh cases was broken by the changes made to improve scalability of the code (FDS 6.4.0).  Now the user must specify which boundary meshes are connected.
-
-* The OPEN boundary condition is altered when MEAN_FORCING=T.  The tangential component of velocity is taken from the specified U0, V0, or W0 for inflow (rather than FREE_SLIP).  In the abscence of MEAN_FORCING, the user may invoke the new OPEN bc on a specific VENT with SURF_ID='OPEN', WIND=T.
 
 * Add new chapter to FDS User's Guide to address atmospheric boundary layer parameters.
 
