@@ -1,5 +1,3 @@
-This is a set of best practices guidelines for FDS code developers.
-
 ## Introduction 
 
 As the FDS developer team grows it is becoming more and more necessary that we follow some ground rules that will allow us to continue to work together efficiently.
