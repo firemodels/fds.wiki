@@ -1,5 +1,7 @@
 ### FDS 6.5.3
 
+* Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user).
+
 * Fix undefined heat of formation for unlisted species.
 
 * Fix bug in OPEN bc at mesh corners.
