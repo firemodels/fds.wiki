@@ -20,7 +20,7 @@
    ```
    mpirun -np X fds fds_case.fds
    ```
-   where `X` is the number of processors to use, `fds` is the executable, and `fds_case.fds` is the FDS case that    you want to run. Note that you might need to add the location of `mpirun` (`/shared/openmpi`_64`/bin`) to your `PATH` to use the `mpirun` command (if the FDS installer did not find the MPI distribution).
+   where `X` is the number of processors to use, `fds` is the executable, and `fds_case.fds` is the FDS case that    you want to run. Note that you might need to add the location of `mpirun` (`/shared/openmpi_64/bin`) to your `PATH` to use the `mpirun` command (if the FDS installer did not find the MPI distribution).
 
 ### Option 2: Compiling Open MPI and FDS yourself
 
