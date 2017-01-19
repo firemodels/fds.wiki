@@ -16,7 +16,7 @@ All of the input files are located in the Validation folder of the [FDS Reposito
 
 The process has a number of prerequisite steps:
 
-  * Check out the [fds](https://github.com/firemodels/fds), [exp](https://github.com/firemodels/exp), and [out](https://github.com/firemodels/out) repositories under the [Fire Models](https://github.com/firemodels/fds) organization. The instructions can be found at [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow).
+  * Check out the [fds](https://github.com/firemodels/fds), [exp](https://github.com/firemodels/exp), and [out](https://github.com/firemodels/out) repositories under the [Fire Models](https://github.com/firemodels/fds) organization. The instructions can be found at [Git Note Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
   * If you plan to run the validation cases, compile FDS by running the script `make_fds.sh` in the appropriate folder of the FDS_Compilation directory. You may have to modify the run scripts if your executable is different than that which is set. The default is currently for 64 bit linux. 
   
 
