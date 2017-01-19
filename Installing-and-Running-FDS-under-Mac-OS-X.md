@@ -151,4 +151,4 @@ For further instructions, please see the [YouTube video by Kris Overholt](https:
 
 #### Running with MPI (distributed memory computing)
 
-Please refer to the [FDS User Guide](https://drive.google.com/folderview?id=0B-EZ4HlrI6VDUWtRN1N0MmM5c1U#list) for instructions on running FDS on distributed memory platforms.
+Please refer to the FDS User Guide for instructions on running FDS on distributed memory platforms.  Go here for instructions on obtaining and [installing OpenMPI](https://github.com/firemodels/fds/wiki/Installing-Open-MPI-on-OS-X)
