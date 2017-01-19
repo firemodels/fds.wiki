@@ -1,1 +1,1 @@
-[Download Count](https://api.github.com/repos/firemodels/fds-smv/releases)
+[Download Count](https://api.github.com/repos/firemodels/fds/releases)
