@@ -2,7 +2,7 @@ This wiki discusses how to use *topic branches* to address user Issues.
 
 Suppose you have pushed changes to the master branch of your forked repository, but you are not ready to send a pull request to the central repo. But you want to make a minor change quickly and have it merged with the central repo.  You cannot simply make the fix in your master branch and merge a single file.  The solution is to create a *topic* or *feature* branch.
 
-Let's assume you have forked the firemodels/fds repo and set it up for remote tracking as "firemodels" (see [Git User Workflow](https://github.com/firemodels/fds/wiki/Git-User-Workflow)).
+Let's assume you have forked the firemodels/fds repo and set it up for remote tracking as "firemodels" (see [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)).
 
 First, create a topic branch from the upstream master branch. Call the topic branch whatever you want; in this case, issue2440 because this is the name of the GitHub issue you happen to be working on.
 
