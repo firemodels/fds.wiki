@@ -1,6 +1,6 @@
 ### Google Discussion Forum
 
-The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) is a place for users to ask questions and share their knowledge and experience about fire modeling.  The community is a few thousand strong and growing.  Group members are asked to conform to [Effective Posting Guidelines](https://github.com/firemodels/fds/wiki/Effective-Posting) to keep the discussions productive.  To join the group, members must pass a Turing test to prove they are not a malicious bot.  The group is moderated by the FDS-SMV development team.
+The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) is a place for users to ask questions and share their knowledge and experience about fire modeling.  The community is a few thousand strong and growing.  Group members are asked to conform to [Effective Posting Guidelines](https://github.com/firemodels/fds/wiki/Effective-Posting) to keep the discussions productive.  Those requesting to join the group should remember to write a very brief statement to ensure that they are not malicious, automated bots.  The group is moderated by the FDS-SMV development team.
 
 ### Developer Blog
 
@@ -12,7 +12,7 @@ For shared files such as the FDS-SMV Manuals and FDS Validation Test Reports, th
 
 ### YouTube Channel
 
-Another thing that exists under the control of fds.and.smokeview@gmail.com account is a YouTube channel, which is located at http://www.youtube.com/fdssmokeview. This means that we can upload an unlimited number/amount of videos to this channel without using space on the Google Code repository or Google Drive. These YouTube videos can also be featured on wiki pages on our main website.
+Another resource that exists under the control of the fds.and.smokeview@gmail.com account is a [FDS YouTube channel](http://www.youtube.com/fdssmokeview). This means that we can upload an unlimited number/amount of videos to this channel without using space on the Google Code repository or Google Drive. These YouTube videos can also be featured on wiki pages on our main website.
 
 ### Twitter
 
