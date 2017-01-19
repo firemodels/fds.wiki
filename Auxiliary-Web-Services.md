@@ -8,11 +8,11 @@ The [FDS-SMV Developer Blog](http://fds-smv.blogspot.com/) is used to provide up
 
 ### Google Drive
 
-For shared files such as the FDS-SMV Manuals and FDS Validation Test Reports, there exists a centralized Google account at fds.and.smokeview@gmail.com under the control of the FDS development team. Under that account's Google Drive, there are "shared" folders for FDS-SMV Manuals and FDS Validation Test Reports. These folders are "owned" by fds.and.smokeview@gmail.com and shared with the FDS developers. We have the ability to add any additional folders that we wish to share large files in, especially binary files (up to 5 GB at the time of this writing). This also makes it easier because the shared folders will not be "owned" by our various Google accounts, but rather will be owned by that one centralized Google account and shared with us to add as we please.
+For shared files such as the FDS-SMV Manuals and FDS Validation Test Reports, there exists a centralized Google account under the name `fds.and.smokeview`. Under that account's Google Drive, there are "shared" folders for FDS-SMV Manuals and FDS Validation Test Reports. These folders are "owned" by `fds.and.smokeview` and shared with the FDS developers. We have the ability to add any additional folders that we wish to share large files in, especially binary files (up to 5 GB at the time of this writing). This also makes it easier because the shared folders will not be "owned" by our various Google accounts, but rather will be owned by that one centralized Google account and shared with us to add as we please.
 
 ### YouTube Channel
 
-Another resource that exists under the control of the fds.and.smokeview@gmail.com account is a [FDS YouTube channel](http://www.youtube.com/fdssmokeview). This means that we can upload an unlimited number/amount of videos to this channel without using space on the Google Code repository or Google Drive. These YouTube videos can also be featured on wiki pages on our main website.
+Another resource that exists under the control of the `fds.and.smokeview` account is a [FDS YouTube channel](http://www.youtube.com/fdssmokeview). This means that we can upload an unlimited number/amount of videos to this channel without using space on the Google Code repository or Google Drive. These YouTube videos can also be featured on wiki pages on our main website.
 
 ### Twitter
 
