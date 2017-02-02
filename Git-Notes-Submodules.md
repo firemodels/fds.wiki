@@ -1,20 +1,18 @@
-**NOTE: This wiki was written prior to the Fire Models [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes).  So, much of what is discussed below in terms of repo structure, etc., is now out-of-date.  However, the general discussion on submodules is worth keeping around.  Just take the details with a grain of salt.**
-
 ###Introduction
 
 It is often the case that two or more projects need to use or link to some other project or database.  In the case of computational models you could imagine linking to a math library, for example.  In the "firemodels" organization, we maintain two different models, each requiring the same set of experimental data for validation.  It would be handy for both the CFAST and FDS projects to link to one set of data, instead of trying to maintain two copies of the data.  Further, it would be beneficial for many other groups to maintain their own experimental databases, which we could all link to in a network.  This could eventually achieve the long sought after goal of a well-maintained experimental fire database.
 
 ###Git Submodules
 
-Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  In some ways, Submodules are fairly intuitive, but in other ways they can be tricky.  In this wiki we will try to boil down all the documentation and online chatter into some specific commands that will work with the FDS-SMV repo.
+Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules). In this wiki we will try to boil down all the documentation and online chatter into some specific commands that will work with the firemodels repos.
 
-The basic idea is not too difficult to understand.  Somewhere within our repo (the "super project") we will define a directory that will contain another repo (the "submodule").  At the root level of the super project we will have a new file called `.gitmodules` that stores some information about all the submodules in the super project, like the relative path and the URL of the submodule repo. 
+The basic idea is not too difficult to understand.  Somewhere within a given repo (the "super project") we will define a directory that will contain another repo (the "submodule").  At the root level of the super project we will have a new file called `.gitmodules` that stores some information about all the submodules in the super project, like the relative path and the URL of the submodule repo. 
 
-For the time being, we are using the Experimental_Data folder for the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is a link to the GitHub repo for the [MaCFP database](https://github.com/MaCFP/macfp-db).  We are going to store the submodule under a new directory called `Validation/Submodules/macfp-db/` within the FDS-SMV repo.
+For the time being, we are using the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is a link to the GitHub repo for the [MaCFP database](https://github.com/MaCFP/macfp-db).  We are going to store the submodule under a new directory called `Submodules/macfp-db/` within the `firemodels/exp` repo.
 
 ###Initial Setup
 
-How you initially set up the submodule depends on whether you are cloning the FDS-SMV repo for the first time or whether you are adding the submodule to an existing repo.
+How you initially set up the submodule depends on whether you are cloning the `firemodels/exp` repo for the first time or whether you are adding the submodule to the existing repo.
 
 **NOTE:** SSH keys will be required because that is how we initially cloned the submodule and that is how the URL is stored in the `.gitmodules` file.  Instructions for generating SSH keys are given [here](https://help.github.com/articles/generating-ssh-keys/).  Make sure to select your specific platform in the upper-left.  If using SmartGit on Windows, you may need to skip Step 3 (reported by Jason Floyd).
 
@@ -23,15 +21,15 @@ How you initially set up the submodule depends on whether you are cloning the FD
 If you are starting a [brand new FDS repo](https://github.com/firemodels/fds/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
 
 ```
-$ git clone --recursive git@github.com:<username>/fds-smv.git repo_name
+$ git clone --recursive git@github.com:<username>/exp.git exp
 ...
-Submodule path 'Validation/Submodules/macfp-db': checked out 'b06340dae72dfa9643a3b4230a022d02128c4ee2'
+Submodule path 'Submodules/macfp-db': checked out 'b06340dae72dfa9643a3b4230a022d02128c4ee2'
 ```
 
 At the end of the cloning process you will have checked out a certain commit of the submodule.  Change directories into the submodule repo directory and you will see content.
 
 ```
-$ cd Validation/Submodules/macfp-db/
+$ cd Submodules/macfp-db/
 $ ls -1a
 .
 ..
@@ -49,23 +47,23 @@ Wall_Fires
 
 ####Adding a submodule to an existing repo
 
-If you are the first to add the submodule to the project, follow the instructions in [Pro Git on adding submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  One of the tricks is that you need to be at the root level of the super project.  Then, suppose we are adding the MaCFP submodule for the first time to the FDS super project, for example.  We would do
+If you are the first to add the submodule to the project, follow the instructions in [Pro Git on adding submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  One of the tricks is that you need to be at the root level of the `firemodels/exp` repository.  Then, suppose we are adding the MaCFP submodule for the first time. We would do
 
 ```
-$git submodule add git@github.com:MaCFP/macfp-db.git Validation/Submodules/macfp-db
+$git submodule add git@github.com:MaCFP/macfp-db.git Submodules/macfp-db
 ...
 ```
 
-If your super project repo already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo, as usual.
+If your `firemodels/exp` already exists, what will happen when you do a `git remote update` is that the new submodule directory and `.gitmodule` file will be fetched and you can then merge these into your repo, as usual.
 
 ```
 $ git remote update
 ...
-$ git merge firemodels/development
+$ git merge firemodels/master
 ...
 ```
 
-But you will be disappointed when you cd to `Validation/Submodules/macfp-db/`.  It will be empty.
+But you will be disappointed when you cd to `Submodules/macfp-db/`.  It will be empty.
 
 From the top level of your super project, you need to run
 
@@ -87,12 +85,12 @@ When the index of the remote submodule repo moves forward nothing happens to our
 The way to wrap your head around what is happening is to imagine that the submodule is, in some ways, its own independent repo.  If you simply cd into the `macfp-db` submodule directory, for example, and do a `git branch` you will see
 
 ```
-$ cd Validation/Submodules/macfp-db/
+$ cd Submodules/macfp-db/
 $ git branch
 * master
 ```
 
-Notice that this is a different branch than the `development` branch of the FDS-SMV repo!
+Notice that this is a different branch than the `master` branch of the `firemodels/exp` repo!
 
 Now if you do a `git branch -a` to see the remotes you get
 
@@ -143,14 +141,14 @@ c0ef816 Update README.md
 Here is where things may get confusing.  Cd back to the top level of the super project repo and do a status:
 
 ```
-$ cd ../../../
+$ cd ../../
 $ git status -uno
 # On branch development
 # Changed but not updated:
 #   (use "git add <file>..." to update what will be committed)
 #   (use "git checkout -- <file>..." to discard changes in working directory)
 #
-#	modified:   Validation/Submodules/macfp-db (new commits)
+#	modified:   Submodules/macfp-db (new commits)
 #
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
@@ -161,43 +159,43 @@ Let's see how Git knows there are "new commits".  From the top level (where you 
 
 ```
 $ git submodule status
-+a6e3063923213eac4221b8d3db7c77532d15ea2c Validation/Submodules/macfp-db (heads/master)
++a6e3063923213eac4221b8d3db7c77532d15ea2c Submodules/macfp-db (heads/master)
 ```
 
-Notice that this hash matches the latest commit from log message above.  Now let's see what the `development` branch thinks the submodule is pointing to.
+Notice that this hash matches the latest commit from log message above.  Now let's see what the `master` branch thinks the submodule is pointing to.
 
 ```
-$ git ls-tree development:Validation/Submodules
+$ git ls-tree master:Submodules
 160000 commit c0ef8166eca8bbddef1c84bc040dc6ed3a1edd0d	macfp-db
 ```
 
-Notice that the development branch is pointing to the prior commit.  So, to make our `git status` command happy we need to `add` and `commit` this change.
+Notice that the `master` branch is pointing to the prior commit.  So, to make our `git status` command happy we need to `add` and `commit` this change.
 
 ```
-$ git add Validation/Submodules/macfp-db
+$ git add Submodules/macfp-db
 $ git commit -m "Submodules: new commit"
-[development 11e6148] Submodules: new commit
+[master 11e6148] Submodules: new commit
  1 files changed, 1 insertions(+), 1 deletions(-)
 ```
 
 Now look at the tree again.
 
 ```
-$ git ls-tree development:Validation/Submodules
+$ git ls-tree master:Submodules
 160000 commit a6e3063923213eac4221b8d3db7c77532d15ea2c	macfp-db
 ```
 
 The commits are up-to-date.  But now your local repo is one commit ahead of your origin.  So do
 
 ```
-$ git push origin development
+$ git push origin master
 Counting objects: 7, done.
 Delta compression using up to 12 threads.
 Compressing objects: 100% (3/3), done.
 Writing objects: 100% (4/4), 367 bytes, done.
 Total 4 (delta 2), reused 0 (delta 0)
-To git@github.com:rmcdermo/fds-smv.git
-   8debd8f..11e6148  development -> development
+To git@github.com:rmcdermo/exp.git
+   8debd8f..11e6148  master -> master
 ```
 
 and submit a pull request to the central repo.
@@ -232,7 +230,7 @@ Suppose you are not the project member who first updated the submodule.  In your
 ```
 $ git remote update
 ...
-$ git merge firemodels/development
+$ git merge firemodels/master
 ...
 ```
 
@@ -240,13 +238,13 @@ Now do a status.
 
 ```
 $ git status -uno
-On branch development
-Your branch is up-to-date with 'origin/development'.
+On branch master
+Your branch is up-to-date with 'origin/master'.
 Changes not staged for commit:
   (use "git add <file>..." to update what will be committed)
   (use "git checkout -- <file>..." to discard changes in working directory)
 
-	modified:   Validation/Submodules/macfp-db (new commits)
+	modified:   Submodules/macfp-db (new commits)
 
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
@@ -254,25 +252,25 @@ no changes added to commit (use "git add" and/or "git commit -a")
 We are back to our (new commits) problem!  But it turns out that we now have the opposite problem as we did above when we were the original submodule updater.  First now check the tree to see where it is pointing.
 
 ```
-$ git ls-tree development Validation/Submodules/
-160000 commit 99f3e550c931a8211cc2c8654a601a7702eea470	Validation/Submodules/macfp-db
+$ git ls-tree master:Submodules/
+160000 commit 99f3e550c931a8211cc2c8654a601a7702eea470	Submodules/macfp-db
 ```
 
 Now do a submodule status to see where that is.
 
 ```
 $ git submodule status
-+c0ef8166eca8bbddef1c84bc040dc6ed3a1edd0d Validation/Submodules/macfp-db (heads/master-1-gc0ef816)
++c0ef8166eca8bbddef1c84bc040dc6ed3a1edd0d Submodules/macfp-db (heads/master-1-gc0ef816)
 ```
 
 The commit hashes are different, but we really can't tell who is ahead of whom until we fetch the submodule.  So, go ahead and do
 
 ```
 $ git submodule foreach git remote update
-Entering 'Validation/Submodules/macfp-db'
+Entering 'Submodules/macfp-db'
 Fetching origin
 $ git submodule foreach git merge origin/master
-Entering 'Validation/Submodules/macfp-db'
+Entering 'Submodules/macfp-db'
 Updating c0ef816..99f3e55
 Fast-forward
  README.md | 1 -
@@ -283,8 +281,8 @@ Now do a status.
 
 ```
 $ git status -uno
-On branch development
-Your branch is up-to-date with 'origin/development'.
+On branch master
+Your branch is up-to-date with 'origin/master'.
 nothing to commit (use -u to show untracked files)
 ```
 
