@@ -189,7 +189,7 @@ This is not used for validation work. Just put 0. For verification, indicate the
 
 ***Group_Key_Label*** 
 
-The name of the test series, as you want it to appear on the validation scatter plots. For verification, this label just indicates the physical phenomena being tested. 
+The name of the test series, as you want it to appear on the validation scatter plots. For verification, this label just indicates the name of the directory where the case resides.
  
 ***Group_Style*** 
 
