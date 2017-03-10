@@ -4,6 +4,8 @@ This is a summary of how to run the FDS Verification cases. These cases are desi
 
 All of the case input files are located in the Verification folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are either shell scripts that are appropriate for a unix or linux operating system or ".bat" files for a Windows/DOS machine. You may need to modify these scripts to conform to your specific environment.
 
+Note that this wiki describes how to run the cases that have already been set up. To set up your own case(s), follow the guidance given in the wiki [Verification Case Setup Example](https://github.com/firemodels/fds/wiki/Verification-Case-Setup-Example).
+
 ## Required Software
 
   * Git client and an account on [GitHub](https://github.com/)
