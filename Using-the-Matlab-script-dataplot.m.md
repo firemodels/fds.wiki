@@ -4,11 +4,11 @@ The advantage of `dataplot.m`  is that all the fonts, line widths, etc., are han
 
 To best understand all of the columns in the file `FDS_validation_dataplot_inputs.csv`, just use an existing line as an example. Each line names the experimental data file, the FDS data file, and the various plot parameters. A short explanation of the columns is listed below.
 
-The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Validation directory_.  In our case, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`.  Note: DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically by scripts that run each night.
+The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Validation or Verification directory_.  For validation cases, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`. For verification cases, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf` or to `Manuals/FDS_User_Guide/SCRIPT_FIGURES/plotname.pdf`. Note: DO NOT COMMIT THE PDF PLOTS TO THE `fds` repository.  They are generated automatically by scripts that run each night. 
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
-Each line of the `FDS_validation_dataplot_inputs.csv` file produces a single plot with one or more pairs of curves that are to be compared. The difference between each pair of curves produces a single point on a single scatter plot for the given output quantity of interest.
+Each line of the `FDS_validation_dataplot_inputs.csv` or  `FDS_verification_dataplot_inputs.csv` file produces a single plot with one or more pairs of curves that are to be compared. The difference between each pair of curves produces a single point on a single scatter plot for the given output quantity of interest. Following is a brief explanation of the columns in the dataplot input file.
 
 ***switch_id***
 
@@ -160,7 +160,7 @@ Name and directory of the PDF plot file.
 
 ***Quantity***
 
-This is the name of the scatter plot that will contain the given comparison point(s). This name has to match exactly the entry in the file called `FDS_validation_scatterplot_inputs.csv'. 
+This is the name of the scatter plot that will contain the given comparison point(s). For the validation process, this name has to match exactly the entry in the file called `FDS_validation_scatterplot_inputs.csv'. For the verification process, this name is either `Relative Error` or `Absolute Error` and it indicates how the `Error_Tolerance` is to be interpreted.
 
  
 ***Metric***
@@ -185,11 +185,11 @@ This is the name of the scatter plot that will contain the given comparison poin
 
 ***Error_Tolerance*** 
 
-This is not used for validation work. Just put 0.
+This is not used for validation work. Just put 0. For verification, indicate the desired relative or absolute error.
 
 ***Group_Key_Label*** 
 
-The name of the test series, as you want it to appear on the scatter plots. 
+The name of the test series, as you want it to appear on the validation scatter plots. For verification, this label just indicates the physical phenomena being tested. 
  
 ***Group_Style*** 
 
