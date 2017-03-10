@@ -160,7 +160,7 @@ Name and directory of the PDF plot file.
 
 ***Quantity***
 
-This is the name of the scatter plot that will contain the given comparison point(s). For the validation process, this name has to match exactly the entry in the file called `FDS_validation_scatterplot_inputs.csv'. For the verification process, this name is either `Relative Error` or `Absolute Error` and it indicates how the `Error_Tolerance` is to be interpreted.
+This is the name of the scatter plot that will contain the given comparison point(s). For the validation process, this name has to match exactly the entry in the file called `FDS_validation_scatterplot_inputs.csv`. For the verification process, this name is either `Relative Error` or `Absolute Error` and it indicates how the `Error_Tolerance` is to be interpreted.
 
  
 ***Metric***
