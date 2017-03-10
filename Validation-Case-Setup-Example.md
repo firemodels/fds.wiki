@@ -6,35 +6,37 @@ Before getting started, are you conversant in [Matlab](http://www.mathworks.com/
 
 ### Introduction
 
-The purpose of this page is to document, through example, all of the minute steps required to get a validation case from conception to full automation, such that the FDS Validation Guide can be built without error by pressing a single button.  Similar procedures also apply to the FDS Verification Guide.  
+The purpose of this page is to document, through example, all of the steps required to get a validation case from conception to full automation, such that the FDS Validation Guide can be built without error by pressing a single button.  Similar procedures also apply to the FDS Verification Guide.  
 
 The reader should take note of the files that need to be committed.  In the text below, these files will be highlighted with a *(commit)* tag.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
 
 ### Directory Structure
 
-Each validation case has a sub-directory in the Validation directory of the FDS-SMV repository. Choose the name of this directory carefully, because it will be used throughout the process. Each directory consists of the sub-directories named `Experimental_Data`, `FDS_Input_Files`, and `FDS_Output_Files`. There is also a bash shell script called `Run_All.sh`. As its name implies, this script runs the cases by copying the FDS input files into a new directory called `Current_Results` and then running them. Once the cases have completed, there is another script in `FDS_Output_Files` called `Process_Output.csh` that copies over just the output files from `Current_Results` that are to be committed to the FDS-SMV repository. It is too time-consuming to run the validation cases each night like the verification cases, thus, we commit the necessary output files to the repository. 
+Each validation case has a sub-directory in the `Validation` directory of the `firemodels/fds` repository. Choose the name of this directory carefully, because it will be used throughout the process. Each directory consists of the sub-directory named `FDS_Input_Files` that contains all the FDS input files for the series. There is also a bash shell script called `Run_All.sh`. As its name implies, this script runs the cases by copying the FDS input files into a new directory called `Current_Results` and then running them. Once the cases have completed, there is another script called `Process_Output.sh` that copies over just the output files from `Current_Results` that are to be committed to the `firemodels/out` repository. It is too time-consuming to run the validation cases each night like the verification cases, thus, we commit the necessary output files to the `out` repository. The reason we have a separate repository for output is that periodically we need to obliterate older files or else the repository would get too big. There is not an easy way to obliterate only some files within a git repository, thus, the `out` repository was created to make it easy to remove junk without touching important FDS source files. 
+
+For each validation case, there are corresponding directories in the `firemodels/exp` repository and the `firemodels/out` repository to hold the experimental data the FDS output files, respectively. Name these directories exactly the same as you did in the `fds` repository. Simply follow the existing structure. 
 
 ### Naming Convention
 
-The first thing to think about is what the case names will be.  This is more important than it may seem at first.  The reason is that the names work their way into the depths of the processing scripts through attachments to output data files, etc., and making any changes later can prove to be a nightmare.  So, do all of us a favor and think carefully about the naming convention.  The names ought to be descriptive, but somewhat compact. We also want to credit the test lab, sponsor, or individual researcher, if appropriate. Thus, the `NRC_NIST` series are experiments that were sponsored by the US Nuclear Regulatory Commission and conducted at NIST. The `Steckler_Compartment` series are experiments conducted by Ken Steckler at NIST.
+The first thing to think about is what the validation case names will be.  This is more important than it may seem at first.  The reason is that the names work their way into the depths of the processing scripts through attachments to output data files, etc., and making any changes later can prove to be a nightmare.  So, do all of us a favor and think carefully about the naming convention.  The names ought to be descriptive, but somewhat compact. We also want to credit the test lab, sponsor, or individual researcher, if appropriate. Thus, the `NRC_NIST` series are experiments that were sponsored by the US Nuclear Regulatory Commission and conducted at NIST. The `Steckler_Compartment` series are experiments conducted by Ken Steckler at NIST.
 
 The input and experimental data files ought to include the basic series name. Thus, the input files for `Steckler_Compartment` are `Steckler_010.fds`, `Steckler_165.fds`, and so on. The numbers should be tied directly to the test report. Do not reinvent test numbers --- use whatever convention that is in the test report, no matter how illogical it might seem.
  
 ### Input File Guidelines
 
  * The first issue to discuss about input files is the text editor used to create them.  Be careful not to commit DOS files with "^M" carriage returns.  This happens commonly with Windows-based text editors.  The safe bet is to look at your files in vi before committing.
- * Make sure your CHID is the same as the input filename (minus the extension).
+ * Make sure your `CHID` is the same as the input filename (minus the extension).
  * Minimize input parameters.  Do not add a parameter to the input file if it is already the FDS default.
  * Minimize comments.  Some users write dissertations inside their input files.  Save this for the guide write up.
- * Minimize the size of the output files.  In most cases we do not need many slice files or time history devices.  When possible, use line devices (POINTS=...) to gather statistics.  This both reduces the clutter in the input file and reduces the size of the output.  Usually the device files for validation cases are committed, and we want to minimize the size of the files.
+ * Minimize the size of the output files.  In most cases we do not need many slice files or time history devices.  When possible, use line devices (`POINTS=...`) to gather statistics.  This both reduces the clutter in the input file and reduces the size of the output.  Usually the device files for validation cases are committed, and we want to minimize the size of the files.
 
 ### Post-processing
 
-In this section we will discuss the process of comparing the FDS results with experimental data.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the `Utilities/Matlab/scripts/dataplot.m` Matlab script. This is usually the case if we are just looking at time histories of temperature, heat flux, and so on.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Matlab script to generate the plots for the FDS Validation Guide.  Note that at present Matlab is the standard.  This is the only way we have to make everything look identical throughout the guides.
+In this section we will discuss the process of comparing the FDS results with experimental data.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the `fds/Utilities/Matlab/scripts/dataplot.m` Matlab script. This is usually the case if we are just looking at time histories of temperature, heat flux, and so on.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Matlab script to generate the plots for the FDS Validation Guide.  Note that at present Matlab is the standard.  This is the only way we have to make everything look identical throughout the guides.
 
 ### Organize the Experimental Data File 
 
-The experimental data should be organized in a simple, comma-delimited file (.csv) with the data organized into columns with simple, clear header names.  Basically, the same naming conventions follow within the data file as we listed above for input filenames: no decimals, spaces, etc.  Once the data have been organized, you may commit the file to the `Experimental_Data` sub-directory.
+The experimental data should be organized in a simple, comma-delimited file (.csv) with the data organized into columns with simple, clear header names.  Basically, the same naming conventions follow within the data file as we listed above for input filenames: no decimals, spaces, etc.  Once the data have been organized, you may commit the file to the appropriate directory in the `firemodels/exp` repository.
 
 ### Computing HGL Temperature and Height
 
@@ -72,6 +74,8 @@ PRS_D1_Room_2_HGL.csv   File to hold the computed layer height and temperatures
 You only need to commit these `_HGL.input` scripts to the repository. The `layer_height.m` script will automatically create the `_HGL.csv` file. You can then invoke this file when running the `dataplot.m` script or your own special script.
 
 ### Using dataplot.m
+
+The preferred method for plotting comparisons of experimental data and FDS predictions is by using the Matlab script called `fds/Utilities/Matlab/scripts/dataplot.m`. This script assumes that there are two comma-delimited spreadsheet files containing columnated data that can be plotted side by side on the same graph. Multiple pairs of columns can be plotted. If the structure of the experimental and/or FDS data is more complicated than this, then you must write your own Matlab script to process the output. That is described in the next section.
 
 In `fds/Utilities/Matlab` there is a file called `FDS_validation_dataplot_inputs.csv` which contains all of the information to make the majority of plots you find in the FDS Validation Guide. The entries are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. 
 
