@@ -4,6 +4,8 @@ This is a summary of how to run and process the FDS validation cases. These case
 
 All of the input files are located in the Validation folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are mainly shell scripts that are appropriate for a unix or linux operating system. Running and processing the Validation Suite on a Windows PC would require the various scripts to be converted to ".bat" files.
 
+Note that this wiki describes how to run the cases that have already been set up. To set up your own case(s), follow the guidance given in the wiki [Validation Case Setup Example](https://github.com/firemodels/fds/wiki/Validation-Case-Setup-Example).
+
 ## Required Software
 
   * Git client and an account on [GitHub](https://github.com/)
