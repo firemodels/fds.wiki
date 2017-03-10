@@ -6,9 +6,9 @@ Before getting started, are you conversant in [Matlab](http://www.mathworks.com/
 
 ### Introduction
 
-The purpose of this page is to document, through example, all of the minute steps required to get a verification case from conception to full automation, such that the FDS Verification Guide can be built without error by pressing a single button.  Similar procedures also apply to the FDS Validation Guide.  Here we will follow the development of the "heated channel" test case series developed by Kiyoung Moon of Yonsei University.
+The purpose of this page is to document, through example, all of the steps required to get a verification case from conception to full automation, such that the FDS Verification Guide can be built using an automated script.  Similar procedures also apply to the FDS Validation Guide.  Here we will follow the development of the "heated channel" test case series developed by Kiyoung Moon of Yonsei University.
 
-One difference between the verification suite and the validation suite is that the user is expected to run all the verification cases in order to compile the guide.  That is, from a pristine download of the FDS code project, the output files necessary to generate the plots in the guide are not committed to the repository.  For validation this is not the case.  All necessary output files are committed and just need to be processed by the appropriate Matlab scripts.
+One difference between the verification suite and the validation suite is that the user is expected to run all the verification cases in order to compile the guide.  That is, the output files necessary to generate the plots in the guide are not committed to the repository.  For validation this is not the case.  All necessary validation output files are committed and just need to be processed by the appropriate Matlab scripts.
 
 Take note of the files that need to be committed.  In the text below, these files will be highlighted with a *(commit)* tag.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
 
@@ -41,9 +41,9 @@ The "32" relates to the number of grid points: these cases are 32<sup>3</sup>.  
 
 Next, think about which verification subdirectory should be used to store the input files.  In this example, we could choose `Verification/Heat_Transfer` or `Verification/Turbulence`.  We choose the latter, since the purpose of the test cases is to verify a new heat flux model for turbulent flow.
 
-Note that ALL verification cases must live within a directory one level below Verification.  DO NOT create subdirectories under Turbulence, for example, to help organize the cases.  If new directories are needed, put them under Verification.
+Note that ALL verification cases must live within a directory one level below Verification.  DO NOT create sub-directories under Turbulence, for example, to help organize the cases.  If new directories are needed, put them under Verification.
 
-Copy all the input files in the test series to the verification subdirectory.
+Copy all the input files in the test series to the verification sub-directory.
  
 ### Input File Guidelines
 
@@ -72,7 +72,7 @@ In this section we will discuss the process of comparing the FDS results with an
 
 ### Organize the Data File 
 
-If you have an analytical solution or data for comparison, it is best to create a simple, comma-delimited file (.csv) with the data organized into columns with simple, clear header names.  Basically, the same naming conventions follow within the data file as we listed above for input filenames: no decimals, spaces, etc.  Once the data have been organized, you may commit the file to the same verification subdirectory where the input files live.  In this case, we are committing:
+If you have an analytical solution or data for comparison, it is best to create a simple, comma-delimited file (.csv) with the data organized into columns with simple, clear header names.  Basically, the same naming conventions follow within the data file as we listed above for input filenames: no decimals, spaces, etc.  Once the data have been organized, you may commit the file to the same verification sub-directory where the input files live.  In this case, we are committing:
 
 `Verification/Turbulence/heated_channel_dns_data.csv`
 
@@ -82,61 +82,19 @@ Because there are literally thousands of plots in the FDS guides, it is importan
 
 ### Using dataplot.m
 
-As we mentioned before, the easiest thing to do when adding verification cases is to organize your output so that the dataplot script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv` in the `Utilities/Matlab` directory.  All the examples you could need are there in the spreadsheet. The entries are listed in alphabetical order based on the name of the case in the second column. This name is important because you must use this exact name as the LaTeX section label in either the FDS Verification Guide or the FDS User's Guide. The reason for this is that there is a table in the Appendix of the FDS Verification Guide that lists all the verification cases processed by the dataplot script. The table contains links to the sections where the cases are described. So long as the LaTeX label is consistent with the entry in the column labelled `Dataname` in `FDS_verification_dataplot_inputs.csv`, the link will be created automatically. If it's not, you will get an error when you compile the manuals. 
+The easiest thing to do when adding verification cases is to organize your output so that the `dataplot.m` script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv` in the `Utilities/Matlab` directory. The entries are listed in alphabetical order based on the name of the case in the second column. This name is important because you must use this exact name as the LaTeX section label in either the FDS Verification Guide or the FDS User's Guide. The reason for this is that there is a table in the Appendix of the FDS Verification Guide that lists all the verification cases processed by the dataplot script. The table contains links to the sections where the cases are described. So long as the LaTeX label is consistent with the entry in the column labelled `Dataname` in `FDS_verification_dataplot_inputs.csv`, the link will be created automatically. If it's not, you will get an error when you compile the manuals. 
 
-The column labelled `Plot_Filename` in `FDS_verification_dataplot_inputs.csv` indicates where you want the plot to be saved. It will be saved in the `Manuals` directory, NOT the `Verification` directory.  In our case, the plot should be printed to `FDS_Verification_Guide/SCRIPT_FIGURES/plotname`.  DO NOT COMMIT THIS FILE TO THE FDS-SMV repository.  It is generated automatically. 
+The column labelled `Plot_Filename` in `FDS_verification_dataplot_inputs.csv` indicates where you want the plot to be saved. It will be saved in the `Manuals` directory, NOT the `Verification` directory.  In our case, the plot should be printed to `FDS_Verification_Guide/SCRIPT_FIGURES/plotname`.  Do not commit this file to the `fds` repository.  It is generated automatically. 
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
-### Error statistics in FDS_verification_dataplot_inputs.csv
+Details of the structure of the file `FDS_verification_dataplot_inputs.csv` is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m).
 
-The following columns in `FDS_verification_dataplot_inputs.csv` are used to generate error information for regression statistics. The inputs that can be used are listed alongside each column name. When the verification script runs, these statistics are output to `FDS_verification_scatterplot_outputs.csv` and placed in an appendix in the FDS Verification Guide.
 
-***Quantity***
-
- * Relative error: Outputs error as abs((x,,i,,-y,,i,,)/y,,i,,,) where x,,i,, is the predicted metric and y,,i,, is the expected metric. 
-
- * Absolute error: Outputs error as abs(x,,i,,-y,,i,,). 
-
-***Metric***
-
- * all: Compares the values of all points along each curve. 
-
- * area: Compares the value of the area under each curve. 
-
- * end: Compares the value of the last point on each curve. 
-
- * end_x_y: Compares the value of the last point on each specified curve, where x is the number of the expected curve that you want to compare to curve y of the predicted metric. The values x and y correspond to the order that the curves are listed in the `d1_Dep_Col_Name` and `d2_Dep_Col_Name` columns. For example, to compare the end points of curves 1 and 3, you would specify end_1_3.  
-
- * max: Compares the maximum (peak) value of each curve. 
-
- * mean: Compares the mean value of each curve. 
-
- * mean_x_y: Compares the mean value on each specified curve, where x is the number of the expected curve that you want to compare to curve y of the predicted metric. For example, to compare the mean of curves 2 and 2, you would specify mean_2_2. 
-
- * min: Compares the minimum value of each curve.
-
- * threshold: Compares the independent value when the dependent value reaches some threshold. For example, to compare the time to threshold temperature for cables, the `d1_Comp_Start` value is set to the threshold temperature, and then the time at which this temperature is attained is reported.
-
-***Error_Tolerance*** 
-
-Specify the error tolerance that should not be exceeded. For example, for a 1% relative error, this would be 0.01; for an absolute error of 20 degrees C, this would be 20.
-
-***Group_Key_Label*** 
-
-Used to group common verification cases. This should be set to the directory that the verification case resides in (e.g., Pyrolysis).
- 
-***Group_Style*** 
-
-Used for scatterplots of validation cases, can be safely ignored for verification cases.
-
-***Fill_Color*** 
-
-Used for scatterplots of validation cases, can be safely ignored for verification cases.
 
 ### Adding Matlab Scripts 
 
-In this case, since we need to post-process the FDS data (non-dimensionalize) to compare with the DNS results, it makes sense to write a special script.  If you are Matlab savvy, this is not too hard.  If not, it is a great way to learn Matlab!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
+If the results of your calculations require additional post-processing beyond what can be done by FDS, you might need to write your own Matlab script rather than use dataplot. If you are Matlab savvy, this is not too hard.  If not, it is a great way to learn Matlab!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
 
 `Utilities/Matlab/scripts`
 
@@ -172,8 +130,6 @@ Our problem happens to fit nicely with the other scripts that are run in the spe
     fds_moody_chart          % Figure: The FDS Moody chart
     yplus                    % Figure: Title
     heated_channel           % Figure: Heated Channel Flow
-
-### Creating your own script
 
 In this example, we are going to write our own plotting script because some degree of post-processing calculations are necessary to non-dimensionalize the velocity and temperature results for comparison to the DNS data.  The script we created is `heated_channel.m`.
 
