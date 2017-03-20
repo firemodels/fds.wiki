@@ -1,8 +1,8 @@
-###Introduction
+### Introduction
 
 It is often the case that two or more projects need to use or link to some other project or database.  In the case of computational models you could imagine linking to a math library, for example.  In the "firemodels" organization, we maintain two different models, each requiring the same set of experimental data for validation.  It would be handy for both the CFAST and FDS projects to link to one set of data, instead of trying to maintain two copies of the data.  Further, it would be beneficial for many other groups to maintain their own experimental databases, which we could all link to in a network.  This could eventually achieve the long sought after goal of a well-maintained experimental fire database.
 
-###Git Submodules
+### Git Submodules
 
 Git has a way to achieve these goals via [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules). In this wiki we will try to boil down all the documentation and online chatter into some specific commands that will work with the firemodels repos.
 
@@ -10,13 +10,13 @@ The basic idea is not too difficult to understand.  Somewhere within a given rep
 
 For the time being, we are using the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is a link to the GitHub repo for the [MaCFP database](https://github.com/MaCFP/macfp-db).  We are going to store the submodule under a new directory called `Submodules/macfp-db/` within the `firemodels/exp` repo.
 
-###Initial Setup
+### Initial Setup
 
 How you initially set up the submodule depends on whether you are cloning the `firemodels/exp` repo for the first time or whether you are adding the submodule to the existing repo.
 
 **NOTE:** SSH keys will be required because that is how we initially cloned the submodule and that is how the URL is stored in the `.gitmodules` file.  Instructions for generating SSH keys are given [here](https://help.github.com/articles/generating-ssh-keys/).  Make sure to select your specific platform in the upper-left.  If using SmartGit on Windows, you may need to skip Step 3 (reported by Jason Floyd).
 
-####Fresh FDS setup
+#### Fresh FDS setup
 
 If you are starting a [brand new FDS repo](https://github.com/firemodels/fds/wiki/Git-Notes:-Getting-Started), after you have forked the repo on GitHub, you can simply add the option `--recursive` to your git clone command:
 
@@ -45,7 +45,7 @@ Utilities
 Wall_Fires
 ```
 
-####Adding a submodule to an existing repo
+#### Adding a submodule to an existing repo
 
 If you are the first to add the submodule to the project, follow the instructions in [Pro Git on adding submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).  One of the tricks is that you need to be at the root level of the `firemodels/exp` repository.  Then, suppose we are adding the MaCFP submodule for the first time. We would do
 
@@ -74,7 +74,7 @@ $ git submodule update --init --recursive
 
 Now cd to the submodule directory and the database will be there.
 
-###Submodule Updates
+### Submodule Updates
 
 **READ THIS FIRST** If you are not the one making the initial changes to the submodules then you can skip down to the section "Submodule Updates from the Central Repo".
 
@@ -202,9 +202,9 @@ and submit a pull request to the central repo.
 
 Below, we will discuss what to do when you are not the project member who originally updated the submodule.  But first let's look at a couple of alternate ways of doing the submodule update.
 
-###Submodule Update Alternative Methods
+### Submodule Update Alternative Methods
 
-####foreach command
+#### foreach command
 
 There is a handy submodule command called [foreach](https://git-scm.com/docs/git-submodule) that can be used from the top level of the super project to issue commands to ALL the submodules at once.  In our example submodule, the repo name is "origin" and the branch is "master" (I suspect these conventions have materialized to facilitate this `foreach` command!).  The equivalent to cd'ing into each submodule directory and issuing the fetch and merge commands would be (remember to be at the top level of the super project)
 
@@ -215,7 +215,7 @@ $ git submodule foreach git merge origin/master
 
 The `foreach` command basically looks at the list in `.gitmodules` and performs the commands after "foreach" on those submodule repos.
 
-####Git 1.8+
+#### Git 1.8+
 
 With Git 1.8 and later there is a somewhat more intuitive way to update the remote submodules.  Again, from the top level of the super project do
 
@@ -223,7 +223,7 @@ With Git 1.8 and later there is a somewhat more intuitive way to update the remo
 $ git submodule update --remote
 ```
 
-###Submodule Updates from the Central Repo
+### Submodule Updates from the Central Repo
 
 Suppose you are not the project member who first updated the submodule.  In your daily routine you come in and do a `fetch` (remote update) and `merge`
 
