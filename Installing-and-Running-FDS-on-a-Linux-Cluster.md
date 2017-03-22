@@ -14,7 +14,7 @@ There are two ways that you can use FDS on a Linux cluster. You can either downl
    ```
    Note that the version number for the file that you downloaded might be different. When you execute this command, there are some options for installation that will follow.
 
-4. Make you have [unlimited your stack size](https://github.com/firemodels/fds/wiki/Setting-Stack-Size).
+4. Make sure you [unlimited your stack size](https://github.com/firemodels/fds/wiki/Setting-Stack-Size).  This is a common problem in getting jobs to run with Linux.
 
 In addition to copying release files to the user specified location, the installer adds the following line
 ```
