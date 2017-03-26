@@ -20,7 +20,7 @@ If the posting logs of the Discussion Forum and the Issue Tracker are examined, 
 
 ### Documentation
 
-This is an area where you can easily make meaningful contributions and in doing so free up time of the core developers.  We attempt to write clear documentation in both the Theory Manual and in the User's Guide.  However, we do not always explain well concepts that we consider "obvious".  As a result documentation may not be as clear or complete is it should be.  If you have struggled with some FDS concept or had to make multiple tries to get an input to work correctly, then help us by writing changes for that portion of the Theory Manual or User's Guide.  A new LaTeX file is preferred, but even pasting text from the pdf file into a word processor and sending changes as, for example, a Word document would help us.  
+This is an area where you can easily make meaningful contributions and in doing so free up time of the core developers.  We attempt to write clear documentation in both the Theory Manual and in the User's Guide.  However, we do not always explain well concepts that we consider "obvious".  As a result documentation may not be as clear or complete as it should be.  If you have struggled with some FDS concept or had to make multiple tries to get an input to work correctly, then help us by writing changes for that portion of the Theory Manual or User's Guide.  A new LaTeX file is preferred, but even pasting text from the pdf file into a word processor and sending changes as, for example, a Word document would help us.  
 
 ### Verification and Validation
 
