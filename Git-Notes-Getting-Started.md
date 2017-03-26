@@ -71,7 +71,8 @@ $ git branch -a
   remotes/origin/HEAD -> origin/master
   remotes/origin/master
 ```
-remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now). remotes/origin/origin is the default branch. This was the branch that was cloned to your machine.  A stable snapshot of the project can be found at the [Releases](https://github.com/firemodels/fds/releases) download page.  The latest project build status for the master branch can be found [here](https://pages.nist.gov/fds/firebot_status).
+remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now). remotes/origin/origin is the default branch. This was the branch that was cloned to your machine.  A stable snapshot of the project can be found at the [Releases](https://github.com/firemodels/fds/releases) download page.  The latest project build status for the master branch can be found [here](https://pages.nist.gov/fds-smv/firebot_status.html).
+
 
 After cloning the repo, you can checkout the source code for a specific commit. For example, you could do
 
