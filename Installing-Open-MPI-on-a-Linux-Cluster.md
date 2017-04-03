@@ -57,9 +57,9 @@ sudo ln -s /usr/lib/libmpi.so.0 /usr/lib/libmpi.so.1
    sudo make install
    ```
 
-5. Build the FDS Linux version from the FDS-SMV repository:
+5. Build the FDS Linux version from the firemodels/fds repository:
    ```
-   cd FDS_Compilation/mpi_intel_linux_64
+   cd Build/mpi_intel_linux_64
    ./make_fds.sh
    ```
 
