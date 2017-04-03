@@ -44,7 +44,7 @@
 
 7. Build FDS MPI OS X version from the repository:
    ```
-   cd FDS_Compilation/mpi_intel_osx_64
+   cd Build/mpi_intel_osx_64
    ./make_fds.sh
    ```
 
