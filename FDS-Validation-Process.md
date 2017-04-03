@@ -18,7 +18,7 @@ Note that this wiki describes how to run the cases that have already been set up
 
 The process has a number of prerequisite steps:
 
-  * Check out or update the [fds](https://github.com/firemodels/fds), [exp](https://github.com/firemodels/exp), and [out](https://github.com/firemodels/out) repositories under the [firemodels](https://github.com/firemodels/fds) organization at GitHub. The instructions can be found at [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
+  * Check out or update the [fds](https://github.com/firemodels/fds), [exp](https://github.com/firemodels/exp), and [out](https://github.com/firemodels/out) repositories under the [firemodels](https://github.com/firemodels) organization at GitHub. The instructions can be found at [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
   * Add to your `.bashrc` file the environment variables for the full paths to your git repositories:
 ```
     export FDSSMV=/home/.../firemodels_forked/fds
