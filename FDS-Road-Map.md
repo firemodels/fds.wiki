@@ -69,7 +69,7 @@ While working towards FDS 6, it became clear that the mixture fraction framework
 
 Current Activities: Led by Jason Floyd of Jensen Hughes Associates, we are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
 
-*Potential Research Topic: Generalize the extinction model to a Dalmkohler number-based approach to capture effects of strain on flame extinction.  And combine extinction model with both fast and finite-rate reactions. Priority: Medium in the short term; High in the long term.*
+*Potential Research Topic: Generalize the extinction model to a Damk&oumlhler number (Da) approach to capture effects of strain on flame extinction.  And combine extinction model with both fast and finite-rate reactions. Priority: Medium in the short term; High in the long term.*
 
 ## Smoke Transport
 
