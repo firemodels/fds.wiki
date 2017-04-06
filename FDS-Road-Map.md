@@ -114,7 +114,13 @@ The major hurdle in this area is still the availability of material property dat
 
 *Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates.*
 
+In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.  Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.
 
+*Potential Research Topic: Model flame upward flame spread for well-characterized materials (e.g., PMMA). Priority: High*
+
+*Potential Research Topic: Model flame lateral flame spread for well-characterized materials (e.g., PMMA). Priority: Medium*
+
+*Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer. Priority: High*
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
