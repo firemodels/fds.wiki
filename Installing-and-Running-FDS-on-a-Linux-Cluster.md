@@ -1,6 +1,6 @@
 A common platform for running FDS simulations is a Linux cluster which consists of multiple computers referred to as "slave nodes" which are controlled by a single "master node." You typically login to the master node and launch jobs on the various slave nodes using a batch queuing system. 
 
-There are two ways that you can use FDS on a Linux cluster. You can either download and install the pre-compiled FDS and Smokeview binaries, or you can clone the FDS-SMV repository following [these instructions](https://github.com/firemodels/fds/wiki/Git-User-Workflow). If you are just interested in running FDS, you probably want to do the former. If, however, you are interested in doing research, or working with the FDS developers, you should do the latter. 
+There are two ways that you can use FDS on a Linux cluster. You can either download and install the pre-compiled FDS and Smokeview binaries, or you can clone the firemodels/fds repository following [these instructions](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). If you are just interested in running FDS, you probably want to do the former. If, however, you are interested in doing research, or working with the FDS developers, you should do the latter. 
 
 #### Installing the Pre-Compiled FDS and Smokeview Programs
 
