@@ -38,6 +38,22 @@ As the FDS developer team grows it is becoming more and more necessary that we f
   * Use `I0` to format integers for output if alignment does not matter.
   * **Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.**
 
+## Commit Messages
+
+It is helpful is we all use the same conventions for commit messages as this aids in searching the Git logs.  For example, if you want to see what commits have affected FDS Source then it is nice to be able to issue the command
+
+```
+$ git log --oneline --no-merges --grep="FDS Source"
+```
+
+If the grep does not find all FDS Source because the commit messages where randomly issued with, e.g., "source", "FDS source", or whatever, it means we will have a harder time finding commits.  It is not always easy to know the tag should be, but over the years the following have become standardized among the FDS developers:
+
+* FDS Source
+* FDS User Guide, FDS Tech Guide, FDS Validation Guide, FDS Verification Guide, Biliography
+* FDS Validation, FDS Verification
+* Matlab
+* [others]
+
 ## Manuals 
 
   * The mathematical style of the documents should follow [A. Thompson and B.N. Taylor. The NIST Guide for the Use of the International System of Units. NIST Special Publication 881, 2008](http://www.nist.gov/pml/pubs/sp811/index.cfm).     
