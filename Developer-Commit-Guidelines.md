@@ -40,19 +40,23 @@ As the FDS developer team grows it is becoming more and more necessary that we f
 
 ## Commit Messages
 
-It is helpful is we all use the same conventions for commit messages as this aids in searching the Git logs.  For example, if you want to see what commits have affected FDS Source then it is nice to be able to issue the command
-
-```
-$ git log --oneline --no-merges --grep="FDS Source"
-```
-
-If the grep does not find all FDS Source because the commit messages where randomly issued with, e.g., "source", "FDS source", or whatever, it means we will have a harder time finding commits.  It is not always easy to know the tag should be, but over the years the following have become standardized among the FDS developers:
+It is helpful is we all use the same conventions for commit messages as this aids in searching the Git logs.  Over the years the following have become standardized among the FDS developers:
 
 * FDS Source
 * FDS User Guide, FDS Tech Guide, FDS Validation Guide, FDS Verification Guide, Biliography
 * FDS Validation, FDS Verification
 * Matlab
 * [others]
+
+A couple of convenient ways to search the logs are by either `grep` or looking at particular directory.  For example, you could grep on `FDS Source` commit tag like this
+```
+$ git log --oneline --no-merges --grep="FDS Source"
+```
+Or, you could list commits of files in the `fds/Source` directory.  Go to the top level of the rep and do
+```
+$ git log --oneline --no-merges Source
+```
+
 
 ## Manuals 
 
