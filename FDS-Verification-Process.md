@@ -10,6 +10,7 @@ Note that this wiki describes how to run the cases that have already been set up
 
   * Git client and an account on [GitHub](https://github.com/)
   * [Fortran 2008](http://fortranwiki.org/fortran/show/Fortran+2008+status) compliant compiler (You need this only if you are going to run cases)
+  * PBS (Portable Batch System) for job scheduling. At NIST, we use a version of OpenPBS called TORQUE. You only need the job scheduler if you plan to run the verification cases.)
   * [Matlab](http://www.mathworks.com/products/matlab/)
   * [LaTeX](https://www.latex-project.org/), preferably PDF-LaTeX.
 
