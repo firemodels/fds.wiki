@@ -1,7 +1,7 @@
 Setting up Smokeview to use other languages
 
 ## Introduction 
-* 
+
 Much of the text Smokeview outputs in menus and dialog boxes is contained in separate files, one file for each language.  A typical file is named smokeview_xx.po where xx is the country code (fr for French, de for German etc).   Human expertise is required to translate english to the language of choice (the web based translor which created a first version os no longer available).
 
 ## Viewing Translated Smokeview Menus 
