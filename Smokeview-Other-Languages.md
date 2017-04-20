@@ -35,7 +35,7 @@ Unfortunately at present, this means that Oriental languages are not well suited
 
 ### How You Can Help 
 
-Help is needed to correct computer generated translations. If you are interested in contributing or are interested in translations that do not yet exist, post a message on the [http://groups.google.com/group/fds-smv/browse_thread/thread/d10e2540961e736e# FDS user forum] .
+Help is needed to correct computer generated translations. If you are interested in contributing or are interested in translations that do not yet exist, post a message on the [FDS user forum](http://groups.google.com/group/fds-smv/browse_thread/thread/d10e2540961e736e).
 
 ### Acknowledgements
 
