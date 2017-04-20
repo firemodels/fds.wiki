@@ -24,7 +24,7 @@ The process has a number of prerequisite steps:
     export FDSSMV=/home/.../firemodels_forked/fds
     export FIREMODELS=/home/.../firemodels_forked
 ```
-  * If you plan to run the validation cases, compile FDS by running the script `make_fds.sh` in the appropriate folder of the FDS_Compilation directory. You may have to modify the run scripts if your executable is different than that which is set. The default is currently for 64 bit linux. 
+  * If you plan to run the validation cases, compile FDS by running the script `make_fds.sh` in the appropriate folder of the `Build` directory. You may have to modify the run scripts if your executable is different than that which is set. The default is currently for 64 bit linux. 
   
 
 ## Organization
