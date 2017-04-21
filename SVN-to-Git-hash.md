@@ -13,3 +13,10 @@ r20564 | mcgratta | 2014-09-26 15:27:10 -0400 (Fri, 26 Sep 2014) | FDS Source: R
 This line tells you the commit message used in SVN.  Now you can use this message in a Git log grep command as follows:
 
 ```
+[rmcdermo@burn fds-smv_deprecated]$ git log --grep="FDS Source: Revert change in 20337 and fix ADJUST_BURN_RATE problem."
+commit 689afcd4c59504cc031b860fd081d935a2a3351f
+Author: mcgratta <mcgratta@gmail.com>
+Date:   Fri Sep 26 19:27:10 2014 +0000
+
+    FDS Source: Revert change in 20337 and fix ADJUST_BURN_RATE problem.
+```
