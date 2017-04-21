@@ -178,7 +178,7 @@ Notice here that the number of OpenMP threads is set to 4.  If you see a number 
 export OMP_NUM_THREADS=4
 ```
 
-###Running the New Code
+### Running the New Code
 
 One both blaze and burn you can submit jobs to the queueing system via
 
