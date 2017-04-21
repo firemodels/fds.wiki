@@ -1,4 +1,4 @@
-###Introduction
+### Introduction
 
 In this wiki we will describe how to work within "our system" in the firemodels group.  As a prerequisite, read the [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) wiki.  Here we will assume you have forked the [firemodels/fds](https://github.com/firemodels/fds) repository to `<your GitHub username>/fds` and have cloned your repo to your local account on our linux cluster "blaze".
 
@@ -6,7 +6,7 @@ The purpose of this workflow is to keep your repository up-to-date with the late
 
 If you are brand new to working on unix/linux systems, it will be very helpful if you do a little homework and get up to speed on some [basic commands](http://mally.stanford.edu/~sr/computing/basic-unix.html).  Note: Be very careful with `rm`.  And, unless you really know what you are doing, do not type `rm *`.  You will be very disappointed.  There is no "undo" from this operation in linux.
 
-###Adding Aliases to Your .bashrc File
+### Adding Aliases to Your .bashrc File
 
 It will be handy to have a couple of aliases established for running different versions of FDS.
 
@@ -36,13 +36,13 @@ If you do not have any of these lines, type `i` to enter "insert mode" and copy 
 
 Close your terminal and reopen it so that new aliases will become active.  Now you will be able to simply type, for example, `fds_db` to run the "debug" version of FDS (once it is compiled, see below).
 
-###Daily Workflow
+### Daily Workflow
 
 Setting aliases is a one-time thing.  In this section, we will describe what we do on a daily basis.
 
-####Step 0: Get some coffee
+#### Step 0: Get some coffee
 
-####Step 1: Update your repository
+#### Step 1: Update your repository
 
 For this example, I will be the user with an account on blaze.
 
@@ -109,7 +109,7 @@ nothing to commit (use -u to show untracked files)
 
 Let's now move on to compiling the latest code.
 
-####Step 2: Compile the code
+#### Step 2: Compile the code
 
 CD into `Build` and do an `ls`.  You will see several choices or "platforms" for compiling FDS.
 
@@ -188,7 +188,7 @@ $ qfds.sh [options] job_name.fds
 
 The options needed to run on multiple cores, etc., can be found by simply typing `qfds.sh` without any arguments at the command line.
 
-###Summary
+### Summary
 
 All of the above may look daunting at first, but it will quickly become routine.  You are simply going to do this:
 
