@@ -20,8 +20,13 @@ The process has a number of prerequisite steps:
   * Check out or update the following GitHub repositories: [firemodels/fds](https://github.com/firemodels/fds), [firemodels/smv](https://github.com/firemodels/smv), [firemodels/out](https://github.com/firemodels/out), and [firemodels/exp](https://github.com/firemodels/exp). The instructions can be found at [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Put all the repositories side by side in the same directory.
   * Compile FDS by running the `make_fds` script in the appropriate folder under `Build`. You may have to modify the automated scripts if the path to your executable is different.
   * Compile the release version of Smokeview by running the `make_smv` script in the appropriate folder under `smv/Build`. If you cannot compile Smokeview because you lack a C compiler, install the latest version of Smokeview onto your machine.
-  * (Linux/Unix) Make sure that the file in the Verification folder of the Repository called `Run_FDS_Cases.sh` is an exectuable. Otherwise, just type: `chmod +x *sh`
-  * (Linux/Unix) Make sure you have the `MPIDIST` environment variable pointing to the folder of the MPI software. An example of necessary .bashrc line could be `export MPIDIST=/share/apps/openmpi-1.3.2`
+  * (Linux) Make sure that the file in the Verification/scripts/ folder of the Repository called `Run_FDS_Cases.sh` is an exectuable. Otherwise, just type: `chmod +x *sh`
+  * (Linux) Make sure you have the `MPIDIST` environment variable pointing to the folder of the MPI software. An example of necessary .bashrc line could be `export MPIDIST=/share/apps/openmpi-1.3.2`
+  * (Linux) Add the following to your .bashrc
+    ```
+    export FDS_Repo=path_to_fds_rep # e.g., /home/usrname/FireModels/fds/
+    export QFDS="$FDS_Repo/Utilities/Scripts/qfds.sh"
+    ```
 
 ## Running the Cases
 
