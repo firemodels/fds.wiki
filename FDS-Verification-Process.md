@@ -22,11 +22,6 @@ The process has a number of prerequisite steps:
   * Compile the release version of Smokeview by running the `make_smv` script in the appropriate folder under `smv/Build`. If you cannot compile Smokeview because you lack a C compiler, install the latest version of Smokeview onto your machine.
   * (Linux) Make sure that the file in the Verification/scripts/ folder of the Repository called `Run_FDS_Cases.sh` is an exectuable. Otherwise, just type: `chmod +x *sh`
   * (Linux) Make sure you have the `MPIDIST` environment variable pointing to the folder of the MPI software. An example of necessary .bashrc line could be `export MPIDIST=/share/apps/openmpi-1.3.2`
-  * (Linux) Add the following to your .bashrc
-    ```
-    export FDS_Repo=path_to_fds_rep # e.g., /home/usrname/FireModels/fds
-    export QFDS="$FDS_Repo/Utilities/Scripts/qfds.sh"
-    ```
 
 ## Running the Cases
 
