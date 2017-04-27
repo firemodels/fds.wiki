@@ -24,7 +24,7 @@ The process has a number of prerequisite steps:
   * (Linux) Make sure you have the `MPIDIST` environment variable pointing to the folder of the MPI software. An example of necessary .bashrc line could be `export MPIDIST=/share/apps/openmpi-1.3.2`
   * (Linux) Add the following to your .bashrc
     ```
-    export FDS_Repo=path_to_fds_rep # e.g., /home/usrname/FireModels/fds/
+    export FDS_Repo=path_to_fds_rep # e.g., /home/usrname/FireModels/fds
     export QFDS="$FDS_Repo/Utilities/Scripts/qfds.sh"
     ```
 
