@@ -31,9 +31,9 @@ The process has a number of prerequisite steps:
 ## Running the Cases
 
   * cd to the Verification/ folder of the Repository.
-  * (Linux/Unix) Open the text file called `FDS_Cases.sh`.  This is a list of the cases in the verification suite.  Make sure that the various folders and scripts exist.
+  * (Linux) Open the text file called `FDS_Cases.sh`.  This is a list of the cases in the verification suite.  Make sure that the various folders and scripts exist.
   * cd to the scripts/ folder in the Verification/ directory.
-  * (Linux/Unix) At the command prompt, type: `./Run_FDS_Cases.sh`. On a Linux or Mac system without queuing software, type: `./Run_FDS_Cases.sh -q none` .  The utility `background` is required when using the `none` queue.  To make this utility available, make sure that FDS and Smokeview are installed.
+  * (Linux) At the command prompt, type: `./Run_FDS_Cases.sh`. On a Linux or Mac system without queuing software, type: `./Run_FDS_Cases.sh -q none` .  The utility `background` is required when using the `none` queue.  To make this utility available, make sure that FDS and Smokeview are installed.
   * (Windows) Edit `Run_FDS_Cases.bat` and make sure that the various folders and scripts exist. Then type `Run_FDS_Cases` or double-click on the file.
   * Depending on your system, the cases should run overnight. 
   
@@ -42,7 +42,7 @@ The process has a number of prerequisite steps:
 Note that there are two steps in processing the output of the Verification Suite: a series of scripted Smokeview sessions to generate the pictures, and a Matlab script to generate the plots included in both the FDS User and Verification Guides.
 
   * cd to the Verification/scripts/ folder of the Repository.
-  * Type `./Make_FDS_Pictures.sh` (Linux/Unix) or execute `Make_FDS_Pictures.bat` (Windows). This should automatically generate the Smokeview pictures.
+  * Type `./Make_FDS_Pictures.sh` (Linux) or execute `Make_FDS_Pictures.bat` (Windows). This should automatically generate the Smokeview pictures.
   * Start up Matlab and cd to the `Utilities/Matlab` folder of the Repository.
   * Type: `FDS_verification_script` at the Matlab command prompt.
 
