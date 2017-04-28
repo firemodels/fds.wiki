@@ -7,5 +7,7 @@ from [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/download.html
 The program ffmplay may also be downloaded which is used as the name suggests to play the movies you create.
 
 ffmpeg generates movies in avi, mp4 and wmv formats.  You may also select the frame rate and bit rate to control the quality and size of the generated movie.
+
+![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
  
 
