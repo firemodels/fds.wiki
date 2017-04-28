@@ -11,12 +11,12 @@ The program **ffmplay** may also be downloaded which is used as the name suggest
 
 ffmpeg generates movies in avi, mp4 and wmv formats.  You may also select the frame rate and bit rate to control the quality and size of the generated movie. 
 
-Smokeview runs the following command
+For the options as set in the dialog box below, Smokeview runs the following command
 
 ```
-ffmpeg -y -r 10 -i jobname_%04d.png -b 5000k  jobname.ext
+ffmpeg -y -r 10 -i thouse5_%04d.png -b 5000k  thouse5.avi
 ```
-where 10 is the framerate, 5000k is the bitrate and ext is one of avi, mp4 or wmv.
+where 10 is the framerate, 5000k is the bitrate .  Once you have created the individual frames from within Smokeview, you may run this command yourself with other options.
 
 ![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
 
