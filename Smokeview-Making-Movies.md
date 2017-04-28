@@ -10,5 +10,11 @@ The program **ffmplay** may also be downloaded which is used as the name suggest
 ffmpeg generates movies in avi, mp4 and wmv formats.  You may also select the frame rate and bit rate to control the quality and size of the generated movie. 
 
 ![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
+
+An alternative way to make movies, at least on a linux computer is as follows:
+```
+png2yuv -f 25 -I p -j jobname_%04d.png | mpeg2enc -o jobname.m1v
+```
+where the individual images produced by Smokeview are named `jobname_0389.png`, for example. The string `%04d` indicates a field of 4 digits. This command also works for JPEGs, where you write `jpg2yuv ...`
  
 
