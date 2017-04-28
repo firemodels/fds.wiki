@@ -16,7 +16,7 @@ For the options as set in the dialog box below, Smokeview runs the following com
 ```
 ffmpeg -y -r 10 -i thouse5_%04d.png -b 5000k  thouse5.avi
 ```
-where 10 is the framerate, 5000k is the bitrate .  Once you have created the individual frames from within Smokeview, you may run this command yourself with other options.
+where 10 is the framerate and 5000k is the bitrate .  Once you have created the individual frames from within Smokeview, you may run this command yourself with other options.
 
 ![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
 
