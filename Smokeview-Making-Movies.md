@@ -11,6 +11,8 @@ ffmpeg generates movies in avi, mp4 and wmv formats.  You may also select the fr
 
 ![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
 
+----------
+
 An alternative way to make movies, at least on a linux computer is as follows:
 ```
 png2yuv -f 25 -I p -j jobname_%04d.png | mpeg2enc -o jobname.m1v
