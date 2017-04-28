@@ -1,3 +1,5 @@
+### Smokeview
+
 A movie may be made of a Smokeview animation by creating a sequence of still images, one
 image for each time step and then combining these images into a movie file. 
 A dialog box for creating movies, opened using the Dialogs>Files>Make Movies menu item, is activated if Smokeview 
@@ -12,6 +14,8 @@ ffmpeg generates movies in avi, mp4 and wmv formats.  You may also select the fr
 ![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
 
 ----------
+
+### png2yuv
 
 An alternative way to make movies, at least on a linux computer is as follows:
 ```
