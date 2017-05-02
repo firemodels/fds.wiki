@@ -6,9 +6,9 @@ Because of these complications, we decided to take the following approach: We fi
 
 The downside of this strategy is that your forked fds-smv repos now track the new, cleaned fds repo.  *You DO NOT want to merge the new repo into your old fork*.  Here is what you need to do to get going again.
 
-##Reorg Checklist
+## Reorg Checklist
 
-###1. Backup your fork
+### 1. Backup your fork
 
 If you have any outstanding commits relative to when we froze the fds-smv repo, make sure you save these.  If you were not up-to-date with fds-smv as of 9-2-2016, you will need to add the new fds-smv_deprecated repo to track as a remote.  Then you can merge any changes to your local fds-smv repo.  Below I assume the local repo is named fds-smv_fork and that you are currently on the development branch.
 
@@ -23,11 +23,11 @@ $ git merge deprecated/development
 
 Now go to your GitHub account and delete the repo that currently says `forked from firemodels/fds`.  It may take some time (10 min or so) for this change to register on GitHub.  If you get an error in step 3 (next) you may need to wait a little longer.
 
-###3. Fork the new repos
+### 3. Fork the new repos
 
 You will need to make new forks of any repo you plan to make pull requests on.  If you are working with fds, you will also need exp and out.  To fork the repos, go to the specific repo on the GitHub site and click the "fork" button (upper right).  GitHub will ask you where you want to fork the repo to (if you are a member of other organizations, you may have several options).  It will also tell you that you have forked this repo before (you did, when it was called fds-smv).  Just select your GitHub space and continue.
 
-###4. Clone your forked repos
+### 4. Clone your forked repos
 
 Next, you need to clone each repo locally.  We recommend you create a directory that identifies your repos as being forked.  **The repo names need to stay the same**, as many scripts rely on relative paths between the new repos.
 
@@ -55,7 +55,7 @@ $ du -sk *
 84768	smv
 ```
 
-###5. Set up firemodels for remote tracking
+### 5. Set up firemodels for remote tracking
 
 You now need to go into each repo and add the central firemodels repo for remote tracking so you can pull down changes made by others.  For each repo (take fds as an example) do the following:
 
@@ -69,11 +69,11 @@ origin	git@github.com:<username>/fds.git (fetch)
 origin	git@github.com:<username>/fds.git (push)
 ```
 
-##Workflow for New FDS Repos
+## Workflow for New FDS Repos
 
 If you are working on FDS, you will now be juggling three *separate* repositories: fds, exp, and out.  As mentioned above, **the names of these repositories cannot be changed**, because many relative paths are hardwired in the process scripts.  We suggest you create a folder (name it whatever you want) that indicates that these are your forked repos.  Below I will assume you have created a folder called "FireModels_fork" to hold your forked repos.
 
-###Merging changes from firemodels
+### Merging changes from firemodels
 
 The process for staying up-to-date with the central repo is more or less the same as before, you just have a couple more repos to deal with.  If you like, Glenn has created scripts that will do some of the repetitive work for you.  Below I will go a bit slower.
 
@@ -110,7 +110,7 @@ $ git merge firemodels/master
 
 We do not expect exp to change that often, but you should check periodically.  The out repo may change more often; as we get "Validation_Bot" up and running we may be pushing changes to output files on a regular basis.
 
-###Validation
+### Validation
 
 The post-processing scripts for validation will now copy your "Current_Results" to out/CASENAME/FDS_Output_Files/.  Remember that this is now a *separate repository*.  To commit these results, cd into FireModels_fork/out; do a remote update and merge to make sure you capture any updates to out from the central repo; then add, commit, and push your changes to your fork; then send a pull request to Fire Models.  Suppose you are in fds/Validation/CASENAME/.  After running your validation case, the results are in the local Current_Results directory.  Run the Process_Output.sh script to copy the results to the out repo, then commit the results.
 
