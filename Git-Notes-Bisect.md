@@ -1,3 +1,18 @@
+Summary
+
+1.  get started
+```
+$ git bisect start
+$ git bisect bad 'hash of commit that **IS** working'
+$ git bisect good 'hash of commit that **IS NOT** working'
+```
+
+2. iterate 
+$ git bisect good ' test is works'
+$ git bisect bad  ' if test does not work'
+
+3. wrap up
+
 **HEADS UP! Due to the recent [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes) we highly recommend performing bisect on a [clean](https://git-scm.com/docs/git-clean) repository, as it is highly likely that the whole directory structure will change upon checkout of old commits.**
 
 Git comes with a powerful tool for identifying a commit failure---*git-bisect*.
