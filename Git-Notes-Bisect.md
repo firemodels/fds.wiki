@@ -7,7 +7,7 @@
  git bisect good "hash of non-working revision"
 ```
 
-2. Iterate by enter one of the following commands depending on whether the revision is working or not working.
+2. Iterate by entering one of the following commands depending on whether the revision is working or not working.
 Stop iterating when git tells you there are no more revisions to test.
 ```
  git bisect good
