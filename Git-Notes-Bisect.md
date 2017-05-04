@@ -1,4 +1,4 @@
-Summary
+h1 Summary
 
 1.  get started
 ```
@@ -12,6 +12,8 @@ $ git bisect good ' test is works'
 $ git bisect bad  ' if test does not work'
 
 3. wrap up
+
+h1 Details
 
 **HEADS UP! Due to the recent [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes) we highly recommend performing bisect on a [clean](https://git-scm.com/docs/git-clean) repository, as it is highly likely that the whole directory structure will change upon checkout of old commits.**
 
