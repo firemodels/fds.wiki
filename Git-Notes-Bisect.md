@@ -2,16 +2,20 @@
 
 1.  get started
 ```
-$ git bisect start
-$ git bisect bad 'hash of commit that **IS** working'
-$ git bisect good 'hash of commit that **IS NOT** working'
+ git bisect start
+ git bisect bad 'hash of commit that **IS** working'
+ git bisect good 'hash of commit that **IS NOT** working'
 ```
 
 2. iterate 
-$ git bisect good ' test is works'
-$ git bisect bad  ' if test does not work'
-
+```
+ git bisect good ' test is works'
+ git bisect bad  ' if test does not work'
+```
 3. wrap up
+```
+  git bisect reset
+```
 
 # Details
 
