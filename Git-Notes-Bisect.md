@@ -1,18 +1,19 @@
 # Summary
 
-1.  get started
+1.  Enter the following commands to get started
 ```
  git bisect start
- git bisect bad 'hash of commit that **IS** working'
- git bisect good 'hash of commit that **IS NOT** working'
+ git bisect bad "hash of working revision"
+ git bisect good "hash of non-working revision"
 ```
 
-2. iterate 
+2. Iterate by enter one of the following commands depending on whether the revision is working or not working.
+Stop iterating when git tells you there are no more revisions to test.
 ```
- git bisect good ' test is works'
- git bisect bad  ' if test does not work'
+ git bisect good
+ git bisect bad
 ```
-3. wrap up
+3. Enter the following command after you are finished.
 ```
   git bisect reset
 ```
