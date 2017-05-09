@@ -1,5 +1,9 @@
 ### Summary
 
+To add a submodule to a repo, type:
+```
+blah blah blah
+```
 To update a repo containing a submodule, cd to the top level of the repo and type:
 
 ```
