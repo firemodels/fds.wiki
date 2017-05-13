@@ -1,17 +1,3 @@
-### Summary
-
-To add a submodule to a repo, type:
-```
-placeholder text
-```
-To update a repo containing a submodule, cd to the top level of the repo and type:
-
-```
-      git fetch origin
-      git submodule foreach git fetch origin
-      git submodule foreach git merge origin/master
-```
-
 ### Introduction
 
 It is often the case that two or more projects need to use or link to some other project or database.  In the case of computational models you could imagine linking to a math library, for example.  In the "firemodels" organization, we maintain two different models, each requiring the same set of experimental data for validation.  It would be handy for both the CFAST and FDS projects to link to one set of data, instead of trying to maintain two copies of the data.  Further, it would be beneficial for many other groups to maintain their own experimental databases, which we could all link to in a network.  This could eventually achieve the long sought after goal of a well-maintained experimental fire database.
