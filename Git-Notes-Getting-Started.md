@@ -117,10 +117,10 @@ From git://github.com/firemodels/fds
 
 ```
 $ git remote -v
-firemodels	git://github.com/firemodels/fds-smv.git (fetch)
-firemodels	git://github.com/firemodels/fds-smv.git (push)
-origin	git@github.com:rmcdermo/fds-smv.git (fetch)
-origin	git@github.com:rmcdermo/fds-smv.git (push)
+firemodels	git://github.com/firemodels/fds.git (fetch)
+firemodels	git://github.com/firemodels/fds.git (push)
+origin	git@github.com:rmcdermo/fds.git (fetch)
+origin	git@github.com:rmcdermo/fds.git (push)
 ```
 
 Now look at your branches.
@@ -235,10 +235,6 @@ The next step is to "stage" your changes for commit and then to "commit" the cha
 $ git fetch firemodels
 $ git diff firemodels/master # Are these the changes you expect to see?  If not, don't merge.
 $ git merge firemodels/master
-```
-Alternatively, if you know you want to merge, you can do the (fetch + merge) in one step using pull:
-```
-$ git pull firemodels master
 ```
 
 Now do your add and commit.
