@@ -65,8 +65,6 @@ First, make sure you are on the master branch of your repo.  Type
 $ git branch -a
 * master
   remotes/firemodels/master
-  remotes/firemodels/gh-pages
-  remotes/firemodels/nist-pages
   remotes/origin/HEAD -> origin/development
   remotes/origin/master
 ```
