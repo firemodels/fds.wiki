@@ -128,7 +128,6 @@ Now look at your branches.
 $ git branch -a
 * master
   remotes/firemodels/master
-  remotes/firemodels/nist-pages
   remotes/origin/HEAD -> origin/development
   remotes/origin/development
 ```
@@ -177,7 +176,6 @@ Now have a look at your branches.
 $ git branch -a
 * master
   remotes/firemodels/master
-  remotes/firemodels/nist-pages
   remotes/<gituser>/master
   remotes/origin/HEAD -> origin/master
   remotes/origin/master
