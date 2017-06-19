@@ -1,10 +1,10 @@
-There is a useful Matlab script called `fds/Utilities/Matlab/scripts/dataplot.m` that is used to create plots for the various FDS manuals. It is highly recommended that you use this script when making plots for the Verification or Validation Guides because it has built in tolerance checking and it works with another Matlab script called `scatplot.m` to create scatter plot like those in the FDS Validation Guide.
+There is a useful Matlab script called `dataplot.m` that is used to create plots for the various CFAST and FDS manuals. It is highly recommended that you use this script when making plots for the Verification or Validation Guides because it has built in tolerance checking and it works with another Matlab script called `scatplot.m` to create scatter plots like those in the CFAST and FDS Validation Guides.
 
-The advantage of `dataplot.m`  is that all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_validation_dataplot_inputs.csv` or `FDS_verification_dataplot_inputs.csv`.  
+The advantage of `dataplot.m`  is that all the fonts, line widths, etc., are handled automatically.  To make a plot via dataplot, you must add a line to the spreadsheet `FDS_validation_dataplot_inputs.csv`, `FDS_verification_dataplot_inputs.csv`, or the analogous CFAST spreadsheets. 
 
-To best understand all of the columns in the file `FDS_validation_dataplot_inputs.csv`, just use an existing line as an example. Each line names the experimental data file, the FDS data file, and the various plot parameters. A short explanation of the columns is listed below.
+To best understand all of the columns in the file `FDS_validation_dataplot_inputs.csv`, just use an existing line as an example. Each line names the experimental data file, the CFAST or FDS output file, and the various plot parameters. A short explanation of the columns is listed below.
 
-The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Validation or Verification directory_.  For validation cases, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`. For verification cases, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf` or to `Manuals/FDS_User_Guide/SCRIPT_FIGURES/plotname.pdf`. Note: DO NOT COMMIT THE PDF PLOTS TO THE `fds` repository.  They are generated automatically by scripts that run each night. 
+The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Validation or Verification directory_.  For validation cases, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`. For verification cases, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf` or to `Manuals/FDS_User_Guide/SCRIPT_FIGURES/plotname.pdf`. Note: DO NOT COMMIT THE PDF PLOTS TO THE `fds` or `cfast` repository.  They are generated automatically by scripts that run each night. 
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
@@ -16,7 +16,7 @@ Code that indicates whether the row is to skipped (s), processed (d), or is a fo
 
 ***Dataname***
 
-A text string that would appear in the legend of the scatter plots.
+A text string that would appear in the legend of the scatter plots. This is typically the name of the set of experiments.
 
 ***d1_Filename*** 
 
@@ -24,11 +24,11 @@ Name of the file where the experimental data is stored.
 
 ***d1_Col_Name_Row***
 
-Row in the experimental data file where the column names are listed.
+Row number in the experimental data file where the column names are listed.
 
 ***d1_Data_Row***
 
-Row in the experimental data file where the data values start.
+Row number in the experimental data file where the data values start.
 
 ***d1_Ind_Col_Name***
 
@@ -56,7 +56,7 @@ Rarely used, leave blank.
 
 ***d1_Comp_Start and d1_Comp_End***
 
-Time to start and stop compiling accuracy statistics for experimental data.
+Time to start and stop compiling accuracy statistics for experimental data. Typically these are set so that all the data is included.
 
 ***d1_Initial_Value***
 
@@ -64,15 +64,15 @@ The initial value of the experimental data, usually 0.
 
 ***d2_Filename*** 
 
-Name of the file where the FDS data is stored.
+Name of the CFAST or FDS output file.
 
 ***d2_Col_Name_Row***
 
-Row in the FDS output file where the column names are listed.
+Row number in the output file where the column names are listed.
 
 ***d2_Data_Row***
 
-Row in the FDS output file where the data values start.
+Row number in the output file where the data values start.
 
 ***d2_Ind_Col_Name***
 
@@ -84,15 +84,15 @@ Column name of the dependent variable for the plot.
 
 ***d2_Key***
 
-Text string for the FDS output in the plot legend.
+Text string for the output in the plot legend.
 
 ***d2_Style***
 
-Matlab symbol indicating the style of the plot curve for the FDS output.
+Matlab symbol indicating the style of the plot curve for the CFAST or FDS output.
 
 ***d2_Start and d2_End***
 
-Time to start and stop plotting the FDS curve.
+Time to start and stop plotting the CFAST or FDS curve.
 
 ***d2_Tick***
 
@@ -100,11 +100,11 @@ Rarely used, leave blank.
 
 ***d2_Comp_Start and d2_Comp_End***
 
-Time to start and stop compiling accuracy statistics for FDS output.
+Time to start and stop compiling accuracy statistics for CFAST or FDS output.
 
 ***d2_Initial_Value***
 
-The initial value of the FDS output, usually 0.
+The initial value of the CFAST or FDS output variable, usually 0. For oxygen concentration, it would typically be 0.21. For HGL depth, it is the room height.
 
 ***Plot_Title***
 
@@ -116,7 +116,7 @@ Label for independent axis of the plot.
 
 ***Dep_Title***
 
-Lable for dependent axis of the plot.
+Label for dependent axis of the plot.
 
 ***Min_Ind, Max_Ind, Scale_Ind***
 
@@ -160,7 +160,7 @@ Name and directory of the PDF plot file.
 
 ***Quantity***
 
-This is the name of the scatter plot that will contain the given comparison point(s). For the validation process, this name has to match exactly the entry in the file called `FDS_validation_scatterplot_inputs.csv`. For the verification process, this name is either `Relative Error` or `Absolute Error` and it indicates how the `Error_Tolerance` is to be interpreted.
+This is the name of the scatter plot that will contain the given comparison point(s). For the validation process, this name has to match exactly the entry in the file called `FDS_validation_scatterplot_inputs.csv` or `CFAST_validation_scatterplot_inputs.csv`. For the verification process, this name is either `Relative Error` or `Absolute Error` and it indicates how the `Error_Tolerance` is to be interpreted.
 
  
 ***Metric***
