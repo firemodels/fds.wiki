@@ -16,7 +16,14 @@ Code that indicates whether the row is to skipped (s), processed (d), or is a fo
 
 ***Dataname***
 
-A text string that would appear in the legend of the scatter plots. This is typically the name of the set of experiments.
+A text string that would appear in the legend of the scatter plots. This is typically the name of the set of experiments. This text string is important if you want to run `dataplot.m` for only this set of experiments. To do this, edit `FDS_validation_script.m` or `CFAST_validation_script.m` and change the following line:
+```
+[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Working_Dir, Manuals_Dir);
+```
+to this:
+```
+[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Working_Dir, Manuals_Dir, `My experiments`);
+```
 
 ***d1_Filename*** 
 
