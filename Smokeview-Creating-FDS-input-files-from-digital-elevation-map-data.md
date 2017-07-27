@@ -50,10 +50,10 @@ These commands are installed with the latest version of Smokeview.
 
 * Create a file named {\tt casename.in}\ containing the following lines
 
-GRID >
-  ibar jbar kbar >
-LONGLATMINMAX >
-  longmin  longmax latmin latmax >
+> GRID
+>  ibar jbar kbar
+> LONGLATMINMAX
+>  longmin longmax latmin latmax
 
 
 where `ibar` and `jbar` are the number of longitude and latitude divisions
