@@ -50,11 +50,12 @@ These commands are installed with the latest version of Smokeview.
 
 * Create a file named {\tt casename.in}\ containing the following lines
 
-> GRID
->  ibar jbar kbar
-> LONGLATMINMAX
->  longmin longmax latmin latmax
-
+```
+GRID
+ ibar jbar kbar
+ LONGLATMINMAX
+ longmin longmax latmin latmax
+```
 
 where `ibar` and `jbar` are the number of longitude and latitude divisions
 and `kbar` is the number of divisions along the z direction and
@@ -65,21 +66,21 @@ longitude and latitude of the region  being modeled.
 Two other methods for specifying a terrain region are to use the
 `LONGLATCENTER` or `LONGLATORIG` keywords as in
 
->
+```
 GRID
   ibar jbar kbar dx dy
-LONGLATCENTER
+  LONGLATCENTER
   longcen  latcen
->
+```
 
 or
 
-\begin{verbatim}
+```
 GRID
   ibar jbar kbar dx dy
-LONGLATORIG
+  LONGLATORIG
   longorig  latorig
-\end{verbatim}
+```
 
 where {\tt dx}\ and {\tt dy}\ are the scenario width and length in meters
 ( {\tt ibar}, {\tt jbar}\ and {\tt ibar}\ are defined as before),
@@ -99,11 +100,11 @@ elevation and image files downloaded previously and
 casename.in is the file containing {\tt GRID}\ and {\tt LATLONG...}\ keywords.
 
 \item To view the case, run the commands:
-\begin{verbatim}
+
+```
 fds casename.fds
 smokeview casename
-\end{verbatim}
-\end{itemize}
+``
 
 Note, the FDS input file, {\tt casename.fds}\ is only a starting point.  You will need to
 edit it to model your scenario as you wish.
@@ -130,31 +131,30 @@ zmin, zmax - minimum and maximum z elevation.  These parameters are optional.
 
 \hitem{LONGLATCENTER} - specifying the longitude and latitude at the scenario center
 
-\begin{verbatim}
+```
 LONGLATCENTER
  longcen latcen
-\end{verbatim}
-
+```
 
 longcen, latcen - longitude and latitude at the center of the scenario, at
 position (dx/2,dy/2) .
 
 \hitem{LONGLATORIG}- specifying the longitude and latitude at the scenario origin
-\begin{verbatim}
+
+```
 LONGLATORIG
  longorig latorig
-\end{verbatim}
-
+```
 
 longorig, latorig - longitude and latitude at the origin of the scenario, at
 position (0,0) .
 
 \hitem{LONGLATMINMAX} - specifying longitudes and latitudes that bound the scenario
-\begin{verbatim}
+
+```
 LONGLATMINMAX
  longmin longmax latmin latmax
-\end{verbatim}
-
+```
 
 longmin, longmax - minimum and maximum longitude
 latmin, latmax - minimum and maximum latitude
