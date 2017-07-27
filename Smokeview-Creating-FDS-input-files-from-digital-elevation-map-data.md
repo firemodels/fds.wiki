@@ -105,19 +105,19 @@ casename.in is the file containing `GRID` and `LATLONG...` keywords.
 ```
 fds casename.fds
 smokeview casename
-``
+```
 
-Note, the FDS input file, {\tt casename.fds}\ is only a starting point.  You will need to
+Note, the FDS input file, `casename.fds` is only a starting point.  You will need to
 edit it to model your scenario as you wish.
 
-\subsection{dem2fds Input Keywords}
+### dem2fds Input Keywords
 
-\blist
-\hitem{GRID} Specifying the simulation grid
-\begin{verbatim}
+* GRID - Specifying the simulation grid
+
+```
 GRID
  ibar jbar kbar dx dy zmin zmax
-\end{verbatim}
+```
 
 ibar, jbar, bar - number of divisions along the x, y and z directions
 dx, dy - distance along the x and y axis.
@@ -130,7 +130,7 @@ dx and dy for LATLONGMINMAX keywords).
 zmin, zmax - minimum and maximum z elevation.  These parameters are optional.
 
 
-\hitem{LONGLATCENTER} - specifying the longitude and latitude at the scenario center
+* LONGLATCENTER - specifying the longitude and latitude at the scenario center
 
 ```
 LONGLATCENTER
@@ -140,7 +140,7 @@ LONGLATCENTER
 longcen, latcen - longitude and latitude at the center of the scenario, at
 position (dx/2,dy/2) .
 
-\hitem{LONGLATORIG}- specifying the longitude and latitude at the scenario origin
+* LONGLATORIG - specifying the longitude and latitude at the scenario origin
 
 ```
 LONGLATORIG
@@ -150,7 +150,7 @@ LONGLATORIG
 longorig, latorig - longitude and latitude at the origin of the scenario, at
 position (0,0) .
 
-\hitem{LONGLATMINMAX} - specifying longitudes and latitudes that bound the scenario
+* LONGLATMINMAX - specifying longitudes and latitudes that bound the scenario
 
 ```
 LONGLATMINMAX
@@ -160,17 +160,27 @@ LONGLATMINMAX
 longmin, longmax - minimum and maximum longitude
 latmin, latmax - minimum and maximum latitude
 
-\elist
+### dem2fds Command Line Options
 
-\subsection{dem2fds Command Line Options}
+```
+dem2fds (SMV6.5.3-3-g4322120) Jul  5 2017
+Create an FDS input file using elevation and image
+  data obtained from http://viewer.nationalmap.gov 
 
-\lstinputlisting{SCRIPT_FIGURES/dem2fds.help}
+Usage:
+  dem2fds [options] casename.in
+  -dir dir  - directory containing map and elevation files
+  -elevdir dir - directory containing elevation files (if different than -dir directory)
+  -geom     - represent terrain using using &GEOM keywords (experimental)
+  -obst     - represent terrain using &OBST keywords 
+  -help      - display help summary
+  -help_all  - display all help info
+  -version   - display version information
+```
 
-\begin{enumerate}
-\item The {\tt -obst}\ option is used by default.
-\item The {\tt -geom}\ option is experimental testing the new geometry file format.
-\item All terrain images should contain a 300 pixel overlap buffer.  However
-this is not always the case.  The {\tt -nobuffer}\ option is used for those
+* The `-obst` option is used by default.
+* The `-geom` option is experimental testing the new geometry file format.
+* All terrain images should contain a 300 pixel overlap buffer.  However
+this is not always the case.  The `-nobuffer` option is used for those
 cases when there is no overlap between two adjacent images.
-\end{enumerate}
 
