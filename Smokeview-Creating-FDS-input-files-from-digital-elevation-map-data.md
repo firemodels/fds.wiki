@@ -10,7 +10,7 @@ Notes on creating FDS input files from digital elevation map (dem) files (prelim
 to obtain elevation data and terrain images.
 A map of the United States is on the right and a set of data download options is on the left.
 
-Obtain Elevation data
+* Obtain Elevation data from the USGS website
 
 1. Select the _Elevation Products (3DEP)_ checkbox.
 2. Select 1/3 arc-second DEM checkbox
@@ -24,7 +24,7 @@ USGS NED 1/3 arc-second ...... 1 x 1 degree .
 8. Unzip these files using a program such as Winzip. Open the directory created with the unzip operation and
 copy the `.flt` and `.hdr` files to a directory where you'll keep your elevation and image files.
 
-Obtain Terrain Images
+* Obtain Terrain Images from the USGS website
 
 1. Click on the _Return to Search_ button
 and uncheck (if checked) the _Elevation Products (3DEP)_ checkbox
