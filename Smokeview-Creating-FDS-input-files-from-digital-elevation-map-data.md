@@ -82,24 +82,25 @@ GRID
   longorig  latorig
 ```
 
-where {\tt dx}\ and {\tt dy}\ are the scenario width and length in meters
-( {\tt ibar}, {\tt jbar}\ and {\tt ibar}\ are defined as before),
-{\tt longcen}\ and {\tt latcen}\ are the longitude and
+where `dx` and `dy` are the scenario width and length in meters
+( `ibar`, `jbar` and `ibar` are defined as before),
+`longcen` and `latcen` are the longitude and
 latitude at the scenario center,
-{\tt i.e.}\ at position ({\tt dx/2}, {\tt dy/2})
-and {\tt longorig}\ and {\tt latorig}\ are the longitude and
+`i.e.` at position (`dx/2`, `dy/2`)
+and `longorig` and `latorig` are the longitude and
 latitude at the scenario origin,
-{\tt i.e.}\ at position ({\tt 0.0, 0.0}).
+`i.e.` at position (`0.0, 0.0`).
 
-\item To create an FDS input file, run the command:
-\begin{verbatim}
+* To create an FDS input file, run the command:
+
+```
  dem2fds -d elevation_directory casename.in
-\end{verbatim}
-where {\tt elevation\_directory}\ is the path of the directory containing the
+```
+where `elevation\_directory` is the path of the directory containing the
 elevation and image files downloaded previously and
-casename.in is the file containing {\tt GRID}\ and {\tt LATLONG...}\ keywords.
+casename.in is the file containing `GRID` and `LATLONG...` keywords.
 
-\item To view the case, run the commands:
+* To view the case, run the commands:
 
 ```
 fds casename.fds
