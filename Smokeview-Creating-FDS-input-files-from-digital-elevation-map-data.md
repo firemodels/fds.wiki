@@ -2,6 +2,8 @@ Notes on creating FDS input files from digital elevation map (dem) files (prelim
 
 ### Preliminaries
 
+The steps in this section need only be performed once.
+
 * [Install the latest smokeview](https://pages.nist.gov/fds-smv/downloads.html)
 
 * [Install Imagemagick](http://www.imagemagick.org/script/binary-releases.php) - This program is used to convert terrain images files from jpeg 2000 to jpeg format
@@ -42,3 +44,132 @@ They need to be converted to jpeg format .
 To do this on a PC, run the `jp2conv` command.
 On Linux or a Mac, run the `jp2conv.sh` command.
 These commands are installed with the latest version of Smokeview.
+
+### Creating an FDS input file from dem data
+
+* Create a file named {\tt casename.in}\ containing the following lines
+
+> 
+GRID
+  ibar jbar kbar
+LONGLATMINMAX
+  longmin  longmax latmin latmax
+>
+
+where `ibar` and `jbar` are the number of longitude and latitude divisions
+and `kbar` is the number of divisions along the z direction and
+`longmin`, `longmax`, `latmin` and `latmax`
+are the minimum and maximum
+longitude and latitude of the region  being modeled.
+
+Two other methods for specifying a terrain region are to use the
+`LONGLATCENTER` or `LONGLATORIG` keywords as in
+
+>
+GRID
+  ibar jbar kbar dx dy
+LONGLATCENTER
+  longcen  latcen
+>
+
+or
+
+\begin{verbatim}
+GRID
+  ibar jbar kbar dx dy
+LONGLATORIG
+  longorig  latorig
+\end{verbatim}
+
+where {\tt dx}\ and {\tt dy}\ are the scenario width and length in meters
+( {\tt ibar}, {\tt jbar}\ and {\tt ibar}\ are defined as before),
+{\tt longcen}\ and {\tt latcen}\ are the longitude and
+latitude at the scenario center,
+{\tt i.e.}\ at position ({\tt dx/2}, {\tt dy/2})
+and {\tt longorig}\ and {\tt latorig}\ are the longitude and
+latitude at the scenario origin,
+{\tt i.e.}\ at position ({\tt 0.0, 0.0}).
+
+\item To create an FDS input file, run the command:
+\begin{verbatim}
+ dem2fds -d elevation_directory casename.in
+\end{verbatim}
+where {\tt elevation\_directory}\ is the path of the directory containing the
+elevation and image files downloaded previously and
+casename.in is the file containing {\tt GRID}\ and {\tt LATLONG...}\ keywords.
+
+\item To view the case, run the commands:
+\begin{verbatim}
+fds casename.fds
+smokeview casename
+\end{verbatim}
+\end{itemize}
+
+Note, the FDS input file, {\tt casename.fds}\ is only a starting point.  You will need to
+edit it to model your scenario as you wish.
+
+\subsection{dem2fds Input Keywords}
+
+\blist
+\hitem{GRID} Specifying the simulation grid
+\begin{verbatim}
+GRID
+ ibar jbar kbar dx dy zmin zmax
+\end{verbatim}
+
+ibar, jbar, bar - number of divisions along the x, y and z directions
+dx, dy - distance along the x and y axis.
+
+Note, dx and dy are required if LATLONGCENTER or
+LATLONGORIG are used to specify a terrain region and
+optional if LATLONGMINMAX is used to specify a terrain region (dem2fds computes
+dx and dy for LATLONGMINMAX keywords).
+
+zmin, zmax - minimum and maximum z elevation.  These parameters are optional.
+
+
+\hitem{LONGLATCENTER} - specifying the longitude and latitude at the scenario center
+
+\begin{verbatim}
+LONGLATCENTER
+ longcen latcen
+\end{verbatim}
+
+
+longcen, latcen - longitude and latitude at the center of the scenario, at
+position (dx/2,dy/2) .
+
+\hitem{LONGLATORIG}- specifying the longitude and latitude at the scenario origin
+\begin{verbatim}
+LONGLATORIG
+ longorig latorig
+\end{verbatim}
+
+
+longorig, latorig - longitude and latitude at the origin of the scenario, at
+position (0,0) .
+
+\hitem{LONGLATMINMAX} - specifying longitudes and latitudes that bound the scenario
+\begin{verbatim}
+LONGLATMINMAX
+ longmin longmax latmin latmax
+\end{verbatim}
+
+
+longmin, longmax - minimum and maximum longitude
+latmin, latmax - minimum and maximum latitude
+
+\elist
+
+\subsection{dem2fds Command Line Options}
+
+\lstinputlisting{SCRIPT_FIGURES/dem2fds.help}
+
+\begin{enumerate}
+\item The {\tt -obst}\ option is used by default.
+\item The {\tt -geom}\ option is experimental testing the new geometry file format.
+\item All terrain images should contain a 300 pixel overlap buffer.  However
+this is not always the case.  The {\tt -nobuffer}\ option is used for those
+cases when there is no overlap between two adjacent images.
+\end{enumerate}
+
