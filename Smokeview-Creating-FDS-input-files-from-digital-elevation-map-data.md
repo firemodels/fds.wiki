@@ -22,7 +22,7 @@ USGS NED 1/3 arc-second ...... 1 x 1 degree .
 6. Click on the _Footprint_ link to verify where various files are located.
 7. Click on _Download_ link to download files of interest.
 8. Unzip these files using a program such as Winzip. Open the directory created with the unzip operation and
-copy the .flt and .hdr files to a directory where you'll keep your elevation and image files.
+copy the `.flt` and `.hdr` files to a directory where you'll keep your elevation and image files.
 
 Obtain Terrain Images
 
