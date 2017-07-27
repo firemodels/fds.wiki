@@ -48,7 +48,7 @@ These commands are installed with the latest version of Smokeview.
 
 ### Creating an FDS input file from dem data
 
-* Create a file named {\tt casename.in}\ containing the following lines
+* Create a file named `casename.in` containing the following lines
 
 ```
 GRID
@@ -96,7 +96,7 @@ latitude at the scenario origin,
 ```
  dem2fds -d elevation_directory casename.in
 ```
-where `elevation\_directory` is the path of the directory containing the
+where `elevation_directory` is the path of the directory containing the
 elevation and image files downloaded previously and
 casename.in is the file containing `GRID` and `LATLONG...` keywords.
 
