@@ -1,3 +1,5 @@
+[link text](url)
+
 ### smokeview wikis
 
-[https://github.com/firemodels/smv/wiki/Smokeview-Build-Notes](Smokeview wikis)
+[https://github.com/firemodels/smv/wiki](Smokeview wikis)
