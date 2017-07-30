@@ -1,4 +1,4 @@
 Release notes: [Smokeview 6.5.3 - July 5, 2017 (SMV6.5.3-3-g4322120)](https://pages.nist.gov/fds-smv/smv_readme.html)
 
-Downloads: [release smokeview](https://pages.nist.gov/fds-smv/downloads.html), 
-[test smokeview](https://drive.google.com/drive/folders/0B_wB1pJL2bFQc1F4cjJWY2duWTA?usp=sharing)
+Smokevivew downloads: [release](https://pages.nist.gov/fds-smv/downloads.html), 
+[test](https://drive.google.com/drive/folders/0B_wB1pJL2bFQc1F4cjJWY2duWTA?usp=sharing)
