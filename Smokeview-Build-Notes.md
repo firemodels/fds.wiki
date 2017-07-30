@@ -14,8 +14,8 @@ export IFORT_COMPILER=/opt/intel/composerxe
 }}}
 
   * Smokeview requires several software libraries (such as Glut, glui etc) to implement features such as dialog boxes, rendering images or interacting with the underlying OS.  To build these libraries, 
-      # cd to `SMV/Build/LIBS/lib_platform_compiler_size` where platform is `win`, `osx` or `linux`; compiler is `intel` or `gcc` and size is `32` or `64`.  (for example cd to `SMV\Build\LIBS\lib_win_intel_64 to build 64 bit windows libraries for Smokeview)
-      # type the makelibs.sh or makelibs.bat command that is found there.
+      * cd to `SMV/Build/LIBS/lib_platform_compiler_size` where platform is `win`, `osx` or `linux`; compiler is `intel` or `gcc` and size is `32` or `64`.  (for example cd to `SMV\Build\LIBS\lib_win_intel_64 to build 64 bit windows libraries for Smokeview)
+      * type the makelibs.sh or makelibs.bat command that is found there.
 
   * There is a sub-directory under `SMV/Build/smokeview` for each target in the Smokeview Makefile.  To build Smokeview on a Linux system, cd into the `intel_linux_64` directory and type
 
