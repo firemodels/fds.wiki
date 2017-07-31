@@ -28,7 +28,7 @@ Autodesk’s Simulation Emerging Products & Technology team developed a trial GU
 
 _3dsolid2fds_ is a software utility add-on for use in AutoCAD environment to easily and quickly convert the geometry of 3DSOLID objects to the formatted &OBST lines for FDS. Where objects are constructed on separate layers such as walls, doors, furnitures, etc., 3dsolid2fds would pick up the layer name and use it as SURF_ID on each &OBST line. This is handy for later material specification in the FDS input file.
 
-### [acad2fds](http://acad2fds.codeplex.com/) - P. Shkleinik (AutoCAD)
+### [acad2fds](https://github.com/shkleinik/acad2fds) - P. Shkleinik (AutoCAD)
 
 Plug-in for AutoCAD to use FDS. Converts geometry and starts calculation. You can install the plugin and it will be integrated into your AutoCAD instance. Via this plugin you can convert your dwg models to .fds files and execute calculation from AutoCAD. After calculation finishes you can view calculation result directly in AutoCAD.
 
