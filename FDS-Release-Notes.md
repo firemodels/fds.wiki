@@ -1,6 +1,6 @@
 ### FDS 6.6.0
 
-* Add WIND namelist group.
+* Add WIND namelist group. In addition, it is now possible, and preferred, that the user specify a wind and temperature profile using Monin-Obukhov similarity parameters. At a minimum, the user can specify a wind speed and direction, both of which can change in time, plus a parameter to characterize the terrain roughness and a parameter to characterize the stability of the atmosphere.  
 
 * Fix bug in HOLE with negative z-coordinate.
 
