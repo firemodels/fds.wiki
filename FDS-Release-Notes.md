@@ -6,6 +6,8 @@
 
 * Add extinction model for two-step CO reaction scheme.
 
+* Multi-mesh capability added to 3D heat transfer in solids (HT3D).
+
 ### FDS 6.5.3
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
