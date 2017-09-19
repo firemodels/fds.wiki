@@ -8,6 +8,8 @@
 
 * Multi-mesh capability added to 3D heat transfer in solids (HT3D).
 
+* Add Global discretization linear system solver GLMAT_SOLVER for pressure. In beta testing. Uses MKL sparse cluster solver and performs a direct solution of the pressure equation not requiring iteration. Resolves problem of velocity errors at boundaries. It is slower than the default and tailored to small-medium size grids. Good alternative for testing.
+
 ### FDS 6.5.3
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
