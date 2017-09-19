@@ -1,3 +1,11 @@
+### FDS 6.6.0
+
+* Add WIND namelist group.
+
+* Fix bug in HOLE with negative z-coordinate.
+
+* Add extinction model for two-step CO reaction scheme.
+
 ### FDS 6.5.3
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
