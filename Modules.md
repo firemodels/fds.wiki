@@ -40,6 +40,9 @@ Add the following source line to your _~/.bash_profile_ environment initializati
 ```
 source /usr/local/opt/modules/Modules/init/bash
 ```
+Save your changes on the _~/.bash_profile file and open a new terminal. You should be all set to use modules.
+
+
 
 ### Setting up modules on Ubuntu Linux
 
