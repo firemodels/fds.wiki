@@ -26,3 +26,18 @@ module load openmpi/211_64ib
 Change the module line to the openmpi module you want to use.  
 
 ### Setting up modules on a Mac
+
+### Setting up modules on Ubuntu Linux
+
+## Installing the environment-modules package
+
+Open a Terminal and type:
+```
+>>sudo apt-get update
+>>sudo apt-get upgrade
+>>sudo apt-get install environment-modules*
+```
+
+Provide your superuser password. This should install the latest environment modules package from 
+
+
