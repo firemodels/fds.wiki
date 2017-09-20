@@ -44,7 +44,7 @@ Save your changes on the _~/.bash_profile_ file and open a new terminal. You sho
 
 #### Loading the FDS6 bundle as a module in your Mac
 
-Download and install the FDS-SMV bundle for Mac OSX in your computer. Lets assume you install FDS in the directory `/Users/myuser`. The install script for the bundle will tell you that if you use modules, you have to add the lines defined in the _"Using the installed FDS"_ section:
+Download and install the FDS-SMV bundle for Mac OSX in your computer. Lets assume you install FDS in the $HOME directory `/Users/myuser`. The install script for the bundle will tell you that if you use modules, you have to add the lines defined in the _"Using the installed FDS"_ section:
 ```
 export MODULEPATH=/Users/myuser/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
@@ -94,7 +94,7 @@ Save your changes on the _~/.bashrc_ file and open a new terminal. You should be
 
 #### Loading the FDS6 bundle as a module in Linux
 
-Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, add the lines defined in the _"Using the installed FDS"_ section:
+Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the $HOME directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, add the lines defined in the _"Using the installed FDS"_ section:
 ```
 export MODULEPATH=/home/myuser/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
