@@ -38,15 +38,21 @@ Open a Terminal and type:
 >>sudo apt-get install environment-modules*
 ```
 Provide your super user password. This should install the latest environment modules package from external repository.
-Also, check where the command `modulecmd` is located:
-```
->>which modulecmd 
-/usr/bin/modulecmd
-```
 Next, add the following line in your _~/.bashrc_ environment initialization file:
 ```
-module() { eval `/usr/bin/modulecmd bash $*`; }
+source /usr/share/modules/init/bash
 ```
+
+%%Also, check where the command `modulecmd` is located:
+%%```
+%%>>which modulecmd 
+%%/usr/bin/modulecmd
+%%```
+%%Next, add the following line in your _~/.bashrc_ environment initialization file:
+%%```
+%%module() { eval `/usr/bin/modulecmd bash $*`; }
+%%```
+
 This line will define the `module` procedure and make it available for use on your session. 
 Note that the location on this line of `modulecmd` is the same as what was found previously.
 Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
