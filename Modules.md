@@ -40,7 +40,7 @@ Open a Terminal and type:
 Provide your super user password. This should install the latest environment modules package from external repository.
 Now you can check if the modules package initialization script has been installed in `/usr/share/modules/init`. Type:
 ```
->>test -e /usr/share/modules/init/bash && echo "bash found" || "bash not found" 
+>>test -e /usr/share/modules/init/bash && echo "bash found" || echo "bash not found" 
 ```
 It should return `bash found`.
 Next, add the following line in your _~/.bashrc_ environment initialization file:
