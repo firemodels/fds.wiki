@@ -21,6 +21,6 @@ change the MODULEPATH line to where you installed fds
 add the following lines to your startup file
 
 ```
-module load openmpi/64ib
+module load openmpi/211_64ib
 ```
 Change the module line to the openmpi module you want to use.  
