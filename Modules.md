@@ -29,7 +29,7 @@ Change the module line to the openmpi module you want to use.
 
 #### Installing the environment-modules package in your Mac through Homebrew
 
-If you haven't installed the Homebrew package manager on you system go to https://brew.sh/ and follow their install guidelines. You need to open a terminal and paste the Homebrew install line (using ruby) they provide.
+If you haven't installed the Homebrew package manager on you system go to https://brew.sh and follow their install guidelines. You need to open a terminal and paste the Homebrew install line (using ruby) they provide.
 Once Homebrew is installed, update, upgrade and install modules:
 ```
 >>brew update
