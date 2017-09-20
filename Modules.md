@@ -29,7 +29,7 @@ Change the module line to the openmpi module you want to use.
 
 ### Setting up modules on Ubuntu Linux
 
-#### Installing the environment-modules package
+#### Installing the environment-modules package in Ubuntu
 
 Open a Terminal and type:
 ```
@@ -66,7 +66,8 @@ module() { eval `/usr/bin/modulecmd $modules_shell $*`; }
 ```
 Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
 
-#### Loading the FDS6 bundle as a module:
+#### Loading the FDS6 bundle as a module in Linux
+
 Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, add the lines defined in the _"Using the installed FDS"_ section:
 ```
 export MODULEPATH=/home/myuser/FDS/FDS6/bin/modules:$MODULEPATH
