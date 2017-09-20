@@ -1,4 +1,4 @@
-A common platform for running FDS simulations is a Linux cluster which consists of multiple computers referred to as "slave nodes" which are controlled by a single "master node." You typically login to the master node and launch jobs on the various slave nodes using a batch queuing system. 
+A common platform for running FDS simulations is a Linux cluster which consists of multiple computers referred to as "compute nodes" which are controlled by a single "head node." You typically login to the head node and launch jobs on the various compute nodes using a batch queuing system. 
 
 There are two ways that you can use FDS on a Linux cluster. You can either download and install the pre-compiled FDS and Smokeview binaries, or you can clone the firemodels/fds repository following [these instructions](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). If you are just interested in running FDS, you probably want to do the former. If, however, you are interested in doing research, or working with the FDS developers, you should do the latter. 
 
@@ -16,11 +16,20 @@ There are two ways that you can use FDS on a Linux cluster. You can either downl
 
 4. Make sure you [unlimited your stack size](https://github.com/firemodels/fds/wiki/Setting-Stack-Size).  This is a common problem in getting jobs to run with Linux.
 
-In addition to copying release files to the user specified location, the installer adds the following line
+The installer no longer updates your startup files.  The installer gives two options for updating your startup file (it no no longer touches any startup files).  If you have modules installed on your system then add the following lines
+
 ```
-source .bashrc_fds mpi_path
+export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
+module load FDS6
 ```
-to the .bashrc file where `mpi_path` is the location of the MPI distribution (if it is present on your system). This source line updates the `PATH` and `LD_LIBRARY_PATH` environment variables and allows FDS and Smokeview to be run from the command line.
+
+If you do not have modules then add the following line
+
+```
+source $HOME/FDS/FDS6/bin/FDSVARS.sh
+```
+
+Note, change the location on the source or MODULEPATH lines to match where you actually installed FDS.
 
 ##### Testing the Installation
 
@@ -30,7 +39,7 @@ fds
 ```
 at the command prompt. You should see information about the version and date of compilation. If you are working at a single computer that is running Linux, you can now use FDS as you would have on a Windows PC. The FDS User's Guide provides some more details.
 
-It is more than likely, however, that you are working on a Linux cluster, and if you just type `fds` at the command line, you will only launch a single process on the master node, which is not the way you want to use the cluster, except if you just have a short run that you want to debug or if you are developing an input file. Once you are ready to start longer jobs, you need to invoke the MPI (Message Passing Interface) functionality, which is taken up in the next section.
+It is more than likely, however, that you are working on a Linux cluster, and if you just type `fds` at the command line, you will only launch a single process on the head node, which is not the way you want to use the cluster, except if you just have a short run that you want to debug or if you are developing an input file. Once you are ready to start longer jobs, you need to invoke the MPI (Message Passing Interface) functionality, which is taken up in the next section.
 
 
 ##### Running with MPI (distributed memory computing)
@@ -41,7 +50,7 @@ mpirun --version
 ```
 at the command prompt. If the command is not recognized, then you do not have Open MPI installed (or perhaps your `PATH` variables need to be adjusted). If the command is recognized and the version of Open MPI is in the 1.8.x series, then you should be good to go. FDS 6.3.0 was compiled with Open MPI 1.8.4. 
 
-At NIST, we have two Linux clusters running Centos Linux. We use PBS (Portable Batch System) to schedule jobs for execution on the slave nodes. A typical job is launched using a bash script (call it `script.pbs`, for example) like the following:
+At NIST, we have two Linux clusters running Centos Linux. We use PBS (Portable Batch System) to schedule jobs for execution on the compute nodes. A typical job is launched using a bash script (call it `script.pbs`, for example) like the following:
 ```
 #!/bin/bash
 #PBS -N job_name
