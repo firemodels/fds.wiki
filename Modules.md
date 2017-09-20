@@ -24,3 +24,5 @@ add the following lines to your startup file
 module load openmpi/211_64ib
 ```
 Change the module line to the openmpi module you want to use.  
+
+### Setting up modules on a Mac
