@@ -29,7 +29,7 @@ Change the module line to the openmpi module you want to use.
 
 ### Setting up modules on Ubuntu Linux
 
-## Installing the environment-modules package
+#### Installing the environment-modules package
 
 Open a Terminal and type:
 ```
@@ -45,7 +45,9 @@ Also, check where the executable modulecmd is located:
 ```
 
 Next, execute the following:
-`>>add.modules`
+```
+>>add.modules
+```
 This last command will define the `module` procedure within your _~/.bashrc_ environment initialization file. The lines added to this text file should be at the top and look like:
 ```
 case "$0" in
