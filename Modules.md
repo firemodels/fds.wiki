@@ -64,7 +64,7 @@ Also type:
 ```
 And it should return the location of the bundles openmpi launch executable:
 ```
-/home/Users/FDS/FDS6/bin/openmpi_64/bin/mpirun
+/Users/myuser/FDS/FDS6/bin/openmpi_64/bin/mpirun
 ```
 At this point you should be set to use the bundled fds on your Mac.
 
