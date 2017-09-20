@@ -38,7 +38,7 @@ Open a Terminal and type:
 >>sudo apt-get install environment-modules*
 ```
 Provide your super user password. This should install the latest environment modules package from external repository.
-Also, check where the executable `modulecmd` is located:
+Also, check where the command `modulecmd` is located:
 ```
 >>which modulecmd 
 /usr/bin/modulecmd
