@@ -37,7 +37,33 @@ Open a Terminal and type:
 >>sudo apt-get upgrade
 >>sudo apt-get install environment-modules*
 ```
+Provide your super user password. This should install the latest environment modules package from external repository.
+Also, check where the executable modulecmd is located:
+```
+>>which modulecmd 
+/usr/bin/modulecmd
+```
 
-Provide your superuser password. This should install the latest environment modules package from 
+Next, execute the following:
+`>>add.modules`
+This last command will define the `module` procedure within your _~/.bashrc_ environment initialization file. The lines added to this text file should be at the top and look like:
+```
+case "$0" in
+          -sh|sh|*/sh)  modules_shell=sh ;;
+       -ksh|ksh|*/ksh)  modules_shell=ksh ;;
+       -zsh|zsh|*/zsh)  modules_shell=zsh ;;
+    -bash|bash|*/bash)  modules_shell=bash ;;
+esac
+module() { eval `/usr/Modules/$MODULE_VERSION/bin/modulecmd $modules_shell $*`; }
+#module() { eval `/usr/bin/modulecmd $modules_shell $*`; }
+```
+Finally, if the executable ``modulecmd`` was found in `/usr/bin/modulecmd`, uncomment the last line and comment the previous in your ``~/.bashrc`` file.
+```
+#module() { eval `/usr/Modules/$MODULE_VERSION/bin/modulecmd $modules_shell $*`; }
+module() { eval `/usr/bin/modulecmd $modules_shell $*`; }
+```
+Save your changes on the ``~/.bashrc`` file and open a new terminal. You should be all set to use modules.
+
+ 
 
 
