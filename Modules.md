@@ -66,7 +66,7 @@ And it should return the location of the bundles openmpi launch executable:
 ```
 /home/Users/FDS/FDS6/bin/openmpi_64/bin/mpirun
 ```
-At this point you should be set to use fds on your Mac.
+At this point you should be set to use the bundled fds on your Mac.
 
 ### Setting up modules on Ubuntu Linux
 
@@ -116,6 +116,6 @@ And it should return the location of the bundles openmpi run executable:
 ```
 /home/myuser/FDS/FDS6/bin/openmpi_64/bin/mpirun
 ```
-At this point you should be set to use fds.
+At this point you should be set to use the bundled fds in your Linux system.
 
 
