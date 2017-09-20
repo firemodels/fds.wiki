@@ -1,0 +1,25 @@
+### Preliminaries
+Modules are a powerful tool for specifying the environment used to build and run fds. You may change the environment dynamically by unloading one module and loading another.  The most used module commands are:
+
+* module avail - show all available modules
+* module list - list all modules that are currently loaded
+* module load modulename - load a module named module name
+* module unload modulename - unload a module named module name
+
+### Using the installed FDS
+
+add the following lines to your startup file
+
+```
+export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
+module load FDS6
+```
+change the MODULEPATH line to where you installed fds
+
+### Using the repo FDS
+
+add the following lines to your startup file
+
+```
+module load openmpi/17
+```
