@@ -89,7 +89,6 @@ Next, add the following line in your _~/.bashrc_ environment initialization file
 source /usr/share/modules/init/bash
 ```
 This line will define the `module` procedure and make it available for use on your session. 
-Note that the location on this line of `modulecmd` is the same as what was found previously.
 Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
 
 #### Loading the FDS6 bundle as a module in Linux
