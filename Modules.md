@@ -42,6 +42,8 @@ source /usr/local/opt/modules/Modules/init/bash
 ```
 Save your changes on the _~/.bash_profile_ file and open a new terminal. You should be all set to use modules.
 
+#### Loading the FDS6 bundle as a module in your Mac
+
 
 
 ### Setting up modules on Ubuntu Linux
@@ -64,18 +66,6 @@ Next, add the following line in your _~/.bashrc_ environment initialization file
 ```
 source /usr/share/modules/init/bash
 ```
-<!---
-Also, check where the command `modulecmd` is located:
-```
->>which modulecmd 
-/usr/bin/modulecmd
-```
-Next, add the following line in your _~/.bashrc_ environment initialization file:
-```
-module() { eval `/usr/bin/modulecmd bash $*`; }
-```
---->
-
 This line will define the `module` procedure and make it available for use on your session. 
 Note that the location on this line of `modulecmd` is the same as what was found previously.
 Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
@@ -87,7 +77,7 @@ Download and install the FDS-SMV bundle for linux in your computer. Suppose you 
 export MODULEPATH=/home/myuser/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
 ```
-at _the end_ of your _~/.bashrc_ file. Add those lines, which will respnsible to load the FDS6 module and all the environment variables you need to run the downloaded _fds_ and _smokeview_. Save your changes and open another terminal.
+at _the end_ of your _~/.bashrc_ file. Add those lines, which will responsible to load the FDS6 module and all the environment variables you need to run the downloaded _fds_ and _smokeview_. Save your changes and open another terminal.
 Type:
 ```
 >>which fds
