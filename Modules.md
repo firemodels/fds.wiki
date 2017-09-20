@@ -8,7 +8,7 @@ Modules are a powerful tool for specifying the environment used to build and run
 
 ### Using the installed FDS
 
-add the following lines to your startup file
+Add the following lines to your startup file
 
 ```
 export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
@@ -18,7 +18,7 @@ change the MODULEPATH line to where you installed fds
 
 ### Using the repo FDS
 
-add the following lines to your startup file
+Add the following lines to your startup file
 
 ```
 module load openmpi/211_64ib
