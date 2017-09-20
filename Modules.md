@@ -44,7 +44,29 @@ Save your changes on the _~/.bash_profile_ file and open a new terminal. You sho
 
 #### Loading the FDS6 bundle as a module in your Mac
 
-
+Download and install the FDS-SMV bundle for Mac OSX in your computer. Lets assume you install FDS in the directory `/Users/myuser`. The install script for the bundle will tell you that if you use modules, add the lines defined in the _"Using the installed FDS"_ section:
+```
+export MODULEPATH=/Users/myuser/FDS/FDS6/bin/modules:$MODULEPATH
+module load FDS6
+```
+at _the end_ of your startup _~/.bash_profile_ file. Add those lines, which will responsible to load the FDS6 module and all the environment variables you need to run the downloaded _fds_ and _smokeview_. Save your changes and open another terminal.
+Type:
+```
+>>which fds
+```
+It should return the location of your just installed fds program:
+```
+/Users/myuser/FDS/FDS6/bin/fds
+```
+Also type:
+```
+>>which mpirun
+```
+And it should return the location of the bundles openmpi launch executable:
+```
+/home/Users/FDS/FDS6/bin/openmpi_64/bin/mpirun
+```
+At this point you should be set to use fds on your Mac.
 
 ### Setting up modules on Ubuntu Linux
 
