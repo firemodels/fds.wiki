@@ -67,7 +67,7 @@ module() { eval `/usr/bin/modulecmd $modules_shell $*`; }
 Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
 
 #### Loading the FDS6 bundle as a module:
-Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, add the lines:
+Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, add the lines defined in the _"Using the installed FDS"_ section:
 ```
 export MODULEPATH=/home/myuser/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
