@@ -44,7 +44,7 @@ Also, check where the executable `modulecmd` is located:
 /usr/bin/modulecmd
 ```
 
-Next, execute the following:
+Next, execute the following command:
 ```
 >>add.modules
 ```
@@ -64,8 +64,31 @@ Finally, if the executable ``modulecmd`` was found in `/usr/bin/modulecmd`, unco
 #module() { eval `/usr/Modules/$MODULE_VERSION/bin/modulecmd $modules_shell $*`; }
 module() { eval `/usr/bin/modulecmd $modules_shell $*`; }
 ```
-Save your changes on the ``~/.bashrc`` file and open a new terminal. You should be all set to use modules.
+Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
 
- 
+#### Loading the FDS6 bundle as a module:
+Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, add the lines:
+```
+export MODULEPATH=/home/myuser/FDS/FDS6/bin/modules:$MODULEPATH
+module load FDS6
+```
+at the end of your _~/.bashrc_ file. Add those lines, which will respnsible to load the FDS6 module and all the environment variables you need to run the downloaded _fds_ and _smokeview_. Save your changes and open another terminal.
+Type:
+```
+>>which fds
+```
+It should return the location of your just installed fds program:
+```
+/home/myuser/FDS/FDS6/bin/fds
+```
+Also type:
+```
+>>which mpirun
+```
+And it should return the location of the bundles openmpi run executable:
+```
+/home/myuser/FDS/FDS6/bin/openmpi_64/bin/mpirun
+```
+At this point you should be set to use fds.
 
 
