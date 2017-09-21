@@ -20,11 +20,11 @@ To test that you have the correct location of fds defined type:
 ```
 >>which fds
 ```
-It should return the location of your installed fds program. Also type:
+It should return the location of your installed fds program (i.e. $HOME/FDS/FDS6/bin/fds). Also type:
 ```
 >>which mpirun
 ```
-And it should return the location of the bundles openmpi launch executable.
+And it should return the location of the bundles openmpi launch executable (i.e. $HOME/FDS/FDS6/bin/openmpi_64/bin/mpirun).
 At this point you should be set to use the bundled fds on your Mac or Linux system.
 
 ### Using the repo FDS
