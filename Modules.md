@@ -17,11 +17,11 @@ change the directory on the previous MODULEPATH line to where you installed fds.
 Save your changes and source your startup file.
 To test that you have the correct location of fds defined type:
 ```
->>which fds
+$ which fds
 ```
-It should return the location of your installed fds program (i.e. $HOME/FDS/FDS6/bin/fds). Also type:
+where `$` refers to the prompt sign. It should return the location of your installed fds program (i.e. $HOME/FDS/FDS6/bin/fds). Also type:
 ```
->>which mpirun
+$ which mpirun
 ```
 And it should return the location of the bundles openmpi launch executable (i.e. $HOME/FDS/FDS6/bin/openmpi_64/bin/mpirun).
 At this point you should be set to use the bundled fds on your Mac or Linux system.
@@ -42,9 +42,9 @@ Change the module line to the openmpi module you want to use.
 If you haven't already installed the Homebrew package manager on you system, go to https://brew.sh and follow their installation guidelines. You need to open a terminal and paste the Homebrew install line they provide (using ruby).
 Once Homebrew is installed, update, upgrade and install `modules`:
 ```
->>brew update
->>brew upgrade
->>brew install modules
+$ brew update
+$ brew upgrade
+$ brew install modules
 ```
 Add the following source line to your _~/.bash_profile_ environment initialization file:
 ```
@@ -58,14 +58,14 @@ Save your changes on the _~/.bash_profile_ file and open a new terminal. You sho
 
 Open a Terminal and type:
 ```
->>sudo apt-get update
->>sudo apt-get upgrade
->>sudo apt-get install environment-modules*
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install environment-modules*
 ```
 Provide your super user password. This should install the latest environment modules package from external repository.
 Now you can check if the modules package initialization script has been installed in `/usr/share/modules/init`. Type:
 ```
->>test -e /usr/share/modules/init/bash && echo "bash found" || echo "bash not found" 
+$ test -e /usr/share/modules/init/bash && echo "bash found" || echo "bash not found" 
 ```
 It should return `bash found`.
 Next, add the following line in your startup file:
