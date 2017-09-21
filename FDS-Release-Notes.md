@@ -1,14 +1,18 @@
 ### FDS 6.6.0
 
+* Add EXTINCTION_MODEL='EXTINCTION 3' for two-step fast CO chemistry.  General cleanup of extinction routines.  Change in critical flame temperature model to use post-combustion product specific heats.  Change in default CFT to 1700 K.
+
 * Add WIND namelist group. In addition, it is now possible, and preferred, that the user specify a wind and temperature profile using Monin-Obukhov similarity parameters. At a minimum, the user can specify a wind speed and direction, both of which can change in time, plus a parameter to characterize the terrain roughness and a parameter to characterize the stability of the atmosphere.  
 
 * Fix bug in HOLE with negative z-coordinate.
 
 * Add extinction model for two-step CO reaction scheme.
 
-* Multi-mesh capability added to 3D heat transfer in solids (HT3D).
+* Multi-mesh capability added to 3D heat transfer in solids (HT3D).  Volumetric heat source added to HT3D.
 
-* Add Global discretization linear system solver GLMAT_SOLVER for pressure. Linux and OSX targets only. In beta testing. Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation not requiring iteration. Resolves problem of velocity errors at boundaries. Slower than default, tailored to small-medium size grids. Good alternative for testing.
+* Add Global discretization linear system solver GLMAT_SOLVER for pressure (in beta). Linux and OSX targets only. Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation (no iteration). Resolves problem of velocity penetration errors at all boundaries (exterior and immersed). May be significantly slower than default; tailored to small-medium size grids.
+
+* Add NEAR_WALL_TURBULENCE_MODEL parameter to MISC.  Default is constant Smagorinsky.  Newly available option is the Wall-Adapting Local Eddy-viscosity or WALE model (in beta).
 
 ### FDS 6.5.3
 
