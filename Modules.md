@@ -46,11 +46,11 @@ $ brew update
 $ brew upgrade
 $ brew install modules
 ```
-Add the following source line to your _~/.bash_profile_ environment initialization file:
+Add the following source line to your startup environment initialization file:
 ```
 source /usr/local/opt/modules/Modules/init/bash
 ```
-Save your changes on the _~/.bash_profile_ file and open a new terminal. You should be all set to use modules.
+Save your changes and source your startup file. You should be all set to use modules.
 
 ### Setting up modules on Ubuntu Linux
 
@@ -73,4 +73,4 @@ Next, add the following line in your startup file:
 source /usr/share/modules/init/bash
 ```
 This line will define the `module` procedure and make it available for use on your session. 
-Save your changes on the startup file and open a new terminal. You should be all set to use modules.
+Save your changes on the startup file and source it. You should be all set to use modules.
