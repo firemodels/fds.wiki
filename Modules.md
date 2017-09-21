@@ -19,7 +19,7 @@ To test that you have the correct location of fds defined type:
 ```
 $ which fds
 ```
-where `$` refers to the prompt sign. It should return the location of your installed fds program (i.e. $HOME/FDS/FDS6/bin/fds). Also type:
+where `$` refers to the command line prompt sign. It should return the location of your installed fds program (i.e. $HOME/FDS/FDS6/bin/fds). Also type:
 ```
 $ which mpirun
 ```
