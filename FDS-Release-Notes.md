@@ -12,7 +12,7 @@
 
 * Add Global discretization linear system solver GLMAT_SOLVER for pressure (in beta). Linux and OSX targets only. Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation (no iteration). Resolves problem of velocity penetration errors at all boundaries (exterior and immersed). May be significantly slower than default; tailored to small-medium size grids.
 
-* Add NEAR_WALL_TURBULENCE_MODEL parameter to MISC.  Default is constant Smagorinsky.  Newly available option is the Wall-Adapting Local Eddy-viscosity or WALE model (in beta).
+* Add NEAR_WALL_TURBULENCE_MODEL parameter to MISC.  Default is constant Smagorinsky.  Newly available option is the Wall-Adapting Local Eddy-viscosity (WALE) model (in beta).
 
 ### FDS 6.5.3
 
