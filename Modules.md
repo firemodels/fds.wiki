@@ -8,7 +8,7 @@ Modules are a powerful tool for specifying the environment used to build and run
 
 ### Using the installed FDS
 
-Add the following lines to your startup file
+Add the following lines to your startup file  (i.e. `.bashrc` for linux, or `.bash_profile` for Mac):
 ```
 export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
