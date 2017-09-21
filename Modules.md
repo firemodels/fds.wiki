@@ -35,9 +35,7 @@ module load openmpi/211_64ib
 ```
 Change the module line to the openmpi module you want to use.  
 
-### Setting up modules on a Mac
-
-#### Installing the environment-modules package in your Mac through Homebrew
+### Installing the environment-modules package in your Mac through Homebrew
 
 If you haven't already installed the Homebrew package manager on you system, go to https://brew.sh and follow their installation guidelines. You need to open a terminal and paste the Homebrew install line they provide (using ruby).
 Once Homebrew is installed, update, upgrade and install `modules`:
@@ -52,9 +50,7 @@ source /usr/local/opt/modules/Modules/init/bash
 ```
 Save your changes and source your startup file. You should be all set to use modules.
 
-### Setting up modules on Ubuntu Linux
-
-#### Installing the environment-modules package in Ubuntu
+### Installing the environment-modules package in Ubuntu
 
 Open a Terminal and type:
 ```
