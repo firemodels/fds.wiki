@@ -14,7 +14,18 @@ Add the following lines to your startup file
 export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
 ```
-change the MODULEPATH line to where you installed fds
+change the directory on the previous MODULEPATH line to where you installed fds.
+Save your changes and source your startup file.
+To test that you have the correct location of fds defined type:
+```
+>>which fds
+```
+It should return the location of your installed fds program. Also type:
+```
+>>which mpirun
+```
+And it should return the location of the bundles openmpi launch executable.
+At this point you should be set to use the bundled fds on your Mac or Linux system.
 
 ### Using the repo FDS
 
