@@ -9,7 +9,6 @@ Modules are a powerful tool for specifying the environment used to build and run
 ### Using the installed FDS
 
 Add the following lines to your startup file
-
 ```
 export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
@@ -53,32 +52,6 @@ source /usr/local/opt/modules/Modules/init/bash
 ```
 Save your changes on the _~/.bash_profile_ file and open a new terminal. You should be all set to use modules.
 
-#### Loading the FDS6 bundle as a module in your Mac
-
-Download and install the FDS-SMV bundle for Mac OSX in your computer. Lets assume you install FDS in the $HOME directory `/Users/myuser`. The install script for the bundle will tell you that if you use modules, you have to add the lines defined in the _"Using the installed FDS"_ section:
-```
-export MODULEPATH=/Users/myuser/FDS/FDS6/bin/modules:$MODULEPATH
-module load FDS6
-```
-at _the end_ of your startup _~/.bash_profile_ file. Add those lines, which will responsible to load the FDS6 module and all the environment variables you need to run the downloaded _fds_ and _smokeview_. Save your changes and open another terminal.
-Type:
-```
->>which fds
-```
-It should return the location of your just installed fds program:
-```
-/Users/myuser/FDS/FDS6/bin/fds
-```
-Also type:
-```
->>which mpirun
-```
-And it should return the location of the bundles openmpi launch executable:
-```
-/Users/myuser/FDS/FDS6/bin/openmpi_64/bin/mpirun
-```
-At this point you should be set to use the bundled fds on your Mac.
-
 ### Setting up modules on Ubuntu Linux
 
 #### Installing the environment-modules package in Ubuntu
@@ -95,37 +68,9 @@ Now you can check if the modules package initialization script has been installe
 >>test -e /usr/share/modules/init/bash && echo "bash found" || echo "bash not found" 
 ```
 It should return `bash found`.
-Next, add the following line in your _~/.bashrc_ environment initialization file:
+Next, add the following line in your startup file:
 ```
 source /usr/share/modules/init/bash
 ```
 This line will define the `module` procedure and make it available for use on your session. 
-Save your changes on the _~/.bashrc_ file and open a new terminal. You should be all set to use modules.
-
-#### Loading the FDS6 bundle as a module in Linux
-
-Download and install the FDS-SMV bundle for linux in your computer. Suppose you install FDS in the $HOME directory `/home/myuser`. The install script for the bundle will tell you that if you use modules, you need to add the lines defined in the _"Using the installed FDS"_ section:
-```
-export MODULEPATH=/home/myuser/FDS/FDS6/bin/modules:$MODULEPATH
-module load FDS6
-```
-at _the end_ of your _~/.bashrc_ file. Add those lines, which will responsible to load the FDS6 module and all the environment variables you need to run the downloaded _fds_ and _smokeview_. Save your changes and open another terminal.
-Type:
-```
->>which fds
-```
-It should return the location of your just installed fds program:
-```
-/home/myuser/FDS/FDS6/bin/fds
-```
-Also type:
-```
->>which mpirun
-```
-And it should return the location of the bundles openmpi run executable:
-```
-/home/myuser/FDS/FDS6/bin/openmpi_64/bin/mpirun
-```
-At this point you should be set to use the bundled fds in your Linux system.
-
-
+Save your changes on the startup file and open a new terminal. You should be all set to use modules.
