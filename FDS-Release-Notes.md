@@ -6,19 +6,17 @@
 
 * Add WIND namelist group. In addition, it is now possible, and preferred, that the user specify a wind and temperature profile using Monin-Obukhov similarity parameters. At a minimum, the user can specify a wind speed and direction, both of which can change in time, plus a parameter to characterize the terrain roughness and a parameter to characterize the stability of the atmosphere.  
 
-* Fix bug in HOLE with negative z-coordinate.
-
-* Add extinction model for two-step CO reaction scheme.
+* [To do: let's get this working with Windows before release] Add global linear matrix solver for pressure, GLMAT_SOLVER on PRES (in beta). Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation (no iteration). Resolves problem of velocity penetration errors at all boundaries (exterior and immersed). May be significantly slower than default; tailored for small- to medium-sized grids.
 
 * Multi-mesh capability added to 3D heat transfer in solids (HT3D).  Volumetric heat source added to HT3D.
 
-* Add Global discretization linear system solver GLMAT_SOLVER for pressure (in beta). Linux and OSX targets only. Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation (no iteration). Resolves problem of velocity penetration errors at all boundaries (exterior and immersed). May be significantly slower than default; tailored to small-medium size grids.
-
 * Add NEAR_WALL_TURBULENCE_MODEL parameter to MISC.  Default is constant Smagorinsky.  Newly available option is the Wall-Adapting Local Eddy-viscosity (WALE) model (in beta).
 
-* Add 'THERMAL WALL UNITS' solid phase output.  Change 'YPLUS' output to 'VISCOUS WALL UNITS'.
+* Add 'THERMAL WALL UNITS' output.  Change 'YPLUS' output to 'VISCOUS WALL UNITS'.
 
 * Add RAMP_CP_L to SPEC for liquid specific heat ramp.
+
+* Fix bug in HOLE with negative z-coordinate.
 
 ### FDS 6.5.3
 
