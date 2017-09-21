@@ -14,6 +14,10 @@
 
 * Add NEAR_WALL_TURBULENCE_MODEL parameter to MISC.  Default is constant Smagorinsky.  Newly available option is the Wall-Adapting Local Eddy-viscosity (WALE) model (in beta).
 
+* Add 'THERMAL WALL UNITS' solid phase output.  Change 'YPLUS' output to 'VISCOUS WALL UNITS'.
+
+* Add RAMP_CP_L to SPEC for liquid specific heat ramp.
+
 ### FDS 6.5.3
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
