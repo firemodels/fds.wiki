@@ -50,5 +50,5 @@ You do not have to rerun the Validation Suite if you just want to compile the FD
   * Type: `FDS_validation_script` at the Matlab command prompt. The script takes about 30 minutes to run.
   * cd to `Utilities/Scripts` and execute the shell script `validation_git_stats.sh`. This script creates a table for the FDS Validation Guide listing the git hash of the FDS version and the date that each validation case was run.
   * cd to `Manuals/FDS_Validation_Guide` in the FDS Repository and at the command prompt type: `make_guide.sh`. This script runs pdflatex and bibtex such that the FDS Validation Guide is fully compiled with all cross-references properly established.
-  # Inspect the various plots and graphs in the Guide for accuracy.
+  * Inspect the various plots and graphs in the Guide for accuracy.
  
