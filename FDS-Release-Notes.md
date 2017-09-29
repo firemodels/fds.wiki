@@ -2,7 +2,7 @@
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
 
-* Add EXTINCTION_MODEL='EXTINCTION 3' for two-step fast CO chemistry.  General cleanup of extinction routines.  Change in critical flame temperature model to use post-combustion product specific heats.  Change in default CFT to 1700 K.  Users should take T_OI (oxygen index) from SFPE Handbook Table 2-7.3 as CFT for specific fuels.
+* Add EXTINCTION_MODEL='EXTINCTION 3' for two-step fast CO chemistry.  General cleanup of extinction routines.  Change in critical flame temperature model to use post-combustion product specific heats.  Change in default CFT to 1700 K.  Users should take T(OI) (diffusion flame oxygen index) from SFPE Handbook Table 2-7.3 as CFT for specific fuels.
 
 * Add WIND namelist group. In addition, it is now possible, and preferred, that the user specify a wind and temperature profile using Monin-Obukhov similarity parameters. At a minimum, the user can specify a wind speed and direction, both of which can change in time, plus a parameter to characterize the terrain roughness and a parameter to characterize the stability of the atmosphere.  
 
