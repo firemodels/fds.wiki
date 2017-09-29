@@ -2,11 +2,11 @@
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
 
-* Add EXTINCTION_MODEL='EXTINCTION 3' for two-step fast CO chemistry.  General cleanup of extinction routines.  Change in critical flame temperature model to use post-combustion product specific heats.  Change in default CFT to 1700 K.
+* Add EXTINCTION_MODEL='EXTINCTION 3' for two-step fast CO chemistry.  General cleanup of extinction routines.  Change in critical flame temperature model to use post-combustion product specific heats.  Change in default CFT to 1700 K.  Users should take T_OI (oxygen index) from SFPE Handbook Table 2-7.3 as CFT for specific fuels.
 
 * Add WIND namelist group. In addition, it is now possible, and preferred, that the user specify a wind and temperature profile using Monin-Obukhov similarity parameters. At a minimum, the user can specify a wind speed and direction, both of which can change in time, plus a parameter to characterize the terrain roughness and a parameter to characterize the stability of the atmosphere.  
 
-* [To do: let's get this working with Windows before release] Add global linear matrix solver for pressure, GLMAT_SOLVER on PRES (in beta). Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation (no iteration). Resolves problem of velocity penetration errors at all boundaries (exterior and immersed). May be significantly slower than default; tailored for small- to medium-sized grids.
+* [To do: let's get this working with Windows before release] Add global linear matrix solver for pressure, GLMAT_SOLVER on PRES (in beta). Uses Intel MKL sparse cluster solver and performs a direct solution of the pressure equation (no iteration). Resolves problem of velocity penetration errors at all boundaries (exterior and immersed). May be significantly slower than default; tailored for small- to medium-sized grids.  See [Pressure_Solver/duct_flow_glmat.fds]() and [Pressure_Solver/dancing_eddies_glmat.fds]() for examples.
 
 * Multi-mesh capability added to 3D heat transfer in solids (HT3D).  Volumetric heat source added to HT3D.
 
