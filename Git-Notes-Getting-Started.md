@@ -284,7 +284,7 @@ Click the "Create pull request" button.  This will create a message "**username*
 
 Pull requests are accepted or rejected by project members.  You can accept your own pull request if you are a member of the firemodels organization.
 
-This process has advantages.  First, it is a layer of quality control.  Second, the graphical diff feature in GitHub is quite nice.  As a former SmartSVN user, I have actually preferred to work from the command line with Git and to use GitHub for the GUI.  Lastly, it is hard to untangle the state of a repo that has gotten out of sync (at least until we get more Git savvy) and the pull request is a good way to prevent unintended consequences of commands like `$ git push`, which may push ALL commits accidentally.
+This process has advantages.  First, it is a layer of quality control.  Second, the graphical diff feature in GitHub is quite nice.  As a former SmartSVN user, I have actually preferred to work from the command line with Git and to use GitHub for the GUI.  Lastly, it is hard to untangle the state of a repo that has gotten out of sync and the pull request is a good way to prevent unintended consequences of commands like `$ git push`, which may push ALL commits accidentally.
 
 ### Summary
 
