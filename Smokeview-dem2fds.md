@@ -237,7 +237,7 @@ fds tower.fds
 smokeview tower.fds
 ```
 
-![devils tower](https://github.com/firemodels/smv/wiki/images/tower1.png)
+![devils tower](https://github.com/firemodels/fds/wiki/images/tower1.png)
 
 2. Devils Tower II
 
@@ -273,6 +273,6 @@ fds tower.fds
 smokeview tower.fds
 ```
 
-![devils tower](https://github.com/firemodels/smv/wiki/images/tower2.png)
+![devils tower](https://github.com/firemodels/fds/wiki/images/tower2.png)
 
 
