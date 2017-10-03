@@ -13,7 +13,7 @@ This website has a map of the United States on the right and a set of data
 download options is on the left. Zoom in on the region
 of interest then download elevation and terrain image files using the steps described below.
 
-![USGS dem webpage](https://github.com/gforney/smv/wiki/images/usgs_dem_webpage.png)
+![USGS dem webpage](https://github.com/firemodels/smv/wiki/images/usgs_dem_webpage.png)
 
    Obtaining elevation data:
 
@@ -237,7 +237,7 @@ fds tower.fds
 smokeview tower.fds
 ```
 
-![devils tower](https://github.com/gforney/smv/wiki/images/tower1.png)
+![devils tower](https://github.com/firemodels/smv/wiki/images/tower1.png)
 
 2. Devils Tower II
 
@@ -273,6 +273,6 @@ fds tower.fds
 smokeview tower.fds
 ```
 
-![devils tower](https://github.com/gforney/smv/wiki/images/tower2.png)
+![devils tower](https://github.com/firemodels/smv/wiki/images/tower2.png)
 
 
