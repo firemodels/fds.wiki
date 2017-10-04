@@ -4,7 +4,7 @@ The [FDS-SMV Discussion Forum](https://groups.google.com/forum/#!forum/fds-smv) 
 
 ### Developer Blog
 
-The [FDS-SMV Developer Blog](http://fds-smv.blogspot.com/) is used to provide updates on code release and may elaborate on [FDS Release Notes](https://github.com/firemodels/fds/wiki/FDS-Release-Notes) or [Smokeview Release Notes](https://github.com/firemodels/fds/wiki/Smokeview-Release-Notes), if necessary.  The blog is linked to the discussion forum and posts as a new discussion thread whenever a developer publishes a blog.
+The [FDS-SMV Developer Blog](http://fds-smv.blogspot.com/) is used to provide updates on code release and may elaborate on [FDS Release Notes](https://github.com/firemodels/fds/wiki/FDS-Release-Notes) or [Smokeview Release Notes](https://github.com/firemodels/smv/wiki/Release-Notes), if necessary.  The blog is linked to the discussion forum and posts as a new discussion thread whenever a developer publishes a blog.
 
 ### Google Drive
 
