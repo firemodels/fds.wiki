@@ -1,1 +1,1 @@
-[Smokeview wikis](https://github.com/firemodels/smv/wiki)
+[click here to go to Smokeview wikis](https://github.com/firemodels/smv/wiki)
