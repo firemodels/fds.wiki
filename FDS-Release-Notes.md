@@ -18,6 +18,10 @@
 
 * Fix bug in HOLE with negative z-coordinate.
 
+* A new droplet evaporation solver has been implemented that now includes an implicit rather than explicit update for the gas and wall (if present) temperatures. This solver should greatly reduce numerical issues associated with very small droplets or droplets on surfaces with very low thermal inertia.
+
+* VOLUME_FRACTION can now be used instead of MASS_FRACTION on &INIT.
+
 ### FDS 6.5.3
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
