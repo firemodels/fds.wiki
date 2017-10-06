@@ -22,6 +22,8 @@
 
 * VOLUME_FRACTION can now be used instead of MASS_FRACTION on &INIT.
 
+* A bug was fixed for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature one the inflow side of a leak.
+
 ### FDS 6.5.3
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
