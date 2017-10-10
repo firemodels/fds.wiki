@@ -52,7 +52,7 @@ Parametric wrapper code for FDS. A small, open source code base to automate simp
 
 ### [Mult Mesh](http://www.sbenkorichi.com/handy-tools/mult-mesh-generator/) - S. Benkorichi
 
-Web-based Python tool for splitting a single MESH into MULTiple meshes.
+This is a free open source web-based Python tool to generate MULT lines based on a single MESH line. 
 
 ## Video and Image Tools
 
