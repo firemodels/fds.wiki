@@ -1,4 +1,4 @@
-### FDS 6.6.0
+## FDS 6.6.0 (Not yet released)
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
 
@@ -24,7 +24,7 @@
 
 * A bug was fixed for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature one the inflow side of a leak.
 
-### FDS 6.5.3
+## FDS 6.5.3 (Jan 22, 2017)
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
 
@@ -46,7 +46,7 @@
 
 * Add HVAC_MASS_TRANSPORT (T/[F]) to MISC line to enable transient species and energy transfer in the HVAC sub-model (in beta testing).
 
-### FDS 6.5.2
+## FDS 6.5.2 (Aug 25, 2016)
 
 * Fix bug in particle transport algorithm sub-time step procedure.
 
@@ -54,7 +54,7 @@
 
 * Simplify discussion and implementation of output related to heat flux.
 
-### FDS 6.5.1 
+## FDS 6.5.1 (Jul 6, 2016)
 
 * Fix bug in Windows installation which fails on non-English versions of Windows.
 
@@ -62,7 +62,7 @@
 
 * Ensure VOLUME_FLOW consistent with PARABOLIC profile.
 
-### FDS 6.5.0
+## FDS 6.5.0 (Jun 23, 2016)
 
 #### General Enhancements/Bug Fixes
 
@@ -78,7 +78,7 @@
 
 * Improve method of interpolating particle drag onto grid for use in momentum equation. In the past, the drag was applied at the nearest cell face, whereas now the drag is linearly interpolated onto two nearest cell faces.
 
-### FDS 6.4.0
+## FDS 6.4.0 (Apr 5, 2016)
 
 #### General Enhancements/Bug Fixes
 
@@ -124,11 +124,11 @@
 
 * Fixed bug in `HRRPUV REAC`
 
-### FDS 6.3.2 
+## FDS 6.3.2 (Nov 18, 2015)
 
 * Fix an error related to evaporation of fuel droplets. This release is only a minor fix to 6.3.1.
 
-### FDS 6.3.1
+## FDS 6.3.1 (Nov 10, 2015)
 
 #### General Enhancements/Bug Fixes
 
@@ -152,7 +152,7 @@
 
 * Add QUANTITY='HRRPUV REAC' with REAC_ID to parse heat release rate from multiple reactions
 
-### FDS 6.3.0
+## FDS 6.3.0 (Oct 1, 2015)
 
 #### Remove heat release rate limiter in combustion model
 
@@ -194,7 +194,7 @@ Polynomial fits for specific heats were changed from JANAF data to NASA polynomi
 
   * TURBULENCE RESOLUTION and SCALAR RESOLUTION have been removed from SLCF and DEVC output until proper handling of resolved TURBULENT KINETIC ENERGY is achieved "on the fly".  For the time being, TKE and K_SGS must be output independently as discussed in the FDS User Guide (see section on _A Posteriori Mesh Quality Metrics_).
 
-### FDS 6.2.0
+## FDS 6.2.0 (Apr 14, 2015)
 
 #### Species Mass Density Transport Overhaul
 
@@ -243,7 +243,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * MLR_TOTAL added to hrr file (replaces BURN_RATE).
 
-### FDS 6.1.2
+## FDS 6.1.2 (Oct 1, 2014)
 
   * Set CHECK_VN=.TRUE. by default (Von Neumann stability check), helps improve stability.
 
@@ -260,7 +260,7 @@ To address potential realizability violations in species mass fractions (realiza
   * Add RAMP_T_I to specify an initial, in-depth, surface temperature profile.
 
 
-### FDS 6.1.1
+## FDS 6.1.1 (Jul 21, 2014)
 
   * Speed up processing of particles and droplets.
 
@@ -275,7 +275,7 @@ To address potential realizability violations in species mass fractions (realiza
   * Allow for creation of new primitive species based on a predefined species using the keyword PRIMITIVE.
   
 
-### FDS 6.1.0
+## FDS 6.1.0 (May 29, 2014)
 
 #### Parallel Computing
 
@@ -324,8 +324,7 @@ To address potential realizability violations in species mass fractions (realiza
   * Add AMPUA_Z, CPUA_Z, MPUA_Z, and MPUV_Z output quantities.
   
 
-
-### FDS 6.0.1
+## FDS 6.0.1 (Dec 10, 2013)
 
   * The MPI version of FDS is now compiled with Open MPI 1.6.5.
 
@@ -343,7 +342,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Include FDS User, Technical, Verification, Validation, and Configuration guides in bundle.
 
-### FDS 6.0.0
+## FDS 6.0.0 (Nov 19, 2013)
 
 #### Hydrodynamics and Turbulence
 
@@ -421,7 +420,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Statistical outputs for RMS, covariance, and correlation coefficient are available.
 
-### FDS 5.5
+## FDS 5.5
 
   * Restoration of the baroclinic torque term in the momentum equation, by default (removed in 5.5.3)
 
@@ -441,7 +440,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Use of a SURF line to describe Lagrangian particles
 
-### FDS 5.4
+## FDS 5.4
 
   * Pyrolysis model for solid materials has changed. The most important change is the definition of REFERENCE_TEMPERATURE and the elimination of REFERENCE_RATE. See the FDS User's Guide for more details.
 
