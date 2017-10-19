@@ -18,7 +18,7 @@
 
 * Add VOLUME_FRACTION to INIT namelist.
 
-* Fix bug in HOLE with negative z-coordinate.
+* Fix bug when MESH has negative z-coordinates.
 
 * Fix bug for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature on the inflow side of a leak.
 
