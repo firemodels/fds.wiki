@@ -16,13 +16,11 @@
 
 * Add RAMP_CP_L to SPEC for liquid specific heat ramp.
 
+* Add VOLUME_FRACTION to INIT namelist.
+
 * Fix bug in HOLE with negative z-coordinate.
 
-* A new droplet evaporation solver has been implemented that now includes an implicit rather than explicit update for the gas and wall (if present) temperatures. This solver should greatly reduce numerical issues associated with very small droplets or droplets on surfaces with very low thermal inertia.
-
-* VOLUME_FRACTION can now be used instead of MASS_FRACTION on &INIT.
-
-* A bug was fixed for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature one the inflow side of a leak.
+* Fix bug for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature one the inflow side of a leak.
 
 ## FDS 6.5.3 (Jan 22, 2017)
 
