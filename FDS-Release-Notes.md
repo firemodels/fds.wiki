@@ -20,7 +20,7 @@
 
 * Fix bug in HOLE with negative z-coordinate.
 
-* Fix bug for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature one the inflow side of a leak.
+* Fix bug for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature on the inflow side of a leak.
 
 ## FDS 6.5.3 (Jan 22, 2017)
 
