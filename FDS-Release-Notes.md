@@ -52,6 +52,10 @@
 
 * Simplify discussion and implementation of output related to heat flux.
 
+#### 6.6.0 Known Issues
+
+* Memory leak in OpenMPI 3.0.0.  Users should dump restart files frequently for large jobs.
+
 ## FDS 6.5.1 (Jul 6, 2016)
 
 * Fix bug in Windows installation which fails on non-English versions of Windows.
