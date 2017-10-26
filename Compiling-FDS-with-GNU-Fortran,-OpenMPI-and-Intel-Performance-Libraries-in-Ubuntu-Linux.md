@@ -21,7 +21,7 @@ fill out the personal data form, and from the list of Intel Performance Librarie
 
 then within the `~/Downloadsl_mkl_2018.0.128/` directory execute:
 
->> ./install_GUI.sh
+`>> ./install_GUI.sh`
 
 Which will open the following installation window:
 
