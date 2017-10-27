@@ -73,7 +73,7 @@ Which will open the following installation window:
 ![MKL_Installer_fig1](https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig1.png =200x)
 -->
 
-<img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig1.png" alt="MKL_Installer_fig1" style="width: 100px;"/>
+<img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig1.png" alt="MKL_Installer_fig1" style="width: 40px;"/>
 
 
 
