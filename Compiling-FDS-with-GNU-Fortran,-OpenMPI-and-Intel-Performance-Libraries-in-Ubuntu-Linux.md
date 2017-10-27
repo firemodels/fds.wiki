@@ -80,7 +80,7 @@ Select the "Customize..." button. Hit "Next" and you will be prompted to the fol
 
 <img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig3.png" alt="MKL_Installer_fig1" width="600">
 
-In this window **select** the boxes **"Cluster support for C/C++"** and **"Cluster support for Fortran"**, as shown above. This is a very important step that will give the MPI capability to the library that FDS requires.Hit "Next" and in the following window "Install". 
+In this window **select** the boxes **"Cluster support for C/C++"** and **"Cluster support for Fortran"**, as shown above. This is a very important step that will give the MPI capability to the library that FDS requires. Hit "Next" and in the following window "Install". 
 
 Once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
 ```
@@ -90,6 +90,8 @@ source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 ```
 These lines define the environment variables that are used by the Math Kernel Library in your 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
 Don't forget to source the startup file.
+
+Additions of MPI and MKL environment variables (as you just did in your ~/.bashrc) can alternatively be done by defining Modules. The interested reader is referred to the wiki [Modules](https://github.com/firemodels/fds/wiki/Modules.md). 
 
 ### Compiling and running the code:
 
