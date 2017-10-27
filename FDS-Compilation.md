@@ -3,7 +3,7 @@ This page describes how to compile FDS, which is written in Fortran (2008 standa
 ## Preliminaries
 
   * Get an account on GitHub and fork the `firemodels/fds` Repository. See the [Git Notes Getting Started wiki](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) for more details. Clone your forked repository to your computer.
-  * Install a Fortran compiler and MPI libraries. If using Linux, read GNU fortran and OpenMPI installation guidelines here. For Windows, we only have experience with Intel Fortran combined with the Intel MPI libraries.  
+  * Install a Fortran compiler and MPI libraries. If using Linux, read GNU fortran and OpenMPI installation guidelines [here](https://github.com/firemodels/fds/wiki/Modules). For Windows, we only have experience with Intel Fortran combined with the Intel MPI libraries.  
   * If you are working on a Windows computer, install the [Gnu make utility](http://gnuwin32.sourceforge.net/downlinks/make.php). If the make command doesn't work, add the location of the make application to your PATH.
 
 ## Building FDS
