@@ -87,9 +87,26 @@ Once the installation is complete, go to your ~/.bashrc startup file and add the
 export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2018/linux
 source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 ```
-These lines define the environment variables the are used by the Math Kernel Library in you 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
+These lines define the environment variables that are used by the Math Kernel Library in your 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
+Don't forget to source the startup file.
 
 ### Compiling and running the code:
+
+Go to your updated repo for FDS, you should be able to build the `mpi_gnu_linux_64` and `mpi_gnu_linux_64_db` typing:
+```
+$ cd Build/mpi_gnu_linux_64
+$ ./make_fds.sh
+```
+Check that the preprocessor variable `-DWITH_CLUSTER_SPARSE_SOLVER` is being passed to the compiler in both compile and link phases. For example, for the first file being compiled (prec.f90):
+
+```
+mpifort -c -m64 -O2 -cpp -DGITHASH_PP=\"FDS0-4662-g891fe8d-master\" -DGITDATE_PP=\""Thu Oct 26 18:03:30 2017 -0400\""
+-DBUILDDATE_PP=\""Oct 27, 2017  14:29:59\"" -DCOMPVER_PP=\""Gnu gfortran 7.2.0-1ubuntu1~14.04)"\" 
+-DWITH_CLUSTER_SPARSE_SOLVER -I/opt/intel/compilers_and_libraries_2018.0.128/linux/mkl/include ../../Source/prec.f90
+```
+
+Once compilation finishes you should be good to go. Make sure that your `mpirun` command is the one installed previously in  `/shared/openmpi_64/bin`.
+
 
 
 
