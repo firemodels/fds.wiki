@@ -8,14 +8,14 @@ First we need to install the libraries that FDS will require.
 Assuming you use Ubuntu 14, in your command window type:
 
 ```
->> sudo add-apt-repository ppa:ubuntu-toolchain-r/test
->> sudo apt update
->> sudo apt install gfortran-7
+$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+$ sudo apt update
+$ sudo apt install gfortran-7
 ```
 After installation your gcc,gfortran compilers version 7.2 should come as gcc-7, gfortran-7 on your prompt.
 Try locating them by typing for example:
 ```
->> gfortran-7
+$ gfortran-7
 gfortran-7: fatal error: no input files
 compilation terminated.
 ```
@@ -26,18 +26,18 @@ This means you have gfortran-7 (and therefore gcc-7) so you are good to go.
 Download the latest version of openmpi from the site https://www.open-mpi.org , and unzip to a compilation folder of your choice. In my case I downloaded `openmpi-3.0.0.tar.gz` and unzipped it to:
 
 ```
->> tar -xvf openmpi-3.0.0.tar.gz
->> cd openmpi-3.0.0
+$ tar -xvf openmpi-3.0.0.tar.gz
+$ cd openmpi-3.0.0
 ```
 
 Configure openmpi typing:
 ```
->> ./configure FC=gfortran-7 CC=gcc-7 --prefix=/shared/openmpi_64 --enable-mpirun-prefix-by-default --enable-mpi-fortran --enable-static --disable-shared
+$ ./configure FC=gfortran-7 CC=gcc-7 --prefix=/shared/openmpi_64 --enable-mpirun-prefix-by-default --enable-mpi-fortran --enable-static --disable-shared
 ```
 Then make and install:
 ```
->> make -j 2
->> sudo make install
+$ make -j 2
+$ sudo make install
 ```
 Your mpifort and mpirun executables will be located in `/shared/openmpi_64/bin`, and the associated libraries to link FDS to will be located in `/shared/openmpi_64/lib`. Make these directories available to your environment by adding to your ~/.bashrc startup file:
 ```
@@ -48,7 +48,7 @@ export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
 Finally source the startup file and check you are locating these executables:
 ```
->> which mpirun
+$ which mpirun
 /shared/openmpi_64/bin/mpirun
 ```
 
@@ -62,19 +62,32 @@ https://software.intel.com/en-us/performance-libraries
 
 fill out the personal data form, and from the list of Intel Performance Libraries for Linux download the Intel Math Kernel Library. In a terminal go to your `~/Downloads` directory and unzip the downloaded file (in this case l_mkl_2018.0.128.tgz):
 
-`>> tar -xvf l_mkl_2018.0.128.tgz`
+`$ tar -xvf l_mkl_2018.0.128.tgz`
 
 then within the `~/Downloads/l_mkl_2018.0.128/` directory execute:
 
-`>> ./install_GUI.sh`
+`$ ./install_GUI.sh`
 
 Which will open the following installation window:
-<!---
-![MKL_Installer_fig1](https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig1.png)
--->
+
 <img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig1.png" alt="MKL_Installer_fig1" width="600">
 
+Select "Install as root using sudo" and provide your superuser password. accept Terms and License agreement, and in the next window (options) you should see:
 
+<img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig2.png" alt="MKL_Installer_fig1" width="600">
+
+Select the "Customize..." button. Hit "Next" and you will be prompted to the following window:
+
+<img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig3.png" alt="MKL_Installer_fig1" width="600">
+
+In this window select the boxes "Cluster support for C/C++" and "Cluster support for Fortran", as shown above. Hit "Next" and in the following window "Install".
+Once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
+```
+# MKL Environment Variables:
+export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2018/linux
+source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
+```
+These lines define the environment variables the are used by the Math Kernel Library in you 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
 
 ### Compiling and running the code:
 
