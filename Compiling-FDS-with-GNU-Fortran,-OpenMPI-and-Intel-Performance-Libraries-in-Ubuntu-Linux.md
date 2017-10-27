@@ -91,7 +91,7 @@ source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 These lines define the environment variables that are used by the Math Kernel Library in your 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
 Don't forget to source the startup file.
 
-Additions of MPI and MKL environment variables (as you just did in your ~/.bashrc) can alternatively be done by defining Modules. The interested reader is referred to the wiki [Modules](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran,-OpenMPI-and-Intel-Performance-Libraries-in-Ubuntu-Linux). 
+Additions of MPI and MKL environment variables (as you just did in your ~/.bashrc) can alternatively be done by defining Modules. The interested reader is referred to the wiki [Modules](https://github.com/firemodels/fds/wiki/Modules). 
 
 ### Compiling and running the code:
 
