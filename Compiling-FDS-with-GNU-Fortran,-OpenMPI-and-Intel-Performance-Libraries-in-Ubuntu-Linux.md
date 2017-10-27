@@ -12,7 +12,7 @@ $ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 $ sudo apt update
 $ sudo apt install gfortran-7
 ```
-After installation your gcc and gfortran compilers version 7.2 should come as gcc-7, gfortran-7`` on your prompt.
+After installation your gcc and gfortran compilers version 7.2 should come as `gcc-7, gfortran-7` on your prompt.
 Try locating them by typing for example:
 ```
 $ gfortran-7
