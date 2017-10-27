@@ -80,7 +80,9 @@ Select the "Customize..." button. Hit "Next" and you will be prompted to the fol
 
 <img src="https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig3.png" alt="MKL_Installer_fig1" width="600">
 
-In this window **select** the boxes **"Cluster support for C/C++"** and **"Cluster support for Fortran"**, as shown above. Hit "Next" and in the following window "Install". This is a very important step that will give the MPI capability to the library that FDS requires. Once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
+In this window **select** the boxes **"Cluster support for C/C++"** and **"Cluster support for Fortran"**, as shown above. This is a very important step that will give the MPI capability to the library that FDS requires.Hit "Next" and in the following window "Install". 
+
+Once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
 ```
 # MKL Environment Variables:
 export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2018/linux
