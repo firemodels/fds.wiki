@@ -64,7 +64,7 @@ fill out the personal data form, and from the list of Intel Performance Librarie
 
 `>> tar -xvf l_mkl_2018.0.128.tgz`
 
-then within the `~/Downloadsl_mkl_2018.0.128/` directory execute:
+then within the `~/Downloads/l_mkl_2018.0.128/` directory execute:
 
 `>> ./install_GUI.sh`
 
