@@ -70,6 +70,7 @@ then within the `~/Downloads/l_mkl_2018.0.128/` directory execute:
 
 Which will open the following installation window:
 
+![MKL Installer GUI first window](https://github.com/firemodels/fds/wiki/images/MKL_Installer_fig1.png)
 
 
 
