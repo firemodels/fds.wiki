@@ -60,11 +60,11 @@ Go to the site:
 
 https://software.intel.com/en-us/performance-libraries
 
-fill out the personal data form, and from the list of Intel Performance Libraries for Linux download the Intel Math Kernel Library. In a terminal go to your `~/Downloads` directory and unzip the downloaded file (in this case l_mkl_2018.0.128.tgz):
+fill out the personal data form, and from the list of Intel Performance Libraries for Linux download the Intel Math Kernel Library. In a terminal go to your `~/Downloads` directory and unzip the downloaded file (in this case l_mkl_2017.4.239.tgz):
 
-`$ tar -xvf l_mkl_2018.0.128.tgz`
+`$ tar -xvf l_mkl_2017.4.239.tgz`
 
-then within the `~/Downloads/l_mkl_2018.0.128/` directory execute:
+then within the `~/Downloads/l_mkl_2017.4.239/` directory execute:
 
 `$ ./install_GUI.sh`
 
