@@ -46,7 +46,7 @@ export MPIDIST=/shared/openmpi_64
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
-Finally source the startup file and check you are locating these executables:
+Finally, either log out and log in, or open a new terminal to apply your environment changes. Check you are locating these executables:
 ```
 $ which mpirun
 /shared/openmpi_64/bin/mpirun
@@ -89,7 +89,7 @@ export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2017/linux
 source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 ```
 These lines define the environment variables that are used by the Math Kernel Library in your 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
-Don't forget to source the startup file.
+Don't forget to either source the startup file, log out and log in, or open a new terminal for your environment changes to take place.
 
 Additions of MPI and MKL environment variables (as you just did in your ~/.bashrc) can alternatively be done by defining Modules. The interested reader is referred to the wiki [Modules](https://github.com/firemodels/fds/wiki/Modules). 
 
@@ -109,7 +109,6 @@ mpifort -c -m64 -O2 -cpp -DGITHASH_PP=\"FDS0-4668-g97b6e80-master\" -DGITDATE_PP
 ```
 
 Once compilation finishes you should be good to go. Make sure that your `mpirun` command is the one installed previously in  `/shared/openmpi_64/bin`.
-
 
 
 
