@@ -22,10 +22,6 @@
 
 * Fix bug for localized leakage that resulted in the creation of spurious species when there was a large difference between the gas temperature and the wall temperature on the inflow side of a leak.
 
-**Known Issues**
-
-* Memory leak in OpenMPI 3.0.0.  Users should dump restart files frequently for large jobs.
-
 ## FDS 6.5.3 (Jan 22, 2017)
 
 * Precompiled OpenMPI libraries are bundled with OSX and Linux release (to be extracted and installed by user, if desired).
