@@ -1,6 +1,6 @@
 ## Introduction 
 
-As the FDS developer team grows it is becoming more and more necessary that we follow some ground rules that will allow us to continue to work together efficiently.
+As the FDS developer team grows it is becoming more and more necessary that we follow some ground rules that will allow us to continue to work together efficiently.  The guidelines below closely align with this article on [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745).
 
 ## Responsibilities of a Developer 
 
