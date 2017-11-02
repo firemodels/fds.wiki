@@ -1,6 +1,6 @@
 #### Installing the Bundle
 
-1. Open the terminal application by clicking the spotlight in the top right corner and typing "terminal", then press Enter.
+1. Open the terminal application by clicking the spotlight in the top right corner, typing "terminal", then pressing Enter.
 
 2. "cd" to the directory where the downloaded bundle is located, for example,
 
@@ -8,16 +8,16 @@
 
 3. Run the installer script (note that the version number for the file that you downloaded might be different).
 
-   `$ bash FDS_6.2.0-SMV_6.2.2_osx64.sh`
+   `$ bash FDS_6.6.0-SMV_6.6.0_osx64.sh`
 
 After typing this bash command you will be prompted to select one of two options for installation.
 
 ```
-Installing 64 bit OSX FDS 6.2.0 and Smokeview 6.2.2
+Installing 64 bit OSX FDS 6.6.0 and Smokeview 6.6.0
 
 Options:
   1) Press <Enter> to begin installation
-  2) Type "extract" to copy the installation files to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz
+  2) Type "extract" to copy the installation files to FDS_6.6.0-SMV_6.6.0_osx64.tar.gz
 ```
 
 ##### Option 1 (typical)
@@ -49,7 +49,7 @@ Installation complete.
 
 ```
 
-At the end of the installation you will be given suggestions (based where you installed FDS) of how to update your startup file so that the fds command may be run from the command line.  
+At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  For example:
 
 ``
 *** To complete the installation add the following lines to your startup file
