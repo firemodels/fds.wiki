@@ -52,22 +52,23 @@ Installation complete.
 At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  For example:
 
 ```
-*** To complete the installation add the following lines to your startup file
-   (usually /Users/username/.bashrc).
-
 export PATH=/Applications/FDS/FDS6/bin:$PATH
 export PATH=/Applications/FDS/FDS6/bin/openmpi_64/bin:$PATH
 export OPAL_PREFIX=/Applications/FDS/FDS6/bin/openmpi_64
 #  set OMP_NUM_THREADS to max of 4 and "Total Number of Cores" obtained from running
 #  system_profiler SPHardwareDataType
 export OMP_NUM_THREADS=4
-
 ```
-
-Once your startup file has been updated, log out and log back in and type type following command.
+Add the above lines to one of your startup file, then log out and log back in so the changes will take effect.
+Then type type following command.
 
 ```
 $ which fds
+```
+
+This command should output something like the following:
+
+```
 /Users/<username>/FDS/FDS6/bin/fds
 ```
 
@@ -75,20 +76,21 @@ Next, type "fds" at the command prompt to confirm the correct version has been i
 
 ```
 $ fds
- OpenMP thread   0 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
- OpenMP thread   2 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
- OpenMP thread   3 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
- OpenMP thread   1 of   3 assigned to MPI process   0 of   0 is running on <my_machine>
 
  Fire Dynamics Simulator
 
- Compilation Date : Sat, 11 Apr 2015
- Current Date     : June 26, 2015  10:12:01
- Version          : FDS 6.2.0
- SVN Revision No. : 22343
+ Current Date     : November  2, 2017  16:20:06
+ Version          : FDS 6.6.0
+ Revision         : FDS6.6.0-131-g88ae75a14-HEAD
+ Revision Date    : Wed Nov 1 16:03:29 2017 -0400
+ Compiler         : Intel ifort 17.0.4
+ Compilation Date : Nov 01, 2017  21:03:37
 
- MPI Enabled; Number of MPI Processes:     1
- OpenMP Enabled; Number of OpenMP Threads:   4
+ MPI Enabled;    Number of MPI Processes:       1
+ OpenMP Enabled; Number of OpenMP Threads:      8
+
+ MPI version: 3.1
+ MPI library version: Open MPI v3.0.0, package: Open MPI gforney@ignis.el.nist.gov Distribution, ident: 3.0.0, repo rev: v3.0.0, Sep 12, 2017
 
  Consult FDS Users Guide Chapter, Running FDS, for further instructions.
 
