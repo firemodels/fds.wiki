@@ -167,6 +167,3 @@ The drag-and-drop FDS and Smokeview launcher script is available by extracting (
 
 For further instructions, please see the [YouTube video by Kris Overholt](https://www.youtube.com/watch?v=ZzptCR1HBb4).
 
-#### Running with MPI (distributed memory computing)
-
-Please refer to the FDS User Guide for instructions on running FDS on distributed memory platforms.  Go here for instructions on obtaining and [installing OpenMPI](https://github.com/firemodels/fds/wiki/Installing-Open-MPI-on-OS-X)
