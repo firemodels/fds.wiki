@@ -1,6 +1,6 @@
 #### Installing the Bundle
 
-1. Open the terminal application by clicking the spotlight in the top right corner and typing "terminal", then pressing Enter.
+1. Open the terminal application by clicking the spotlight in the top right corner and typing "terminal", then press Enter.
 
 2. "cd" to the directory where the downloaded bundle is located, for example,
 
