@@ -46,9 +46,25 @@ Copying FDS installation files to /Users/<username>/FDS/FDS6
 Copy complete.
 
 Installation complete.
+
 ```
 
-To confirm a successful installation, close your terminal and open a new one. Type
+At the end of the installation you will be given suggestions (based where you installed FDS) of how to update your startup file so that the fds command may be run from the command line.  
+
+``
+*** To complete the installation add the following lines to your startup file
+   (usually /Users/username/.bashrc).
+
+export PATH=/Applications/FDS/FDS6/bin:$PATH
+export PATH=/Applications/FDS/FDS6/bin/openmpi_64/bin:$PATH
+export OPAL_PREFIX=/Applications/FDS/FDS6/bin/openmpi_64
+#  set OMP_NUM_THREADS to max of 4 and "Total Number of Cores" obtained from running
+#  system_profiler SPHardwareDataType
+export OMP_NUM_THREADS=4
+
+```
+
+Once your startup file has been updated, log out and log back in and type type following command.
 
 ```
 $ which fds
