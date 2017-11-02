@@ -19,7 +19,13 @@ $ gfortran-7
 gfortran-7: fatal error: no input files
 compilation terminated.
 ```
-This means you have gfortran-7 (and therefore gcc-7) so you are good to go.
+This means you have gfortran-7 (and therefore gcc-7). In order to get the correct compiler version update on FDS printouts you may want to make a link of gfortran to gfortran-7. To do this type:
+```
+$ sudo update-alternatives --install /usr/bin/gfortran gfortran /usr/bin/gfortran-7 60
+$ yes '' | sudo update-alternatives --force --all
+$ gfortran --version 
+```
+you should see GNU Fortran 7.2. If so, you are good to go.
 
 ### Compiling and Installing OpenMPI:
 
