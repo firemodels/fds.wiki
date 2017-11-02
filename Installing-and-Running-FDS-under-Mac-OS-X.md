@@ -51,7 +51,7 @@ Installation complete.
 
 At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  For example:
 
-``
+```
 *** To complete the installation add the following lines to your startup file
    (usually /Users/username/.bashrc).
 
