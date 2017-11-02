@@ -117,23 +117,23 @@ Type "extract" (not "2"!):
 ```
 Options:
   1) Press <Enter> to begin installation
-  2) Type "extract" to copy the installation files to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz
+  2) Type "extract" to copy the installation files to FDS_6.6.0-SMV_6.6.0_osx64.tar.gz
 extract
-Extracting the file embedded in this installer to FDS_6.2.0-SMV_6.2.2_osx64.tar.gz
+Extracting the file embedded in this installer to FDS_6.6.0-SMV_6.6.0_osx64.tar.gz
 ```
 
 Unzip and untar the bundle.
 
-`$ gunzip FDS_6.2.0-SMV_6.2.2_osx64.tar.gz`
+`$ gunzip FDS_6.6.0-SMV_6.6.0_osx64.tar.gz`
 
-`$ tar -xvf FDS_6.2.0-SMV_6.2.2_osx64.tar`
+`$ tar -xvf FDS_6.6.0-SMV_6.6.0_osx64.tar`
 
-(or simply double click `FDS_6.2.0-SMV_6.2.2_osx64.tar.gz` in Finder).
+(or simply double click `FDS_6.6.0-SMV_6.6.0_osx64.tar.gz` in Finder).
 
-Move the directory `FDS_6.2.0-SMV_6.2.2_osx64/` to the desired location, for example,
+Move the directory `FDS_6.6.0-SMV_6.6.0_osx64/` to the desired location, for example,
 
 ```
-$ mv FDS_6.2.0-SMV_6.2.2_osx64 /Applications/
+$ mv FDS_6.6.0-SMV_6.6.0_osx64 /Applications/
 ```
 
 (or simply drag-and-drop in Finder).
