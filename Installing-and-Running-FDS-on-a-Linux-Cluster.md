@@ -16,20 +16,22 @@ There are two ways that you can use FDS on a Linux cluster. You can either downl
 
 4. Make sure you [unlimit your stack size](https://github.com/firemodels/fds/wiki/Setting-Stack-Size).  This is a common problem in getting jobs to run with Linux.
 
-The installer no longer updates your startup files.  The installer gives two options for updating your startup file (it no no longer touches any startup files).  If you have modules installed on your system then add the following lines
+Starting with FDS 6.6.0, the installer no longer edits your startup files. If you have FDS-related entries from previous versions in your `.basrhc` or `.bash_profile`, remove them. Remove the no longer needed `.bashrc_fds` file. The installer now gives two options for updating your startup file.  If you have modules installed on your system, then add the following lines to your `.bashrc` file:
 ```
 export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
 ```
-If you do not have modules then add the following line
+If you do not have modules then add the following line to your `.bashrc` file:
 ```
 source $HOME/FDS/FDS6/bin/FDSVARS.sh
 ```
-Be sure to change the paths accordingly to match where you actually installed FDS.
+Be sure to change the paths accordingly to match where you actually installed FDS. If something does not work properly, take a look at the `FDSVARS.sh` script to understand what path variables are being set.
+
+Remember to log out and back in to make sure these changes take effect.
 
 ##### Testing the Installation
 
-To make sure that FDS installed properly, just type
+To make sure that FDS has installed properly, just type
 ```
 fds
 ```
