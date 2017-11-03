@@ -23,10 +23,14 @@ module load FDS6
 ```
 If you do not have modules then add the following line to your `.bashrc` file:
 ```
-source $HOME/FDS/FDS6/bin/FDSVARS.sh
+source $HOME/FDS/FDS6/bin/FDSVARS6.sh
 ```
-Be sure to change the paths accordingly to match where you actually installed FDS. If something does not work properly, take a look at the `FDSVARS.sh` script to understand what path variables are being set.
+Be sure to change the paths accordingly to match where you actually installed FDS. If something does not work properly, take a look at the `FDSVARS6.sh` script to understand what path variables are being set.
 
+Under some versions of Linux, an error can occur when you start your job, in which it is indicated that the limit for a particular type of memory is too small. The recommended fix is to add this line to your .bashrc file:
+```
+export I_MPI_SHM_LMT=shm 
+```
 Remember to log out and back in to make sure these changes take effect.
 
 ##### Testing the Installation
