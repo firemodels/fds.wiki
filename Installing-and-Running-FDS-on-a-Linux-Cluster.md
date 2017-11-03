@@ -10,7 +10,7 @@ There are two ways that you can use FDS on a Linux cluster. You can either downl
 
 3. Run the installer script using the bash shell:
    ```
-   $ bash FDS_6.3.1-SMV_6.3.2_linux64.sh
+   $ bash FDS_i.j.k-SMV_l.m.n_linux64.sh
    ```
    Note that the version number for the file that you downloaded might be different. When you execute this command, there are some options for installation that will follow.
 
