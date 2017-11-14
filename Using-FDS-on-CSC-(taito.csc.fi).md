@@ -50,5 +50,12 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    ```
    $ sbatch job_name_script.sh
    ```
+   If you are running the FDS verification suite, go to fds/Verification/scripts and run
+   ```
+   $ ./Run_FDS_Cases.sh -J -q serial -r SLURM -w 00:60:00
+   ```
+   This will run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 60 min.
+
+
 
 7. Download the results on your local workstation using sftp or, if working on Windows, use Win-SSHFS program to mount a drive to your work `$WRKDIR` folder (host=taito.csc.fi, Directory=/wrk/you_username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC.
