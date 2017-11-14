@@ -80,7 +80,7 @@ In solving problems of fire safety, it is often necessary to perform a series of
 
 ## FDS/Smokeview Training
 
-### [FDS Distance Education Supervised Project](https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.senecacollege.ca%2Fschool%2Ffireprotection%2Fprograms%2Fpart-time%2Ffire-dynamics-simulator%2F&data=02%7C01%7Ckevin.mcgrattan%40nist.gov%7Cbf0ef8666fc7447a955908d52b9397b4%7C2ab5d82fd8fa4797a93e054655c61dec%7C1%7C0%7C636462835271395655&sdata=jBBekc3xKSfTUrWo2HRZBkLFXW7JxReKJhC2FvX%2BP8Q%3D&reserved=0) - FireModel, Inc., Ontario, Canada
+### [FDS Distance Education Supervised Project](http://firemodel.ca/distance_ed.html) - FireModel, Inc., Ontario, Canada
 
 The School of Fire Protection at Seneca College has offered a distance education course on FDS since 2003. This was created and run by David McGill, who has since retired from Seneca. The course is still being offered through his consulting business, Firemodel, Inc. 
 
