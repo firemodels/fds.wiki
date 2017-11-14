@@ -18,10 +18,6 @@ _BlenderFDS_ is an open source, cross-platform graphical user interface for FDS,
 
 CYPE Building Services is a GUI designed for architects and engineers. The software is BIM field orientated (exports and imports IFC, DWG and DXF format files). It designs HVAC systems, carries out an acoustic and thermal analysis (using FEM analysis and exporting to _EnergyPlus_). It also designs other building services such as lighting, solar power, electricity, etc. The program designs fire protection systems and automatically generates the model to export to FDS. Several fire scenarios can be analyzed to aid in the design of the building. The FDS input file is generated automatically, optimizing each element depending on the cell size and available number of processors. The results output can be seen using Smokeview or CYPE-Building Services with established control points at detectors, sprinklers and evacuation paths, providing information on the activation of each element.
 
-### [Project Scorch](http://labs.blogs.com/its_alive_in_the_lab/2016/05/project-scorch-retires-from-autodesk-labs.html) - Autodesk Labs
-
-Autodesk’s Simulation Emerging Products & Technology team developed a trial GUI for FDS, but this project has been retired. Follow the link above for details.
-
 ## CAD File Conversion Tools
 
 ### [3dsolid2fds](http://jdimyadi.googlepages.com/3dsolid2fds) - J. Dimyadi (AutoCAD)
@@ -84,11 +80,13 @@ In solving problems of fire safety, it is often necessary to perform a series of
 
 ## FDS/Smokeview Training
 
-### [FDS Distance Education Supervised Project](http://www.senecacollege.ca/school/fireprotection/programs/part-time/fire-dynamics-simulator/) - Seneca College, Ontario, Canada, 
+### [FDS Distance Education Supervised Project](https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.senecacollege.ca%2Fschool%2Ffireprotection%2Fprograms%2Fpart-time%2Ffire-dynamics-simulator%2F&data=02%7C01%7Ckevin.mcgrattan%40nist.gov%7Cbf0ef8666fc7447a955908d52b9397b4%7C2ab5d82fd8fa4797a93e054655c61dec%7C1%7C0%7C636462835271395655&sdata=jBBekc3xKSfTUrWo2HRZBkLFXW7JxReKJhC2FvX%2BP8Q%3D&reserved=0) - FireModel, Inc., Ontario, Canada
 
-The School of Fire Protection at Seneca College offers a distance education course on FDS. The Supervised Project is for fire protection practitioners with an understanding of fire dynamics. The course comprises a number of discrete topics that isolate the features that must be considered when simulating fires with FDS. There are small exercises to illustrate the important feature of each topic. In addition, you will gradually incorporate each feature into a more complicated model of your own choosing. A 6-month license for PyroSim is provided. This is a self-paced non-credit course.
+The School of Fire Protection at Seneca College has offered a distance education course on FDS since 2003. This was created and run by David McGill, who has since retired from Seneca. The course is still being offered through his consulting business, Firemodel, Inc. 
 
-email: david.mcgill@senecacollege.ca
+The Supervised Project is for fire protection practitioners with an understanding of fire dynamics. The course comprises a number of discrete topics that isolate the features that must be considered when simulating fires with FDS. There are small exercises to illustrate the important feature of each topic. In addition, you will gradually incorporate each feature into a more complicated model of your own choosing. A 6-month license for PyroSim is provided. This is a self-paced non-credit course.
+
+email: dave@firemodel.ca
 
 ### [FDS/PyroSim Workshops](https://www.thunderheadeng.com/training) - Thunderhead Engineering
 
