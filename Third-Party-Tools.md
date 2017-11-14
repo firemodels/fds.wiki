@@ -6,7 +6,7 @@ The links and information below are provided as a convenience to the user commun
 
 _PyroSim_ is a graphical user interface for the Fire Dynamics Simulator (FDS). _PyroSim_ helps you quickly create and manage the details of complex fire models. Key Features: Import 2D/3D CAD and FDS files, MESH management tools, Integrated FDS simulation in Serial, Parallel and Cluster options, HVAC System GUI, Property Libraries, Interactive GUI for Object editing, 3D Modeling Tools, Integrated with Smokeview for Post-processing.
 
-### [ASPIRE Smoke Detection Simulation](http://www.xtralis.com/aspiresds)  - Xtralis
+### [ASPIRE Smoke Detection Simulation](https://xtralis.com/product_view.cfm?product_id=50)  - Xtralis
 
 Xtralis _AspireSDS_ provides a Windows based graphical interface for users to set most of the parameters required in FDS modelling, including geometry and environmental conditions, fuel and fire configurations, and various fire detection technologies. Parameters for the FDS simulation can be specified through several tabbed groups: Simulation Setup, Geometry Setup, Materials and Reaction Setup, Device and Control Setup, Output Setup and Advance Setup. _AspireSDS_ also provides a unique data converter for importing Xtralis _VESDA_ and _ICAM_ aspirating smoke detection (ASD) layout and performance parameters into FDS. See this [screencast](http://www.youtube.com/watch?v=Bl2Turto-g0)  for example usage of this tool.
 
