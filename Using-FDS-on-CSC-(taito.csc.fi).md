@@ -52,9 +52,10 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    ```
    If you are running the FDS verification suite, go to fds/Verification/scripts and run
    ```
+   $  export SLURM_MEMPERCPU=4000
    $ ./Run_FDS_Cases.sh -J -q serial -r SLURM -w 00:60:00
    ```
-   This will run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 60 min.
+   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 60 min.
 
 
 
