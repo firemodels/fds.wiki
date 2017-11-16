@@ -20,11 +20,9 @@ Stop iterating when git tells you there are no more revisions to test.
 
 # Details
 
-**HEADS UP! Due to the recent [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes) we highly recommend performing bisect on a [clean](https://git-scm.com/docs/git-clean) repository, as it is highly likely that the whole directory structure will change upon checkout of old commits.**
-
 Git comes with a powerful tool for identifying a commit failure---*git-bisect*.
 
-Documentation on using *git-bisect* can be found [here](https://git-scm.com/docs/git-bisect).  In this wiki, we will walk through an example using bisect to pin-point the commit that caused a firebot error tolerance warning.
+Documentation on using *git-bisect* can be found [here](https://git-scm.com/docs/git-bisect).  In this wiki, we will walk through an example using bisect to pin-point the commit that caused a bug or change in functionality.
 
 First, what is the "bisection method"?  You may have used this in school to find the solution to a nonlinear equation.  Suppose we know that an error has occurred somewhere in the last 10 commits.  Here's how a bisection would work to find the culprit.
 
@@ -82,27 +80,20 @@ That means C4 is the culprit.  Below we will show how to go to GitHub to see wha
 
 OK, now let's get started using git-bisect for real.
 
-While doing some development, you come across a problem that seems unrelated to the code you are working on.  You have modified several of the tracked source code files in FDS_Source/.  So, the first thing to do is to "stash" these changes.
-
+While doing some development, you come across a problem that seems unrelated to the code you are working on.  You have modified several of the tracked source code files.  So, the first thing to do is to "stash" these changes.
 ```
 $ git stash
 Saved working directory and index state WIP on development: cb2e59e Merge pull request #2596 from gforney/development
 HEAD is now at cb2e59e Merge pull request #2596 from gforney/development
 ```
-
 You are now working from a clean copy of Git-421-gcb2e59e.
-
 ```
 $ git describe
 Git-421-gcb2e59e
 ```
-
-You may also want to work from a repo with no "untracked" files, since, due to the recent [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes), the directory structure is likely to change upon checkout of old commits for testing.
-
 The next step is to give git bisect a "good" state to bookend the problem.  This is probably the trickiest part of the whole process.  It usually involves some guesswork.  The easiest thing to do is to check our [Firebot Build Status](https://pages.nist.gov/fds-smv/firebot_status) page and copy the Git revision of a "Build success!"  Unfortunately, we have not had a success lately, so you guess at the revision that should work.
 
 In lieu of looking at the build status page, you can always just look at the log.  I like to use the --oneline option for a concise description of the commits.
-
 ```
 $ git log --oneline
 cb2e59e Merge pull request #2596 from gforney/development
@@ -206,12 +197,12 @@ To fix this, do
 $ rm .git/BISECT_* # note: NO SPACES between _ and *
 ```
 
-Finally, you need to get back to your development branch and apply your stashed changes.
+Finally, you need to get back to your master branch and apply your stashed changes.
 
 ```
-$ git checkout development
+$ git checkout master
 Previous HEAD position was 83b9bcf... FDS Source: add HRRPUV REAC output quantity (in development)
-Switched to branch 'development'
+Switched to branch 'master'
 ```
 
 ```
