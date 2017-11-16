@@ -3,8 +3,8 @@
 1.  Enter the following commands to get started
 ```
  git bisect start
- git bisect bad "hash of working revision"
- git bisect good "hash of non-working revision"
+ git bisect bad "hash of non-working revision"
+ git bisect good "hash of working revision"
 ```
 
 2. Iterate by entering one of the following commands depending on whether the revision is working or not working.
