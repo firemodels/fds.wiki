@@ -23,7 +23,7 @@ where `$` refers to the command line prompt sign. It should return the location 
 ```
 $ which mpiexec
 ```
-And it should return the location of the bundles openmpi launch executable (i.e. $HOME/FDS/FDS6/bin/openmpi_64/bin/mpiexec in Mac OSX, or $HOME/FDS/FDS6/bin/mpiexec in Linux).
+And it should return the location of the bundles mpi launch executable (i.e. $HOME/FDS/FDS6/bin/openmpi_64/bin/mpiexec in Mac OSX, or $HOME/FDS/FDS6/bin/mpiexec in Linux).
 At this point you should be set to use the bundled fds on your Mac or Linux system.
 
 ### Using the repo FDS
