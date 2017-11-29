@@ -418,7 +418,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Statistical outputs for RMS, covariance, and correlation coefficient are available.
 
-## FDS 5.5
+## FDS 5.5 (April 6, 2010)
 
   * Restoration of the baroclinic torque term in the momentum equation, by default (removed in 5.5.3)
 
@@ -438,7 +438,7 @@ To address potential realizability violations in species mass fractions (realiza
 
   * Use of a SURF line to describe Lagrangian particles
 
-## FDS 5.4
+## FDS 5.4 (Sep 1, 2009)
 
   * Pyrolysis model for solid materials has changed. The most important change is the definition of REFERENCE_TEMPERATURE and the elimination of REFERENCE_RATE. See the FDS User's Guide for more details.
 
@@ -451,7 +451,7 @@ To address potential realizability violations in species mass fractions (realiza
   * Thermally-Induced Electrical Failure (THIEF) model added to predict damage to electrical cables.
 
 
-### FDS 5.3
+### FDS 5.3 (Jan 30, 2009)
 
   * New output quantity: Fractional Effective Dose (FED) by Purser.
 
@@ -476,7 +476,7 @@ To address potential realizability violations in species mass fractions (realiza
   * Device (DEVC) output units can be changed via a CONVERSION_FACTOR.
 
 
-### FDS 5.2
+### FDS 5.2 (Aug 1, 2008)
 
   * A simple "Eddy Dissipation" model is added to predict the mixing time of fuel and oxygen. Previous versions of FDS used the time step, which was tied to the flow velocity via the CFL criterion. The eddy dissipation model ties the mixing time to the turbulent diffusion coefficient, which is ultimately related to the eddy viscosity of the Smagorinsky form of LES. The eddy dissipation concept is based on scaling arguments and involves an empirical coefficient which has been determined by comparing calculations to classical fire plume experiments and correlations.
 
@@ -489,7 +489,7 @@ To address potential realizability violations in species mass fractions (realiza
   * It is now possible to declare explicitly a surrogate species for smoke that can be visualized with SMOKE3D and a new output QUANTITY called VISIBILITY.
 
 
-### FDS 5.1
+### FDS 5.1 (Jan 8, 2008)
 
 In simulations involving multiple meshes, FDS no longer allows the meshes to be arbitrarily connected. Starting with version 5.1, mesh resolution can only increase or decrease in integer increments. This change in functionality means that some input files that ran previously will no longer run.
 
