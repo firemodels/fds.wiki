@@ -2,7 +2,7 @@ In debugging, we often find a need to dial way back in the code to the Subversio
 
 Suppose you know the SVN number from running, say, version 6.1.2 of FDS and looking at the error file.  It says, `SVN 20564`.  You can look this number up in a list tracked in the current FDS repo store here:
 
-[Utilities/Misc/GoogleCode_Commit_Log.txt](Utilities/Misc/GoogleCode_Commit_Log.txt)
+[Utilities/Misc/GoogleCode_Commit_Log.txt]()
 
 Note that this log file is large and so GitHub will not display it.  You will need to clone the repo and look at the file locally.  When you do you can find the following:
 
