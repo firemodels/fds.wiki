@@ -125,8 +125,8 @@ Now look at your branches.
 $ git branch -a
 * master
   remotes/firemodels/master
-  remotes/origin/HEAD -> origin/development
-  remotes/origin/development
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master
 ```
 remotes/firemodels are the branches from the firemodels/fds repo.  remotes/origin are the branches in *your* GitHub repo.  We will see how to merge these later (via pull requests). master is your LOCAL branch.
 
