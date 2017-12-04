@@ -1,4 +1,4 @@
-These notes provide basic information about using FDS on `scorch`, a customized "mini-cluster" hosted by Amazon Web Services and accessed by NIST staff. It is assumed you have an account and have logged in for the first time. For the time being, it is assumed that you only want to install the precompiled NIST linux bundle, and you do not want to compile the code locally.
+These notes provide basic information about using FDS on `scorch`, a customized "mini-cluster" hosted by Amazon Web Services. It is assumed you have an account and have logged in for the first time. For the time being, it is assumed that you only want to install the precompiled NIST linux bundle, and you do not want to compile the code locally.
 
 1. If you want to clone the [firemodels/fds repo](https://github.com/firemodels/fds) as you would on any linux cluster, use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
