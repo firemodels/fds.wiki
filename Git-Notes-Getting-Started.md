@@ -78,13 +78,9 @@ $ git checkout e611aa1 Source/*.f90 Build/makefile
 ```
 
 Here e611aa1 is the abbreviated commit hash I found on the Releases page corresponding to v6.5.2. In general, it may also be necessary to checkout the makefile if major changes have been made.  To get back the original source you can checkout HEAD:
-
 ```
 $ git checkout HEAD Source/*.f90 Build/makefile
 ```
-
-**NOTE: If you checkout commits prior to the [reorg](https://github.com/firemodels/fds/wiki/Reorg-Notes), the directory structure was different.  See the [fds-smv_deprecated](https://github.com/firemodels/fds-smv_deprecated) repo for the old structure.**
-
 Now the confusing bit: how does your local master branch stay up-to-date with the firemodels/fds master branch?  We have to do one more thing: add an upstream tracking branch to pull from.
 
 ### Staying up-to-date with the central repo
