@@ -25,7 +25,7 @@ echo " Directory: `pwd`"
 echo "      Host: `hostname`"
 mpiexec -n 2 /home2/mcgratta/FDS/FDS6/bin/fds device_test.fds
 ```
-This script allocates 2 cores to run the simple test case. The nodes on scorch have 32 cores each. Run this script by typing the command:
+This script allocates 2 cores to run the simple test case. There are 10 nodes used by scorch, and each has 32 cores. Run this script by typing the command:
 ```
 qsub script_name
 ```
