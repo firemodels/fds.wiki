@@ -161,9 +161,4 @@ $ fds chid.fds
 $ smv chid
 ```
 
-#### FDS and Smokeview Launcher
-
-The drag-and-drop FDS and Smokeview launcher script is available by extracting (double clicking in Finder) the `FDS-SMV_OSX_Launcher.app.zip` archive located in your installation direcory, for example, `/Users/<username>/FDS/FDS6/bin/`. After the launcher script is extracted, you can create a shortcut to the launcher by dragging the icon to the application dock. You can then run FDS or Smokeview cases by dragging the .fds or .smv file to the dock icon in the launcher.
-
-For further instructions, please see the [YouTube video by Kris Overholt](https://www.youtube.com/watch?v=ZzptCR1HBb4).
 
