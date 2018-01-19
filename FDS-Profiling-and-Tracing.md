@@ -69,5 +69,30 @@ export SCOREP_EXPERIMENT_DIRECTORY=my_trace
 export SCOREP_FILTERING_FILE=$FDSSMV/Utilities/Profiling/scorep_include.filt
 export SCOREP_TOTAL_MEMORY=27MB
 ```
-The `SCOREP_FILTERING_FILE` contains a list of the major subroutines called from the main routine. These are the routines that we want to trace; that is, get a time history of when each MPI process begins and ends that particular routine. The total memory required is obtained from the profiling. Run the case again, and now you will have a file in the directory `my_trace` called `traces.otf2`. The suffix `otf2` (Open Trace Format 2) is a commonly used file format for event traces. There are a variety of visualization tools available that can read and graphically display the event timeline which helps identify bottlenecks in the code execution.
+The `SCOREP_FILTERING_FILE` contains a list of the major subroutines called from the main routine. These are the routines that we want to trace; that is, get a time history of when each MPI process begins and ends that particular routine. The total memory required is obtained from the profiling. For FDS, the filter file might look something like this:
+```
+SCOREP_REGION_NAMES_BEGIN
+  EXCLUDE * 
+  INCLUDE 
+     MAIN__
+     pres.pressure_solver_
+     pres.compute_velocity_error_
+     divg.divergence_part_1_
+     divg.divergence_part_2_
+     velo.velocity_predictor_
+     velo.velocity_corrector_
+     velo.match_velocity_
+     velo.no_flux_
+     mass.density_
+     wall_routines.wall_bc_
+     velo.compute_velocity_flux_
+     velo.velocity_bc_
+     velo.viscosity_bc_
+     rad.compute_radiation_
+     fire.combustion_
+     mass.mass_finite_differences_
+     init.open_and_close_
+SCOREP_REGION_NAMES_END
+```
+Run the case again, and now you will have a file in the directory `my_trace` called `traces.otf2`. The suffix `otf2` (Open Trace Format 2) is a commonly used file format for event traces. There are a variety of visualization tools available that can read and graphically display the event timeline which helps identify bottlenecks in the code execution.
 
