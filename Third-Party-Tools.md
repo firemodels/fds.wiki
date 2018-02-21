@@ -46,7 +46,7 @@ In this site you can find different FDS+Evac tools. These tools allow the users 
 
 Parametric wrapper code for FDS. A small, open source code base to automate simple parametric studies in FDS using Python.
 
-### [Mult Mesh](http://www.sbenkorichi.com/handy-tools/mult-mesh-generator/) - S. Benkorichi
+### [Mult Mesh](https://www.sbenkorichi.com/calculators/mult-mesh-generator/) - S. Benkorichi
 
 This is a free open source web-based Python tool to generate MULT lines based on a single MESH line. 
 
