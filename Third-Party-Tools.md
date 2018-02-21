@@ -34,9 +34,9 @@ _step2fds_ is a collection of scripts and programs that reads step files, and co
 
 ## Third-party Calculation Tools
 
-### [FDS MESH Size Calculator](http://www.koverholt.com/fds-mesh-size-calc/) - K. Overholt
+### [FDS MESH Size Calculator](https://www.sbenkorichi.com/calculators/) - S. Benkorichi
 
-This free, online tool allows a user to easily generate a MESH line for input into FDS. It finds the optimal (Poisson-friendly) MESH division numbers and returns a complete mesh line to be pasted into an FDS input file. It works by calculating cell sizes of different resolutions that will accurately resolve your fire simulation based on the total heat release rate.
+Originally developed by Kris Overholt and now maintained by Salah Benkorichi, this free, online tool allows a user to easily generate a MESH line for input into FDS. It finds the optimal (Poisson-friendly) MESH division numbers and returns a complete mesh line to be pasted into an FDS input file. It works by calculating cell sizes of different resolutions that will accurately resolve your fire simulation based on the total heat release rate.
 
 ### [FDS+Evac tools](http://lovreglio.altervista.org/) - R. Lovreglio
 
