@@ -45,7 +45,7 @@ Note that there are two steps in processing the output of the Verification Suite
   * Start up Matlab and cd to the `Utilities/Matlab` folder of the Repository.
   * Type: `FDS_verification_script` at the Matlab command prompt.
 
-## Compiling the FDS Verification and Users Guides
+## Compiling the FDS Verification and User Guides
 
   * cd to `Manuals/FDS_Verification_Guide` and at the command prompt type: `./make_guide.sh`
   * Inspect the various plots and graphs in the Guide for accuracy.
