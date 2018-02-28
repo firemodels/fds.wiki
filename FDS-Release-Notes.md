@@ -1,3 +1,11 @@
+## FDS 6.7.0 (in preparation)
+
+* Add `I_LOWER_SKIP`, etc., to `MULT` line.
+
+* Add `SHAPE` feature to `OBST` line.  When combined with `MULT` this allows the user to "sculpt" a basic shape (sphere, cylinder, or cone) out of the obstructions.
+
+* `PYRO3D` in Beta testing.
+
 ## FDS 6.6.0 (Oct 31, 2017)
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
