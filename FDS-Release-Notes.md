@@ -6,6 +6,8 @@
 
 * `PYRO3D` in Beta testing.
 
+* Fix temperature error at horizontal mesh refinement boundaries with STRATIFICATION.  This problem is relevant for atmospheric flow simulations with mesh refinement (coarsening) in the vertical direction.
+
 ## FDS 6.6.0 (Oct 31, 2017)
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
