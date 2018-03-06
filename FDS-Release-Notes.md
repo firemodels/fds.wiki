@@ -1,12 +1,22 @@
 ## FDS 6.7.0 (in preparation)
 
-* Add `I_LOWER_SKIP`, etc., to `MULT` line.
+* Create a new namelist group called `COMB` for various global combustion parameters, most of which are numerical and were previously specified on the `MISC` line. This new namelist group is intended to better organize these parameters, but will typically not be needed by most users.
+
+* Add `PRIORITY` to the `REAC` line for cases with multiple fast serial combustion reactions. Without this parameter, all fast reactions are performed in parallel.
+
+* Set the default radiation `PATH_LENGTH` to 0.1 m. Previously it was a function of the cell size.
+
+* Add `I_LOWER_SKIP`, etc., to `MULT` line to more easily embed a fine mesh within an array of coarse meshes.
 
 * Add `SHAPE` feature to `OBST` line.  When combined with `MULT` this allows the user to "sculpt" a basic shape (sphere, cylinder, or cone) out of the obstructions.
 
 * `PYRO3D` in Beta testing.
 
 * Fix temperature error at horizontal mesh refinement boundaries with STRATIFICATION.  This problem is relevant for atmospheric flow simulations with mesh refinement (coarsening) in the vertical direction.
+
+* Ensure that `TMP_EXTERIOR` at `OPEN` boundaries is properly applied in radiation transport equation.
+
+* Make `RAMP_SPEED` functional in `WIND` simulations.
 
 ## FDS 6.6.0 (Oct 31, 2017)
 
