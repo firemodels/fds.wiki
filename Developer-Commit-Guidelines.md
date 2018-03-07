@@ -2,6 +2,24 @@
 
 As the FDS developer team grows it is becoming more and more necessary that we follow some ground rules that will allow us to continue to work together efficiently.  The guidelines below closely align with this article on [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745).
 
+## When Should I Submit a Pull Request?
+
+Short answer: as often as possible!  Commit early and often.  Fail fast.
+
+With that said, we obviously do not want to spend all day, everyday fixing errors caught by the continuous integration system.  So, here are the guidelines for what we would like to see in a pull request (PR):
+
+1. Your code should have verification (unit) tests.  [Here](https://github.com/firemodels/fds/wiki/Verification-Case-Setup-Example) is a guide to setting up a verification test.
+
+2. Your code should have documentation. You can find information on compiling the maunals [here](https://github.com/firemodels/fds/wiki/FDS-Verification-Process).
+
+3. Your code should compile without warnings in debug mode with *both* Intel and GNU compilers. You can find information on compiling FDS [here](https://github.com/firemodels/fds/wiki/FDS-Compilation).
+
+4. Your PR should not contain merge commits. The main reason for this rule is that often what we see is that a PR with lots of merges will have mistakes in other areas. If we cannot have a reasonable level of confidence that a binary file has not been accidentally committed, then we cannot merge the PR.  This means it is important to make your PRs reasonably small (just a few commits) and organized.
+
+5. If a large set of commits is unavoidable, it is helpful to get in touch with us ahead of time.  We can then make arrangements to go through the necessary testing of the topic branch before merging to the trunk.
+
+Please note, there may be times, usually close to a minor release, where we will not accept major code or documentation changes.
+
 ## Responsibilities of a Developer 
 
   * Stay up-to-date with the latest code.  Generally, this means pulling changes from the central repository branch [firemodels/master](https://github.com/firemodels/fds) on a daily basis.  For more instructions on how to setup remote tracking in Git see the [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) wiki.
