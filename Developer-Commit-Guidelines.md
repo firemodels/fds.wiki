@@ -12,7 +12,7 @@ With that said, we obviously do not want to spend all day, everyday fixing error
 
 2. Your code should have documentation. You can find information on compiling the maunals [here](https://github.com/firemodels/fds/wiki/FDS-Verification-Process).
 
-3. Your code should compile without warnings in debug mode with *both* Intel and GNU compilers. You can find information on compiling FDS [here](https://github.com/firemodels/fds/wiki/FDS-Compilation).
+3. Your code should compile without warnings in debug mode with Intel (if possible) and GNU compilers. You can find information on compiling FDS [here](https://github.com/firemodels/fds/wiki/FDS-Compilation).
 
 4. Your PR should not contain merge commits. The main reason for this rule is that often what we see is that a PR with lots of merges will have mistakes in other areas. If we cannot have a reasonable level of confidence that a binary file has not been accidentally committed, then we cannot merge the PR.  This means it is important to make your PRs reasonably small (just a few commits) and organized.
 
