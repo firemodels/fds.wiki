@@ -93,3 +93,9 @@ email: dave@firemodel.ca
 Thunderhead Engineering offers a 2-day Introduction to FDS/PyroSim Workshop and a 2-day Advanced FDS/PyroSim Workshop. These workshops are offered at various locations throughout the world. These are hands-on workshops combining  a mixture of FDS theory and PyroSim practical skills. Participants bring their own laptops and the workshops are limited to ~ 20 participants. The fee includes a 3 month license for PyroSim. 
 
 email: training@thunderheadeng.com
+
+## Syntax Highlighting
+
+### [SublimeFDS](https://github.com/rmcdermo/SublimeFDS) - R. McDermott
+
+[Sublime Text](https://www.sublimetext.com/) syntax highlighting for FDS input files. This syntax is based on the Sublime Fortran Namelist syntax. The main differences are that namelist groups and parameters must be valid FDS inputs to be highlighted and there is better treatment of comments.
