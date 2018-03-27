@@ -45,6 +45,23 @@ You can go back to instructions on compiling and running FDS with GNU Fortran [h
 
 ### In Mac OSX:
 
+In OSX we need to build a custom [MKL mpi wrapper](https://software.intel.com/en-us/articles/using-intel-mkl-mpi-wrapper-with-the-intel-mkl-cluster-functions). Assuming you have access to mpicc from your command window (you followed the instructions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX)), navigate to the following directory:
+```
+$cd /opt/intel/compilers_and_libraries_2017/mac/mkl/interfaces/mklmpi/
+```
+and type:
+```
+$ sudo make libintel64 interface=lp64 MPICC='mpicc'
+```
+provide your admin password. This will create a custom wrapper library `libmkl_blacs_custom_lp64.a ` for our Homebrew installed open-mpi.
+
+Next add the sourcing of MKL environment variables to your `~/.bash_profile`:
+```
+# MKL Environment Variables:
+export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2017/mac
+source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
+```
+Don't forget to either source the startup file `~/.bash_profile`.
 
 You can go back to instructions on compiling and running FDS with GNU Fortran [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX).
 
