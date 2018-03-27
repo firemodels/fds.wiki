@@ -13,7 +13,7 @@ $ brew install gcc
 $ brew install openmpi
 ```
 
-Navigate to the directory /usr/local/Cellar/open-mpi/ and check the version you installed (for me is 3.0.0_2). Add the following lines to your ~/.bash_profile file:
+Navigate to the directory `/usr/local/Cellar/open-mpi/` and check the version you installed (for me is `3.0.0_2`). Add the following lines to your ~/.bash_profile file:
 ```
 # GNU:
 export MPIDIST=/usr/local/Cellar/open-mpi/3.0.0_2
