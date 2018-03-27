@@ -41,7 +41,10 @@ Note that I installed a 2017 version of the library. If you installed version 20
 
 Additions of MPI and MKL environment variables (as you just did in your ~/.bashrc) can alternatively be done by defining Modules. The interested reader is referred to the wiki [Modules](https://github.com/firemodels/fds/wiki/Modules). 
 
-You can go back to instructions on compiling FDS [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Ubuntu-Linux)
+You can go back to instructions on compiling and running FDS with GNU Fortran [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Ubuntu-Linux).
 
 ### In Mac OSX:
+
+
+You can go back to instructions on compiling and running FDS with GNU Fortran [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX).
 
