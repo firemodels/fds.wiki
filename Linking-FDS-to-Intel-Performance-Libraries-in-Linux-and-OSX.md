@@ -61,7 +61,7 @@ Next add the sourcing of MKL environment variables to your `~/.bash_profile`:
 export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2017/mac
 source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 ```
-Don't forget to either source the startup file `~/.bash_profile`.
+Don't forget to source the startup file `~/.bash_profile`.
 
 You can go back to instructions on compiling and running FDS with GNU Fortran [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX).
 
