@@ -45,7 +45,7 @@ You can go back to instructions on compiling and running FDS with GNU Fortran [h
 
 ### In Mac OSX:
 
-In OSX we need to build a custom [MKL mpi wrapper](https://software.intel.com/en-us/articles/using-intel-mkl-mpi-wrapper-with-the-intel-mkl-cluster-functions). Assuming you have access to mpicc from your command window (you followed the instructions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX)), navigate to the following directory:
+In OSX we need to build a custom [MKL mpi wrapper](https://software.intel.com/en-us/articles/using-intel-mkl-mpi-wrapper-with-the-intel-mkl-cluster-functions). Assuming you have access to the MPI C compiler wrapper `mpicc` from your command window (you followed the instructions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX)), navigate to the following directory:
 ```
 $cd /opt/intel/compilers_and_libraries_2017/mac/mkl/interfaces/mklmpi/
 ```
