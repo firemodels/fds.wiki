@@ -28,7 +28,7 @@ In this window **select** the boxes **"Cluster support for C/C++"** and **"Clust
 
 ### In Linux:
 
-Once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
+If you are working in Linux, once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
 ```
 # MKL Environment Variables:
 export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2017/linux
