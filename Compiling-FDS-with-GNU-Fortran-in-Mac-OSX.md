@@ -70,4 +70,4 @@ mpifort -c -m64 -O0 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fch
 -DCOMPVER_PP=\""Gnu gfortran GCC"\" -DWITH_MKL -I/opt/intel/compilers_and_libraries_2017.4.181/mac/mkl/include ../../Source/prec.f90
 ```
 
-Once compilation finishes you should be good to go.
+Once compilation finishes you should be good to go!
