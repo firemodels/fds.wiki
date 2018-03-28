@@ -20,8 +20,11 @@ export MPIDIST=/usr/local/Cellar/open-mpi/3.0.0_2
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
-Source your ~/.bash_profile. Then typing:
-
+Source your ~/.bash_profile.
+```
+$ source ~/.bash_profile
+```
+Then type:
 ```
 $ which mpirun
 /usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun
