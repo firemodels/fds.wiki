@@ -53,7 +53,7 @@ and type:
 ```
 $ sudo make libintel64 interface=lp64 MPICC='mpicc'
 ```
-provide your admin password. This will create a custom wrapper library `libmkl_blacs_custom_lp64.a ` for our Homebrew installed open-mpi.
+provide your admin password. This will create a custom wrapper library `libmkl_blacs_custom_lp64.a ` for your Homebrew installed open-mpi. This library is a parallel version of BLAS (Basic Linear Algebra Subprograms) that employs MPI, and is used, among others, by the MKL sparse cluster solver.
 
 Next add the sourcing of MKL environment variables to your `~/.bash_profile`:
 ```
