@@ -1,6 +1,6 @@
 This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran (7.2) distribution, Open MPI and linking to the Intel Performance Libraries. 
 
-### Installing GNU Fortran 7.2 in Ubuntu:
+### Installing GNU Fortran 7.2 in Ubuntu
 
 Assuming you use Ubuntu 14, in your command window type:
 ```
@@ -22,7 +22,7 @@ $ gfortran --version
 ```
 you should see GNU Fortran 7.2.
 
-### Compiling and Installing Open MPI:
+### Compiling and Installing Open MPI
 
 Download the latest version of Open MPI from the site https://www.open-mpi.org , and unzip to a compilation folder of your choice. In my case I downloaded `openmpi-3.0.0.tar.gz` and unzipped it to:
 
@@ -52,11 +52,11 @@ $ which mpirun
 /shared/openmpi_64/bin/mpirun
 ```
 
-### Installing Intel Math Kernel Library:
+### Installing Intel Math Kernel Library
 
 Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-FDS-to-Intel-Performance-Libraries-in-Linux-and-OSX) for Linux users.
 
-### Compiling and running the code:
+### Compiling and running the code
 
 Go to your updated repo for FDS, you should be able to build the `mpi_gnu_linux_64` and `mpi_gnu_linux_64_db` typing:
 ```
