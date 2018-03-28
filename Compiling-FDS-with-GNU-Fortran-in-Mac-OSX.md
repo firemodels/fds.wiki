@@ -29,7 +29,7 @@ Then type:
 $ which mpirun
 /usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun
 ```
-should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.
+should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.  Note that if you do not see `/usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun` installed from Homebrew check that your .bash_profile is not already pointing to a different MPI distribution, possibly from an FDS bundle installation.
 
 ### Installing Intel Math Kernel Library:
 
