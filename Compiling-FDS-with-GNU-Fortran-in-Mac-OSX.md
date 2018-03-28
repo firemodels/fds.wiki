@@ -26,7 +26,7 @@ Source your ~/.bash_profile. Then typing:
 $ which mpirun
 /usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun
 ```
-should show where your open-mpi executables are located.
+should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.
 
 ### Installing Intel Math Kernel Library:
 
