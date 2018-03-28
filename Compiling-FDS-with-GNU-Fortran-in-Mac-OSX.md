@@ -1,10 +1,10 @@
 This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution and Open MPI via [Homebrew](https://brew.sh), and linking to the Intel Performance Libraries in OSX.
 
-### Installing Homebrew:
+### Installing Homebrew
 
 Navigate to the Homebrew website https://brew.sh and follow install instructions.
 
-### Installing GNU Fortran and OpenMPI using Homebrew:
+### Installing GNU Fortran and OpenMPI using Homebrew
 
 In your command window type:
 ```
@@ -31,11 +31,11 @@ $ which mpirun
 ```
 should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.  Note that if you do not see `/usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun` installed from Homebrew check that your .bash_profile is not already pointing to a different MPI distribution, possibly from an FDS bundle installation.
 
-### Installing Intel Math Kernel Library:
+### Installing Intel Math Kernel Library
 
 Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-FDS-to-Intel-Performance-Libraries-in-Linux-and-OSX) for Mac OSX users.
 
-### Compiling and running the code:
+### Compiling and running the code
 
 It is advisable to open a new terminal to ensure your `$PATH` is clean.
 
