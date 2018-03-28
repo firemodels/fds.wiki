@@ -37,7 +37,26 @@ Follow the instructions provided on this [wiki](https://github.com/firemodels/fd
 
 ### Compiling and running the code:
 
-Go to your updated repo for FDS, you should be able to build the `mpi_gnu_osx_64` and `mpi_gnu_osx_64_db` typing:
+It is advisable to open a new terminal to ensure your `$PATH` is clean.
+
+Make sure that your `mpirun` command is the one installed previously in `/usr/local/Cellar/open-mpi/3.0.0_2/bin`.
+```
+$ which mpirun
+/usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun
+```
+Also, make sure `mpifort` points to the one just installed via Homebrew.
+```
+$ mpifort -v
+Using built-in specs.
+COLLECT_GCC=/usr/local/bin/gfortran
+COLLECT_LTO_WRAPPER=/usr/local/Cellar/gcc/7.3.0_1/libexec/gcc/x86_64-apple-darwin16.7.0/7.3.0/lto-wrapper
+Target: x86_64-apple-darwin16.7.0
+Configured with: ../configure --build=x86_64-apple-darwin16.7.0 --prefix=/usr/local/Cellar/gcc/7.3.0_1 --libdir=/usr/local/Cellar/gcc/7.3.0_1/lib/gcc/7 --enable-languages=c,c++,objc,obj-c++,fortran --program-suffix=-7 --with-gmp=/usr/local/opt/gmp --with-mpfr=/usr/local/opt/mpfr --with-mpc=/usr/local/opt/libmpc --with-isl=/usr/local/opt/isl --with-system-zlib --enable-checking=release --with-pkgversion='Homebrew GCC 7.3.0_1' --with-bugurl=https://github.com/Homebrew/homebrew-core/issues --disable-nls
+Thread model: posix
+gcc version 7.3.0 (Homebrew GCC 7.3.0_1) 
+```
+
+Next, go to your updated repo for FDS. You should be able to build the `mpi_gnu_osx_64` and `mpi_gnu_osx_64_db` targets by typing, for example,
 ```
 $ cd Build/mpi_gnu_osx_64_db
 $ ./make_fds.sh
@@ -51,4 +70,4 @@ mpifort -c -m64 -O0 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fch
 -DCOMPVER_PP=\""Gnu gfortran GCC"\" -DWITH_MKL -I/opt/intel/compilers_and_libraries_2017.4.181/mac/mkl/include ../../Source/prec.f90
 ```
 
-Once compilation finishes you should be good to go. Make sure that your `mpirun` command is the one installed previously in  `/usr/local/Cellar/open-mpi/3.0.0_2/bin`.
+Once compilation finishes you should be good to go.
