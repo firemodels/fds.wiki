@@ -1,4 +1,4 @@
-### Installing Intel Math Kernel Library:
+### Installing Intel Math Kernel Library
 
 Go to the site:
 
@@ -26,7 +26,7 @@ Select the "Customize..." button. Hit "Next" and you will be prompted to the fol
 
 In this window **select** the boxes **"Cluster support for C/C++"** and **"Cluster support for Fortran"**, as shown above. This is a very important step that will give the MPI capability to the library that FDS requires. Hit "Next" and in the following window "Install". 
 
-### In Linux:
+### In Linux
 
 If you are working in Linux, once the installation is complete, go to your ~/.bashrc startup file and add the following lines:
 ```
@@ -43,7 +43,7 @@ Additions of MPI and MKL environment variables (as you just did in your ~/.bashr
 
 You can go back to instructions on compiling and running FDS with GNU Fortran in Ubuntu Linux [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Ubuntu-Linux#compiling-and-running-the-code).
 
-### In Mac OSX:
+### In Mac OSX
 
 In OSX we need to build a custom [MKL mpi wrapper](https://software.intel.com/en-us/articles/using-intel-mkl-mpi-wrapper-with-the-intel-mkl-cluster-functions). Assuming you have access to the MPI C compiler wrapper `mpicc` from your command window (you followed the instructions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX)), navigate to the following directory:
 ```
