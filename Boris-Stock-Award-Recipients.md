@@ -1,0 +1,20 @@
+The Boris Stock Award recognizes an important contribution or bug report from the FDS and Smokeview user community.  Boris is an engineer at [BFT Cognos GmbH](http://www.bft-cognos.de/).  He is renown for doing his homework and simplifying the input files he submits to the [Issues]() website.  When a bug report comes in from Boris it gets our attention.  We have confidence that he has taken the time to check his inputs and provide **only** the essential aspects of the problem.
+
+In 2010, Boris submitted such a bug report, then to the Google Code Issue Tracker.  This bug showed conclusively, and in a very simple demonstration, that FDS had a problem with conservation of thermal energy in a compartment fire scenario with OPEN vents as convective flow boundaries.  The solution to this problem became the basis for [Energy_Budget](https://github.com/firemodels/fds/tree/master/Verification/Energy_Budget) verification test series.  For this contribution (by no means his last), we give the inaugural award in his honor.
+
+## Award Recipients
+
+| Year      | Recipient             | Issue   |
+| ----------|:----------------------|:-------:|
+| 2010      | Boris Stock           | [#996](https://github.com/firemodels/fds/issues/996)   |
+| 2011      | Elizabeth Blanchard   | [#1303](https://github.com/firemodels/fds/issues/1303) |
+| 2012      | TBD                   | TBD     |
+| 2013      | Choon-Bum Choi        | [#1817](https://github.com/firemodels/fds/issues/1817) |
+| 2014      | TBD                   | TBD     |
+| 2015      | Dan Swenson           | [#2261](https://github.com/firemodels/fds/issues/2261) |
+| 2016      | Caroline Faurie       | [#3930](https://github.com/firemodels/fds/issues/3930) |
+| 2017      | Timo Korhonen         | [#5570](https://github.com/firemodels/fds/issues/5570) |
+| 2018      | TBD                   | TBD     |
+
+2018 nominees are: Bjarne Husted (OpenMPI 3.0.0 memory leak), Herbert Tau (Issue #6047)
+
