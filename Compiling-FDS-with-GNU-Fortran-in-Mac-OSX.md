@@ -33,7 +33,7 @@ should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrapper
 
 ### Installing Intel Math Kernel Library
 
-Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-FDS-to-Intel-Performance-Libraries-in-Linux-and-OSX) for Mac OSX users.
+Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-OSX) for Mac OSX users.
 
 ### Compiling and running the code
 
