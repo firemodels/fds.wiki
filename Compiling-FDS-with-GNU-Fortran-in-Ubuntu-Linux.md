@@ -54,7 +54,7 @@ $ which mpirun
 
 ### Installing Intel Math Kernel Library
 
-Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-FDS-to-Intel-Performance-Libraries-in-Linux-and-OSX) for Linux users.
+Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-OSX) for Linux users.
 
 ### Compiling and running the code
 
