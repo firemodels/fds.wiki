@@ -13,8 +13,6 @@ $ git --version
 git version 2.4.0
 ```
 To install Git for Windows go [here](https://git-scm.com/download/win). 
-If not installed already, also install [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  
-Then define the environment variable GIT_SSH to point to the location of plink.exe (usually C:\Program Files\PuTTY\plink.exe  )
 
 #### Create a GitHub account
 If you do not already have one, create a [GitHub](https://github.com/) account.
@@ -34,6 +32,8 @@ Go to the [Fire Models](https://github.com/firemodels) organization GitHub page.
 The repo you will work from is now in your space on GitHub. To get this repo to your computer you need to clone it.  There are a few ways to do this.  For example, see the "Clone to Desktop" and "Download Zip" buttons to the right side of your project page.  Here I will use the command line SSH clone.  Note that you need to have an SSH key enabled for your computer.  Under the personal profile tab on the GitHub page, go to Settings >> SSH keys and follow the instructions. On a Windows-based computer you can use the instructions found on the [Two Factor Authentication Wiki](https://github.com/firemodels/fds/wiki/Two-Factor-Authentication).
 
 Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push.
+
+If you are on a Windows machine and you would like to authenticate using SSH, then you need to define the environment variable GIT_SSH to point to the location of plink.exe (usually `C:\Program Files\PuTTY\plink.exe`). You may also want to install [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), which offers a command line environment similar to the shell available from [Git for Windows](https://git-scm.com/download/win).
 
 **IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** 
 
