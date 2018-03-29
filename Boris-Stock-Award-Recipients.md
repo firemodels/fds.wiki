@@ -10,8 +10,8 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2011      | Elizabeth Blanchard   | [#1303](https://github.com/firemodels/fds/issues/1303) |
 | 2012      | TBD                   | TBD     |
 | 2013      | Choon-Bum Choi        | [#1817](https://github.com/firemodels/fds/issues/1817) |
-| 2014      | TBD                   | TBD     |
-| 2015      | Dan Swenson           | [#2261](https://github.com/firemodels/fds/issues/2261) |
+| 2014      | Dan Swenson           | [#2261](https://github.com/firemodels/fds/issues/2261) |
+| 2015      |                       |  |
 | 2016      | Caroline Faurie       | [#3930](https://github.com/firemodels/fds/issues/3930) |
 | 2017      | Timo Korhonen         | [#5570](https://github.com/firemodels/fds/issues/5570) |
 | 2018      | TBD                   | TBD     |
