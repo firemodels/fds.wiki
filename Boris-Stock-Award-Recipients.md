@@ -1,4 +1,4 @@
-The Boris Stock Award is an informal award that recognizes an important contribution or bug report from the FDS and Smokeview user community.  It is a way to say "thanks" to our users for taking the time to critically evaluate the code and their results.
+The Boris Stock Award is an informal award that recognizes an important contribution or bug report from the FDS and Smokeview user community.  It is a way for us to say "thanks" to our users for taking the time to critically evaluate the code and their results.
 
 Boris is an engineer at [BFT Cognos GmbH](http://www.bft-cognos.de/).  He is renowned for doing his homework and simplifying the input files he submits to the [Issues]() website.  When a bug report comes in from Boris it gets our attention.  We have confidence that he has taken the time to check his inputs and provide **only** the essential aspects of the problem.
 
