@@ -12,7 +12,9 @@ Mac and Linux users will likely already have Git installed.  To confirm this, op
 $ git --version
 git version 2.4.0
 ```
-To install Git for Windows go [here](https://git-scm.com/download/win).
+To install Git for Windows go [here](https://git-scm.com/download/win). 
+If not installed already, also install [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  
+Then define the environment variable GIT_SSH to point to the location of plink.exe (usually C:\Program Files\PuTTY\plink.exe  )
 
 #### Create a GitHub account
 If you do not already have one, create a [GitHub](https://github.com/) account.
