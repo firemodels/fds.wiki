@@ -14,13 +14,13 @@
 
 * `PYRO3D` in Beta testing.
 
-* Fix temperature error at horizontal mesh refinement boundaries with STRATIFICATION.  This problem is relevant for atmospheric flow simulations with mesh refinement (coarsening) in the vertical direction.
+* Fix temperature error at horizontal mesh refinement boundaries with `STRATIFICATION`.  This problem is relevant for atmospheric flow simulations with mesh refinement (coarsening) in the vertical direction.
 
 * Ensure that `TMP_EXTERIOR` at `OPEN` boundaries is properly applied in radiation transport equation.
 
 * Make `RAMP_SPEED` functional in `WIND` simulations.
 
-* Add CTRL function types for MIN and MAX
+* Add `CTRL` function types for `MIN` and `MAX`.
 
 ## FDS 6.6.0 (Oct 31, 2017)
 
