@@ -24,7 +24,7 @@
 
 * Add `XENON` as a species to give a low conductivity gas.
 
-* On `MISC` remove `HVAC_DT` and add `HVAC_LOCAL_PRESSURE`. Setting to `FALSE` improves stability but requires that `VENT`s connected to the HVAC system lie in pressure `ZONE`s as this option no longer uses the perturbation pressure and only uses the background pressure plus any stagnation pressure (i.e. air blown at an inlet will still push air into a duct but a fire in a compartment without a `ZONE` will not. 
+* On `MISC` remove `HVAC_DT` and add `HVAC_LOCAL_PRESSURE`. Setting to `FALSE` improves stability but requires that `VENT`s connected to the HVAC system lie in pressure `ZONE`s as this option no longer uses the perturbation pressure and only uses the background pressure plus any stagnation pressure (i.e. air blown at an inlet will still push air into a duct but a fire in a compartment without a `ZONE` will not). 
 
 ## FDS 6.6.0 (Oct 31, 2017)
 
