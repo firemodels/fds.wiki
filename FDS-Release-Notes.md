@@ -2,6 +2,8 @@
 
 * `SIMULATION_MODE` replaces `RESEARCH_MODE` to control the level of physics.  For example, `SIMULATION_MODE='DNS'`, sets the code to run in direct numerical simulation model.  Other options include `'LES'` (high-fidelity, convergent LES simulations), `'VLES'` ("very large-eddy simulation" [default] for coarse-grained, practical LES calculations), and finally `'SVLES'` ("Simple VLES", makes simplifying physical assumptions, such as constant specific heat ratio, to speed calculations when appropriate).
 
+* Create look-up table for `CRITICAL_FLAME_TEMPERATURE` based on minimum extinguishing concentration (MEC) measurements in cup burner experiments with nitrogen as the diluent.
+
 * `FLUX_LIMITER` is now specified using a character string on `MISC`.  Defaults are automatically set by `SIMULATION_MODE`, as discussed in the user guide.
 
 * Create a new namelist group called `COMB` for various global combustion parameters, most of which are numerical and were previously specified on the `MISC` line. This new namelist group is intended to better organize these parameters, but will typically not be needed by most users.
