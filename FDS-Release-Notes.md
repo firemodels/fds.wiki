@@ -30,6 +30,8 @@
 
 * On `MISC` remove `HVAC_DT` and add `HVAC_LOCAL_PRESSURE`. Setting to `FALSE` improves stability but requires that `VENT`s connected to the HVAC system lie in pressure `ZONE`s as this option no longer uses the perturbation pressure and only uses the background pressure plus any stagnation pressure (i.e. air blown at an inlet will still push air into a duct but a fire in a compartment without a `ZONE` will not).
 
+* Fix bug in output values for Fractional Incapacitation Concentration (FIC) with user-defined species.
+
 ## FDS 6.6.0 (Oct 31, 2017)
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
