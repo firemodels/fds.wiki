@@ -2,7 +2,7 @@ This tutorial should help the advanced users who are interested in compiling the
 
 If you are a Debian Stretch 9.X user, you can follow the simplified instructions presented [here](https://github.com/firemodels/fds/wiki/Compile-FDS-with-GNU-Fortran-&-Open-MPI-on-Debian-Stretch) to deploy the OS provided GNU Fortran 6.3 and OpenMPI 2.0 on your system.
 
-### Installing GNU Fortran 7.2 in Debian
+### Installing GNU Fortran 7.3 in Debian
 Assuming you use Debian Stretch 9.4, in your command window type
 
 `$ sudo apt-get install software-properties-common`
@@ -23,7 +23,16 @@ Update
 
 
 ### Compiling and Installing Open MPI
+Libraries.
 
+Download the latest version of Open MPI from the site [https://www.open-mpi.org](https://www.open-mpi.org) , and unzip to a compilation folder of your choice. In my case I downloaded `openmpi-3.0.0.tar.gz` and unzipped it to:
+
+`$ tar -xvf openmpi-3.0.0.tar.gz`
+`$ cd openmpi-3.0.0`
+
+Configure Open MPI typing:
+
+`$ ./configure FC=gfortran-7 CC=gcc-7 --prefix=/shared/openmpi_64 --enable-mpirun-prefix-by-default --enable-mpi-fortran --enable-static --disable-shared`
 
 ### Installing Intel Math Kernel Library
 
