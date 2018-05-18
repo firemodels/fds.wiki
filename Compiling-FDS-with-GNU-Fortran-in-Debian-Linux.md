@@ -4,6 +4,7 @@ If you are a Debian Stretch 9.X user, you can follow the simplified instructions
 
 ### Installing GNU Fortran 7.2 in Debian
 Assuming you use Debian Stretch 9.4, in your command window type
+
 `$ sudo apt-get install software-properties-common`
 
 With your favorite text editor add at the end of the sources.list of repositories that can be found in `/etc/apt/sources.list`
@@ -12,9 +13,12 @@ With your favorite text editor add at the end of the sources.list of repositorie
 `deb-src http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu xenial main`
 
 On terminal add the following key 
+
 `$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 60C317803A41BA51845E371A1E9377A2BA9EF27F`
 Update
+
 `$ sudo apt update`
+
 `$ sudo apt install gfortran-7`
 
 
