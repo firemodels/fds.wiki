@@ -77,11 +77,13 @@ gfortran -I/usr/lib/x86_64-linux-gnu/openmpi/include -pthread -I/usr/lib/x86_64-
 
 ## Get FDS source code from GitHub
 
-Get a [specific tag/release](https://github.com/firemodels/fds/tags)
+> Cloning a specific version (git tag) is more lightweight than cloning the whole repository. [Which versions/tags are available?](https://github.com/firemodels/fds/tags)
+
+Get a specific version
 
 `$ git clone --branch FDS6.6.0 https://github.com/firemodels/fds.git`
 
-Get current master branch
+Get current master branch (whole repository)
 
 `$ git clone https://github.com/firemodels/fds.git`
 
