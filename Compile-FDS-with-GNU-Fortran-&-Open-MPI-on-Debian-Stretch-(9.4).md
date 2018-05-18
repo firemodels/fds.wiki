@@ -1,20 +1,19 @@
 # Compile FDS with GNU Fortran & Open MPI on Debian Stretch (9.4)
 
-This tutorial was created in order to address an [issue with compiling FDS on a Debian Stretch installation](https://github.com/firemodels/fds/issues/6412). For ease of use the author recommends explicitly using a compiler toolchain available from official package repositories as much as possible. 
+This tutorial was created in order to address an [issue with compiling FDS on a Debian Stretch installation](https://github.com/firemodels/fds/issues/6412). For ease of use the author recommends explicitly using a compiler toolchain available from official package repositories as much as possible.
+
+Debian Stretch GNU Fortran/Open MPI toolchain to compile and link MPI applications
+
+- [GNU Fortran 6.X](https://packages.debian.org/stretch/gfortran)
+- [Open MPI 2.X](https://packages.debian.org/en/stretch/libopenmpi-dev)
+
+> The order of installation steps is important.
 
 > [Installing Intel MKL library from APT repo](https://software.intel.com/en-us/articles/installing-intel-free-libs-and-python-apt-repo) is not covered yet, but documented in detail by linked Intel docs. The author did successfully [use these APT repos with Ubuntu Linux 14.04](https://github.com/saschagottfried/fds/blob/master/provision.sh) while investigating towards an automated approach to provision build infrastructure for continuous integration.
 
-## Debian Stretch ships with GCC 6.3
+## Install Open MPI
 
-```bash
-vagrant@debian-9:~$ gcc --version
-gcc (Debian 6.3.0-18+deb9u1) 6.3.0 20170516
-Copyright (C) 2016 Free Software Foundation, Inc.
-This is free software; see the source for copying conditions.  There is NO
-warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-```
-
-## Install `Open MPI` to support parallel execution with MPI and provide compiler wrappers used in `Makefile`
+Install package `libopenmpi-dev`.
 
 ```bash
 vagrant@debian-9:~$ sudo apt install libopenmpi-dev
@@ -36,7 +35,9 @@ update-alternatives: using /usr/bin/mpirun.openmpi to provide /usr/bin/mpirun (m
 Processing triggers for libc-bin (2.24-11+deb9u3) ...
 ```
 
-## Install `gfortran` compiler
+## Install GNU Fortran compiler
+
+Install package `gfortran`.
 
 ```bash
 vagrant@debian-9:~$ sudo apt install gfortran
@@ -52,7 +53,9 @@ update-alternatives: using /usr/bin/gfortran to provide /usr/bin/f95 (f95) in au
 update-alternatives: using /usr/bin/gfortran to provide /usr/bin/f77 (f77) in auto mode
 ```
 
-## Verify `gfortran` installation
+## Verify installation
+
+Verify `gfortran` installation.
 
 ```bash
 vagrant@debian-9:~$ gfortran --version
@@ -62,10 +65,9 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
-## Verify `mpifort` compiler wrapper
 
-`/usr/bin/mpifort` is a [compiler wrapper](https://www.open-mpi.org/doc/v3.1/man1/mpifort.1.php) used in FDS `Makefile` for the underlying GNU Fortran compiler.
-It is created by installation of either `gfortran` or `libopenmpi-dev`
+
+Verify `mpifort` compiler wrapper.
 
 ```bash
 vagrant@debian-9:~$ mpifort --version
@@ -73,10 +75,16 @@ GNU Fortran (Debian 6.3.0-18+deb9u1) 6.3.0 20170516
 Copyright (C) 2016 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
 
+`mpifort` is a [compiler wrapper](https://www.open-mpi.org/doc/v3.1/man1/mpifort.1.php) used in FDS `Makefile` for the underlying GNU Fortran compiler.
+
+```
 vagrant@debian-9:~$ mpifort --showme
 gfortran -I/usr/lib/x86_64-linux-gnu/openmpi/include -pthread -I/usr/lib/x86_64-linux-gnu/openmpi/lib -L/usr//lib -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 ```
+
+
 
 ## Get FDS source code from GitHub
 
