@@ -62,7 +62,10 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
-## Verify OMPI compiler wrapper
+## Verify `mpifort` compiler wrapper
+
+`/usr/bin/mpifort` is a [compiler wrapper](https://www.open-mpi.org/doc/v3.1/man1/mpifort.1.php) used in FDS `Makefile` for the underlying GNU Fortran compiler.
+It is created by installation of either `gfortran` or `libopenmpi-dev`
 
 ```bash
 vagrant@debian-9:~$ mpifort --version
@@ -164,4 +167,4 @@ A misconfigured compiler wrapper `mpifort` requires the following command to bui
 
 $ env OMPI_FC=gfortran-6 ./make_fds.sh
 
-> Using `OMPI_FC` we explicitly override the Fortran compiler used by compiler wrapper `/usr/bin/mpifort`. There is another compiler wrapper `mpifort.openmpi` that works as expected. Fixing this smaller issue is left to readers.
+> Using `OMPI_FC` we explicitly [override the Fortran compiler](https://www.open-mpi.org/doc/v3.1/man1/mpifort.1.php#toc9) used by compiler wrapper `/usr/bin/mpifort`. There is another compiler wrapper `mpifort.openmpi` that works as expected. Fixing this smaller issue is left to readers.
