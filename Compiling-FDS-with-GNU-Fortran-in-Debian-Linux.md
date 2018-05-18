@@ -15,6 +15,7 @@ With your favorite text editor add at the end of the sources.list of repositorie
 On terminal add the following key 
 
 `$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 60C317803A41BA51845E371A1E9377A2BA9EF27F`
+
 Update
 
 `$ sudo apt update`
@@ -30,9 +31,42 @@ Download the latest version of Open MPI from the site [https://www.open-mpi.org]
 `$ tar -xvf openmpi-3.0.0.tar.gz`
 `$ cd openmpi-3.0.0`
 
+Make sure you create `/shared/openmpi_64` directory
+
+`$ sudo mkdir /shared `
+
+`$ sudo mkdir /shared/openmpi_64`
+
+`$ sudo chmod -R 0777 /shared `
+
+`$ sudo chmod -R 0777 /shared/openmpi_64`
+
 Configure Open MPI typing:
 
 `$ ./configure FC=gfortran-7 CC=gcc-7 --prefix=/shared/openmpi_64 --enable-mpirun-prefix-by-default --enable-mpi-fortran --enable-static --disable-shared`
+
+Then make and install:
+
+`$ make -j 2`
+
+`$ sudo make install`
+
+$ sudo make install
+Your `mpifort` and `mpirun` executables will be located in `/shared/openmpi_64/bin`, and the associated libraries to link FDS to will be located in `/shared/openmpi_64/lib`. Make these directories available to your environment by adding to your `~/.bashrc` startup file:
+
+`# MPI Library:`
+
+`export MPIDIST=/shared/openmpi_64`
+
+`export PATH=$MPIDIST/bin:$PATH`
+
+`export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH`
+
+Finally, either log out and log in, or open a new terminal to apply your environment changes. Check you are locating these executables:
+
+`$ which mpirun`
+
+`/shared/openmpi_64/bin/mpirun`
 
 ### Installing Intel Math Kernel Library
 
