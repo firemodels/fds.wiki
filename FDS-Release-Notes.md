@@ -2,6 +2,8 @@
 
 * `SIMULATION_MODE` replaces `RESEARCH_MODE` to control the level of physics.  For example, `SIMULATION_MODE='DNS'`, sets the code to run in direct numerical simulation model.  Other options include `'LES'` (high-fidelity, convergent LES simulations), `'VLES'` ("very large-eddy simulation" [default] for coarse-grained, practical LES calculations), and finally `'SVLES'` ("Simple VLES", makes simplifying physical assumptions, such as constant specific heat ratio, to speed calculations when appropriate).
 
+* Create look-up table for `CRITICAL_FLAME_TEMPERATURE` based on minimum extinguishing concentration (MEC) measurements in cup burner experiments with nitrogen as the diluent.
+
 * `FLUX_LIMITER` is now specified using a character string on `MISC`.  Defaults are automatically set by `SIMULATION_MODE`, as discussed in the user guide.
 
 * Create a new namelist group called `COMB` for various global combustion parameters, most of which are numerical and were previously specified on the `MISC` line. This new namelist group is intended to better organize these parameters, but will typically not be needed by most users.
@@ -27,6 +29,8 @@
 * Add `XENON` as a species to give a low conductivity gas.
 
 * On `MISC` remove `HVAC_DT` and add `HVAC_LOCAL_PRESSURE`. Setting to `FALSE` improves stability but requires that `VENT`s connected to the HVAC system lie in pressure `ZONE`s as this option no longer uses the perturbation pressure and only uses the background pressure plus any stagnation pressure (i.e. air blown at an inlet will still push air into a duct but a fire in a compartment without a `ZONE` will not).
+
+* Fix bug in output values for Fractional Incapacitation Concentration (FIC) with user-defined species.
 
 ## FDS 6.6.0 (Oct 31, 2017)
 
