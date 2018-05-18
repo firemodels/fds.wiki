@@ -1,4 +1,4 @@
-This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran (7.2) distribution, Open MPI and linking to the Intel Performance Libraries. 
+This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran (7.3) distribution, Open MPI and linking to the Intel Performance Libraries. 
 
 If you are a Debian Stretch 9.X user, you can follow the simplified instructions presented [here](https://github.com/firemodels/fds/wiki/Compile-FDS-with-GNU-Fortran-&-Open-MPI-on-Debian-Stretch) to deploy the OS provided GNU Fortran 6.3 and OpenMPI 2.0 on your system.
 
