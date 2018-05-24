@@ -37,9 +37,9 @@ If you are on a Windows machine and you would like to authenticate using SSH, th
 
 **IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** 
 
-Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called "FireModels_fork" to hold all the Fire Models repos.
+Therefore, we recommend you create a directory to put all your forked repositories.  Below I will assume you have created a folder called `firemodels` to hold all the repos associated with the project.
 
-To clone the repo, open a terminal and cd to FireModels_fork.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
+To clone the repo, open a terminal and cd to `firemodels`.  Copy the line above the "Clone to Desktop" button in the SSH window to your clipboard.  Then in the command window type the following:
 
 ```
 $ git clone git@github.com:<username>/fds.git
@@ -61,7 +61,7 @@ $ cd fds/
 $ git branch
 * master
 ```
-What this tells you is that your local fds repo has one branch "master" and that this is the branch you are currently on (*).
+What this tells you is that your local fds repo has one branch `master` and that this is the branch you are currently on (*).
 
 Now let's look at what branches exist in your remote repo.
 ```
@@ -72,13 +72,10 @@ $ git branch -a
 ```
 remotes/origin/HEAD is a pointer to the tip of your current branch (don't worry about that for now). remotes/origin/origin is the default branch. This was the branch that was cloned to your machine.  A stable snapshot of the project can be found at the [Releases](https://github.com/firemodels/fds/releases) download page.  The latest project build status for the master branch can be found [here](https://pages.nist.gov/fds-smv/firebot_status.html).
 
-
 After cloning the repo, you can checkout the source code for a specific commit. For example, you could do
-
 ```
 $ git checkout e611aa1 Source/*.f90 Build/makefile
 ```
-
 Here e611aa1 is the abbreviated commit hash I found on the Releases page corresponding to v6.5.2. In general, it may also be necessary to checkout the makefile if major changes have been made.  To get back the original source you can checkout HEAD:
 ```
 $ git checkout HEAD Source/*.f90 Build/makefile
