@@ -2,7 +2,7 @@ A common platform for running FDS simulations is a Linux cluster which consists 
 
 There are two ways that you can use FDS on a Linux cluster. You can either download and install the pre-compiled FDS and Smokeview binaries, or you can clone the firemodels/fds repository following [these instructions](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). If you are just interested in running FDS, you probably want to do the former. If, however, you are interested in doing research, or working with the FDS developers, you should do the latter. 
 
-#### Installing the Pre-Compiled FDS and Smokeview Programs
+### Installing the Pre-Compiled FDS and Smokeview Programs
 
 1. Open a terminal session.
 
@@ -33,7 +33,7 @@ export I_MPI_SHM_LMT=shm
 ```
 Remember to log out and back in to make sure these changes take effect.
 
-##### Testing the Installation
+#### Testing the Installation
 
 To make sure that FDS has installed properly, just type
 ```
@@ -43,8 +43,7 @@ at the command prompt. You should see information about the version and date of 
 
 It is more than likely, however, that you are working on a Linux cluster, and if you just type `fds` at the command line, you will only launch a single process on the head node, which is not the way you want to use the cluster, except if you just have a short run that you want to debug or if you are developing an input file. Once you are ready to start longer jobs, you need to invoke the MPI (Message Passing Interface) functionality, which is taken up in the next section.
 
-
-##### Running with MPI (distributed memory computing)
+### Writing a PBS job control script
 
 Starting with FDS 6.6.0, the Linux version uses Intel MPI. The libraries needed to run your job are installed with the downloaded installation package.  A typical job is launched using a bash script (call it `script.pbs`, for example) like the following:
 ```
@@ -58,9 +57,13 @@ export OMP_NUM_THREADS=1
 cd /home/userid/.../
 mpiexec -np 4 /home/userid/FDS/FDS6/bin/fds job_name.fds
 ```
-The `job_name` is the base name of the input file, the `.err` and `.log` files contain what is usually spilled onto the screen when you run FDS. These files are typically created when the job is done. You can assign them to any directory you want because some Linux clusters have specific work spaces that are separate from the user directories. The parameter `nodes` indicates the name of nodes you want to use, and `ppn` is the number of processes per node. Our practice at NIST is to assign 2 MPI processes to each node because the nodes of our cluster have 2 sockets (i.e. chips), and jobs run fastest when we do not fill up the entire node. The `walltime` in this case is 2 hours. The job is typically killed after that, so choose wisely. The setting of `OMP_NUM_THREADS` is intended to overwrite any existing environment variable. For this example, we are not going to invoke OpenMP. The `cd` command changes directory to where the input file is located. 
+The `job_name` is the base name of the input file, the `.err` and `.log` files contain what is usually spilled onto the screen when you run FDS. These files are typically created when the job is done. You can assign them to any directory you want because some Linux clusters have specific work spaces that are separate from the user directories. The parameter `nodes` indicates the name of nodes you want to use, and `ppn` is the number of processes per node. Our practice at NIST is to assign 2 MPI processes to each node because the nodes of our cluster have 2 sockets (i.e. chips), and jobs run fastest when we do not fill up the entire node. The `walltime` in this case is 2 hours. The job is typically killed after that, so choose wisely. The setting of `OMP_NUM_THREADS` is intended to overwrite any existing environment variable. For this example, we are not going to invoke OpenMP. The `cd` command changes directory to where the input file is located.
 
-To submit this job, type
+If you are compiling FDS yourself, you can change the path to the executable file. The one given in the example is the one that comes with the installed version of FDS. 
+
+### Running the job
+
+Once you have written your job control script, submit the job using the command
 ```
 qsub script.pbs
 ```
@@ -73,3 +76,15 @@ Kill your job by typing
 qdel jobid
 ```
 where the `jobid` is given by the `qstat` command. There are many more options for these commands. Just do an Internet search and you'll see that many computing centers have listed them in detail. The ones listed here are the most important.
+
+### Special Topic: A script that writes the job control script
+
+At NIST, we use a bash script that is located in the fds repo called `Utilities/Scripts/qfds.sh`. This script allows you to run jobs quickly because it automatically writes and submits the PBS job control script. We change this script often, so it is best to first get a list of options:
+```
+qfds.sh -h
+```
+Next, if you want to run a job that uses 8 MPI processes, type
+```
+qfds.sh -v -p 8 job_name.fds
+```
+The `-v` option will just write out the script but not submit it. You can then see what `qfds.sh` does, and modify the script if need be. The `qfds.sh` script has been customized for our use at NIST, but it should get you close to a working job control script.
