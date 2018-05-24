@@ -1,4 +1,4 @@
-The Windows download is a WinZip Self-Extracting Zip file that by default installs FDS and Smokeview into the folder called `C:\Program Files\firemodels`, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
+The official Windows release of FDS and Smokeview can be found at the [project home page](https://pages.nist.gov/fds-smv/downloads.html). The Windows download is a WinZip Self-Extracting Zip file that by default installs FDS and Smokeview into the folder called `C:\Program Files\firemodels`, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
 
 ### Running a Single or Multiple-Mesh Job on a Single Computer
 
@@ -6,7 +6,7 @@ After installing program, the simplest way to run FDS is to just type
 ```
 fds job_name.fds
 ```
-at the command prompt. This command launches a single FDS process that will calculate one or more meshes in your simulation. This command will automatically invoke multiple cores of your computer via the OpenMP functionality built into FDS. At best, OpenMP will speed up your job by a factor of 2. For faster speed up, you need to invoke the MPI functionality, which is discussed in the next section.
+at the command prompt. This command launches a single FDS process that will read the input file `job_name.fds` and process one or more meshes in your simulation. This command will automatically invoke multiple cores of your computer via the OpenMP functionality built into FDS. At best, OpenMP will speed up your job by a factor of 2. For faster speed up, you need to invoke the MPI functionality, which is discussed in the next section.
 
 ### Running a Multiple-Mesh Job on a Single or Multiple Computers
 
