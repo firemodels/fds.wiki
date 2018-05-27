@@ -77,3 +77,9 @@ Follow the instructions provided on this [wiki](https://github.com/firemodels/fd
 
 ### Compiling and running the code
 
+Go to your updated repo for FDS, you should be able to build the `mpi_gnu_linux_64` and `mpi_gnu_linux_64_db` typing:
+
+```
+$ cd Build/mpi_gnu_linux_64
+$ ./make_fds.sh
+```
