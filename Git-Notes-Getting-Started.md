@@ -33,7 +33,7 @@ The repo you will work from is now in your space on GitHub. To get this repo to 
 
 Note that if you decide to clone using HTTPS, you will need to create a personal access token.  Go to your Settings >> Personal access tokens.  You will use this as your password when making your first push.
 
-If you are on a Windows machine and you would like to authenticate using SSH, then you need to define the environment variable GIT_SSH to point to the location the ssh client.  If you use [Git for Windows](https://git-scm.com/download/win), then follow the instructions [here](https://stackoverflow.com/questions/3431314/github-no-supported-authentication-methods-available).  You may also want to use [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), which offers a command line environment similar to the shell available from [Git for Windows](https://git-scm.com/download/win). If you use PuTTY then the client is plink.exe (usually `C:\Program Files\PuTTY\plink.exe`). 
+If you are on a Windows machine and you would like to authenticate using SSH, then you need to define the environment variable GIT_SSH to point to the location the ssh client.  If you use [Git for Windows](https://git-scm.com/download/win), then follow the instructions [here](https://stackoverflow.com/questions/3431314/github-no-supported-authentication-methods-available).  Alternatively, you may also want to use [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), which offers a similar command line environment. If you use PuTTY then the ssh client is `plink.exe` (usually `C:\Program Files\PuTTY\plink.exe`). 
 
 **IMPORTANT: Repo names cannot be changed because many relative paths are hardwired into the scripts in the project.** 
 
