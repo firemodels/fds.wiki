@@ -32,6 +32,10 @@
 
 * Fix bug in output values for Fractional Incapacitation Concentration (FIC) with user-defined species.
 
+* Fix bug when sprinklers are present along with a VENT on a boundary that burns away.
+
+* Add drift flux model for gas phase thermophoretic movement of aerosols (`THERMOPHORETIC_SETTLING` on `MISC`)
+
 ## FDS 6.6.0 (Oct 31, 2017)
 
 * Implementation of new implicit droplet evaporation scheme.  Fixes many stability issues with droplet cases.
