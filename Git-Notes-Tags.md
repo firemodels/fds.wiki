@@ -32,13 +32,13 @@ $ git push firemodels --tags
 
 If you have cloned a fresh repository, you likely will not need to worry about resetting tags.  However, if you get your repo onto a state where the tags are out-of-synch with the central repo, [https://github.com/firemodels/fds](https://github.com/firemodels/fds), you will want to follow the example below to get your tags sorted out. (Keep in mind that the example below is dated and so you will probably not see exactly the same outputs from the commands you execute.)
 
-OK, resetting tags is a pain, but it is well worth it in the long run to stay in sync with the central repo, so bear with me.  The problem with tags is that they don't just get pushed and merged and deleted like commits.  You could have your own tags in your repo that are different than the tags in the central repo.  But, presumably, we would all like to be in sync.  So, the best way to do this is for you to delete all your tags and then do a fetch from firemodels/fds-smv and you will get the new tag.
+OK, resetting tags is a pain, but it is well worth it in the long run to stay in sync with the central repo, so bear with me.  The problem with tags is that they don't just get pushed and merged and deleted like commits.  You could have your own tags in your repo that are different than the tags in the central repo.  But, presumably, we would all like to be in sync.  So, the best way to do this is for you to delete all your tags and then do a fetch from firemodels/fds and you will get the new tag.
 
-First, why are we doing this?  The rationale is that it would be nice to have a revision number very similar to the old SVN revision number.  And actually we have figured out how to do this with Git.  You get it with git describe and what it gives you is the following, supposing you have a tag "Git" at your very first git commit:
+First, why are we doing this?  The rationale is that it would be nice to have a revision number very similar to the old SVN revision number.  And actually we have figured out how to do this with Git.  You get it with git describe and what it gives you is the following, supposing you have a tag "v0" at your very first git commit:
 
-Git-331-gaf9f5f7
+v0-331-gaf9f5f7
 
-Here the "tag" is "Git".  The number 331 tells you that the commit (af9f5f7) is 331 commits past the tag Git.  The "g" at the front of the hash stands for "git" too.  The hash af9f5f7 is an abbreviation for the long SHA-1 has of that commit.
+Here the "tag" is "v0".  The number 331 tells you that the commit (af9f5f7) is 331 commits past the tag v0.  The "g" at the front of the hash stands for "git" too.  The hash af9f5f7 is an abbreviation for the long SHA-1 has of that commit.
 
 OK, now let's delete all your tags.  First, we will do your local tags.  Cd to your repo and type
 
