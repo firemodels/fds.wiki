@@ -98,7 +98,7 @@ email: training@thunderheadeng.com
 
 ### [FDS-VIM-Syntax](https://github.com/uporersith/FDS-VIM-Syntax) - A. Louie
 
-[vim](http://vimdoc.sourceforge.net/htmldoc/help.html) syntax highlighting for FDS input files. To use `fds.vim`, create a runtime directory to store the syntax file.
+[VIM](http://vimdoc.sourceforge.net/htmldoc/help.html) syntax highlighting for FDS input files. To use `fds.vim`, create a runtime directory to store the syntax file.
 ```
 $ cd ~
 $ mkdir .vim
