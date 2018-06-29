@@ -96,6 +96,29 @@ email: training@thunderheadeng.com
 
 ## Syntax Highlighting
 
+### [fds.vim](https://github.com/firemodels/Utilities/Syntax_Highlighting/fds.vim) - A. Louie
+
+[vim](http://vimdoc.sourceforge.net/htmldoc/help.html) syntax highlighting for FDS input files. To use `fds.vim`, create a runtime directory to store the syntax file.
+```
+$ cd ~
+$ mkdir .vim
+$ cd .vim
+$ mkdir syntax
+```
+Now copy `fds.vim` into the `~/.vim/syntax/` directory.
+```
+$ cp ~/Downloads/fds.vim ~/.vim/syntax/.
+```
+Next, make sure your `.vimrc` file has syntax highlighting turned on and that it points to the `fds.vim` file.
+```
+$ vi .vimrc
+syntax on
+if has("autocmd")
+  au BufNewFile,BufRead *.fds set filetype=fds
+endif
+```
+Log out and log back in to have new setting take effect.
+
 ### [SublimeFDS](https://github.com/rmcdermo/SublimeFDS) - R. McDermott
 
 [Sublime Text](https://www.sublimetext.com/) syntax highlighting for FDS input files. This syntax is based on the Sublime Fortran Namelist syntax. The main differences are that namelist groups and parameters must be valid FDS inputs to be highlighted and there is better treatment of comments.
