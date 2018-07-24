@@ -112,46 +112,9 @@ or
 $ git push origin --delete test_2809
 ```
 
-#### Running Firebot (complete)
+#### Running Firebot
 
-I have only successfully run a *complete* Firebot session from the machine `blaze.el.nist.gov`.  In the next section, we will discuss a truncated run script for only testing FDS cases, which might be sufficient for testing the pull request.  In the mean time, I assume you are on `blaze` and within your FDS-SMV repo.
-
-CD into `Utilities/Firebot` and type
-
-```
-$ nohup ./run_firebot.sh -b branchname &
-[1] 12669
-[rmcdermo@blaze Firebot]$ nohup: appending output to `nohup.out'
-```
-
-The terminal will look like it's working and won't give you a command prompt.  Go ahead and hit Enter to get back to a command prompt.  Then type the following and go to lunch.
-
-```
-$ tail -f nohup.out
-Preliminaries:
-     running in: /home/rmcdermo/GitHub/FireModels_rmcdermo/fds/Utilities/Firebot
-   FDS-SMV repo: /home/rmcdermo/GitHub/FireModels_rmcdermo/fds
-
-Cleaning
-   run directory
-Building
-   FDS
-      inspection
-```
-
-Now whenever Firebot completes various stages you will see the results in your terminal window.
-
-#### Running Firebot (skip building images and manuals)
-
-The reason the complete Firebot does not run on `burn` is that we have not figured out a way to get Smokeview to run in the background on this system.  However, as discussed below, often it is not necessary to build images and manuals when testing a pull request.  In this case, you can use the "-F" option to suppress building images and manuals.
-
-Follow the directions above but with "-F" in the argument list.
-
-```
-$ nohup ./run_firebot.sh -F -b branchname &
-[1] 12669
-[rmcdermo@blaze Firebot]$ nohup: appending output to `nohup.out'
-```
+A guide to setting up and running the FDS continuous integration program "Firebot" can be found [here](https://github.com/firemodels/bot/tree/master/Firebot).
 
 #### Manually Running FDS_Cases.sh
 
