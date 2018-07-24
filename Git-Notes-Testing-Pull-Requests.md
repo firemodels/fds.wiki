@@ -112,13 +112,13 @@ or
 $ git push origin --delete test_2809
 ```
 
-#### Running Firebot
+#### Running Firebot (complete)
 
-A guide to setting up and running the FDS continuous integration program "Firebot" can be found [here](https://github.com/firemodels/bot/tree/master/Firebot).
+A guide to setting up and running the FDS continuous integration program "Firebot" can be found [here](https://github.com/firemodels/bot/tree/master/Firebot).  Going through this procedure will take you through the whole process, including building the manuals.  However, we note that it is advisable to carry out this process on a clean repository, else you may lose untracked files in your working directories.
 
 #### Manually Running FDS_Cases.sh
 
-The list of cases in the FDS verification suite is in `Verification/FDS_Cases.sh`.  There are a few reasons why you may want to utilize this list for testing your pull request.  First, if you do your development on a machine other than `blaze` (I use `burn` or my laptop most of the time), it is a hassle to migrate your branch over to `blaze` for a full Firebot session.  Next, if your changes would pass a build, FDS run, and Matlab plot, then it should be reasonable to merge and let the full Firebot run overnight.  Last, it may be that you only want to run a subset of the cases, in which case you could comment out other cases in `FDS_Case.sh`, or modify `scripts/Run_FDS_Cases.sh` (which we will talk about next) to run your select cases.
+A light weight alternative to running the complete Firebot process is to manually run the verification cases.  The list of cases in the FDS verification suite is in `Verification/FDS_Cases.sh`.  There are a few reasons why you may want to utilize this list for testing your pull request.  First, (at the time of writing) if you do your development on a machine other than `blaze` (I use `burn` or my laptop most of the time), it is a hassle to migrate your branch over to `blaze` for a full Firebot session.  Next, if your changes would pass a build, FDS run, and Matlab plot, then it should be reasonable to merge and let the full Firebot run overnight.  Last, it may be that you only want to run a subset of the cases, in which case you could comment out other cases in `FDS_Case.sh`, or modify `scripts/Run_FDS_Cases.sh` (which we will talk about next) to run your select cases.
 
 The downside of using `Run_FDS_Cases.sh` is that there are a few things you must do manually, but these are really not too onerous.
 
@@ -142,7 +142,7 @@ $ ./make_fds.sh
 ...
 ```
 
-This will take a little longer to compile.  Notice that here we are compiling with Intel MPI ("impi").  This is the default for `qfds.sh`.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
+This will take a little longer to compile.  Notice that here we are compiling with Intel MPI ("impi").  This is the default for `Utilities/Scripts/qfds.sh` (which I alias to `qfds.sh`).  If you are using a different executable, run `qfds.sh -H` to see a list of options to `qfds.sh`.  You can change the executable with the `-e` option.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
 
 Step 2: Check queue status and launch cases.
 
