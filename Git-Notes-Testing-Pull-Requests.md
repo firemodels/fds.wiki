@@ -179,7 +179,7 @@ $ ./make_fds.sh
 ...
 ```
 
-This will take a little longer to compile.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
+This will take a little longer to compile.  Notice that here we are compiling with Intel MPI ("impi").  This is the default for `qfds.sh`.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
 
 Step 2: Check queue status and launch cases.
 
