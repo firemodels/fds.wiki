@@ -81,7 +81,7 @@ where the `jobid` is given by the `qstat` command. There are many more options f
 
 At NIST, we use a bash script that is located in the fds repo called `Utilities/Scripts/qfds.sh`. This script allows you to run jobs quickly because it automatically writes and submits the PBS job control script. We change this script often, so it is best to first get a list of options:
 ```
-qfds.sh -h
+qfds.sh -H
 ```
 Next, if you want to run a job that uses 8 MPI processes, type
 ```
