@@ -162,7 +162,7 @@ The downside of using `Run_FDS_Cases.sh` is that there are a few things you must
 Step 1: Do a clean compile of both MPI debug and MPI release versions of the code.  From the top level of the repo do
 
 ```
-$ cd Build/mpi_intel_linux_64ib_db
+$ cd Build/impi_intel_linux_64_db
 $ rm *.o *.mod
 $ ./make_fds.sh
 ...
@@ -173,7 +173,7 @@ Obviously, if the code does not compile, fix the errors and repeat.  But in debu
 Next, compile the MPI release version.  Again, from the top level do
 
 ```
-$ cd Build/mpi_intel_linux_64ib
+$ cd Build/impi_intel_linux_64
 $ rm *.o *.mod
 $ ./make_fds.sh
 ...
