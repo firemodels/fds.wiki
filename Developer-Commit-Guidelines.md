@@ -39,7 +39,7 @@ Please note, there may be times, usually close to a minor release, where we will
   * Use 3 spaces (NO TABS!) for indention of loops, IF statements, etc. (readability, portability across text editors).
   * Do not include excess white space.  You can see the spaces with an editor like [Sublime Text](http://www.sublimetext.com/) or [Atom](https://atom.io/).
   * Double space between subroutines and single space within subroutines (readability).
-  * Try to group all variables of the same `TYPE` in a single dimension statement.  For example, if you have 10 `REAL(EB)`, then put them on one line rather than 10 separate lines (reduce lines of code).
+  * Try to group all variables of the same TYPE in a single dimension statement.  For example, if you have 10 REAL(EB), then put them on one line rather than 10 separate lines (reduce lines of code).
   * Single space below major block comments (consistency in commenting).
   * Use the Makefile that is in the repository for release and debug versions. *Before committing new source: update your repository just prior to committing and compile in debug mode and make sure there are no errors or warnings*.
   * If an IF block, DO loop, or similar feature is more than a screen length of text, name the section. (helps keep track the start and end of long or complex code structures)
