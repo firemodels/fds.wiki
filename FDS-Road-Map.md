@@ -77,7 +77,7 @@ Recent large scale experiments conducted at NIST under US NRC sponsorship includ
 
 *Potential Research Topic: Reduced and full-scale experiments quantifying the mass of soot depositing onto surfaces.  Experiments should isolate the various deposition mechanisms (thermophoresis, gravitational, and turbulent) to enable independent V&V of the specific mechanisms. Priority: Medium*
 
-*Potential Research Topic: Measurement of post-flame soot size distributions from a range of fuels. Measurement of soot size distribution over time in compartment fires with and without ventilation openings.
+*Potential Research Topic: Measurement of post-flame soot size distributions from a range of fuels. Measurement of soot size distribution over time in compartment fires with and without ventilation openings. Priority: Medium*
 
 *Potential Research Topic: Algorithms for the oxidation of soot deposited onto surfaces. Priority: Medium*
 
@@ -89,23 +89,21 @@ Modeling gas phase suppression (flame extinction) is also a long term goal. FDS 
 
 Current Activities: Led by Jason Floyd of JENSEN HUGHES, we are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
 
-*Potential Research Topic: Generalize the extinction model to a Damk&ouml;hler number (Da) approach to capture effects of strain on flame extinction.  Priority: Low*
-
 *Potential Research Topic: Identify and perform simulations of full-scale or reduced-scale experiments where the fire self-extinguished or was extinguished by a diluent or suppressing agent. The results could be added to a new chapter on Suppression in the FDS Validation Guide. Priority: High.*
+
+*Potential Research Topic: Generalize the extinction model to a Damk&ouml;hler number (Da) approach to capture effects of strain on flame extinction.  Priority: Low*
 
 Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. The new lumped species approach will make possible development into these areas. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
 
 It should also be noted that _spurious re-ignition_ is currently still an issue in FDS because of the EDC combustion modeling approach where fuel instantly burns upon mixing (rates are limited by rate of turbulent mixing).  When unburnt fuel hits fresh air it will burn numerically unless the AIT parameter has been set so to a temperature above the ambient air temperature.  The current version of FDS allows for a small "pilot" zone near a fuel surface where AIT can be set to 0 K (default) and AIT can be set higher elsewhere to prevent spurious re-ignition.  This feature is obviously an *ad hoc* approach that is nevertheless practically necessary.
+
+*Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaking by practicing engineers. Priority: Medium to High*
 
 *Potential Research Topic: Algorithms for the re-ignition of combustible gases that have undergone extinction.  Currently, FDS will burn fuel if it encounters sufficient oxygen whether or not some form of ignition source is present.  Priority: Medium.*
 
 *Potential Research Topic: Modeling backdraft experiments, noting that FDS currently lacks certain necessary physical mechanisms that would need to be developed in cooperation with us. Priority: Medium.*
 
 *Potential Research Topic: Treatment of turbulence/chemistry/radiation interactions. Some potential approaches include: off-line tabulation of reduced-dimensional models, e.g. LEM (linear eddy model), prescribed PDF (probability density function), and direct quadrature method of moments (DQMOM). Note that a simple version of DQMOM is currently implemented in FDS 6.  Improvements in this area would be in modeling the subgrid scalar variance (algebraic or transport equation) and using this as a quadrature constraint to set a cell's initial state of mixing.  How important is this issue in fire calculations (especially for CO and soot formation)?  And how can these methods be incorporated in FDS in a tractable way (see Obey the Speed Limit above). Priority: Low to Medium, depending on how well it can be shown that any of these techniques or methods improves the current, default operation of FDS.* 
-
-*Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaking by practicing engineers.*
-
-
 
 ## Pyrolysis and the Solid Phase
 
@@ -131,10 +129,9 @@ In addition to material properties, the problem of two-way coupling between the 
 
 Code development in the areas of spray dynamics, spray heat transfer, and other areas related to dispersed second phases has been modest in comparison to the gas and solid phase efforts. Future areas of work include improved tracking of droplets and particles, improved radiative heat transfer to and from droplets and particles, and improved interaction between droplets and particles and the gas phase. These area would encompass the ability to have combusting particles (fire brands) and to better account for surface wetting, surface suppression, and surface penetration by droplets.
 
-*Potential Research Topic: Simulate standard ADD (Actual Delivered Density) and RDD (Required Delivered Density) sprinkler approval tests. Add to FDS Validation Guide chapter on Suppression. Priority: Medium.*
-
 *Potential Research Topic: Overhaul and simplify the droplet evaporation algorithm in the source code file `part.f90`. Currently, the heat and mass transfer is calculated droplet by droplet, but it would be more effective to process the droplets en masse rather than one by one. We need to also check the validity of the Claussius-Clapeyron evaporation model at temperatures ranging from ambient to flame. Priority: High.*
 
+*Potential Research Topic: Simulate standard ADD (Actual Delivered Density) and RDD (Required Delivered Density) sprinkler approval tests. Add to FDS Validation Guide chapter on Suppression. Priority: Medium.*
 
 *Potential Research Topic: Improve modeling of dense water spray. Currently, water droplets do not interact each other. Priority: Medium.*
 
@@ -182,13 +179,11 @@ FDS is written in Fortran 2003. Both OpenMP and MPI are implemented in a single 
 
 The International Forum of Fire Research Directors (FORUM) has identified  the ability to determine the relationship between aspects of a buildings design and the safety of building occupants as one of the top five research priorities.  For whole building analysis, environmental control systems are a major contributor to the movement of toxic combustion products through a building.  FDS 6 will be released with a first generation HVAC model as a first step in assessing the impact of HVAC systems on smoke movement.  Further development will be needed to account for control system behavior, transport delay of species, combustion within HVAC systems, deposition of aerosols, and to support modeling of in-duct, fire detection systems.
 
+*Potential Research Topic: Improved stability of the coupling between the HVAC solver and the FDS pressure solver Priority: High.*
+
 *Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks, accounting for transport delays and mass storage in ducts. Priority: Medium.*
 
-*Potential Research Topic: Algorithms for heat transfer along ducts. This would include cases where the ducts are not exposed to the FDS domain and cases where ducts can exchange heat with the gas phase.
-
-*Potential Research Topic: Improved stability of the coupling between the HVAC solver and the FDS pressure solver.
-
-*Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks.*
+*Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks. Priority: Low*
 
 
 ## Fire Toxicity
