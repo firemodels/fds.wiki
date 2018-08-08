@@ -73,10 +73,11 @@ The FDS Validation Guide contains examples of fire scenarios that include a two-
 
 ## Smoke Transport
 
-Recent large scale experiments conducted at NIST under US NRC sponsorship included measurements of smoke concentration that were substantially lower than predictions of both FDS and CFAST, the NIST zone fire model (US NRC, NUREG-1824). A possible explanation has been suggested by researchers at Hughes Associates, who have noted that significant amounts of smoke can be deposited on walls, an effect that is usually neglected by fire models. Starting in FDS 6, there is an optional soot deposition model implemented by Jason Floyd and Kris Overholt that uses empirical correlations to predict the rate of soot deposition onto walls.
-
+Recent large scale experiments conducted at NIST under US NRC sponsorship included measurements of smoke concentration that were substantially lower than predictions of both FDS and CFAST, the NIST zone fire model (US NRC, NUREG-1824). A possible explanation has been suggested by researchers at JENSEN HUGHES, who have noted that significant amounts of smoke can be deposited on walls, an effect that is usually neglected by fire models. Starting in FDS 6, there is an optional soot deposition model implemented by Jason Floyd and Kris Overholt that uses empirical correlations to predict the rate of soot deposition onto walls as well as an optional model to predict the agglomeration of soot over time.
 
 *Potential Research Topic: Reduced and full-scale experiments quantifying the mass of soot depositing onto surfaces.  Experiments should isolate the various deposition mechanisms (thermophoresis, gravitational, and turbulent) to enable independent V&V of the specific mechanisms. Priority: Medium*
+
+*Potential Research Topic: Measurement of post-flame soot size distributions from a range of fuels. Measurement of soot size distribution over time in compartment fires with and without ventilation openings.
 
 *Potential Research Topic: Algorithms for the oxidation of soot deposited onto surfaces. Priority: Medium*
 
@@ -86,7 +87,7 @@ Recent large scale experiments conducted at NIST under US NRC sponsorship includ
 
 Modeling gas phase suppression (flame extinction) is also a long term goal. FDS 5 has a simple, empirically based model of flame extinction based on the concept of the _lower oxygen limit_ applied locally, grid cell by grid cell. Also available is the same concept for the fuel stream using the _lower flammability limit_ Validation work is on-going to test the simple model, and it is planned to also look at gaseous suppression agents and water mist.
 
-Current Activities: Led by Jason Floyd of Jensen Hughes Associates, we are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
+Current Activities: Led by Jason Floyd of JENSEN HUGHES, we are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
 
 *Potential Research Topic: Generalize the extinction model to a Damk&ouml;hler number (Da) approach to capture effects of strain on flame extinction.  Priority: Low*
 
