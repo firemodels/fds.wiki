@@ -39,7 +39,7 @@ Along with developmental flexibility is the broad applicability of FDS. Proposed
 
 ## No Limited Access Highways
 
-One reason for the success of FDS is the ability for a fire protection engineer with modest training to use FDS for traditional applications such as smoke control, detector layout, etc. While there are and always will be applications that require a high level of knowledge of FDS, its numerics, and the physics and chemistry behind fire, the developers do not wish that for traditional applications. Changes to the code that would make it difficult for a typical user to use for traditional applications are not desired.
+One reason for the success of FDS is the ability for a fire protection engineer with modest training to use FDS for traditional applications such as smoke control, detector layout, etc. While there are and always will be applications that require a high level of knowledge of FDS, its numerics, and the physics and chemistry behind fire, the developers do not wish that for traditional applications. Changes to the code that would make it difficult for a typical user to use FDS for traditional applications are not desired.
 
 # The Road Ahead
 
@@ -127,13 +127,15 @@ In addition to material properties, the problem of two-way coupling between the 
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
-Code development in the areas of spray dynamics, spray heat transfer, and other areas related to dispersed second phases has been modest in comparison to the gas and solid phase efforts. Future areas of work include improved tracking of droplets and particles, improved radiative heat transfer to and from droplets and particles, and improved interaction between droplets and particles and the gas phase. These area would encompass the ability to have combusting particles (fire brands) and to better account for surface wetting, surface suppression, and surface penetration by droplets.
+Code development in the areas of spray dynamics, spray heat transfer, and other areas related to dispersed second phases has been modest in comparison to the gas and solid phase efforts. Future areas of work include improved tracking of droplets and particles, improved radiative heat transfer to and from droplets and particles, and improved interaction between droplets and particles and the gas phase and solid phase. These areas would encompass the ability to have combusting particles (fire brands) and to better account for surface wetting, surface suppression, and surface penetration by droplets.
 
-*Potential Research Topic: Overhaul and simplify the droplet evaporation algorithm in the source code file `part.f90`. Currently, the heat and mass transfer is calculated droplet by droplet, but it would be more effective to process the droplets en masse rather than one by one. We need to also check the validity of the Claussius-Clapeyron evaporation model at temperatures ranging from ambient to flame. Priority: High.*
+*Potential Research Topic: Validation of droplet evaporation rates at temperatures ranging from ambient to flame. Priority: High.*
 
 *Potential Research Topic: Simulate standard ADD (Actual Delivered Density) and RDD (Required Delivered Density) sprinkler approval tests. Add to FDS Validation Guide chapter on Suppression. Priority: Medium.*
 
 *Potential Research Topic: Improve modeling of dense water spray. Currently, water droplets do not interact each other. Priority: Medium.*
+
+*Potential Research Topic: Computationally efficient methods to model droplet and film flow over solids.*
 
 
 ## Complex Geometry
@@ -177,7 +179,7 @@ FDS is written in Fortran 2003. Both OpenMP and MPI are implemented in a single 
 
 ## Building Systems
 
-The International Forum of Fire Research Directors (FORUM) has identified  the ability to determine the relationship between aspects of a buildings design and the safety of building occupants as one of the top five research priorities.  For whole building analysis, environmental control systems are a major contributor to the movement of toxic combustion products through a building.  FDS 6 will be released with a first generation HVAC model as a first step in assessing the impact of HVAC systems on smoke movement.  Further development will be needed to account for control system behavior, transport delay of species, combustion within HVAC systems, deposition of aerosols, and to support modeling of in-duct, fire detection systems.
+The International Forum of Fire Research Directors (FORUM) has identified  the ability to determine the relationship between aspects of a buildings design and the safety of building occupants as one of the top five research priorities.  For whole building analysis, environmental control systems are a major contributor to the movement of toxic combustion products through a building.  FDS 6 was released with a first generation HVAC model as a first step in assessing the impact of HVAC systems on smoke movement.  Further development will be needed to account for control system behavior, transport delay of species, combustion within HVAC systems, deposition of aerosols, and to support modeling of in-duct, fire detection systems.
 
 *Potential Research Topic: Improved stability of the coupling between the HVAC solver and the FDS pressure solver Priority: High.*
 
