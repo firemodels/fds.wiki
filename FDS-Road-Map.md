@@ -184,6 +184,10 @@ The International Forum of Fire Research Directors (FORUM) has identified  the a
 
 *Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks, accounting for transport delays and mass storage in ducts. Priority: Medium.*
 
+*Potential Research Topic: Algorithms for heat transfer along ducts. This would include cases where the ducts are not exposed to the FDS domain and cases where ducts can exchange heat with the gas phase.
+
+*Potential Research Topic: Improved stability of the coupling between the HVAC solver and the FDS pressure solver.
+
 *Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks.*
 
 
