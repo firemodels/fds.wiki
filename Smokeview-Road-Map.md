@@ -65,5 +65,3 @@ The continual availability of more powerful computers allows one to simulate fir
   * Design data structures displaying geometries in the form of immersed objects and algorithms for displaying data on these objects.
 
   * Investigate methods for using the video card to perform scientific computations.  The computational power of the video card is already  being exploited by Smokeview to perform simple smoke computations.  It will need to be exploited even more in order to make the proposed fire coloring and smoke lighting computations practical.  Techniques are being investigated for performing the computations needed to implement the more realistic fire and smoke computations discussed earlier.
-
-  * Investigate alternative methods for implementing a graphical user interfaces (GUI) for Smokeview. Smokeview uses GLUT for implementing a simple user interface.  GLUT was not intended for developing user interfaces as complex as what Smokeview requires.  Alternatives for implementing user interfaces will be investigated.
