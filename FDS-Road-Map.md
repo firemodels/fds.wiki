@@ -111,8 +111,6 @@ Simo Hostikka of VTT, Finland, developed the basic framework for describing heat
 
 The major hurdle in this area is still the availability of material property data. After 30 years of model evolution, there is now a fairly broad consensus on the basic approach for modeling solids within a fire model, but there remains the major hurdle of measuring the necessary material properties. 
 
-*Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates. (Has been tried, but turns out to be difficult.)*
-
 In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.  Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.
 
 *Potential Research Topic: Model flame upward flame spread for well-characterized materials (e.g., PMMA). Priority: High*
@@ -125,7 +123,11 @@ In addition to material properties, the problem of two-way coupling between the 
 
 The capability to predict liquid pool burning rates has been based on the use of the solid pyrolysis solver for 1-D heat conduction and simple models for the pool surface evaporation. Early versions of the evaporation routine were based on equilibrium gas pressure, but since FDS 6, a mass transfer number approach has been used.
 
-An important aspect of predicting the tempererature of liquid layers (or transparent solids) is the calculation of internal radiation. Recent works have shown that it is very difficult to specify a single mean absorption coefficient that would yield good predictions of radiation absorption both near-the-surface and deeper in the pool. Implementation of Full-Spectrum K-distribution method for the internal 1D radiation is being implemented.
+An important aspect of predicting the tempererature of liquid layers (or transparent solids) is the calculation of internal radiation. Recent works have shown that it is very difficult to specify a single mean absorption coefficient that would yield good predictions of radiation absorption both near-the-surface and deeper in the pool. Implementation of Full-Spectrum K-distribution (FSK) method for the internal 1D radiation is being implemented.
+
+*Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates. (Has been tried, but turns out to be difficult.)*
+
+*Potential Research Topic: Use of FSK method requires a tool compute the k-values and integration quandrature weights from spectral data. Generation of such model parameters from a spectral data will require simple and well-documented support programs that travel and are maintained within the FDS repository.*
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
