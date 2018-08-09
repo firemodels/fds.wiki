@@ -43,7 +43,7 @@ One reason for the success of FDS is the ability for a fire protection engineer 
 
 # The Road Ahead
 
-## Transport Equations
+## Transport Equations in gas phase
 
 The core mass, momentum and energy transport algorithms within FDS are fairly robust and efficient, but up until the introduction of FDS 6, these algorithms exhibited over-shoots and under-shoots of scalar quantities in regions of steep gradients, a condition common to second order accurate finite-difference schemes. A new TVD (Total Variation Diminishing) transport algorithm for the density and species mass fractions has been implemented in FDS 6. The algorithm includes several different types of flux-limiting finite difference schemes that eliminate the excessive over and under-shooting in regions of steep gradients. One drawback of the new schemes, however, are that they require more CPU time per time step, and efforts are on-going for reducing the cost. 
 
@@ -111,11 +111,7 @@ Simo Hostikka of VTT, Finland, developed the basic framework for describing heat
 
 The major hurdle in this area is still the availability of material property data. After 30 years of model evolution, there is now a fairly broad consensus on the basic approach for modeling solids within a fire model, but there remains the major hurdle of measuring the necessary material properties. 
 
-*Potential Research Topics: With an eye to the emerging trend of standardizing the measurement and interpretation of solid phase thermo-physical properties, demonstrate that we can, or cannot, model the decomposition and burning of various solids and liquids. For classes of solids that do not seem amenable to standardized measurement methods, suggest alternatives and demonstrate practicality and effectiveness. Priority: High.*
-
-*Potential Research Topic: Create FDS models of standard or common non-standard test methods for the purposes of pyrolysis model validation and parameter estimation. Priority: High.*
-
-*Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates.*
+*Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates. (Has been tried, but turns out to be difficult.)*
 
 In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.  Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.
 
@@ -124,6 +120,12 @@ In addition to material properties, the problem of two-way coupling between the 
 *Potential Research Topic: Model flame lateral flame spread for well-characterized materials (e.g., PMMA). Priority: Medium*
 
 *Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer. Priority: High*
+
+## Liquid Pool Evaporation
+
+The capability to predict liquid pool burning rates has been based on the use of the solid pyrolysis solver for 1-D heat conduction and simple models for the pool surface evaporation. Early versions of the evaporation routine were based on equilibrium gas pressure, but since FDS 6, a mass transfer number approach has been used.
+
+An important aspect of predicting the tempererature of liquid layers (or transparent solids) is the calculation of internal radiation. Recent works have shown that it is very difficult to specify a single mean absorption coefficient that would yield good predictions of radiation absorption both near-the-surface and deeper in the pool. Implementation of Full-Spectrum K-distribution method for the internal 1D radiation is being implemented.
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
@@ -159,15 +161,17 @@ In the 2006 workshop of The International Forum of Fire Research Directors (FORU
 
 FDS version 1 used heat emitting particles to represent a fire.  Radiation transport consisted of Monte-Carlo ray tracing from the particles to surfaces, essentially painting the radiative fraction of the fire on surfaces.  Hot surfaces and hot gas layers were not emitters.
 
-Early in the development of FDS 2 it was recognized that FDS was being used for conditions where the participation of surfaces and gases was important, and thus, a new radiation model was needed.  The model that was eventually developed consisted of using _RadCal_ (added by Jason Floyd while a NIST post-doc) to generate look-up tables of absorptivity and a Finite Volume Method radiation transport model (developed by Simo Hostikka of VTT).  This approach consumes around 20% of the computational time and for the simpler versions of the combustion model generally performs well.  
+Early in the development of FDS 2 it was recognized that FDS was being used for conditions where the participation of surfaces and gases was important, and thus, a new radiation model was needed.  The model that was eventually developed consisted of using _RadCal_ (added by Jason Floyd while a NIST post-doc) to generate look-up tables of absorption coefficients and a Finite Volume Method radiation transport model (developed by Simo Hostikka of VTT).  This approach consumes around 20% of the computational time and for the simpler versions of the combustion model generally performs well.  The original implementation generated look-up tables for mixtures, and the absorption coefficient values were sought using the local mixture fraction. Generalizing the mixture fraction model into the lumped species method required simplification in the tabulation. In FDS 6, the different gas contributions are added up by simple superposition. 
 
 Ideally, we would prefer to compute absorptivity during the actual simulation rather than attempting to use look-up tables which do not readily support the needs of the more complex combustion models being developed.  However, current validation efforts indicate that errors resulting from the use of the look-up tables are not large (indeed it is not clear if the errors are any larger than those in the experimental data we use for validation) so any new approach to generating absorptivities or radiation source terms should not consume significantly more time than currently used by the radiation transport.  For example, _RadCal_ could be called for each grid cell each time radiation transport is computed, but that would consume a tremendous quantity of resources. 
 
-One particular challenge of using the gray gas approximation is the need to specify a characteristic path length of radiation. The path length is an important parameter for gases with strongly non-uniform absorption spectra, such as water vapor. If the scenario includes many different geometrical length scales (such as a tunnel), defining a single value for the path length becomes cumbersome.
+One particular challenge of using the gray gas approximation is the need to specify a characteristic path length of radiation. The path length is an important parameter for gases with strongly non-uniform absorption spectra, such as water vapor. If the scenario includes many different geometrical length scales (such as a tunnel), defining a single value for the path length becomes cumbersome. Methods that avoid the use of path length are currently being investigated, including the Full-spectrum k-distribution method. Such methods should enable resolving the spectral content of the radiation with a relatively low cost, but the feasibility for FDS remains to be shown.
 
 *Potential Research Topic: Examine the means to reduce the ray-effect.*
 
 *Potential Research Topic: Determine a better way to define the radiation length scale or another way to calculate the 'path-mean' absorption coefficients from the narrow-band data.*
+
+*Potential Research Topic: Implementation of alternative methods for participating medium, including the k-distribution methods and WSGG methods.*
 
 
 ## High Performance Computing
