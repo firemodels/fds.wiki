@@ -50,13 +50,25 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    ```
    $ sbatch job_name_script.sh
    ```
-   If you are running the FDS verification suite, go to fds/Verification/scripts and run
+7. To run the FDS verification suite, go to fds/Verification/scripts and run
    ```
    $  export SLURM_MEMPERCPU=4000
-   $ ./Run_FDS_Cases.sh -J -q serial -r SLURM -w 00:60:00
+   $ ./Run_FDS_Cases.sh -J -q serial -r SLURM -w 03:30:00
    ```
-   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 60 min.
+   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 3 h 30 min.
 
-
-
-7. Download the results on your local workstation using sftp or, if working on Windows, use Win-SSHFS program to mount a drive to your work `$WRKDIR` folder (host=taito.csc.fi, Directory=/wrk/you_username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC.
+   Then create Smokeview images by running
+   ```
+   $  ./Make_FDS_Pictures.sh -p ~/bin -X 
+   ```
+8. Copy the results on your local workstation using 
+   * SFTP 
+   * Win-SSHFS (ver 1.6.0 was found to work) program that mounts a drive to e.g. your work `$WRKDIR` folder (host=taito.csc.fi, Directory=/wrk/you_username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC, but it is quite slow.
+   * rsync command:
+   ```
+   $ cd fds/Manuals
+   $ rsync -rltvzu -e ssh username@taito.csc.fi:~/appl_taito/Firemodels_Fork/fds/Manuals/ .
+   $ cd ../Verification
+   $ rsync -rltvzu -e ssh username@taito.csc.fi:~/appl_taito/Firemodels_Fork/fds/Verification/ .
+   ```
+   On Windows, `rsync` -command can be found as a part of the cygwin package.
