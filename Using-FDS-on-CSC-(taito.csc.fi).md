@@ -71,7 +71,7 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    * rsync (Found at least in cygwin)
    ```
    $ cd fds/Manuals
-   $ rsync -rltvzu -e ssh username@taito.csc.fi:~/appl_taito/Firemodels_Fork/fds/Manuals/ .
+   $ rsync -rltvzu -e ssh username@taito.csc.fi:~/work/DONOTREMOVE/Firemodels_Fork/fds/Manuals/ .
    $ cd ../Verification
-   $ rsync -rltvzu -e ssh username@taito.csc.fi:~/appl_taito/Firemodels_Fork/fds/Verification/ .
+   $ rsync -rltvzu --include '*/*.csv' --include '*/*.txt' --exclude '*/*.*' -e ssh username@taito.csc.fi:~/work/DONOTREMOVE/Firemodels_Fork/fds/Verification/ .
    ```
