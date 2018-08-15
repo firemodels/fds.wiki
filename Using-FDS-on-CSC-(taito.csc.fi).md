@@ -45,6 +45,7 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    ```
    sacct -o reqmem,maxrss -j $SLURM_JOBID
    ``` 
+   Another way to collect information about job is to add `seff` command.
 
 6. Run the job by submitting the script:
    ```
@@ -55,7 +56,10 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    $  export SLURM_MEMPERCPU=4000
    $ ./Run_FDS_Cases.sh -J -q serial -r SLURM -w 03:30:00
    ```
-   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 3 h 30 min.
+   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 3 h 30 min. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
+   ```
+   sacct -o maxrss -S YYYY-MM-DD --units=G | grep '3...G'
+   ``` 
 
    Then create Smokeview images by running
    ```
