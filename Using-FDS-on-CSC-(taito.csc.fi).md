@@ -51,7 +51,7 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    ```
    $ sbatch job_name_script.sh
    ```
-7. To run the FDS verification suite, go to fds/Verification/scripts and run
+7. To run the **FDS verification suite**, go to fds/Verification/scripts and run
    ```
    $  export SLURM_MEMPERCPU=4000
    $ ./Run_FDS_Cases.sh -J -q serial -r SLURM -w 03:30:00
@@ -65,9 +65,9 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    ```
    $  ./Make_FDS_Pictures.sh -p ~/bin -X 
    ```
-8. Copy the results on your local workstation using 
-   * SFTP 
-   * Win-SSHFS (ver 1.6.0 was found to work) program that mounts a drive to e.g. your work `$WRKDIR` folder (host=taito.csc.fi, Directory=/wrk/you_username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC, but it is quite slow.
+   Copy the results on your local workstation using 
+   * SFTP,
+   * Win-SSHFS (ver 1.6.0 was found to work) program that mounts a drive to e.g. your work `$WRKDIR` folder (host=taito.csc.fi, Directory=/wrk/you_username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC, but it is quite slow, or
    * rsync (Found at least in cygwin)
    ```
    $ cd fds/Manuals
