@@ -36,10 +36,10 @@ These notes provide basic information about using FDS on `taito.csc.fi`, one of 
    #SBATCH --cpus-per-task=3
    export KMP_AFFINITY=compact
    export OMP_NUM_THREADS=3
-   srun $USERAPPL/fds-smv/FDS_Compilation/impi_intel_linux_64/fds_impi_intel_linux_64 job_name.fds
+   srun $WRKDIR/DONOTREMOVE/Firemodels_Fork/fds/Build/impi_intel_linux_64/fds_impi_intel_linux_64 job_name.fds
 
    ```
-   This script allocates 18 tasks (18 mesh) and three OpenMP threads for each task. It allows up to 15 tasks per node, i.e. up to 5 meshes would be assigned into one node. The `-t` sets the required walltime, and you will be told immediately upon submitting the script if a time is not allowed.  Taito has two types of nodes: those with 16 cores, and those with 24 cores. 
+   This script allocates 18 tasks (18 mesh) and three OpenMP threads for each task. It allows up to processes per node, i.e. up to 5 meshes with 3 threads for each would be assigned into one node. The `-t` sets the required walltime, and you will be told immediately upon submitting the script if a time is not allowed.  Taito has two types of nodes: those with 16 cores, and those with 24 cores. 
 
    Add the following command to the end of job_name_script.sh to print out the maximum memory requirement during the job:
    ```
