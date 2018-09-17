@@ -32,7 +32,7 @@ Plug-in for AutoCAD to use FDS. Converts geometry and starts calculation. You ca
 
 _step2fds_ is a collection of scripts and programs that reads step files, and converts the contained B-splines to FDS input file format.
 
-## Third-party Calculation Tools
+## Calculation Tools
 
 ### [PROPTI](https://github.com/FireDynamics/propti) - T. Hehnen, L. Arnold, P. Lauer, A. Vinayak, C. Trettin
 
