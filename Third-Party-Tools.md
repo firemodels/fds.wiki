@@ -34,6 +34,10 @@ _step2fds_ is a collection of scripts and programs that reads step files, and co
 
 ## Third-party Calculation Tools
 
+### [PROPTI](https://github.com/FireDynamics/propti) - T. Hehnen, L. Arnold, P. Lauer, A. Vinayak, C. Trettin
+
+Inverse modeling framework, which handles communication between algorithms and simulation models.
+
 ### [FDS MESH Size Calculator](https://www.sbenkorichi.com/calculators/) - S. Benkorichi
 
 Originally developed by Kris Overholt and now maintained by Salah Benkorichi, this free, online tool allows a user to easily generate a MESH line for input into FDS. It finds the optimal (Poisson-friendly) MESH division numbers and returns a complete mesh line to be pasted into an FDS input file. It works by calculating cell sizes of different resolutions that will accurately resolve your fire simulation based on the total heat release rate.
