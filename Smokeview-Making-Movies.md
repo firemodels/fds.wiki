@@ -20,7 +20,9 @@ where 10 is the framerate and 5000k is the bitrate .  Once you have created the 
 
 ![movie dialog box](https://github.com/firemodels/fds/wiki/images/movie_dialog.png)
 
-Smokeview can also generate an animation in _360_ format.  
+Smokeview can also generate an animation in _360_ format.  This format allows you
+to change your point of view as you view the animation.  To generate a 360 animation
+select 
 
 [360 video examples](https://drive.google.com/drive/folders/0B-W-dkXwdHWNd3dzZEZza2ZQZUU?usp=sharing)
 
