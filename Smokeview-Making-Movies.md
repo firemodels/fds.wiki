@@ -22,7 +22,8 @@ where 10 is the framerate and 5000k is the bitrate .  Once you have created the 
 
 Smokeview can also generate an animation in _360_ format.  This format allows you
 to change your point of view as you view the animation.  To generate a 360 animation
-select the 360 option in the render dialog box the click on the Start rendering button:
+select the 360 option in the render dialog box the click on the Start rendering button
+then generate an animation as before.
 
 ![render dialog box](https://github.com/firemodels/fds/wiki/images/render_dialog.png)
 
