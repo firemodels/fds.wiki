@@ -1,3 +1,14 @@
+## FDS 6.7.1 (December, 2018)
+
+* Allow spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
+
+* Allow combination of spatial and temporal statistics with the parameters `SPATIAL_STATISTIC` and `TEMPORAL_STATISTIC`. Deprecate the parameter `STATISTICS` on the `DEVC` line.
+
+* Add a method of extrapolating a temporal max or min to longer time periods. In other words, you can estimate the min or max value of a longer simulation using a statistical (Gumbel) method.
+
+* Fix bug in solid phase 1-D heat transfer routine when temperature-dependent properties are used. 
+
+
 ## FDS 6.7.0 (June 20, 2018)
 
 * `SIMULATION_MODE` replaces `RESEARCH_MODE` to control the level of physics.  For example, `SIMULATION_MODE='DNS'`, sets the code to run in direct numerical simulation model.  Other options include `'LES'` (high-fidelity, convergent LES simulations), `'VLES'` ("very large-eddy simulation" [default] for coarse-grained, practical LES calculations), and finally `'SVLES'` ("Simple VLES", makes simplifying physical assumptions, such as constant specific heat ratio, to speed calculations when appropriate).
