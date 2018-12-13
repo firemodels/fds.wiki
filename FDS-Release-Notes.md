@@ -1,4 +1,4 @@
-## FDS 6.7.1 (December, 2018)
+## FDS 6.7.1 (Planned January, 2019)
 
 * Allow spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
 
