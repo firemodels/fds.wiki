@@ -1,5 +1,7 @@
 ## FDS 6.7.1 (Planned December, 2018)
 
+* DEVC span mesh boundaries
+
 * MOVE namelist
 
 * Allow spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
