@@ -1,5 +1,7 @@
 ## FDS 6.7.1 (Planned December, 2018)
 
+* MOVE namelist
+
 * Allow spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
 
 * Allow combination of spatial and temporal statistics with the parameters `SPATIAL_STATISTIC` and `TEMPORAL_STATISTIC`. Deprecate the parameter `STATISTICS` on the `DEVC` line.
