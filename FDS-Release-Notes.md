@@ -1,10 +1,6 @@
 ## FDS 6.7.1 (Planned December, 2018)
 
-* DEVC span mesh boundaries
-
-* MOVE namelist
-
-* Allow spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
+* Allow `DEVC` spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
 
 * Allow combination of spatial and temporal statistics with the parameters `SPATIAL_STATISTIC` and `TEMPORAL_STATISTIC`. Deprecate the parameter `STATISTICS` on the `DEVC` line.
 
@@ -12,15 +8,15 @@
 
 * Fix bug in solid phase 1-D heat transfer routine when temperature-dependent properties are used. 
 
-* SPATIAL_STATISTIC='AREA' added for gas phase
+* `SPATIAL_STATISTIC='AREA'` added for gas phase
 
 * Fix bug for flow loss in an ambient duct node.
 
-* Add ABSOLUTE PRESSURE and DISSIPATION RATE devices
+* Add `'ABSOLUTE PRESSURE'` and `'DISSIPATION RATE'` devices
 
-* Fix bug when multiple MATL are burning on a SURF
+* Fix bug when multiple `MATL` are burning on a `SURF`
 
-* Add ABS math control function
+* Add `'ABS'` math control function
 
 * Add deposition and agglomeration documentation to guides.
 
