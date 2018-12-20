@@ -6,6 +6,8 @@
 
 * Add a method of extrapolating a temporal max or min to longer time periods. In other words, you can estimate the min or max value of a longer simulation using a statistical (Gumbel) method.
 
+* Modify `'EXTINCTION 1'` such that for large grid cells (like 5 cm and up) extinction does not occur if the bulk cell temperature is greater than approximately 600 C. The exact value depends on the size of the cell.
+
 * Fix bug in solid phase 1-D heat transfer routine when temperature-dependent properties are used. 
 
 * `SPATIAL_STATISTIC='AREA'` added for gas phase
