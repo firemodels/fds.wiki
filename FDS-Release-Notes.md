@@ -1,4 +1,4 @@
-## FDS 6.7.1 (December 18, 2018)
+## FDS 6.7.1 (In preparation)
 
 * Allow `DEVC` spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
 
@@ -8,7 +8,7 @@
 
 * Modify `'EXTINCTION 1'` such that for large grid cells (like 5 cm and up) extinction does not occur if the bulk cell temperature is greater than approximately 600 C. The exact value depends on the size of the cell.
 
-* Fix bug in solid phase 1-D heat transfer routine when temperature-dependent properties are used. 
+* Fix bug in solid phase 1D heat transfer routine when temperature-dependent properties are used.  The grid resolution requirement was being over-estimated, causing significantly longer run times than were necessary. 
 
 * `SPATIAL_STATISTIC='AREA'` added for gas phase
 
