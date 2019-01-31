@@ -16,11 +16,13 @@
 
 * Add `'ABSOLUTE PRESSURE'` and `'DISSIPATION RATE'` devices.
 
+* Add `'DUCT ENERGY FLOW'` and `'NODE ENTHALPY'` devices for HVAC calculations.
+
 * Fix bug when multiple `MATL` are burning on a `SURF`.
 
 * Add `'ABS'` math control function.
 
-* Add deposition and agglomeration documentation to guides.
+* Add deposition, agglomeration, and soot surface oxidation documentation to guides.
 
 * Fix bug in drag calculation of static particles, i.e. screens.
 
