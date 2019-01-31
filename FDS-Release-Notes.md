@@ -10,17 +10,19 @@
 
 * Fix bug in solid phase 1D heat transfer routine when temperature-dependent properties are used.  The grid resolution requirement was being over-estimated, causing significantly longer run times than were necessary. 
 
-* `SPATIAL_STATISTIC='AREA'` added for gas phase
+* `SPATIAL_STATISTIC='AREA'` added for gas phase.
 
 * Fix bug for flow loss in an ambient duct node.
 
-* Add `'ABSOLUTE PRESSURE'` and `'DISSIPATION RATE'` devices
+* Add `'ABSOLUTE PRESSURE'` and `'DISSIPATION RATE'` devices.
 
-* Fix bug when multiple `MATL` are burning on a `SURF`
+* Fix bug when multiple `MATL` are burning on a `SURF`.
 
-* Add `'ABS'` math control function
+* Add `'ABS'` math control function.
 
 * Add deposition and agglomeration documentation to guides.
+
+* Fix bug in drag calculation of static particles, i.e. screens.
 
 ## FDS 6.7.0 (June 20, 2018)
 
