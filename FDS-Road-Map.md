@@ -43,7 +43,7 @@ One reason for the success of FDS is the ability for a fire protection engineer 
 
 # The Road Ahead
 
-## Transport Equations in gas phase
+## Transport Equations in the Gas Phase
 
 The core mass, momentum and energy transport algorithms within FDS are fairly robust and efficient, but up until the introduction of FDS 6, these algorithms exhibited over-shoots and under-shoots of scalar quantities in regions of steep gradients, a condition common to second order accurate finite-difference schemes. A new TVD (Total Variation Diminishing) transport algorithm for the density and species mass fractions has been implemented in FDS 6. The algorithm includes several different types of flux-limiting finite difference schemes that eliminate the excessive over and under-shooting in regions of steep gradients. One drawback of the new schemes, however, are that they require more CPU time per time step, and efforts are on-going for reducing the cost. 
 
