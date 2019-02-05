@@ -24,7 +24,7 @@
 
 * Add deposition, agglomeration, and soot surface oxidation documentation to guides.
 
-* Fix bug in drag calculation of static particles, i.e. screens.
+* Fix bug in drag calculation of static particles, e.g., screens.
 
 ## FDS 6.7.0 (June 20, 2018)
 
