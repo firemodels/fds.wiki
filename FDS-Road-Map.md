@@ -43,15 +43,6 @@ One reason for the success of FDS is the ability for a fire protection engineer 
 
 # The Road Ahead
 
-## Transport Equations in the Gas Phase
-
-The core mass, momentum and energy transport algorithms within FDS are fairly robust and efficient, but up until the introduction of FDS 6, these algorithms exhibited over-shoots and under-shoots of scalar quantities in regions of steep gradients, a condition common to second order accurate finite-difference schemes. A new TVD (Total Variation Diminishing) transport algorithm for the density and species mass fractions has been implemented in FDS 6. The algorithm includes several different types of flux-limiting finite difference schemes that eliminate the excessive over and under-shooting in regions of steep gradients. One drawback of the new schemes, however, are that they require more CPU time per time step, and efforts are on-going for reducing the cost. 
-
-There are no plans to give up the low Mach number assumption or the large eddy simulation (LES) approach, but FDS 6 uses a different form of LES than was used in versions 1 through 5. This is referred to as Deardorff's model, but FDS 6 also includes several LES options, including the dynamic Smagorinsky model and the old default constant coefficient Smagorinsky model.
-
-_Potential Research Topic: Explore ways to increase the speed and decrease the memory requirements of the new transport schemes. Use the FDS Validation Suite to demonstrate equivalent or improved accuracy of the new algorithms._
-
-
 ## The Pressure Solver
 
 We still need to improve the coupling of the pressure solver across mesh boundaries in a multi-mesh (often called "multi-block") simulation. Discontinuities in the pressure solution across these boundaries is currently the biggest speed bump to broader, more reliable use of the multi-mesh approach. The hope is to determine a computationally efficient way to perform this coupling that still permits the use of the direct pressure solver (CRAYFISHPAK) which is one of the primary reasons why FDS is fast. FDS 6 includes a way to tighten the tolerance of the pressure solution across multiple meshes by iterating the single mesh solutions, but this method is relatively slow.
