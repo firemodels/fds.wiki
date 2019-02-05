@@ -1,4 +1,4 @@
-## FDS 6.7.1 (In preparation)
+## FDS 6.7.1 (Feb 5, 2019)
 
 * Allow `DEVC` spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
 
