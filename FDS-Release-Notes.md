@@ -1,5 +1,7 @@
 ## FDS 6.7.1 (Feb 5, 2019)
 
+* Windows users not using a third-party graphical interface are now required to run commands from a special command prompt called `CMDfds`. This special command prompt sets a few path variables and executes a few scripts to ensure that the proper `mpiexec` command is invoked. We no longer use the command `fds` at the command prompt, but rather `fds_local` for jobs running only on the single computer, and `mpiexec ...` for multi-computer runs. See User's Guide for details.
+
 * Allow `DEVC` spatial `STATISTICS` to cross mesh boundaries. This includes quantities like `'PATH OBSCURATION'` and `'LAYER HEIGHT'`. 
 
 * Allow combination of spatial and temporal statistics with the parameters `SPATIAL_STATISTIC` and `TEMPORAL_STATISTIC`. Deprecate the parameter `STATISTICS` on the `DEVC` line.
