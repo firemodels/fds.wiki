@@ -20,7 +20,7 @@ CYPE Building Services is a GUI designed for architects and engineers. The softw
 
 ### [WizFDS](https://wizfds.com/) - Mateusz Fliszkiewicz
 
-WizFDS is a web-based application which communicates with AutoCAD through websocket protocol.
+WizFDS is Graphical User Interface for Fire Dynamics Simulator. The software is open-source project released under GNU v3.0 license. GUI is divided into 2 separated tools. All geometrical entities are created in AutoCAD plugin. Other boundary conditions are set in web application which communicate with AutoCAD through websocket protocol.
 
 ## CAD File Conversion Tools
 
