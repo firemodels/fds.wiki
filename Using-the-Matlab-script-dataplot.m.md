@@ -65,6 +65,10 @@ Rarely used, leave blank.
 
 Time to start and stop compiling accuracy statistics for experimental data. Typically these are set so that all the data is included.
 
+***d1_Dep_Comp_Start and d1_Dep_Comp_End***
+
+These two parameters limit the range of the dependent variable over which the chosen metric is applied. These can be useful, for example, if you are taking the slope of the time history, in which case you might want to limit the bounds of both the independent and dependent variables.
+
 ***d1_Initial_Value***
 
 The initial value of the experimental data, usually 0.
@@ -108,6 +112,10 @@ Rarely used, leave blank.
 ***d2_Comp_Start and d2_Comp_End***
 
 Time to start and stop compiling accuracy statistics for CFAST or FDS output.
+
+***d2_Dep_Comp_Start and d2_Dep_Comp_End***
+
+These two parameters limit the range of the dependent variable over which the chosen metric is applied. These can be useful, for example, if you are taking the slope of the time history, in which case you might want to limit the bounds of both the independent and dependent variables.
 
 ***d2_Initial_Value***
 
@@ -189,6 +197,8 @@ This is the name of the scatter plot that will contain the given comparison poin
  * min: Compares the minimum value of each curve.
 
  * threshold: Compares the independent value when the dependent value reaches some threshold. For example, to compare the time to threshold temperature for cables, the `d1_Comp_Start` value is set to the threshold temperature, and then the time at which this temperature is attained is reported.
+
+* slope: The slope of the curve within a window bounded by dn_Comp_Start/End and dn_Dep_Comp_Start/End, where n is 1 for the experimental data and 2 for FDS. The slope is determined by a fitting algorithm over all points within the window.
 
 ***Error_Tolerance*** 
 
