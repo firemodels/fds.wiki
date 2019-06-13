@@ -35,7 +35,7 @@ should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrapper
 
 Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-OSX) for Mac OSX users.
 
-### Compiling and running the code
+### Compiling
 
 It is advisable to open a new terminal to ensure your `$PATH` is clean.
 
@@ -70,4 +70,42 @@ mpifort -c -m64 -O0 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fch
 -DCOMPVER_PP=\""Gnu gfortran GCC"\" -DWITH_MKL -I/opt/intel/compilers_and_libraries_2017.4.181/mac/mkl/include ../../Source/prec.f90
 ```
 
-Once compilation finishes you should be good to go!
+### Running the Code
+
+If you have multiple meshes, it is most efficient to use MPI to run the job in parallel.  First, determine how many cores are available: Click the Apple icon in the upper left of your Desktop and go to `About This Mac`.  Then click on the `System Report...`.  My iMac has 4 cores.  So, that is what I will use in my example below.  I'm going to test the code on an example with 4 meshes. Cd to the `fds/Verification/WRF/` directory.  We will run the case `wrf_time_ramp.fds`.
+
+```
+$ mpirun -n 4 ~/GitHub/FireModels_rmcdermo/fds/Build/mpi_gnu_osx_64/fds_mpi_gnu_osx_64 wrf_time_ramp.fds
+ Reading input file ...
+
+ Fire Dynamics Simulator
+
+ Current Date     : June 13, 2019  15:17:24
+ Revision         : FDS6.7.1-576-gbded76cc9-master
+ Revision Date    : Thu Jun 13 13:55:43 2019 -0400
+ Compiler         : Gnu gfortran GCC
+ Compilation Date : Jun 13, 2019  14:39:06
+
+ MPI Enabled;    Number of MPI Processes:       4
+ OpenMP Disabled
+
+ MPI version: 3.1
+ MPI library version: Open MPI v4.0.1, package: Open MPI brew@HighSierra.local Distribution, ident: 4.0.1, repo rev: v4.0.1, Mar 26, 2019
+
+ Job TITLE        : Test of mean velocity ramps for one-way WRF coupling with FDS
+ Job ID string    : wrf_time_ramp
+
+ Time Step:      1, Simulation Time:      0.46 s
+ Time Step:      2, Simulation Time:      0.93 s
+ Time Step:      3, Simulation Time:      1.39 s
+ Time Step:      4, Simulation Time:      1.86 s
+ Time Step:      5, Simulation Time:      2.32 s
+ Time Step:      6, Simulation Time:      2.78 s
+ Time Step:      7, Simulation Time:      3.25 s
+ Time Step:      8, Simulation Time:      3.71 s
+ Time Step:      9, Simulation Time:      4.18 s
+ Time Step:     10, Simulation Time:      4.64 s
+ Time Step:     11, Simulation Time:      5.00 s
+
+STOP: FDS completed successfully (CHID: wrf_time_ramp)
+```
