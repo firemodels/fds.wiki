@@ -66,9 +66,7 @@ $ ./make_fds.sh
 Check that the preprocessor variable `-DWITH_MKL` is being passed to the compiler in both compile and link phases. For example, for the first file being compiled (prec.f90):
 
 ```
-mpifort -c -m64 -O2 -cpp -DGITHASH_PP=\"FDS0-4668-g97b6e80-master\" -DGITDATE_PP=\""Fri Oct 27 16:25:44 2017 -0400\""
- -DBUILDDATE_PP=\""Oct 27, 2017  16:45:14\"" -DCOMPVER_PP=\""Gnu gfortran 7.2.0-1ubuntu1~14.04)"\"
- -DWITH_MKL -I/opt/intel/compilers_and_libraries_2017.5.239/linux/mkl/include ../../Source/prec.f90
+mpifort -c -m64 -O0 -std=f2008 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fcheck=all -fbacktrace -ffpe-trap=invalid,zero,overflow -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS6.7.1-574-g5b8f8e285-master\" -DGITDATE_PP=\""Thu Jun 13 12:59:45 2019 -0400\"" -DBUILDDATE_PP=\""Jun 13, 2019  13:12:51\"" -DCOMPVER_PP=\""Gnu gfortran 9.1.0-2ubuntu2~18.04)"\" -DWITH_MKL -I/opt/intel/compilers_and_libraries_2019.4.243/linux/mkl/include ../../Source/prec.f90
 ```
 
 Once compilation finishes you should be good to go. Make sure that your `mpirun` command is the one installed previously in  `/shared/openmpi_64/bin`.
