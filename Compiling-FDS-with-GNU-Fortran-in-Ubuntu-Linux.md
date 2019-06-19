@@ -2,7 +2,7 @@ This tutorial should help the advanced users who are interested in compiling the
 
 ### Installing GNU Fortran 9.1 in Ubuntu
 
-Assuming you use Ubuntu 18, in your command window type:
+Assuming you use Ubuntu 18.04 LTS, in your command window type:
 ```
 $ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 $ sudo apt update
