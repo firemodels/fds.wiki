@@ -38,7 +38,7 @@ _step2fds_ is a collection of scripts and programs that reads step files, and co
 
 ### [Roof Generator](https://github.com/MSalisbury/FDSTools) - M. Salisbury
 
-The _Roof Generator_ software generates a symmetrical roof with curved edges.
+_Roof Generator_ generates a symmetrical roof with curved edges.
 
 ## Calculation Tools
 
