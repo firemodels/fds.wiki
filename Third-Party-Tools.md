@@ -36,6 +36,10 @@ Plug-in for AutoCAD to use FDS. Converts geometry and starts calculation. You ca
 
 _step2fds_ is a collection of scripts and programs that reads step files, and converts the contained B-splines to FDS input file format.
 
+### [Roof Generator](https://github.com/MSalisbury/FDSTools) - M. Salisbury
+
+The _Roof Generator_ software generates a symmetrical roof with curved edges. It doesn’t do 'domes', the curve or slope only works in the x and y plains. To use just move the application to its own directory and open it. Use the excel spreadsheet to see how it is used.
+
 ## Calculation Tools
 
 ### [PROPTI](https://github.com/FireDynamics/propti) - T. Hehnen, L. Arnold, P. Lauer, A. Vinayak, C. Trettin
