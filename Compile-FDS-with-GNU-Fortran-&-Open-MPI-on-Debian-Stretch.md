@@ -4,7 +4,7 @@ This tutorial was created in order to address an [issue with compiling FDS on a 
 
 [Debian Stretch](https://wiki.debian.org/DebianStretch) GNU Fortran/Open MPI toolchain to compile and link MPI applications
 
-- [GNU Fortran 6.X](https://packages.debian.org/en/stretch/gfortran)
+- [GNU Fortran 9.1](https://packages.debian.org/en/stretch/gfortran)
 - [Open MPI 2.X](https://packages.debian.org/en/stretch/libopenmpi-dev)
 
 > The order of installation steps is important.
