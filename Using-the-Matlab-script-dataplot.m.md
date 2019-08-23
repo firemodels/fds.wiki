@@ -47,11 +47,15 @@ Column name of the dependent variable for the plot.
 
 ***d1_Key***
 
-Text string for the experimental data in the plot legend.
+Text string for the experimental data in the plot legend. 
+
+If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the experimental data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to add an entry in the legend for this plot. It is redundant.
 
 ***d1_Style***
 
 Matlab symbol indicating the style of the plot curve for the experimental data.
+
+If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the experimental data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to plot this curve. It is redundant.
 
 ***d1_Start and d1_End***
 
@@ -97,9 +101,13 @@ Column name of the dependent variable for the plot.
 
 Text string for the output in the plot legend.
 
+If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the model data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to add an entry in the legend for this plot. It is redundant.
+
 ***d2_Style***
 
 Matlab symbol indicating the style of the plot curve for the CFAST or FDS output.
+
+If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the model data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to plot this data. It is redundant.
 
 ***d2_Start and d2_End***
 
