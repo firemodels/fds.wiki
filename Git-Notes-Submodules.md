@@ -289,3 +289,15 @@ nothing to commit (use -u to show untracked files)
 ```
 
 If the gods are good, everything should be in sync!
+
+### Submodule Workflow for Continuous Integration
+
+The firebot scripts used for FDS continuous integration should behave like the previous section "Submodule Updates from the Central Repo".  Firebot runs (at the top level of the fds repo)
+```
+$ git submodule foreach git remote update
+$ git submodule foreach git merge origin/master
+```
+
+
+
+
