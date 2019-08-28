@@ -10,6 +10,8 @@ The basic idea is not too difficult to understand.  Somewhere within a given rep
 
 For the time being, we are using the UMD_Line_Burner validation case as a test bed for submodules.  This data is going to be maintained by the MaCFP (Measurement and Computation of Fire Phenomena) Working Group.  Here is a link to the GitHub repo for the [MaCFP database](https://github.com/MaCFP/macfp-db).  We are going to store the submodule under a new directory called `Submodules/macfp-db/` within the `firemodels/exp` repo.
 
+**Note for Glenn: Skip to the end for a summary of workflow for continuous integration (firebot).**
+
 ### Initial Setup
 
 How you initially set up the submodule depends on whether you are cloning the `firemodels/exp` repo for the first time or whether you are adding the submodule to the existing repo.
