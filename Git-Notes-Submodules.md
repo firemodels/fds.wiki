@@ -300,6 +300,6 @@ $ git submodule foreach git merge origin/master
 
 If there has been a change to the submodule repo, it will be fetched and merged.
 
-_However, if one of the owners of the fds repo has not already committed the submodule changes to the central repo then firebot will see the `modified:   Submodules/macfp-db (new commits)` message mentioned above._  Here, firebot's working tree is actually ahead of the central repo.  In this case, firebot should send a WARNING email to the FDS developers to let them know about the new commits to the submodule repo.  Once the FDS developers manually update the central repo, the "new commits" status message will go away for firebot.
+_However, if one of the owners of the fds repo has not already committed the submodule changes to the central repo then firebot will see the `modified:   Submodules/macfp-db (new commits)` status message mentioned above._  Here, firebot's working tree is actually ahead of the central repo.  In this case, firebot should send a WARNING email to the FDS developers to let them know about the new commits to the submodule repo.  Once the FDS developers manually update the central repo, the "new commits" status message will go away for firebot.
 
 
