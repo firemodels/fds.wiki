@@ -1,21 +1,20 @@
 # Summary
 
-1.  Enter the following commands to get started
+1.  Enter the following commands to get started. Note that the hash of the working revision can be found using the command `git describe` which returns something like this: `FDS6.7.1-1114-g8cc94dc`. The hash is the seven character hexadecimal string `8cc94dc`.
 ```
- git bisect start
- git bisect bad "hash of non-working revision"
- git bisect good "hash of working revision"
+  git bisect start
+  git bisect bad "hash of non-working revision"
+  git bisect good "hash of working revision"
 ```
-
 2. Iterate by entering one of the following commands depending on whether the revision is working or not working.
 Stop iterating when git tells you there are no more revisions to test.
 ```
- git bisect good
- git bisect bad
+  git bisect good
+  git bisect bad
 ```
 3. Enter the following command after you are finished.
 ```
-  git bisect reset
+   git bisect reset
 ```
 
 # Details
