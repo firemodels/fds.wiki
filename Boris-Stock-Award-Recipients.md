@@ -18,5 +18,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2017      | Timo Korhonen         | [#5570](https://github.com/firemodels/fds/issues/5570) |
 | 2018      | TopiR                 | [#6484](https://github.com/firemodels/fds/issues/6484) |
 
-2018 nominees are: Bjarne Husted (OpenMPI 3.0.0 memory leak), Herbert Tau (Issue [#6047](https://github.com/firemodels/fds/issues/6047)), Matthew Bilson (Issue [#6416](https://github.com/firemodels/fds/issues/6416)), TopiR (Issue [#6484](https://github.com/firemodels/fds/issues/6484)), johodges (Issue [#6848](https://github.com/firemodels/fds/issues/6848))
+2019 nominees: Katia Markus (Issue [#7561](https://github.com/firemodels/fds/issues/7561))
+
+2018 nominees: Bjarne Husted (OpenMPI 3.0.0 memory leak), Herbert Tau (Issue [#6047](https://github.com/firemodels/fds/issues/6047)), Matthew Bilson (Issue [#6416](https://github.com/firemodels/fds/issues/6416)), TopiR (Issue [#6484](https://github.com/firemodels/fds/issues/6484)), johodges (Issue [#6848](https://github.com/firemodels/fds/issues/6848))
 
