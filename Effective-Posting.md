@@ -44,4 +44,4 @@ When you receive email updates on your report:
 
 ## Use of Copyrighted Material 
 
-**Do not post copyrighted material to Issues or to the Discussion Forum unless you personally own the rights to the material.**  Should a publisher file a DMCA complaint with Google about FDS, FDS would risk being banned from Google.  If group managers observe copyrighted material being posted, the offending post will be deleted and the user who made the post will warned.  Repeated violations will result in the user being banned.
+**Do not post copyrighted material to Issues or to the Discussion Forum unless you personally own the rights to the material.**  Should a publisher file a DMCA complaint with Google about FDS, FDS would risk being banned from Google.  If group managers observe copyrighted material being posted, the offending post will be deleted and the user who made the post will be warned.  Repeated violations will result in the user being banned.
