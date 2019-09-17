@@ -4,6 +4,8 @@
 
 * Fixed a bug in assigning ZONEs for the case where an OBST that changes state crosses a mesh boundary.
 
+* Fixed a bug in MIN/MAX CTRL functions.
+
 ## FDS 6.7.1 (Feb 5, 2019)
 
 * Windows users not using a third-party graphical interface are now required to run commands from a special command prompt called `CMDfds`. This special command prompt sets a few path variables and executes a few scripts to ensure that the proper `mpiexec` command is invoked. We no longer use the command `fds` at the command prompt, but rather `fds_local` for jobs running only on the single computer, and `mpiexec ...` for multi-computer runs. See User's Guide for details.
