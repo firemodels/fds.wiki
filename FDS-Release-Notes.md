@@ -2,9 +2,11 @@
 
 * Force explicit setting of mesh transformation `ID` on `MESH` line via `TRNX_ID`, etc.  This allows for much greater flexibility in assigning different transformations to different mesh groups for large-scale calculations.
 
-* Fixed a bug in assigning ZONEs for the case where an OBST that changes state crosses a mesh boundary.
+* Fixed a bug in assigning a `ZONE` for the case where an `OBST` that changes state crosses a mesh boundary.
 
 * Fixed a bug in MIN/MAX CTRL functions.
+
+* Create a `ZONE` using a single `XYZ` point instead of an `XB` volume spanning multiple meshes.
 
 ## FDS 6.7.1 (Feb 5, 2019)
 
