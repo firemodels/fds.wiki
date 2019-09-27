@@ -10,5 +10,9 @@ Funding is available on a competitive basis through the [National Academies' Res
 
 [Fire Dynamics and Fire Protection Engineering](http://nrc58.nas.edu/RAPLab10/Opportunity/Opportunity.aspx?LabCode=50&ROPCD=507331&RONum=B4446)
 
+### Opportunities for Foreign Guest Researchers
 
+Subject to available funds, foreign guest researchers may apply through the [PREP](https://www.nist.gov/iaao/academic-affairs-office/nist-professional-research-experience-program-prep) program.
+
+Graduate students or researchers from other companies, universities or institutions may visit NIST to conduct research related to the FDS project through the [NIST Foreign Guest Researcher Program](https://www.nist.gov/iaao/foreign-guest-researcher-program). Although NIST sometimes can provide a modest allowance for U.S. living expenses, guest researcher support generally comes from the visitor's sponsoring companies or organizations.
 
