@@ -16,3 +16,6 @@ Funding is available on a competitive basis through the [National Academies' Res
 
 * Graduate students or researchers from other institutions, companies, or universities may visit NIST to conduct research related to the FDS project through the [NIST Foreign Guest Researcher Program](https://www.nist.gov/iaao/foreign-guest-researcher-program). Although NIST sometimes can provide a modest allowance for U.S. living expenses, guest researcher support generally comes from the visitor's sponsoring companies or organizations.
 
+### Summer Undergraduate Research Fellowship (SURF)
+
+Undergraduate students interested in fire protection engineering, computational fluid dynamics, or computer science may apply to work with the FDS development team through the [NIST SURF program](https://www.nist.gov/surf).
