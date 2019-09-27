@@ -12,7 +12,7 @@ Funding is available on a competitive basis through the [National Academies' Res
 
 ### Opportunities for Foreign Guest Researchers
 
-Subject to available funds, foreign guest researchers may apply through the [PREP](https://www.nist.gov/iaao/academic-affairs-office/nist-professional-research-experience-program-prep) program.
+* Subject to available funds, foreign guest researchers may apply through the [PREP](https://www.nist.gov/iaao/academic-affairs-office/nist-professional-research-experience-program-prep) program.
 
-Graduate students or researchers from other companies, universities or institutions may visit NIST to conduct research related to the FDS project through the [NIST Foreign Guest Researcher Program](https://www.nist.gov/iaao/foreign-guest-researcher-program). Although NIST sometimes can provide a modest allowance for U.S. living expenses, guest researcher support generally comes from the visitor's sponsoring companies or organizations.
+* Graduate students or researchers from other companies, universities or institutions may visit NIST to conduct research related to the FDS project through the [NIST Foreign Guest Researcher Program](https://www.nist.gov/iaao/foreign-guest-researcher-program). Although NIST sometimes can provide a modest allowance for U.S. living expenses, guest researcher support generally comes from the visitor's sponsoring companies or organizations.
 
