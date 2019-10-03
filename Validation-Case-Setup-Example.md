@@ -16,6 +16,10 @@ Each validation case has a sub-directory in the `Validation` directory of the `f
 
 For each validation case, there are corresponding directories in the `firemodels/exp` repository and the `firemodels/out` repository to hold the experimental data the FDS output files, respectively. Name these directories exactly the same as you did in the `fds` repository. Simply follow the existing structure. 
 
+Similarly, in the `Validation` folder of the `fds` repository, enter the name of your case into the file called `Process_All_Output.sh` following the existing syntax, in alphabetical order. This script has two purposes. First, it is read (not run) by `firebot` to compile the section at the end of the FDS Validation Guide called "Summary of FDS Validation Git Statistics". This is the master list of validation cases. Second, this script is run by the person who runs all the validation cases before a release. It has a handy feature by which it only processes cases that have run to completion, and indicates if there are problems with a given case.
+
+There are two other useful scripts in the `Validation` folder: `Run_Parallel.sh` and `Run_Serial.sh`. As their names suggest, these scripts are used to launch all the parallel and serial jobs at once. These scripts are not used by `firebot`, but they do make it easy for the person running the validation cases to launch the cases en masse.
+
 ### Naming Convention
 
 The first thing to think about is what the validation case names will be.  This is more important than it may seem at first.  The reason is that the names work their way into the depths of the processing scripts through attachments to output data files, etc., and making any changes later can prove to be a nightmare.  So, do all of us a favor and think carefully about the naming convention.  The names ought to be descriptive, but somewhat compact. We also want to credit the test lab, sponsor, or individual researcher, if appropriate. Thus, the `NRC_NIST` series are experiments that were sponsored by the US Nuclear Regulatory Commission and conducted at NIST. The `Steckler_Compartment` series are experiments conducted by Ken Steckler at NIST.
