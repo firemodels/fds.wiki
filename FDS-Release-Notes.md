@@ -10,7 +10,7 @@
 
 * Increase length of FORUMLAs to 255 characters
 
-* `PATH_RAMP` on `INIT` can specific a path for a particle. 
+* `PATH_RAMP` on `INIT` can specify a path for a particle. 
 
 * Added `HEAT_OF_REACTION_RAMP` to `MATL` to specify a temperature dependent heat of reaction.
 
