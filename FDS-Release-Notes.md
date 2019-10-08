@@ -8,6 +8,18 @@
 
 * Create a `ZONE` using a single `XYZ` point instead of an `XB` volume spanning multiple meshes.
 
+* Increase length of FORUMLAs to 255 characters
+
+* `PATH_RAMP` on `INIT` can specific a path for a particle. 
+
+* Added `HEAT_OF_REACTION_RAMP` to `MATL` to specify a temperature dependent heat of reaction.
+
+* Added `RAMP_T_B` to `SURF` to specify a time dependent back wall gas temperature.
+
+* Beta version of an aerosol scrubbing model.
+
+* Beta version of a condensation model.
+
 ## FDS 6.7.1 (Feb 5, 2019)
 
 * Windows users not using a third-party graphical interface are now required to run commands from a special command prompt called `CMDfds`. This special command prompt sets a few path variables and executes a few scripts to ensure that the proper `mpiexec` command is invoked. We no longer use the command `fds` at the command prompt, but rather `fds_local` for jobs running only on the single computer, and `mpiexec ...` for multi-computer runs. See User's Guide for details.
