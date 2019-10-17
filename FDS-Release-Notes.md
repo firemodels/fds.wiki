@@ -2,6 +2,8 @@
 
 * Force explicit setting of mesh transformation `ID` on `MESH` line via `TRNX_ID`, etc.  This allows for much greater flexibility in assigning different transformations to different mesh groups for large-scale calculations.
 
+* STRETCH_FACTOR default value set to 2 for all surfaces, even burning surfaces. STRETCH_FACTOR controls the size of solid phase cells used to solve the 1-D heat transfer equation.
+
 * Fixed a bug in assigning a `ZONE` for the case where an `OBST` that changes state crosses a mesh boundary.
 
 * Fixed a bug in MIN/MAX CTRL functions.
