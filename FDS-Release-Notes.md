@@ -1,4 +1,4 @@
-## FDS 6.7.2
+## FDS 6.7.2 (October 23, 2019)
 
 * Allow thin obstructions to burn.
 
