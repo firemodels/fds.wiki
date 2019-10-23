@@ -12,7 +12,7 @@
 
 * Create a `ZONE` using a single `XYZ` point instead of an `XB` volume spanning multiple meshes.
 
-* Increase length of FORUMLAs to 255 characters
+* Increase length of FORMULAs to 255 characters
 
 * `PATH_RAMP` on `INIT` can specify a path for a particle. 
 
