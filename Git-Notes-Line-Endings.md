@@ -14,6 +14,10 @@ $ vi -b filename
 ```
 If so, manually remove the ^M with the following sed command to make sure it works on your system.
 ```
-$ sed -i 's/^M//g' filename
+$ sed -i "s/^M//g" filename
 ```
-Again `^M` should be input via `ctrl-v ctrl-m`
+Again `^M` should be input via `ctrl-v ctrl-m`.  Double check your file to make sure the `^M` are now gone.  If so, you can move on to a bulk removal as follows.  Basically, you are just going to add your sed command into the bash do loop, like so:
+```
+for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M"); do echo $i; sed -i "s/^M//g" $i; done
+```
+I emphasize again, make sure both `^M` are input via `ctrl-v ctrl-m`.
