@@ -1,4 +1,4 @@
-## FDS 6.7.2 (Under Construction)
+## FDS 6.7.2
 
 * Allow thin obstructions to burn.
 
