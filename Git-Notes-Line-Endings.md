@@ -12,7 +12,7 @@ Once you have a list of files, double check that the command worked correctly.  
 ```
 $ vi -b filename
 ```
-If so, manually remove the ^M with the following sed command to make sure it works on your system.
+If so, manually remove the `^M` with the following sed command to make sure it works on your system.
 ```
 $ sed -i "s/^M//g" filename
 ```
