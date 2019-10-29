@@ -2,7 +2,7 @@ Setting up Smokeview to use other languages
 
 ## Introduction 
 
-Much of the text Smokeview outputs in menus and dialog boxes is contained in separate files, one file for each language.  A typical file is named smokeview_xx.po where xx is the country code (fr for French, de for German etc).   Human expertise is required to translate english to the language of choice (the web based translor which created a first version os no longer available).
+Much of the text Smokeview outputs in menus and dialog boxes is contained in separate files, one file for each language.  A typical file is named smokeview_xx.po where xx is the country code (fr for French, de for German etc).   Human expertise is required to translate english to the language of choice (the web based translor which created a first version is no longer available).
 
 ## Viewing Translated Smokeview Menus 
 
@@ -12,7 +12,7 @@ To make the language preference _persist_ across Smokeview uses, define the envi
 
 at a command line where xx is again de for German, fr for French _etc._  
 
-Presently there are language files for
+Presently there are language files for French and German.
 
   * French - smokeview_fr.po  
   * German - smokeview_de.po  
@@ -31,7 +31,7 @@ These smokeview_xx.po files are located in the FDS/Smokeview installation direct
 
 One important limitation is that translated text works best when using a roman alphabet. In other words, letters from the alphabet a->z, A-Z .  This is due to a limitation of the libraries used to display text in Smokeview. Some other characters may also work such as â, ê, î, ô, û or à, è, ù . 
 
-Unfortunately at present, this means that Oriental languages are not well suited for this procedure (unless there exists a system for translating text using a latin alphabet).  
+Unfortunately at present, this means that Oriental languages are not well suited for this procedure (unless there exists a system for translating text using a Latin alphabet).  
 
 ### How You Can Help 
 
