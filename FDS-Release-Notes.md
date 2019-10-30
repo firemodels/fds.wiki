@@ -1,4 +1,4 @@
-## FDS 6.7.2 (October 23, 2019)
+## FDS 6.7.3 (Under Construction)
 
 * Allow thin obstructions to burn.
 
@@ -25,6 +25,8 @@
 * Beta version of a condensation model.
 
 * `CHECK_VN` set to `TRUE` for all simulation modes.
+
+## FDS 6.7.2 (Invalid release)
 
 ## FDS 6.7.1 (Feb 5, 2019)
 
