@@ -6,7 +6,7 @@
 
 * STRETCH_FACTOR default value set to 2 for all surfaces, even burning surfaces. STRETCH_FACTOR controls the size of solid phase cells used to solve the 1-D heat transfer equation.
 
-* Fixed a bug in assigning a `ZONE` for the case where an `OBST` that changes state crosses a mesh boundary.
+* Fixed a bug involving pressure ZONEs. A post to the Forum on June 18th identified a bug where an OBST that formed a boundary between two ZONEs extended over multiple meshes and changed state during the simulation (i.e. had a CTRL_ID or DEVC_ID). As a result of the bug, the ZONEs were not properly initialized.
 
 * Fixed a bug in MIN/MAX CTRL functions.
 
