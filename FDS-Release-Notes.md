@@ -1,3 +1,7 @@
+## FDS 6.7.4 (Nov 15, 2019)
+
+* Fix bug with FDS+Evac and ZONEs
+
 ## FDS 6.7.3 (Oct 31, 2019)
 
 * Allow thin obstructions to burn.
