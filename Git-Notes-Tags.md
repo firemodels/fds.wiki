@@ -30,7 +30,7 @@ $ git push firemodels --tags
 
 ### Resetting Tags
 
-If you have cloned a fresh repository, you likely will not need to worry about resetting tags.  However, if you get your repo onto a state where the tags are out-of-synch with the central repo, [https://github.com/firemodels/fds](https://github.com/firemodels/fds), you will want to follow the example below to get your tags sorted out. (Keep in mind that the example below is dated and so you will probably not see exactly the same outputs from the commands you execute.)
+If you have cloned a fresh repository, you likely will not need to worry about resetting tags.  However, if you get your repo onto a state where the tags are out-of-synch with the central repo, [https://github.com/firemodels/fds](https://github.com/firemodels/fds), you will want to follow the example below to get your tags sorted out. Keep in mind that the example below is dated and so you will probably not see exactly the same outputs from the commands you execute. Also, you may ask, why the repos get out of sync?  This can happen if we push a tag for a pre-release for a certain commit, but later we decide to move the commit for release forward. If you have fetched and merged from the central repo in the mean time, you will need to reset your tags.
 
 OK, resetting tags is a pain, but it is well worth it in the long run to stay in sync with the central repo, so bear with me.  The problem with tags is that they don't just get pushed and merged and deleted like commits.  You could have your own tags in your repo that are different than the tags in the central repo.  But, presumably, we would all like to be in sync.  So, the best way to do this is for you to delete all your tags and then do a fetch from firemodels/fds and you will get the new tag.
 
@@ -40,7 +40,7 @@ v0-331-gaf9f5f7
 
 Here the "tag" is "v0".  The number 331 tells you that the commit (af9f5f7) is 331 commits past the tag v0.  The "g" at the front of the hash stands for "git" too.  The hash af9f5f7 is an abbreviation for the long SHA-1 has of that commit.
 
-OK, now let's delete all your tags.  First, we will do your local tags.  Cd to your repo and type
+OK, now let's delete the tags that are out of sync.  First, we will do your local tags.  Cd to your repo and type
 
 ```
 $ git tag
@@ -49,7 +49,7 @@ Git_v0
 SMV6.2.4
 ```
 
-This will list your current tags.  Now delete them in turn.
+This will list your current tags.  Now delete the ones which are out of sync.  If you don't know which are out of sync, it is safe to delete them all, as the correct ones will be pulled from the central repo.
 
 ```
 $ git tag -d GITV1
