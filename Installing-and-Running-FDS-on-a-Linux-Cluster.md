@@ -20,10 +20,12 @@ Starting with FDS 6.6.0, the installer no longer edits your startup files. If yo
 ```
 export MODULEPATH=$HOME/FDS/FDS6/bin/modules:$MODULEPATH
 module load FDS6
+module load SMV6
 ```
 If you do not have modules then add the following line to your `.bashrc` file:
 ```
 source $HOME/FDS/FDS6/bin/FDS6VARS.sh
+source $HOME/FDS/FDS6/bin/SMV6VARS.sh
 ```
 Be sure to change the paths accordingly to match where you actually installed FDS. If something does not work properly, take a look at the `FDS6VARS.sh` script to understand what path variables are being set.
 
