@@ -55,6 +55,7 @@ Please note, there may be times, usually close to a minor release, where we will
   * When using IF statements, put a space before and after the brackets, e.g., `IF (statement) THEN`. (readability)
   * `ENDIF` and `ENDDO` each are one word with no spaces. (consistency)
   * Use `I0` to format integers for output if alignment does not matter.
+  * When adding a new output `QUANTITY`, use unit# and not unit^# when defining the `UNITS`, e.g. m2 and not m^2 for area. This will ensure that `SPATIAL_STATISTICS` works correctly.
   * **Put yourself in the shoes of others who have to debug the code.  Treat the code like you are writing prose: rewrite until it is clear.  If someone can't glance at the code and understand what is happening, it needs to be rewritten.**
 
 ## Commit Messages
