@@ -1,0 +1,71 @@
+These notes provide basic information about using FDS on `puhti.csc.fi`, one of the two super computers of [CSC](http://www.csc.fi), Finland. It is assumed you have an account and have logged in for the first time. 
+
+1. Add git to your environment 
+    ```
+    module load git
+    ```
+   
+
+2. Clone the [firemodels/fds repo](https://github.com/firemodels/fds) to one of your `/projappl/project_xxx` folders as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
+
+3. Replace default MPI with Intel MPI:
+   ```
+   $ module load intel-mpi
+   ```
+
+4. In the directory `Build/impi_intel_linux_64`,  run the script to compile  
+   ```
+   ./make_fds.sh
+   ```
+
+5. Prepare a SLURM script like this in a folder under your /scratch/project_xxx (in this example, the name of the script is `job_name_script.sh`):
+   ```
+   #!/bin/bash 
+   #SBATCH --job-name=ductFlow
+   #SBATCH --account=project_xxx
+   #SBATCH --time=00:01:00
+   #SBATCH --mem-per-cpu=1G
+   #SBATCH --partition=small
+   #SBATCH --ntasks=8
+   #SBATCH --cpus-per-task=4
+   #SBATCH --tasks-per-node=8
+   export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
+   srun /projappl/project_xxx/firemodels/fds/Build/impi_intel_linux_64/fds_impi_intel_linux_64 duct_flow.fds
+
+   ```
+   This script starts 8 tasks (8 mesh) and four OpenMP threads for each task. Puhti has 40 cores per node, so all tasks (i.e. 32 threads) can fit into a single node. 
+
+   Add the following command to the end of job_name_script.sh to print out the maximum memory requirement during the job:
+   ```
+   sacct -o reqmem,maxrss -j $SLURM_JOBID
+   ``` 
+   Another way to collect information about job is to add `seff` command.
+
+6. Run the job by submitting the script:
+   ```
+   $ sbatch job_name_script.sh
+   ```
+7. To run the **FDS verification suite**, go to fds/Verification/scripts and run
+   ```
+   $  export SLURM_MEMPERCPU=4000
+   $ ./Run_FDS_Cases.sh -J -q small -r SLURM -w 03:30:00
+   ```
+   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 3 h 30 min. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
+   ```
+   sacct -o maxrss -S YYYY-MM-DD --units=G | grep '3...G'
+   ``` 
+
+   Then create Smokeview images by running
+   ```
+   $  ./Make_FDS_Pictures.sh -p ~/bin -X 
+   ```
+   Copy the results on your local workstation using 
+   * SFTP,
+   * Win-SSHFS (ver 1.6.0 was found to work) program that mounts a drive to e.g. your work `$WRKDIR` folder (host=puhti.csc.fi, Directory=/scratch/username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC, but it is quite slow, or
+   * rsync (Found at least in cygwin)
+   ```
+   $ cd fds/Manuals
+   $ rsync -rltvzu -e ssh username@taito.csc.fi:~/work/DONOTREMOVE/Firemodels_Fork/fds/Manuals/ .
+   $ cd ../Verification
+   $ rsync -rltvzu --include '*/*.csv' --include '*/*.txt' --exclude '*/*.*' -e ssh username@puhti.csc.fi:/projappl/project_xxx/firemodels/fds/Verification/ .
+   ```
