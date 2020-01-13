@@ -23,7 +23,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    #!/bin/bash 
    #SBATCH --job-name=ductFlow
    #SBATCH --account=project_xxx
-   #SBATCH --time=00:01:00
+   #SBATCH --time=05:00:00
    #SBATCH --mem-per-cpu=1G
    #SBATCH --partition=small
    #SBATCH --ntasks=8
@@ -33,7 +33,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    srun /projappl/project_xxx/firemodels/fds/Build/impi_intel_linux_64/fds_impi_intel_linux_64 duct_flow.fds
 
    ```
-   This script starts 8 tasks (8 mesh) and four OpenMP threads for each task. Puhti has 40 cores per node, so all tasks (i.e. 32 threads) can fit into a single node. 
+   This script starts 8 tasks (8 mesh) and four OpenMP threads for each task. Puhti has 40 cores per node, so all tasks (i.e. 32 threads) can fit into a single node. One GB memory is reserved for each thread, and five hours for the whole thing.
 
    Add the following command to the end of job_name_script.sh to print out the maximum memory requirement during the job:
    ```
