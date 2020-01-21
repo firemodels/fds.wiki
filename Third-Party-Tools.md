@@ -90,6 +90,10 @@ _FDS2FTMI_ is an automated code to do one-way coupling between FDS and FEM using
 
 In solving problems of fire safety, it is often necessary to perform a series of calculations with different initial conditions. In such cases using FDS becomes difficult because each calculation requires significant time and computing resources. In practice, this limits the number of scenarios under consideration, which may affect the quality of the study. FIM implements calculation of the dynamics of fire hazards by using a one-zone integral model, using the input file format of FDS. If the the building topology corresponds to the definition of the integral model, the FIM significantly speeds estimation, before launching into a lengthy calculation FDS. There is no need to create a new model of the building in any other format - the program reads the source FDS file, calculates the dynamics of the fire hazards and generates output files similar to FDS, which can be analyzed in programs like Smokeview. 
 
+### [FDS Docker Images](https://hub.docker.com/r/openbcl/fds) - Robert Weiße, Brandschutz Consult Ingenieurgesellschaft mbH Leipzig
+
+Docker images [at this link](https://hub.docker.com/r/openbcl/fds) are available for running various versions of FDS for your hosts operating system. This link also has a GitHub repository with the source code of the corresponding docker files so you can build your own version of a FDS-docker-image if you like to do so.
+
 ## FDS/Smokeview Training
 
 ### [FDS Distance Education Supervised Project](http://firemodel.ca/distance_ed.html) - FireModel Inc, Ontario, Canada
