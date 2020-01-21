@@ -92,7 +92,7 @@ In solving problems of fire safety, it is often necessary to perform a series of
 
 ### [FDS Docker Images](https://hub.docker.com/r/openbcl/fds) - Robert Weiße, Brandschutz Consult Ingenieurgesellschaft mbH Leipzig
 
-Docker images [at this link](https://hub.docker.com/r/openbcl/fds) are available for running various versions of FDS for your hosts operating system. This link also has a GitHub repository with the source code of the corresponding docker files so you can build your own version of a FDS-docker-image if you like to do so.
+Docker images [at this link](https://hub.docker.com/r/openbcl/fds) are available for running various versions of FDS for your hosts operating system. This link also has a GitHub repository with the source code of the corresponding docker files so you can build your own version of a FDS-docker-image.
 
 ## FDS/Smokeview Training
 
