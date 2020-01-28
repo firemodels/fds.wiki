@@ -54,7 +54,7 @@ Make sure that your `mpirun` command is the one installed previously in `/usr/lo
 $ which mpirun
 /usr/local/openmpi4.0gcc/bin/mpirun
 ```
-Also, make sure `mpifort` points to the one just installed via Homebrew.
+Also, make sure `mpifort` points to gfortran installed via Homebrew.
 ```
 $ mpifort -v
 Using built-in specs.
