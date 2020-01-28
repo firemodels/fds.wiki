@@ -54,7 +54,7 @@ Make sure that your `mpirun` command is the one installed previously in `/usr/lo
 $ which mpirun
 /usr/local/openmpi4.0gcc/bin/mpirun
 ```
-Also, make sure `mpifort` points to gfortran installed via Homebrew.
+Also, make sure `mpifort` points to `gfortran` installed via Homebrew.
 ```
 $ mpifort -v
 Using built-in specs.
@@ -74,7 +74,10 @@ $ ./make_fds.sh
 Check that the preprocessor variable `-DWITH_MKL` is being passed to the compiler in both compile and link phases. For example, for the first file being compiled (prec.f90):
 
 ```
-mpifort -c -m64 -O0 -std=f2008 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fcheck=all -fbacktrace -ffpe-trap=invalid,zero,overflow -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS6.7.3-396-g6d163be33-dirty-master\" -DGITDATE_PP=\""Tue Jan 21 15:46:34 2020 -0500\"" -DBUILDDATE_PP=\""Jan 28, 2020  15:16:42\"" -DCOMPVER_PP=\""Gnu gfortran GCC"\" -DWITH_MKL -I/opt/intel18/compilers_and_libraries_2018.2.164/mac/mkl/include ../../Source/prec.f90
+mpifort -c -m64 -O0 -std=f2008 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fcheck=all -fbacktrace 
+-ffpe-trap=invalid,zero,overflow -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS6.7.3-396-g6d163be33-dirty-master\" 
+-DGITDATE_PP=\""Tue Jan 21 15:46:34 2020 -0500\"" -DBUILDDATE_PP=\""Jan 28, 2020  15:16:42\"" -DCOMPVER_PP=\""Gnu gfortran GCC"\" 
+-DWITH_MKL -I/opt/intel18/compilers_and_libraries_2018.2.164/mac/mkl/include ../../Source/prec.f90
 ```
 
 ### Running the Code
