@@ -49,21 +49,21 @@ Follow the instructions provided on this [wiki](https://github.com/firemodels/fd
 
 It is advisable to open a new terminal to ensure your `$PATH` is clean.
 
-Make sure that your `mpirun` command is the one installed previously in `/usr/local/Cellar/open-mpi/3.0.0_2/bin`.
+Make sure that your `mpirun` command is the one installed previously in `/usr/local/openmpi4.0gcc/bin/mpirun`.
 ```
 $ which mpirun
-/usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun
+/usr/local/openmpi4.0gcc/bin/mpirun
 ```
 Also, make sure `mpifort` points to the one just installed via Homebrew.
 ```
 $ mpifort -v
 Using built-in specs.
 COLLECT_GCC=/usr/local/bin/gfortran
-COLLECT_LTO_WRAPPER=/usr/local/Cellar/gcc/7.3.0_1/libexec/gcc/x86_64-apple-darwin16.7.0/7.3.0/lto-wrapper
-Target: x86_64-apple-darwin16.7.0
-Configured with: ../configure --build=x86_64-apple-darwin16.7.0 --prefix=/usr/local/Cellar/gcc/7.3.0_1 --libdir=/usr/local/Cellar/gcc/7.3.0_1/lib/gcc/7 --enable-languages=c,c++,objc,obj-c++,fortran --program-suffix=-7 --with-gmp=/usr/local/opt/gmp --with-mpfr=/usr/local/opt/mpfr --with-mpc=/usr/local/opt/libmpc --with-isl=/usr/local/opt/isl --with-system-zlib --enable-checking=release --with-pkgversion='Homebrew GCC 7.3.0_1' --with-bugurl=https://github.com/Homebrew/homebrew-core/issues --disable-nls
+COLLECT_LTO_WRAPPER=/usr/local/Cellar/gcc/9.2.0_1/libexec/gcc/x86_64-apple-darwin18/9.2.0/lto-wrapper
+Target: x86_64-apple-darwin18
+Configured with: ../configure --build=x86_64-apple-darwin18 --prefix=/usr/local/Cellar/gcc/9.2.0_1 --libdir=/usr/local/Cellar/gcc/9.2.0_1/lib/gcc/9 --disable-nls --enable-checking=release --enable-languages=c,c++,objc,obj-c++,fortran --program-suffix=-9 --with-gmp=/usr/local/opt/gmp --with-mpfr=/usr/local/opt/mpfr --with-mpc=/usr/local/opt/libmpc --with-isl=/usr/local/opt/isl --with-system-zlib --with-pkgversion='Homebrew GCC 9.2.0_1' --with-bugurl=https://github.com/Homebrew/homebrew-core/issues --disable-multilib --with-native-system-header-dir=/usr/include --with-sysroot=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
 Thread model: posix
-gcc version 7.3.0 (Homebrew GCC 7.3.0_1) 
+gcc version 9.2.0 (Homebrew GCC 9.2.0_1) 
 ```
 
 Next, go to your updated repo for FDS. You should be able to build the `mpi_gnu_osx_64` and `mpi_gnu_osx_64_db` targets by typing, for example,
@@ -74,10 +74,7 @@ $ ./make_fds.sh
 Check that the preprocessor variable `-DWITH_MKL` is being passed to the compiler in both compile and link phases. For example, for the first file being compiled (prec.f90):
 
 ```
-mpifort -c -m64 -O0 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fcheck=all -fbacktrace 
--ffpe-trap=invalid,zero,overflow -ffpe-summary=none -cpp -DGITHASH_PP=\"FDS6.6.0-1358-g56e7d27-master\" 
--DGITDATE_PP=\""Wed Mar 14 15:11:45 2018 -0400\"" -DBUILDDATE_PP=\""Mar 27, 2018  17:17:43\""
--DCOMPVER_PP=\""Gnu gfortran GCC"\" -DWITH_MKL -I/opt/intel/compilers_and_libraries_2017.4.181/mac/mkl/include ../../Source/prec.f90
+mpifort -c -m64 -O0 -std=f2008 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fcheck=all -fbacktrace -ffpe-trap=invalid,zero,overflow -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS6.7.3-396-g6d163be33-dirty-master\" -DGITDATE_PP=\""Tue Jan 21 15:46:34 2020 -0500\"" -DBUILDDATE_PP=\""Jan 28, 2020  15:16:42\"" -DCOMPVER_PP=\""Gnu gfortran GCC"\" -DWITH_MKL -I/opt/intel18/compilers_and_libraries_2018.2.164/mac/mkl/include ../../Source/prec.f90
 ```
 
 ### Running the Code
@@ -85,22 +82,31 @@ mpifort -c -m64 -O0 -ggdb -Wall -Wcharacter-truncation -Wno-target-lifetime -fch
 If you have multiple meshes, it is most efficient to use MPI to run the job in parallel.  First, determine how many cores are available: Click the Apple icon in the upper left of your Desktop and go to `About This Mac`.  Then click on the `System Report...`.  My iMac has 4 cores.  So, that is what I will use in my example below.  I'm going to test the code on an example with 4 meshes. Cd to the `fds/Verification/WRF/` directory.  We will run the case `wrf_time_ramp.fds`.
 
 ```
-$ mpirun -n 4 ~/GitHub/FireModels_rmcdermo/fds/Build/mpi_gnu_osx_64/fds_mpi_gnu_osx_64 wrf_time_ramp.fds
- Reading input file ...
+$ mpirun -n 4 /Users/mnv/Documents/FIREMODELS_FORK/fds/Build/mpi_gnu_osx_64/fds_mpi_gnu_osx_64 wrf_time_ramp.fds 
 
+ Starting FDS ...
+
+ MPI Process      0 started on bevo.el.nist.gov
+ MPI Process      1 started on bevo.el.nist.gov
+ MPI Process      2 started on bevo.el.nist.gov
+ MPI Process      3 started on bevo.el.nist.gov
+
+ Reading FDS input file ...
+
+ 
  Fire Dynamics Simulator
 
- Current Date     : June 13, 2019  15:17:24
- Revision         : FDS6.7.1-576-gbded76cc9-master
- Revision Date    : Thu Jun 13 13:55:43 2019 -0400
+ Current Date     : January 28, 2020  17:00:10
+ Revision         : FDS6.7.3-396-g6d163be33-dirty-master
+ Revision Date    : Tue Jan 21 15:46:34 2020 -0500
  Compiler         : Gnu gfortran GCC
- Compilation Date : Jun 13, 2019  14:39:06
+ Compilation Date : Jan 28, 2020  16:13:43
 
  MPI Enabled;    Number of MPI Processes:       4
  OpenMP Disabled
 
  MPI version: 3.1
- MPI library version: Open MPI v4.0.1, package: Open MPI brew@HighSierra.local Distribution, ident: 4.0.1, repo rev: v4.0.1, Mar 26, 2019
+ MPI library version: Open MPI v4.0.2, package: Open MPI mnv@bevo.el.nist.gov Distribution, ident: 4.0.2, repo rev: v4.0.2, Oct 07, 2019
 
  Job TITLE        : Test of mean velocity ramps for one-way WRF coupling with FDS
  Job ID string    : wrf_time_ramp
