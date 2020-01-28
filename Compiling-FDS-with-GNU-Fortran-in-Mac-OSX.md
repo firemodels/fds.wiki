@@ -1,35 +1,45 @@
-This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution and Open MPI via [Homebrew](https://brew.sh), and linking to the Intel Performance Libraries in OSX.
+This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution via [Homebrew](https://brew.sh), Open MPI from source, and linking to the Intel Performance Libraries in OSX.
 
 ### Installing Homebrew
 
 Navigate to the Homebrew website https://brew.sh and follow install instructions.
 
-### Installing GNU Fortran and OpenMPI using Homebrew
+### Installing GNU Fortran using Homebrew
 
 In your command window type:
 ```
 $ brew update
 $ brew install gcc
-$ brew install openmpi
 ```
+### Installing OpenMPI from source:
 
-Navigate to the directory `/usr/local/Cellar/open-mpi/` and check the version you installed (for me is `3.0.0_2`). Add the following lines to your ~/.bash_profile file:
+If you have openmpi installed through Homebrew you will need to uninstall it (incompatible with the MKL-MPI library wrapper compilation described [here](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-OSX)). Download the compressed OpenMPI source (for me stable release openmpi-4.0.2.tar.gz) from https://www.open-mpi.org/software/ompi/v4.0, then place it on a compilation directory of your choice (I have a Software directory in ~/Documents) and type:
 ```
-# GNU:
-export MPIDIST=/usr/local/Cellar/open-mpi/3.0.0_2
+$ tar -xvf openmpi-4.0.2.tar.gz
+$ cd openmpi-4.0.2
+```
+In the openmpi directory configure the installation:
+```
+$ ./configure FC=gfortran CC=gcc --enable-mpi1-compatibility --prefix=/usr/local/openmpi4.0gcc --enable-mpirun-prefix-by-default --enable-mpi-fortran --enable-static --disable-shared --with-hwloc=internal --with-libevent=internal
+```
+Then make and install:
+```
+$ make -j 2
+$ sudo make install
+```
+Your `mpifort` and `mpirun` executables will be located in `/usr/local/openmpi4.0gcc/bin`, and the associated libraries to link FDS to will be located in `/usr/local/openmpi4.0gcc/lib`. Make these directories available to your environment by adding to your ~/.bash_profile startup file:
+```
+# MPI Library:
+export MPIDIST=/usr/local/openmpi4.0gcc
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
-Source your ~/.bash_profile.
-```
-$ source ~/.bash_profile
-```
-Then type:
+Finally, either log out and log in, or open a new terminal to apply your environment changes. Check you are locating these executables:
 ```
 $ which mpirun
-/usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun
+/usr/local/openmpi4.0gcc/bin/mpirun
 ```
-should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.  Note that if you do not see `/usr/local/Cellar/open-mpi/3.0.0_2/bin/mpirun` installed from Homebrew check that your .bash_profile is not already pointing to a different MPI distribution, possibly from an FDS bundle installation.
+This should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.  Note that if you do not see `/usr/local/openmpi4.0gcc/bin/mpirun` installed from source, you should check that your .bash_profile is not already pointing to a different MPI distribution, possibly from an FDS bundle installation.
 
 ### Installing Intel Math Kernel Library
 
