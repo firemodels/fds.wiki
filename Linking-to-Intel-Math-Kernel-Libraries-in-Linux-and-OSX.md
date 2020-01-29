@@ -37,7 +37,7 @@ source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 These lines define the environment variables that are used by the Math Kernel Library in your 64 bit system. In particular, the variable `MKL_ROOT` is of interest for us, as it is used for the makefile instructions for building FDS.
 Don't forget to either source the startup file, log out and log in, or open a new terminal for your environment changes to take place.
 
-Note that I installed a 2017 version of the library. If you installed version 2018, use `compilers_and_libraries_2018` in your above defined `INTEL_COMPILERS_AND_LIBS` path. 
+Note that I installed a 2017 version of the library. If you installed version 2018, use `compilers_and_libraries_2018` in your above defined `INTEL_COMPILERS_AND_LIBS` path.
 
 Additions of MPI and MKL environment variables (as you just did in your ~/.bashrc) can alternatively be done by defining Modules. The interested reader is referred to the wiki [Modules](https://github.com/firemodels/fds/wiki/Modules). 
 
@@ -55,7 +55,7 @@ $ sudo make libintel64 interface=lp64 MPICC='mpicc'
 ```
 provide your admin password. This will create a custom wrapper library `libmkl_blacs_custom_lp64.a ` for your Homebrew installed open-mpi. This library is a parallel version of BLAS (Basic Linear Algebra Subprograms) that employs MPI, and is used, among others, by the MKL sparse cluster solver.
 
-Note that I installed a 2017 version of the library. If you installed version 2018, use `compilers_and_libraries_2018` in the above defined directory path. 
+Note that I installed a 2017 version of the library. If you installed version 2018, use `compilers_and_libraries_2018` in the above defined directory path. If you are using Mac OSX Catalina you will want to get the latest version of MKL (2020 as of this edit).
 
 Next add the sourcing of MKL environment variables to your `~/.bash_profile`:
 ```
@@ -63,6 +63,6 @@ Next add the sourcing of MKL environment variables to your `~/.bash_profile`:
 export INTEL_COMPILERS_AND_LIBS=/opt/intel/compilers_and_libraries_2017/mac
 source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 ```
-Don't forget to source the startup file `~/.bash_profile`. Again, note that if you installed version 2018, use `compilers_and_libraries_2018` in your above defined `INTEL_COMPILERS_AND_LIBS` path. 
+Don't forget to source the startup file `~/.bash_profile`. Again, note that if you installed version 2018, use `compilers_and_libraries_2018` in your above defined `INTEL_COMPILERS_AND_LIBS` path. Same for version 2020 (required by OSX Catalina), `compilers_and_libraries_2020` in `INTEL_COMPILERS_AND_LIBS`.
 
 You can go back to instructions on compiling and running FDS with GNU Fortran in Mac OSX [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Mac-OSX#compiling-and-running-the-code).
