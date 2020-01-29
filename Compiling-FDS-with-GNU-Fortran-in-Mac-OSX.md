@@ -27,7 +27,7 @@ Then make and install:
 $ make -j 2
 $ sudo make install
 ```
-Your `mpifort` and `mpirun` executables will be located in `/usr/local/openmpi4.0gcc/bin`, and the associated libraries to link FDS to will be located in `/usr/local/openmpi4.0gcc/lib`. Make these directories available to your environment by adding to your ~/.bash_profile startup file:
+Your `mpifort` and `mpirun` executables will be located in `/usr/local/openmpi4.0gcc/bin`, and the associated libraries to link FDS to will be located in `/usr/local/openmpi4.0gcc/lib`. Make these directories available to your environment by adding to your ~/.zprofile (if using zsh) or ~/.bash_profile (if using bash) startup file:
 ```
 # MPI Library:
 export MPIDIST=/usr/local/openmpi4.0gcc
