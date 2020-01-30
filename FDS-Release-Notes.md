@@ -6,6 +6,8 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Fix bug with FDS+Evac and ZONEs
 
+* Fix bug in mass flux of species at exterior boundaries introduced in v6.7.3 for thin obstructions
+
 ## FDS 6.7.3 (Oct 31, 2019)
 
 * Allow thin obstructions to burn.
