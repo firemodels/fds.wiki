@@ -4,6 +4,8 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 ## FDS 6.7.4 (Under Construction)
 
+* Allow particles to follow a `PATH_RAMP(3)`; particle `DEVC` output works as usual, so this has the effect of allowing `DEVC` positcions to move in time
+
 * Fix bug with FDS+Evac and ZONEs
 
 * Fix bug in mass flux of species at exterior boundaries introduced in v6.7.3 for thin obstructions
