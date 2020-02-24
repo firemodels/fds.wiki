@@ -10,6 +10,14 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Fix bug in mass flux of species at exterior boundaries introduced in v6.7.3 for thin obstructions
 
+* Fix bug that prevented defining an INIT with a species mass fraction of 0 (i.e. override a non-zero `MASS_FRACTION_0` on `SPEC`).
+
+* Fix bug in the initialization of pressure at ambient ducts nodes to correctly use the reference elevation.
+
+* Fix bug in the computation of the initial water vapor mass fraction for `HUMIDITY`.
+
+* Fix bug preventing the use of `TMP_INNER` or `RAMP_T_I` for a particle.
+
 ## FDS 6.7.3 (Oct 31, 2019)
 
 * Allow thin obstructions to burn.
