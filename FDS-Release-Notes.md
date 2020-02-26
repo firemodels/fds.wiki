@@ -18,6 +18,14 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Fix bug preventing the use of `TMP_INNER` or `RAMP_T_I` for a particle.
 
+* Generalize histogram generation for regular devices.
+
+* Improve `MEAN_FORCING` functionality by averaging velocity over entire domain, not just entire mesh.
+
+* Allow level set wildland fire fronts to cross mesh boundaries.
+
+* Make baroclinic pressure iteration work with GLMAT.
+
 ## FDS 6.7.3 (Oct 31, 2019)
 
 * Allow thin obstructions to burn.
