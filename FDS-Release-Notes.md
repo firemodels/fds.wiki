@@ -26,7 +26,7 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Make baroclinic pressure iteration work with GLMAT pressure solver.
 
-### Known Issues:
+### Known Issues
 
 * There is a memory leak in the GLMAT and UGLMAT pressure solvers.  This has been isolated as a problem with the Intel libraries and has been reported to Intel.  As a work-around, use `RESTART` check-pointing frequently or dial down your `VELOCITY_TOLERANCE` and use the default FFT solver.
 
