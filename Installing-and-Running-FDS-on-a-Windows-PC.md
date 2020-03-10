@@ -1,6 +1,6 @@
 The official Windows release of FDS and Smokeview can be found at the [project home page](https://pages.nist.gov/fds-smv/downloads.html). The Windows download is a WinZip Self-Extracting Zip file that by default installs FDS and Smokeview into the folder called `C:\Program Files\firemodels`, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
 
-### Running a Single or Multiple-Mesh Job on a Single Computer
+### Running FDS on a Single Computer
 
 After installing the program, open the command prompt window called CMDfds. Decide how many MPI processes and OpenMP threads you want to use (see the User's Guide chapter "Running FDS" for details). Suppose your case has four meshes and your computer has 8 cores, you can enter at the command prompt:
 ```
@@ -8,7 +8,7 @@ fds_local -p 4 -o 2 job_name.fds
 ```
 This command launches 4 MPI processes, each of which will use 2 cores. You cannot launch more MPI processes than the number of meshes in your job, but you can launch less.
 
-### Running a Multiple-Mesh Job on a Single or Multiple Computers
+### Running FDS on Multiple Computers
 
 If you want to run FDS on multiple computers, the computers must be on a Windows domain network.  This is a network where user accounts are centrally managed so that any user can log in to any computer using the same credentials. If you are not on a domain network, then you should ensure that your account credentials are the same on all machines, but even then, there is no guarantee that FDS will work because it has not been tested outside of a Windows domain network.
 
