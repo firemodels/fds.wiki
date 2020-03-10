@@ -21,7 +21,7 @@ Options:
      FDS6.7.4_SMV6.7.14_osx.tar.gz
 ```
 
-#### Option 1 (typical)
+### Option 1 (typical)
 
 Press Enter.  You will be prompted to select an installation location.
 
@@ -141,7 +141,7 @@ $ mpiexec -np 4 fds jobname.fds
 ```
 
 
-#### Option 2
+### Option 2
 
 Type "extract" (not "2"!):
 
