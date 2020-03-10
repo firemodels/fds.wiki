@@ -8,16 +8,17 @@
 
 3. Run the installer script with admin rights (note that the version number for the file that you downloaded might be different).  You will probably need to run with sudo.
 
-   `$ sudo bash FDS_6.6.0-SMV_6.6.0_osx64.sh`
+   `$ sudo bash FDS6.7.4_SMV6.7.14_osx.sh`
 
 After typing this bash command and entering your admin password you will be prompted to select one of two options for installation.
 
 ```
-Installing 64 bit OSX FDS 6.6.0 and Smokeview 6.6.0
+Installing FDS  and Smokeview  for OSX
 
 Options:
-  1) Press <Enter> to begin installation
-  2) Type "extract" to copy the installation files to FDS_6.6.0-SMV_6.6.0_osx64.tar.gz
+  1) Press <Enter> to begin installation [default]
+  2) Type "extract" to copy the installation files to:
+     FDS6.7.4_SMV6.7.14_osx.tar.gz
 ```
 
 ##### Option 1 (typical)
@@ -25,8 +26,8 @@ Options:
 Press Enter.  You will be prompted to select an installation location.
 
 ```
-Where would you like to install FDS?
-  Press 1 to install in /Applications/FDS/FDS6
+FDS install options
+  Press 1 to install in /Applications/FDS/FDS6 [default]
   Press 2 to install in /Users/<username>/FDS/FDS6
   Enter a directory path to install elsewhere
 ```
@@ -34,30 +35,52 @@ Where would you like to install FDS?
 Make your selection and press Enter.  Note that if you do not have write access to /Applications you either have to sudo bash or install in your local directory (Option 2).  You will be shown the directory locations for FDS and OpenMPI installation.  If these are correct, type "yes" to continue with installation.
 
 ```
-Installation directory: /Users/<username>/FDS/FDS6
-         MPI directory: /shared/openmpi_64
-Do you wish to proceed with the installation? (yes/no) yes
+Installation directory: /Applications/FDS/FDS6
+Proceed? (yes/no) yes
 
 Installation beginning
-Creating directory /Users/<username>/FDS/FDS6
-The installation directory, /Users/<username>/FDS/FDS6, has been created.
+The directory, /Applications/FDS/FDS6, already exists.
+Do you wish to overwrite it? (yes/no) yes
 
-Copying FDS installation files to /Users/<username>/FDS/FDS6
+The installation directory, /Applications/FDS/FDS6, has been created.
+
+Copying FDS installation files to /Applications/FDS/FDS6
 Copy complete.
+Creating directory /Applications/FDS/FDS6/bin/modules
+The installation directory, /Applications/FDS/FDS6/bin/modules, has been created.
 
-Installation complete.
+-----------------------------------------------
+*** To complete the installation add the following lines to your startup file
+   (usually /Users/rmcdermo/.bash_profile).
 
+source /Applications/FDS/FDS6/bin/FDS6VARS.sh 
+source /Applications/FDS/FDS6/bin/SMV6VARS.sh 
+
+or if you are using modules, add:
+
+export MODULEPATH=/Applications/FDS/FDS6/bin/modules:$MODULEPATH
+module load FDS6
+module load SMV6
+
+*** Log out and log back in so the changes will take effect.
+
+*** To uninstall fds, erase the directory: 
+/Applications/FDS/FDS6
+and remove any changes you made to your startup file.
+
+*** Installation complete.
 ```
 
-At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  For example:
+At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  Open `~/.bash_profile` and add the following (in this order):
 
 ```
-export PATH=/Applications/FDS/FDS6/bin:$PATH
-export PATH=/Applications/FDS/FDS6/bin/openmpi_64/bin:$PATH
-export OPAL_PREFIX=/Applications/FDS/FDS6/bin/openmpi_64
+source /Applications/FDS/FDS6/bin/FDS6VARS.sh 
+source /Applications/FDS/FDS6/bin/SMV6VARS.sh
+
 #  set OMP_NUM_THREADS to max of 4 and "Total Number of Cores" obtained from running
 #  system_profiler SPHardwareDataType
 export OMP_NUM_THREADS=4
+
 # unlimit stack for OSX
 ulimit -s 65532
 ```
@@ -71,7 +94,7 @@ $ which fds
 This command should output something like the following:
 
 ```
-/Users/<username>/FDS/FDS6/bin/fds
+/Applications/FDS/FDS6/bin/fds
 ```
 
 Next, type "fds" at the command prompt to confirm the correct version has been installed.
@@ -81,22 +104,18 @@ $ fds
 
  Fire Dynamics Simulator
 
- Current Date     : November  2, 2017  16:20:06
- Version          : FDS 6.6.0
- Revision         : FDS6.6.0-131-g88ae75a14-HEAD
- Revision Date    : Wed Nov 1 16:03:29 2017 -0400
- Compiler         : Intel ifort 17.0.4
- Compilation Date : Nov 01, 2017  21:03:37
+ Current Date     : March 10, 2020  11:42:38
+ Revision         : FDS6.7.4-0-gbfaa110f1-release
+ Revision Date    : Fri Mar 6 10:17:46 2020 -0500
+ Compiler         : Intel ifort 19.0.4.233
+ Compilation Date : Mar 09, 2020  16:12:26
 
  MPI Enabled;    Number of MPI Processes:       1
- OpenMP Enabled; Number of OpenMP Threads:      8
+ OpenMP Enabled; Number of OpenMP Threads:      2
 
  MPI version: 3.1
- MPI library version: Open MPI v3.0.0, package: Open MPI gforney@ignis.el.nist.gov Distribution, ident: 3.0.0, repo rev: v3.0.0, Sep 12, 2017
-
+ MPI library version: Open MPI v4.0.2, package: Open MPI gforney@floga.el.nist.gov Distribution, ident: 4.0.2, repo rev: v4.0.2, Oct 07, 2019
  Consult FDS Users Guide Chapter, Running FDS, for further instructions.
-
- Hit Enter to Escape...
 ```
 
 Note that as of FDS 6.2.0 there is only one executable for both serial and MPI calculations (serial is just MPI with one process).  The number of available OpenMP (shared memory parallelization) threads may be set via
@@ -111,6 +130,16 @@ To confirm or check this setting do
 $ echo $OMP_NUM_THREADS
 4
 ```
+
+If you want to run an MPI calculation on a single workstation such as a Mac Pro, you probably want to set `OMP_NUM_THREADS` to 1.
+```
+$ export OMP_NUM_THREADS=1
+```
+To execute an MPI calculation, for say 4 processes, do
+```
+$ mpiexec -n 4 fds jobname.fds
+```
+
 
 ##### Option 2
 
