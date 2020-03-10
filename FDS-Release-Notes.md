@@ -2,7 +2,7 @@
 
 The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC).  These come with the usual disclaimer: **These bundles have passed verification testing but _not_ validation testing**.  These bundles are roughly equivalent to a maintenance release with the caveat that changes to the source worthy of a minor release may have been made and not yet thoroughly tested. 
 
-## FDS 6.7.4 (Under Construction)
+## FDS 6.7.4 (March 9, 2020)
 
 * Allow particles to follow a `PATH_RAMP(3)` on the `INIT` line; particle `DEVC` output works as usual, so this has the effect of allowing `DEVC` positcions to move in time
 
@@ -24,7 +24,11 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Allow level set wildland fire fronts to cross mesh boundaries.
 
-* Make baroclinic pressure iteration work with GLMAT.
+* Make baroclinic pressure iteration work with GLMAT pressure solver.
+
+### Known Issues:
+
+* The is a memory leak in the GLMAT and UGLMAT pressure solvers.  This has been isolated as a problem with the Intel libraries and has been reported to Intel.  As a work-around, use `RESTART` check-pointing frequently.
 
 ## FDS 6.7.3 (Oct 31, 2019)
 
