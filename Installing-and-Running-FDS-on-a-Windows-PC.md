@@ -2,19 +2,15 @@ The official Windows release of FDS and Smokeview can be found at the [project h
 
 ### Running a Single or Multiple-Mesh Job on a Single Computer
 
-After installing program, the simplest way to run FDS is to just type
+After installing the program, open the command prompt window called CMDfds. Decide how many MPI processes and OpenMP threads you want to use (see the User's Guide chapter "Running FDS" for details). Suppose your case has four meshes and your computer has 8 cores, you can enter at the command prompt:
 ```
-fds job_name.fds
+fds_local -p 4 -o 2 job_name.fds
 ```
-at the command prompt. This command launches a single FDS process that will read the input file `job_name.fds` and process one or more meshes in your simulation. This command will automatically invoke multiple cores of your computer via the OpenMP functionality built into FDS. At best, OpenMP will speed up your job by a factor of 2. For faster speed up, you need to invoke the MPI functionality, which is discussed in the next section.
+This command launches 4 MPI processes, each of which will use 2 cores. You cannot launch more MPI processes than the number of meshes in your job, but you can launch less.
 
 ### Running a Multiple-Mesh Job on a Single or Multiple Computers
 
-MPI (Message Passing Interface) can speed up an FDS job by exploiting multiple processing units spread out over multiple machines. But to use it, you need to divide up your FDS domain into multiple meshes, and then assign each mesh to its own process. 
-
-The Windows 6.1.2 version of FDS and later uses the Intel MPI distribution for parallel computations. MPICH, used in earlier versions for this purpose, is no longer supported. Files needed to run an FDS MPI calculation across a Windows domain network are included with the FDS installer. There is no need to install the Intel MPI distribution separately.
-
-If you want to run FDS with multiple cores on multiple computers, your computer should be on a Windows domain network.  This is a network where user accounts are centrally managed so that any user can log in to any computer using the same credentials. If you are not on a domain network, then you should ensure that your account credentials are the same on all machines, but even then, there is no guarantee that FDS will work because it has not been tested outside of a Windows domain network.
+If you want to run FDS on multiple computers, the computers must be on a Windows domain network.  This is a network where user accounts are centrally managed so that any user can log in to any computer using the same credentials. If you are not on a domain network, then you should ensure that your account credentials are the same on all machines, but even then, there is no guarantee that FDS will work because it has not been tested outside of a Windows domain network.
 
 To run the MPI version of FDS, you need to have administrator privileges on the machine that launches the job, but not necessarily on the machines that run the job. We have designed the FDS installation script to set up the necessary firewall exceptions and system environment variables automatically so that you only need to install FDS as you normally would to make this work. You do not have to download and install the MPI software separately. Everything you need is in the FDS installation package. 
 
