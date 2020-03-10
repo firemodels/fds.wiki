@@ -6,11 +6,11 @@
 
    `$ cd Downloads/`
 
-3. Run the installer script (note that the version number for the file that you downloaded might be different).
+3. Run the installer script with admin rights (note that the version number for the file that you downloaded might be different).  You will probably need to run with sudo.
 
-   `$ bash FDS_6.6.0-SMV_6.6.0_osx64.sh`
+   `$ sudo bash FDS_6.6.0-SMV_6.6.0_osx64.sh`
 
-After typing this bash command you will be prompted to select one of two options for installation.
+After typing this bash command and entering your admin password you will be prompted to select one of two options for installation.
 
 ```
 Installing 64 bit OSX FDS 6.6.0 and Smokeview 6.6.0
