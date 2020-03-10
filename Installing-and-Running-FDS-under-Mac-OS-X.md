@@ -1,4 +1,4 @@
-#### Installing the Bundle
+### Installing the Bundle
 
 1. Open the terminal application by clicking the spotlight in the top right corner, typing "terminal", then pressing Enter.
 
@@ -21,7 +21,7 @@ Options:
      FDS6.7.4_SMV6.7.14_osx.tar.gz
 ```
 
-##### Option 1 (typical)
+#### Option 1 (typical)
 
 Press Enter.  You will be prompted to select an installation location.
 
@@ -137,11 +137,11 @@ $ export OMP_NUM_THREADS=1
 ```
 To execute an MPI calculation, for say 4 processes, do
 ```
-$ mpiexec -n 4 fds jobname.fds
+$ mpiexec -np 4 fds jobname.fds
 ```
 
 
-##### Option 2
+#### Option 2
 
 Type "extract" (not "2"!):
 
