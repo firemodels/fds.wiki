@@ -29,12 +29,6 @@ source $HOME/FDS/FDS6/bin/SMV6VARS.sh
 ```
 Be sure to change the paths accordingly to match where you actually installed FDS. If something does not work properly, take a look at the `FDS6VARS.sh` and `SMV6VARS.sh` scripts to understand what path variables are being set.
 
-Under some versions of Linux, an error can occur when you start your job, in which it is indicated that the limit for a particular type of memory is too small. The recommended fix is to add this line to your .bashrc file:
-```
-export I_MPI_SHM_LMT=shm 
-```
-Remember to log out and back in to make sure these changes take effect.
-
 #### Testing the Installation
 
 To make sure that FDS has installed properly, just type
