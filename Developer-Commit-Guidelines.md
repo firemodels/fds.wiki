@@ -10,7 +10,7 @@ With that said, we obviously do not want to spend all day, everyday fixing error
 
 1. Your code should have verification (unit) tests.  [Here](https://github.com/firemodels/fds/wiki/Verification-Case-Setup-Example) is a guide to setting up a verification test.
 
-2. Your code should have documentation. You can find information on compiling the maunals [here](https://github.com/firemodels/fds/wiki/FDS-Verification-Process).  Note that once a feature is documented users will expect it to be ready for use in the next release.  Features that are in beta testing should be documented as such.  In some special cases we may opt to maintain a separate document during development (for example, this is being done with Complex Geometry), but it is still important that other developers have access to the documentation.
+2. Your code should have documentation. You can find information on compiling the manuals [here](https://github.com/firemodels/fds/wiki/FDS-Verification-Process).  Note that once a feature is documented users will expect it to be ready for use in the next release.  Features that are in beta testing should be documented as such.  In some special cases we may opt to maintain a separate document during development (for example, this is being done with Complex Geometry), but it is still important that other developers have access to the documentation.
 
 3. Your code should compile without warnings in debug mode with Intel (if possible) and GNU compilers. You can find information on compiling FDS [here](https://github.com/firemodels/fds/wiki/FDS-Compilation).
 
