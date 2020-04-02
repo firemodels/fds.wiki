@@ -19,7 +19,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2018      | TopiR                 | [#6484](https://github.com/firemodels/fds/issues/6484) |
 | 2019      | jutrasi               | [#7588](https://github.com/firemodels/fds/issues/7588) |
 
-2020 nominees: Richard O'Konski (Issue [#8001](https://github.com/firemodels/fds/issues/8001))
+2020 nominees: Richard O'Konski (Issue [#8001](https://github.com/firemodels/fds/issues/8001)), Mathieu Suzanne (Issue [#8210](https://github.com/firemodels/fds/issues/8210))
 
 2019 nominees: Katia Markus (Issue [#7561](https://github.com/firemodels/fds/issues/7561)), jutrasi (Issue [#7588](https://github.com/firemodels/fds/issues/7588))
 
