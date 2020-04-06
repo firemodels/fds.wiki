@@ -31,6 +31,8 @@ $ tar -xvf openmpi-4.0.1.tar.gz
 $ cd openmpi-4.0.1
 ```
 Configure Open MPI typing:
+(note if you used the update-alternatives command above to alias gfortran-9 to gfortran then use gfortran
+in the configure command below) 
 ```
 $ ./configure FC=gfortran-9 CC=gcc-9 --prefix=/shared/openmpi_64 --enable-mpirun-prefix-by-default --enable-mpi-fortran --enable-static --disable-shared
 ```
