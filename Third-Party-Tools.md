@@ -40,6 +40,12 @@ _step2fds_ is a collection of scripts and programs that reads step files, and co
 
 _Roof Generator_ generates a symmetrical roof with curved edges.
 
+## GIS Utilities
+
+### [QGIS2FDS](https://github.com/firetools/qgis2fds) - E. Gissi and R. Poletto
+
+_qgis2fds_ is a plugin for the open source geographical information system (GIS) package [QGIS](https://qgis.org/en/site/).  QGIS can be used to read digital elevation model (DEM) files to get terrain elevation as well as land use data for vegetative fuels and map layers.  The qgis2fds processing tool can then be used to write out an FDS input file.
+
 ## Calculation Tools
 
 ### [PROPTI](https://github.com/FireDynamics/propti) - T. Hehnen, L. Arnold, P. Lauer, A. Vinayak, C. Trettin
