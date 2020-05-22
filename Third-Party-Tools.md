@@ -44,7 +44,7 @@ _Roof Generator_ generates a symmetrical roof with curved edges.
 
 ### [QGIS2FDS](https://github.com/firetools/qgis2fds) - E. Gissi and R. Poletto
 
-_qgis2fds_ is a plugin for the open source geographic information system package [QGIS](https://qgis.org/en/site/).  QGIS can be used to read digital elevation model (DEM) files to get terrain elevation as well as land use data for vegetative fuels.  It can also add map layers.  The qgis2fds processing tool can then be used to write out an FDS input file.
+The _qgis2fds_ utility is a plugin for the open source geographic information system package [QGIS](https://qgis.org/en/site/).  QGIS can be used to read digital elevation model (DEM) files to get terrain elevation as well as land use data for vegetative fuels.  It can also add map layers.  The _qgis2fds_ processing tool can then be used to write out an FDS input file.
 
 ## Calculation Tools
 
