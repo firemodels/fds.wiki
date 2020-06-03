@@ -2,7 +2,7 @@ This is a summary of how to run the FDS Verification cases. These cases are desi
 
 **You must run the entire FDS Verification Suite to compile either the FDS Verification or User's Guide. These Guides contain plots and Smokeview pictures that are not committed to the Repository and must be generated after running the cases.**
 
-All of the case input files are located in the Verification folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are either shell scripts that are appropriate for a unix or linux operating system or ".bat" files for a Windows/DOS machine. You may need to modify these scripts to conform to your specific environment.
+All of the case input files are located in the Verification folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are either shell scripts that are appropriate for a unix or linux operating system or ".bat" files for a Windows/DOS machine. You may need to modify these scripts to conform to your specific environment. The Windows scripts are rarely used and probably do not work without errors. It is best to run the verification cases on a linux cluster.
 
 Note that this wiki describes how to run the cases that have already been set up. To set up your own case(s), follow the guidance given in the wiki [Verification Case Setup Example](https://github.com/firemodels/fds/wiki/Verification-Case-Setup-Example).
 
@@ -10,7 +10,7 @@ Note that this wiki describes how to run the cases that have already been set up
 
   * Git client and an account on [GitHub](https://github.com/)
   * [Fortran 2008](http://fortranwiki.org/fortran/show/Fortran+2008+status) compliant compiler (You need this only if you are going to run cases)
-  * PBS (Portable Batch System) for job scheduling. At NIST, we use a version of OpenPBS called TORQUE. You only need the job scheduler if you plan to run the verification cases.)
+  * Torque or SLURM for job scheduling. You only need the job scheduler if you plan to run the verification cases.)
   * [Matlab](http://www.mathworks.com/products/matlab/)
   * [LaTeX](https://www.latex-project.org/), preferably PDF-LaTeX.
 
@@ -21,13 +21,10 @@ The process has a number of prerequisite steps:
   * Compile FDS by running the `make_fds` script in the appropriate folder under `Build`. You may have to modify the automated scripts if the path to your executable is different.
   * Compile the release version of Smokeview by running the `make_smv` script in the appropriate folder under `smv/Build`. If you cannot compile Smokeview because you lack a C compiler, install the latest version of Smokeview onto your machine.
   * (Linux) Make sure that the file in the Verification/scripts/ folder of the Repository called `Run_FDS_Cases.sh` is an exectuable. Otherwise, just type: `chmod +x *sh`
-  * (Linux) Make sure you have the `MPIDIST` environment variable pointing to the folder of the MPI software. An example of necessary .bashrc line could be `export MPIDIST=/share/apps/openmpi-1.3.2`
-
+ 
 ## Running the Cases
 
-  * cd to the Verification/ folder of the Repository.
-  * (Linux) Open the text file called `FDS_Cases.sh`.  This is a list of the cases in the verification suite.  Make sure that the various folders and scripts exist.
-  * cd to the scripts/ folder in the Verification/ directory.
+  * cd to the `Verification/scripts` folder of the Repository.
   * (Linux) At the command prompt, type: `./Run_FDS_Cases.sh`. On a Linux or Mac system without queuing software, type: `./Run_FDS_Cases.sh -q none` .  The utility `background` is required when using the `none` queue.  To make this utility available, make sure that FDS and Smokeview are installed.
   * (Windows) Edit `Run_FDS_Cases.bat` and make sure that the various folders and scripts exist. Then type `Run_FDS_Cases` or double-click on the file.
   * Depending on your system, the cases should run overnight.
