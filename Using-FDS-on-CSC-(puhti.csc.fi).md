@@ -6,7 +6,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
     ```
    
 
-2. Clone the [firemodels/fds repo](https://github.com/firemodels/fds) to one of your `/projappl/project_xxx` folders as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
+2. Clone the [firemodels/fds repo](https://github.com/firemodels/fds) to one of your `/scratch/project_xxx` folders as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
 3. Replace default MPI with Intel MPI:
    ```
