@@ -45,21 +45,36 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    ```
    $ sbatch job_name_script.sh
    ```
-7. To run the **FDS verification suite**, go to fds/Verification/scripts and run
+7. To run the **FDS verification suite**, there are two options:
+
+To run using the queuing system, go to fds/Verification/scripts and run
    ```
-   $  export SLURM_MEMPERCPU=4000
-   $ ./Run_FDS_Cases.sh -J -q small -r SLURM -w 03:30:00
+   $ module load intel-mpi
+   $ export SLURM_MEMPERCPU=4G
+   $ export SBATCH_ACCOUNT='project_XXX'
+   $ export USE_MAX_CORES=1
+   $ ./Run_FDS_Cases.sh -q small w 06:00:00
    ```
-   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases using the Intel MPI version on the 'serial' queue. It assumes the jobs can be run in 3 h 30 min. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
+   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases on the 'serial' queue. It assumes the jobs can be run in 6 h. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
    ```
    sacct -o maxrss -S YYYY-MM-DD --units=G | grep '3...G'
    ``` 
-
-   Then create Smokeview images by running
+Another option is to use interactive shell:
+   ```
+   $ sinteractive --account project_XXX --time 48:00:00 --mem 8000 --tmp 100
+   $ ./Run_FDS_Cases.sh -q none 
+   ```
+   Once run the cases, create Smokeview images by running
    ```
    $  ./Make_FDS_Pictures.sh -p ~/bin -X 
    ```
-   Copy the results on your local workstation using 
+7. To generate plots, start an interactive shell as above, and run
+   ```
+   $ module load matlab
+   $ FDS_verification_script
+   ```
+
+8. Alternatively to 7, to copy the results on your local workstation using 
    * SFTP,
    * Win-SSHFS (ver 1.6.0 was found to work) program that mounts a drive to e.g. your work `$WRKDIR` folder (host=puhti.csc.fi, Directory=/scratch/username). Using Win-SSHFS, you can read the FDS result files directly from your Windows PC, but it is quite slow, or
    * rsync (Found at least in cygwin)
