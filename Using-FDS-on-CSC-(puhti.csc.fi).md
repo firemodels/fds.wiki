@@ -53,7 +53,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    $ export SLURM_MEMPERCPU=4G
    $ export SBATCH_ACCOUNT='project_XXX'
    $ export USE_MAX_CORES=1
-   $ ./Run_FDS_Cases.sh -q small w 06:00:00
+   $ ./Run_FDS_Cases.sh -q small -w 06:00:00
    ```
    These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking   cases on the 'serial' queue. It assumes the jobs can be run in 6 h. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
    ```
