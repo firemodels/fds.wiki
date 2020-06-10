@@ -61,7 +61,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    ``` 
    Another option is to use interactive shell:
    ```
-   $ sinteractive --account project_XXX --time 48:00:00 --mem 8000 --tmp 100
+   $ sinteractive --account project_XXX --time 48:00:00 --mem 16000 --tmp 100
    $ ./Run_FDS_Cases.sh -q none 
    ```
    Once run the cases, create Smokeview images by running
