@@ -47,7 +47,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    ```
 7. To run the **FDS verification suite**, there are two options:
 
-To run using the queuing system, go to fds/Verification/scripts and run
+   To run using the queuing system, go to fds/Verification/scripts and run
    ```
    $ module load intel-mpi
    $ export SLURM_MEMPERCPU=4G
@@ -55,11 +55,11 @@ To run using the queuing system, go to fds/Verification/scripts and run
    $ export USE_MAX_CORES=1
    $ ./Run_FDS_Cases.sh -q small w 06:00:00
    ```
-   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking cases on the 'serial' queue. It assumes the jobs can be run in 6 h. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
+   These commands will first set the memory requirement for computing nodes, and then run both normal and benchmarking   cases on the 'serial' queue. It assumes the jobs can be run in 6 h. To check how close to the 4 GB limit you got, you can list the memory usages between 3 and 4 GB since date YYYY-MM-DD
    ```
    sacct -o maxrss -S YYYY-MM-DD --units=G | grep '3...G'
    ``` 
-Another option is to use interactive shell:
+   Another option is to use interactive shell:
    ```
    $ sinteractive --account project_XXX --time 48:00:00 --mem 8000 --tmp 100
    $ ./Run_FDS_Cases.sh -q none 
