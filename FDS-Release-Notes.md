@@ -1,12 +1,14 @@
 ## Latest Test Bundles
 
-The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC).  These come with the usual disclaimer: **These bundles have passed verification testing but _not_ validation testing**.  These bundles are roughly equivalent to a maintenance release with the caveat that changes to the source worthy of a minor release may have been made and not yet thoroughly tested. 
+The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC).  These come with the usual disclaimer: **These bundles have passed verification testing but _not_ validation testing**.  These bundles are roughly equivalent to a maintenance release with the caveat that changes to the source worthy of a major or minor release may have been made and not yet thoroughly tested. 
 
 ## Upcoming (FDS 7 beta)
 
 * Fixed bug in user stop of FDS+Evac with MPI
 
 * Intel has fixed the memory leak in the MKL libraries
+
+* Added `CONE_HEAT_FLUX` on `SURF` which enables a simple model to extrapolate cone calorimeter data to a time-varying incident heat flux. 
 
 ## FDS 6.7.4 (March 9, 2020)
 
