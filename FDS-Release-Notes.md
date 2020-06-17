@@ -10,6 +10,8 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Added `CONE_HEAT_FLUX` on `SURF` which enables a simple model to extrapolate cone calorimeter data to a time-varying incident heat flux. 
 
+* Improvements to volumetric heat sources. This includes allowing for both volumetric heat sources using `INIT` and gas phase reactions using `REAC`, specifying the volumetric source `RADIATIVE_FRACTION` on `INIT`, and excluding the volumetric heat source from the RTE correction scheme (avoids averaging the source output over any gas phase reaction that is occuring) by `RTE_CORRECTION` on `INIT`.
+
 ## FDS 6.7.4 (March 9, 2020)
 
 * Allow particles to follow a `PATH_RAMP(3)` on the `INIT` line; particle `DEVC` output works as usual, so this has the effect of allowing `DEVC` positions to move in time
