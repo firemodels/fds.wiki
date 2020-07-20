@@ -4,6 +4,12 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 ## Upcoming (FDS 7 beta)
 
+We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
+
+## FDS 6.7.5 (Under Construction)
+
+* Fixed bug in burning rate with `BURN_AWAY` when an `OBST` abuts a mesh boundary.
+
 * Fixed bug in user stop of FDS+Evac with MPI
 
 * Intel has fixed the memory leak in the MKL libraries
@@ -12,7 +18,9 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 * Improvements to volumetric heat sources. This includes allowing for both volumetric heat sources using `INIT` and gas phase reactions using `REAC`, specifying the volumetric source `RADIATIVE_FRACTION` on `INIT`, and excluding the volumetric heat source from the RTE correction scheme (avoids averaging the source output over any gas phase reaction that is occuring) by `RTE_CORRECTION` on `INIT`.
 
-* On `PART` Added `MASS_TRANSFER_COEFFICIENT`, `HEAT_TRANSFER_COEFFICIENT_SOLID`, and `HEAT_TRANSFER_COEFFICIENT_GAS` to allow for user specified values. 
+* On `PART` Added `MASS_TRANSFER_COEFFICIENT`, `HEAT_TRANSFER_COEFFICIENT_SOLID`, and `HEAT_TRANSFER_COEFFICIENT_GAS` to allow for user specified values.
+
+* `PROJECTION` is now `.TRUE.` by default.
 
 ## FDS 6.7.4 (March 9, 2020)
 
