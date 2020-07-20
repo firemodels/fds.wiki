@@ -22,6 +22,14 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * `PROJECTION` is now `.TRUE.` by default.
 
+* Fixed a bug in updating the droplet temperature when a droplet is on a wall. 
+
+* Improved the interpolation of wall temperature when a wall cell shrinks or swells.
+
+* Fixed a bug when `MLRPUA` is used when there is a `MATL` with a difference heat of combustion than that on `REAC`.
+
+* Add the output `WALL ENTHALPY` which gives the total enthalpy associated with a wall cell or a solid particle.
+
 ## FDS 6.7.4 (March 9, 2020)
 
 * Allow particles to follow a `PATH_RAMP(3)` on the `INIT` line; particle `DEVC` output works as usual, so this has the effect of allowing `DEVC` positions to move in time
