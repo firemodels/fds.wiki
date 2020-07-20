@@ -12,7 +12,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Fixed bug in user stop of FDS+Evac with MPI
 
-* Intel has fixed the memory leak in the MKL libraries
+* Intel has fixed a memory leak related to MPI, which was evident when using the global matrix Poisson solver and MKL library.
 
 * Added `CONE_HEAT_FLUX` on `SURF` which enables a simple model to extrapolate cone calorimeter data to a time-varying incident heat flux. 
 
