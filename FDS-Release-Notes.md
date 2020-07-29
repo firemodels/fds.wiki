@@ -8,6 +8,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.5 (Under Construction)
 
+* Added four options for using the level set fire spread algorithm for wildfire spread.
+
 * Fixed bug in burning rate with `BURN_AWAY` when an `OBST` abuts a mesh boundary.
 
 * Fixed bug in user stop of FDS+Evac with MPI
