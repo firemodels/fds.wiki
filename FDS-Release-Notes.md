@@ -24,6 +24,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * `PROJECTION` is now `.TRUE.` by default.
 
+* Add `ABL` (atmospheric boundary layer) `HEAT_TRANSFER_MODEL` (experimental).  Uses Monin-Obukhov stability corrections for both momentum flux and heat flux wall functions (see Stoll and Porte-Agel, Boundary-Layer Meteorology, 2008).
+
 * Fixed a bug in updating the droplet temperature when a droplet is on a wall. 
 
 * Improved the interpolation of wall temperature when a wall cell shrinks or swells.
