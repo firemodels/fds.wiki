@@ -69,13 +69,13 @@ There is little to no data for wind fields at the parcel or community scales, ar
 *Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.*
 
 
-#### Wildland Fire Spread using the Level Set Method
+### Wildland Fire Spread using the Level Set Method (FDS-LS)
 
 FDS implements a simplified wildfire spread model based on level sets. This model uses a catalog of 13 fuel types described in the LANDFIRE database that is maintained by the U.S. Forest Service. The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools, such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
 
 *Potential Research Topic: Compare FDS level set results to historical fire data in the United States and elsewhere.*
 
-#### Embers
+### Ember Physics
 
 Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
 
@@ -85,9 +85,17 @@ Embers contribute to both short-range spotting and long-range spotting.  They al
 
 *Potential Research Topic: [Ember Ignition] Formulate and test a stochastic model for long-range spotting.*
 
-#### Physics-based flame spread
+### Physics-based Flame Spread
 
-A branch of FDS, named WFDS (Wildland FDS), was developed by Ruddy Mell of the U.S. Forest Service to simulate fires in the Wildland-Urban Interface (WUI). This branch has been merged back into FDS, and going forward WFDS is deprecated.
+A branch of FDS, named WFDS (Wildland FDS), was developed by Ruddy Mell of the U.S. Forest Service to simulate fires in the Wildland-Urban Interface (WUI). This branch has been merged back into FDS---going forward **WFDS is deprecated**.
+
+Two key application areas for physics-based fire models are forensic reconstructions and predicting fire behavior of prescribed burns.  Both rely on robust and accurate models.  In this phase of the LOFM project the objective is to ensure reliability of the physics-based model results.  This can only be achieved through a rigorous verification and validation process.
+
+Additionally, FDS now has three different flame spread models that may be used.  Ostensibly, these models increase in fidelity from level set (coarsest level, 5 m to 100 m resolution), to the boundary fuel method (1 m to 10 m resolution), to Lagrangian particle methods (highest level, 1 cm to 2 m resolution).  Theoretically, the model results should improve.  However, at present there is no guarantee of convergence of the methods (which would require numerical consistency at overlapping scales), nor is there any reason to expect the highest fidelity models to give more accurate results for flame spread rates.
+
+*Potential Research Topic: Reconstructions of well-documented major fire events using LS, boundary fuel, and Lagrangian particle methods in FDS.*
+
+*Potential Research Topic: Investigations of well-documented prescribed burns using LS, boundary fuel, and Lagrangian particle methods in FDS.*
 
 ## High Performance Computing and Data Visualization
 
