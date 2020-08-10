@@ -45,27 +45,55 @@ One reason for the success of FDS is the ability for a fire protection engineer 
 
 The topics listed below are areas of potential research, listed in no particular order. 
 
-## Large Outdoor Fires
+## Large Outdoor Fire Modeling (LOFM)
 
-In March of 2019, NIST held a workshop on [Large Outdoor Fire Modeling (LOFM)](https://www.nist.gov/publications/large-outdoor-fire-modeling-lofm-workshop-summary-report) with the goals of assessing the state-of-the-art in the field and identifying research gaps. The two-day workshop culminated with a list of prioritized grand-challenge problems designed to drive research forward in the coming decade. The research plan and list of objective target applications for this project (reconstructions, prescribed burns, long-range spotting) are derived from the LOFM workshop discussions. 
+In March of 2019, NIST held a workshop on [Large Outdoor Fire Modeling (LOFM)](https://www.nist.gov/publications/large-outdoor-fire-modeling-lofm-workshop-summary-report) with the goals of assessing the state-of-the-art in the field and identifying research gaps. The two-day workshop culminated with a list of prioritized grand-challenge problems designed to drive research forward in the coming decade. The research plan and list of objective target applications for the current FDS project cycle are derived from the LOFM workshop discussions.
 
+THREE-YEAR RESEARCH OBJECTIVE:
+To demonstrate that physics-based fire models can be accurate, robust, and reliable tools for prescribed burns management and fire protection engineering at parcel to community scales.
 
-#### Wind
+To this end, below we list several research areas we feel to be critical to achieving our objective.
+
+### Atmospheric Flow Physics and Wind Boundary Conditions
+
+While FDS is a variable density, low-Mach flow code, it was not designed with atmospheric flows in mind.  The range of length and time scales, the variability in the heat fluxes from solar radiation, the uncertainty in the terrain boundaries, and the variability in the inflow and outflow conditions all combine to make atmospheric flows challenging for FDS.  Over the past few years we have been building up atmospheric flow capabilities.  However, there is plenty of room for more verification and validation of atmospheric flows.
+
+*Potential Research Topic: Add any standard atmospheric flow verification or validation cases not yet implemented in the FDS manuals.*
 
 The preferred method for simulating wind in FDS is via the "mean forcing" technique, in which the desired wind speed and direction are driven by a force vector in the momentum equation. Vertical profiles of velocity and temperature are generated using Monin-Obukhov similarity theory.  
 
 *Potential Research Topic: The current methodology for generating wind a wind field works reasonably well for relatively flat terrain, but has not been rigorously studied for complex terrain.*
 
+There is little to no data for wind fields at the parcel or community scales, around structures, that can be used for FDS validation.
+
+*Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.*
+
+
 #### Wildland Fire Spread using the Level Set Method
 
-FDS implements a simplified wildfire spread model based on level sets. This model uses a catalog of 13 fuel types described in the LANDFIRE database that is maintained by the U.S. Forest Service. The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools,
-such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
+FDS implements a simplified wildfire spread model based on level sets. This model uses a catalog of 13 fuel types described in the LANDFIRE database that is maintained by the U.S. Forest Service. The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools, such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
+
+*Potential Research Topic: Compare FDS level set results to historical fire data in the United States and elsewhere.*
 
 #### Embers
 
+Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
+
+*Potential Research Topic: [Ember Yields] Determine ember yields for various vegetation types and fire conditions.*
+
+*Potential Research Topic: [Ember Transport] Determine the effect of turbulent transport on ember transport.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?*
+
+*Potential Research Topic: [Ember Ignition] Formulate and test a stochastic model for long-range spotting.*
+
 #### Physics-based flame spread
 
-A branch of FDS, named WFDS (Wildland FDS), was developed by Ruddy Mell of the U.S. Forest Service to simulate fires in the Wildland-Urban Interface (WUI). This branch has been merged back into FDS, and going forward WFDS is deprecated. 
+A branch of FDS, named WFDS (Wildland FDS), was developed by Ruddy Mell of the U.S. Forest Service to simulate fires in the Wildland-Urban Interface (WUI). This branch has been merged back into FDS, and going forward WFDS is deprecated.
+
+## High Performance Computing and Data Visualization
+
+FDS is written in Fortran 2003. Both OpenMP and MPI are implemented in a single release executable. 
+
+*Potential Research Topic: Perform scaling studies to determine the optimum use of OpenMP and MPI over a network or cluster of multi-core, multi-processor nodes.*
 
 
 ## The Pressure Solver
@@ -190,13 +218,6 @@ One particular challenge of using the gray gas approximation is the need to spec
 *Potential Research Topic: Determine a better way to define the radiation length scale or another way to calculate the 'path-mean' absorption coefficients from the narrow-band data.*
 
 *Potential Research Topic: Implementation of alternative methods for participating medium, including the k-distribution methods and WSGG methods.*
-
-
-## High Performance Computing
-
-FDS is written in Fortran 2003. Both OpenMP and MPI are implemented in a single release executable. 
-
-*Potential Research Topic: Perform scaling studies to determine the optimum use of OpenMP and MPI over a network or cluster of multi-core, multi-processor nodes.*
 
 
 ## Building Systems
