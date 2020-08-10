@@ -64,7 +64,7 @@ The preferred method for simulating wind in FDS is via the "mean forcing" techni
 
 *Potential Research Topic: The current methodology for generating wind a wind field works reasonably well for relatively flat terrain, but has not been rigorously studied for complex terrain.*
 
-There is little to no data for wind fields at the parcel or community scales, around structures, that can be used for FDS validation.
+There is little to no data for wind fields at the parcel or community scales around structures that can be used for FDS validation.
 
 *Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.*
 
@@ -99,9 +99,17 @@ Additionally, FDS now has three different flame spread models that may be used. 
 
 ## High Performance Computing and Data Visualization
 
-FDS is written in Fortran 2003. Both OpenMP and MPI are implemented in a single release executable. 
+Over the past several years FDS has developed into a successful HPC code.  It scales almost linearly up to 10,000 cores (done on Titan at Oak Ridge National Laboratories).  We routinely run validation cases in the 100s of cores range.  And we expect to expand our linux cluster to around 2,000 cores in the next few years.
 
-*Potential Research Topic: Perform scaling studies to determine the optimum use of OpenMP and MPI over a network or cluster of multi-core, multi-processor nodes.*
+Outdoor flows are prime candidates for HPC codes.  The domains tend to be rectangular and simple domain decomposition with uniform block size is a natural way to set up the problem, leading to good load balancing and scaling of the code.
+
+We are fast approaching, and in some cases have already surpassed, the point where data visualization is a bottleneck in our computing capabilities.  We are in the process of analyzing Smokeview for areas where we can make use of parallel computing algorithms (in space or time), areas where we can improve data compression and data transfer rates, and reduce Smokeview's dependency on outdated (and in some cases completely unsupported) libraries.
+
+*Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.*
+
+*Potential Research Topic: Develop a proof-of-concept application in [QT](https://www.qt.io/) (or similear) to read and visualize FDS geometry, 3D smoke, and slice files.*
+
+*Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s or cores, millions of particles) in Smokeview.*
 
 
 ## The Pressure Solver
