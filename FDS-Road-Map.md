@@ -43,6 +43,31 @@ One reason for the success of FDS is the ability for a fire protection engineer 
 
 # The Road Ahead
 
+The topics listed below are areas of potential research, listed in no particular order. 
+
+## Large Outdoor Fires
+
+In March of 2019, NIST held a workshop on [Large Outdoor Fire Modeling (LOFM)](https://www.nist.gov/publications/large-outdoor-fire-modeling-lofm-workshop-summary-report) with the goals of assessing the state-of-the-art in the field and identifying research gaps. The two-day workshop culminated with a list of prioritized grand-challenge problems designed to drive research forward in the coming decade. The research plan and list of objective target applications for this project (reconstructions, prescribed burns, long-range spotting) are derived from the LOFM workshop discussions. 
+
+
+#### Wind
+
+The preferred method for simulating wind in FDS is via the "mean forcing" technique, in which the desired wind speed and direction are driven by a force vector in the momentum equation. Vertical profiles of velocity and temperature are generated using Monin-Obukhov similarity theory.  
+
+*Potential Research Topic: The current methodology for generating wind a wind field works reasonably well for relatively flat terrain, but has not been rigorously studied for complex terrain.*
+
+#### Wildland Fire Spread using the Level Set Method
+
+FDS implements a simplified wildfire spread model based on level sets. This model uses a catalog of 13 fuel types described in the LANDFIRE database that is maintained by the U.S. Forest Service. The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools,
+such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
+
+#### Embers
+
+#### Physics-based flame spread
+
+A branch of FDS, named WFDS (Wildland FDS), was developed by Ruddy Mell of the U.S. Forest Service to simulate fires in the Wildland-Urban Interface (WUI). This branch has been merged back into FDS, and going forward WFDS is deprecated. 
+
+
 ## The Pressure Solver
 
 We still need to improve the coupling of the pressure solver across mesh boundaries in a multi-mesh (often called "multi-block") simulation. Discontinuities in the pressure solution across these boundaries is currently the biggest speed bump to broader, more reliable use of the multi-mesh approach. The hope is to determine a computationally efficient way to perform this coupling that still permits the use of the direct pressure solver (CRAYFISHPAK) which is one of the primary reasons why FDS is fast. FDS 6 includes a way to tighten the tolerance of the pressure solution across multiple meshes by iterating the single mesh solutions, but this method is relatively slow.
