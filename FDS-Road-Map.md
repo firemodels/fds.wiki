@@ -175,9 +175,7 @@ The major hurdle in this area is still the availability of material property dat
 
 In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.
 
-> Potential Research Topic: Model flame upward flame spread for well-characterized materials.
-
-> Potential Research Topic: Model flame lateral flame spread for well-characterized materials.
+> Potential Research Topic: Model flame spread (upward, lateral, and downward) for well-characterized materials.
 
 > Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer.
 
@@ -218,18 +216,17 @@ Code development in the areas of spray dynamics, spray heat transfer, and other 
 
 FDS has always been tied to structured Cartesian block geometries. Given that the zeroth-order specification of the heat release is often the best that can be expected from a fire model, the block geometries have not typically been viewed as a limiting factor.  However, at a minimum, it is often a cumbersome process to input geometric information for something as simple as a cylinder.  As we begin to tackle more challenging problems with FDS (fire spread, atmospheric flows) we are gradually being forced to account for second-order physical processes and we therefore require second-order numerical treatments at solid interfaces.  For example, to first order the spread of wildfires is dictated by surface winds.  In mountainous regions where these fires occur, the terrain is complex and simulations using stair-stepped grids lead to spurious fluctuations in the wind field.
 
-To address this issue we are experimenting with a new geometry module which creates a solid surface interface based on triangular facets as the primitive geometry element.  We are currently collaborating with Global Engineering and Materials, Princeton, New Jersey, to develop a two-way coupling between FDS and a 3D finite-element solver (GEM uses Abaqus, but our interface is not Abaqus-specific).  The research needs in this area involve eliminating numerical diffusion of heat and mass in immersed boundary methods (IBM) without resorting to a formal cutcell method.  Cutcell methods suffer from problems related to small unstructured cells that are inevitably created when a slanted surface interfaces with the Cartesian mesh.  These cells cause time step contraints and stability problems unless they are merged with neighboring cells.  This merging process and all code needed for the unstructured geometry engine is inherently messy.
+For upcoming FDS 7 we have developed a new geometry module which creates a solid surface interface based on triangular facets as the primitive geometry element.  The research needs in this area mainly involve ensuring consistency with the 3D Cartesian solver (OBST) and invariance of the numerical solutions (to second-order) under rotations of the domain.
 
-*Potential Research Topic: Chimera (overlapping) mesh methods for heat and mass transport near complex surfaces. Priority: High (short term).*
+> Potential Research Topic: Develop verification tests using GEOM lines.
 
-*Potential Research Topic: Validate radiation model for complex geometry. Priority: Medium (short term), High (long term).*
-
+> Potential Research Topic: Add validation cases for complex geometry.
 
 ## Active Fire Protection Systems
 
 In the 2006 workshop of The International Forum of Fire Research Directors (FORUM), the improvement of the ability to predict the impact of active fire protection systems on fire growth and fate of combustion products was identified as the most important research topic of the fire research community. Many of the future developments in FDS will focus on this topic. The issues affecting the modeling of fire suppression systems have already been addressed in the sections concerning combustion (modeling gas phase suppression) and Droplets, Particles and Dispersed Second Phase (description of water sprays). The modeling of water mist systems in particular should be addressed because they are rapidly becoming common. In addition to the basic physical submodels of FDS, improvements are needed in the description of the suppression systems. For example, the simultaneous discharge from several sprinkler or water mist nozzles have effects on the pressure of the pipe system, and therefore on the mass flow of suppressant.
 
-*Potential Research Topic: In cooperation with VTT, Finland, better characterize the spray of fine mist and validate FDS for mist suppression. Priority: Medium.*
+> Potential Research Topic: In cooperation with VTT, Finland, better characterize the spray of fine mist and validate FDS for mist suppression.
 
 ## Radiation
 
