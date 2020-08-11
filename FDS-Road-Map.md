@@ -107,7 +107,7 @@ We are fast approaching, and in some cases have already surpassed, the point whe
 
 > Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.
 
-> Potential Research Topic: Develop a proof-of-concept application in [QT](https://www.qt.io/) (or similear) to read and visualize FDS geometry, 3D smoke, and slice files.
+> Potential Research Topic: Develop a proof-of-concept application in [QT](https://www.qt.io/) (or similar) to read and visualize FDS geometry, 3D smoke, and slice files.
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
@@ -173,13 +173,23 @@ Simo Hostikka of Aalto University, Finland, developed the basic framework for de
 
 The major hurdle in this area is still the availability of material property data. After 30 years of model evolution, there is now a fairly broad consensus on the basic approach for modeling solids within a fire model, but there remains the major hurdle of measuring the necessary material properties. 
 
-In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.  Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.
+In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.
 
-> Potential Research Topic: Model flame upward flame spread for well-characterized materials (e.g., PMMA).
+> Potential Research Topic: Model flame upward flame spread for well-characterized materials.
 
-> Potential Research Topic: Model flame lateral flame spread for well-characterized materials (e.g., PMMA).
+> Potential Research Topic: Model flame lateral flame spread for well-characterized materials.
 
 > Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer.
+
+Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.  Several challenges remain for making the 3D model useful for practical engineering problems.
+
+> Potential Research Topic: Develop internal refinement of solid OBSTructions.
+
+> Potential Research Topic: Implement and implicit time integration scheme for 3D heat transfer.
+
+> Potential Research Topic: The current code requires at least one cell thickness in the solid phase.  Overhaul the transport scheme to enable 2D lateral thermal transport while using shell elements (the usual 1D approach) in the wall normal direction.
+
+> Potential Research Topic: With 3D transport comes the possibility of more accurate treatment of mass transport of chemical species, which can be important for char oxidation or smoldering peat fires.  Implement a porous media model for transport of gaseous species in the 3D solid.
 
 ## Liquid Pool Evaporation
 
