@@ -49,7 +49,7 @@ The topics listed below are areas of potential research, listed in no particular
 
 In March of 2019, NIST held a workshop on [Large Outdoor Fire Modeling (LOFM)](https://www.nist.gov/publications/large-outdoor-fire-modeling-lofm-workshop-summary-report) with the goals of assessing the state-of-the-art in the field and identifying research gaps. The two-day workshop culminated with a list of prioritized grand-challenge problems designed to drive research forward in the coming decade. The research plan and list of objective target applications for the current FDS project cycle are derived from the LOFM workshop discussions.
 
-THREE-YEAR RESEARCH OBJECTIVE:
+> THREE-YEAR RESEARCH OBJECTIVE:
 To demonstrate that physics-based fire models can be accurate, robust, and reliable tools for prescribed burns management and fire protection engineering at parcel to community scales.
 
 To this end, below we list several research areas we feel to be critical to achieving our objective.
@@ -58,32 +58,32 @@ To this end, below we list several research areas we feel to be critical to achi
 
 While FDS is a variable density, low-Mach flow code, it was not designed with atmospheric flows in mind.  The range of length and time scales, the variability in the heat fluxes from solar radiation, the uncertainty in the terrain boundaries, and the variability in the inflow and outflow conditions all combine to make atmospheric flows challenging for FDS.  Over the past few years we have been building up atmospheric flow capabilities.  However, there is plenty of room for more verification and validation of atmospheric flows.
 
-*Potential Research Topic: Add any standard atmospheric flow verification or validation cases not yet implemented in the FDS manuals.*
+> Potential Research Topic: Add any standard atmospheric flow verification or validation cases not yet implemented in the FDS manuals.
 
 The preferred method for simulating wind in FDS is via the "mean forcing" technique, in which the desired wind speed and direction are driven by a force vector in the momentum equation. Vertical profiles of velocity and temperature are generated using Monin-Obukhov similarity theory.  
 
-*Potential Research Topic: The current methodology for generating wind a wind field works reasonably well for relatively flat terrain, but has not been rigorously studied for complex terrain.*
+> Potential Research Topic: The current methodology for generating wind a wind field works reasonably well for relatively flat terrain, but has not been rigorously studied for complex terrain.
 
 There is little to no data for wind fields at the parcel or community scales around structures that can be used for FDS validation.
 
-*Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.*
+> Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.
 
 
 ## Wildland Fire Spread using the Level Set Method (FDS-LS)
 
 FDS implements a simplified wildfire spread model based on level sets. This model uses a catalog of 13 fuel types described in the LANDFIRE database that is maintained by the U.S. Forest Service. The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools, such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
 
-*Potential Research Topic: Compare FDS level set results to historical fire data in the United States and elsewhere.*
+> Potential Research Topic: Compare FDS level set results to historical fire data in the United States and elsewhere.
 
 ## Ember Physics
 
 Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
 
-*Potential Research Topic: [Ember Yields] Determine ember yields for various vegetation types and fire conditions.*
+> Potential Research Topic: [Ember Yields] Determine ember yields for various vegetation types and fire conditions.
 
-*Potential Research Topic: [Ember Transport] Determine the effect of turbulent transport on ember transport.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?*
+> Potential Research Topic: [Ember Transport] Determine the effect of turbulent transport on ember transport.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?
 
-*Potential Research Topic: [Ember Ignition] Formulate and test a stochastic model for long-range spotting.*
+> Potential Research Topic: [Ember Ignition] Formulate and test a stochastic model for long-range spotting.
 
 ## Physics-based Flame Spread
 
@@ -93,9 +93,9 @@ Two key application areas for physics-based fire models are forensic reconstruct
 
 Additionally, FDS now has three different flame spread models that may be used.  Ostensibly, these models increase in fidelity from level set (coarsest level, 5 m to 100 m resolution), to the boundary fuel method (1 m to 10 m resolution), to Lagrangian particle methods (highest level, 1 cm to 2 m resolution).  Theoretically, the model results should improve.  However, at present there is no guarantee of convergence of the methods (which would require numerical consistency at overlapping scales), nor is there any reason to expect the highest fidelity models to give more accurate results for flame spread rates.
 
-*Potential Research Topic: Reconstructions of well-documented major fire events using LS, boundary fuel, and Lagrangian particle methods in FDS.*
+> Potential Research Topic: Reconstructions of well-documented major fire events using LS, boundary fuel, and Lagrangian particle methods in FDS.
 
-*Potential Research Topic: Investigations of well-documented prescribed burns using LS, boundary fuel, and Lagrangian particle methods in FDS.*
+> Potential Research Topic: Investigations of well-documented prescribed burns using LS, boundary fuel, and Lagrangian particle methods in FDS.
 
 ## High Performance Computing and Data Visualization
 
@@ -105,43 +105,43 @@ Outdoor flows are prime candidates for HPC codes.  The domains tend to be rectan
 
 We are fast approaching, and in some cases have already surpassed, the point where data visualization is a bottleneck in our computing capabilities.  We are in the process of analyzing Smokeview for areas where we can make use of parallel computing algorithms (in space or time), areas where we can improve data compression and data transfer rates, and reduce Smokeview's dependency on outdated (and in some cases completely unsupported) libraries.
 
-*Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.*
+> Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.
 
-*Potential Research Topic: Develop a proof-of-concept application in [QT](https://www.qt.io/) (or similear) to read and visualize FDS geometry, 3D smoke, and slice files.*
+> Potential Research Topic: Develop a proof-of-concept application in [QT](https://www.qt.io/) (or similear) to read and visualize FDS geometry, 3D smoke, and slice files.
 
-*Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s or cores, millions of particles) in Smokeview.*
+> Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
 
 ## The Pressure Solver
 
-We still need to improve the coupling of the pressure solver across mesh boundaries in a multi-mesh (often called "multi-block") simulation. Discontinuities in the pressure solution across these boundaries is currently the biggest speed bump to broader, more reliable use of the multi-mesh approach. The hope is to determine a computationally efficient way to perform this coupling that still permits the use of the direct pressure solver (CRAYFISHPAK) which is one of the primary reasons why FDS is fast. FDS 6 includes a way to tighten the tolerance of the pressure solution across multiple meshes by iterating the single mesh solutions, but this method is relatively slow.
+We still need to improve the coupling of the pressure solver across mesh boundaries in a multi-mesh (often called "multi-block") simulation. Discontinuities in the pressure solution across these boundaries is currently the biggest speed bump to broader, more reliable use of the multi-mesh approach. The hope is to determine a computationally efficient way to perform this coupling that still permits the use of the direct pressure solver (CRAYFISHPAK) which is one of the primary reasons why FDS is fast. FDS currently includes a way to tighten the tolerance of the pressure solution across multiple meshes by iterating the single mesh solutions, but this method is relatively slow.
 
-*Potential Research Topic: Improve efficiency of parallel version of FDS on very large computing clusters (100+ processors). Document scalability using conventional parallel computing terminology. Priority: High.*
+> Potential Research Topic: Improve efficiency of parallel version of FDS on very large computing clusters (100+ processors). Document scalability using conventional parallel computing terminology.
 
 A key component of the FDS algorithm is the projection scheme which enforces the velocity divergence constraint implied by combining the continuity and energy equations.  The projection requires the solution of an elliptic PDE and this constraint poses problems for efficient distributed memory parallel computing.  We are working in collaboration with Susanne Kilian of hhpberlin to develop a fast global pressure solver.  We are also pursuing research in OpenMP parallelization on shared memory machines.  Initial OpenMP efforts were led by Christian Rogsch of the University of Wuppertal.  Later, Daniel Haarhoff of Juelich Supercomputing Centre added OpenMP for FDS 6.  As we move forward both these approaches will be extremely important in establishing a robust algorithm with optimal performance.
 
-*Potential Research Topic: Adaptive Mesh Refinement (AMR). Explore strategies for structured grid refinement in a low-Mach LES solver and develop refinement criteria for fire applications.  A key aspect of this research will focus on load balancing for parallel calculations. Priority: Medium in the short term; High in the long term.*
+> Potential Research Topic: Adaptive Mesh Refinement (AMR). Explore strategies for structured grid refinement in a low-Mach LES solver and develop refinement criteria for fire applications.  A key aspect of this research will focus on load balancing for parallel calculations.
 
 
 ## Combustion
 
-While working towards FDS 6, it became clear that the mixture fraction framework was becoming a limitation.  It relied upon explicit assumptions about the fuel chemistry and the combustion reaction that resulted in inflexibility in the framework.  Users and developers were locked into to the assumptions without any easy method of redefining them other than re-writing portions of the input processing and combustion routines.  Starting in FDS 6, a new lumped species framework has been developed to enable the user to have greater flexibility in specifying minor product species such as toxicants while still maintaining some level of computational efficiency.  The new lumped species framework has been coupled with a more flexible combustion routine to enable easier exploration of reaction schemes.
+The lumped species framework and eddy dissipation model have proven robust and accurate over the course of FDS 6 development.  However, improvements to the methods to allow for better in-flame and post-flame *prediction* of CO and soot concentrations is desired.
 
 The FDS Validation Guide contains examples of fire scenarios that include a two-step reaction that generates soot and CO in the first step and oxidation to CO<sub>2</sub> in the second. Both reactions are fast, but the first reaction has precedence over the second. Examples include Smyth Burner, Waterloo Methanol, UMD Line Burner, NIST RSE 1994 and 2007, and NIST FSE 2008.
 
-*Potential Research Topic: The two-step reaction scheme has the potential to predict CO and soot concentrations within the flame envelop and within oxygen vitiated gas layers. However, it is not clear from the simple mechanism how to determine the relative amounts of soot and CO produced in the first step.*
+> Potential Research Topic: The two-step reaction scheme has the potential to predict CO and soot concentrations within the flame envelop and within oxygen vitiated gas layers. However, it is not clear from the simple mechanism how to determine the relative amounts of soot and CO produced in the first step.
 
 ## Smoke Transport
 
 Recent large scale experiments conducted at NIST under US NRC sponsorship included measurements of smoke concentration that were substantially lower than predictions of both FDS and CFAST, the NIST zone fire model (US NRC, NUREG-1824). A possible explanation has been suggested by researchers at JENSEN HUGHES, who have noted that significant amounts of smoke can be deposited on walls, an effect that is usually neglected by fire models. Starting in FDS 6, there is an optional soot deposition model implemented by Jason Floyd and Kris Overholt that uses empirical correlations to predict the rate of soot deposition onto walls as well as an optional model to predict the agglomeration of soot over time.
 
-*Potential Research Topic: Reduced and full-scale experiments quantifying the mass of soot depositing onto surfaces.  Experiments should isolate the various deposition mechanisms (thermophoresis, gravitational, and turbulent) to enable independent V&V of the specific mechanisms. Priority: Medium*
+> Potential Research Topic: Reduced and full-scale experiments quantifying the mass of soot depositing onto surfaces.  Experiments should isolate the various deposition mechanisms (thermophoresis, gravitational, and turbulent) to enable independent V&V of the specific mechanisms.
 
-*Potential Research Topic: Measurement of post-flame soot size distributions from a range of fuels. Measurement of soot size distribution over time in compartment fires with and without ventilation openings. Priority: Medium*
+> Potential Research Topic: Measurement of post-flame soot size distributions from a range of fuels. Measurement of soot size distribution over time in compartment fires with and without ventilation openings.
 
-*Potential Research Topic: Algorithms for the oxidation of soot deposited onto surfaces. Priority: Medium*
+> Potential Research Topic: Algorithms for the oxidation of soot deposited onto surfaces.
 
-*Potential Research Topic: Visualization techniques to shade surfaces based upon the amount of soot deposited. Priority: Low*
+> Potential Research Topic: Visualization techniques to shade surfaces based upon the amount of soot deposited.
 
 ## Suppression
 
@@ -149,57 +149,59 @@ Modeling gas phase suppression (flame extinction) is also a long term goal. FDS 
 
 Current Activities: Led by Jason Floyd of JENSEN HUGHES, we are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
 
-*Potential Research Topic: Identify and perform simulations of full-scale or reduced-scale experiments where the fire self-extinguished or was extinguished by a diluent or suppressing agent. The results could be added to a new chapter on Suppression in the FDS Validation Guide. Priority: High.*
+> Potential Research Topic: Identify and perform simulations of full-scale or reduced-scale experiments where the fire self-extinguished or was extinguished by a diluent or suppressing agent. The results could be added to a new chapter on Suppression in the FDS Validation Guide.
 
-*Potential Research Topic: Generalize the extinction model to a Damk&ouml;hler number (Da) approach to capture effects of strain on flame extinction.  Priority: Low*
+> Potential Research Topic: Generalize the extinction model to a Damk&ouml;hler number (Da) approach to capture effects of strain on flame extinction.
 
 Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. The new lumped species approach will make possible development into these areas. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
 
 It should also be noted that _spurious re-ignition_ is currently still an issue in FDS because of the EDC combustion modeling approach where fuel instantly burns upon mixing (rates are limited by rate of turbulent mixing).  When unburnt fuel hits fresh air it will burn numerically unless the AIT parameter has been set so to a temperature above the ambient air temperature.  The current version of FDS allows for a small "pilot" zone near a fuel surface where AIT can be set to 0 K (default) and AIT can be set higher elsewhere to prevent spurious re-ignition.  This feature is obviously an *ad hoc* approach that is nevertheless practically necessary.
 
-*Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaking by practicing engineers. Priority: Medium to High*
+> Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaking by practicing engineers.
 
-*Potential Research Topic: Algorithms for the re-ignition of combustible gases that have undergone extinction.  Currently, FDS will burn fuel if it encounters sufficient oxygen whether or not some form of ignition source is present.  Priority: Medium.*
+> Potential Research Topic: Algorithms for the re-ignition of combustible gases that have undergone extinction.  Currently, FDS will burn fuel if it encounters sufficient oxygen whether or not some form of ignition source is present.
 
-*Potential Research Topic: Modeling backdraft experiments, noting that FDS currently lacks certain necessary physical mechanisms that would need to be developed in cooperation with us. Priority: Medium.*
+> Potential Research Topic: Modeling backdraft experiments, noting that FDS currently lacks certain necessary physical mechanisms that would need to be developed in cooperation with us.
 
-*Potential Research Topic: Treatment of turbulence/chemistry/radiation interactions. Some potential approaches include: off-line tabulation of reduced-dimensional models, e.g. LEM (linear eddy model), prescribed PDF (probability density function), and direct quadrature method of moments (DQMOM). Note that a simple version of DQMOM is currently implemented in FDS 6.  Improvements in this area would be in modeling the subgrid scalar variance (algebraic or transport equation) and using this as a quadrature constraint to set a cell's initial state of mixing.  How important is this issue in fire calculations (especially for CO and soot formation)?  And how can these methods be incorporated in FDS in a tractable way (see Obey the Speed Limit above). Priority: Low to Medium, depending on how well it can be shown that any of these techniques or methods improves the current, default operation of FDS.* 
+> Potential Research Topic: Treatment of turbulence/chemistry interactions (TCI). TCI refers to the nonlinear effects of subgrid heterogeneity in species concentration and temperature on the production rates of chemical species.  In fire modeling, we are interested in the impacts of TCI on the formation and oxidation of CO and soot and on flame suppression.
+
+> Potential Research Topic: Treatment of turbulence/radiation interactions (TRI). TRI refers to the nonlinear effects of subgrid heterogeneity in species concentration and temperature on the rates of emission and absorption of radiation.  In fire modeling, we are interested in accurate *prediction* of the radiant fraction and the thermal feedback to a pyrolyzing surface.
 
 ## Pyrolysis and the Solid Phase
 
-Simo Hostikka of VTT, Finland, developed the basic framework for describing heat conduction and pyrolysis within bounding solids. The algorithm includes 1-D heat transfer through multiple layers of materials, and a generalized pyrolysis algorithm to allow for multiple materials undergoing multiple reactions.
+Simo Hostikka of Aalto University, Finland, developed the basic framework for describing heat conduction and pyrolysis within bounding solids. The algorithm includes 1-D heat transfer through multiple layers of materials, and a generalized pyrolysis algorithm to allow for multiple materials undergoing multiple reactions.
 
 The major hurdle in this area is still the availability of material property data. After 30 years of model evolution, there is now a fairly broad consensus on the basic approach for modeling solids within a fire model, but there remains the major hurdle of measuring the necessary material properties. 
 
 In addition to material properties, the problem of two-way coupling between the gas flame and solid phase pyrolysis has received very limited attention.  Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.
 
-*Potential Research Topic: Model flame upward flame spread for well-characterized materials (e.g., PMMA). Priority: High*
+> Potential Research Topic: Model flame upward flame spread for well-characterized materials (e.g., PMMA).
 
-*Potential Research Topic: Model flame lateral flame spread for well-characterized materials (e.g., PMMA). Priority: Medium*
+> Potential Research Topic: Model flame lateral flame spread for well-characterized materials (e.g., PMMA).
 
-*Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer. Priority: High*
+> Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer.
 
 ## Liquid Pool Evaporation
 
 The capability to predict liquid pool burning rates has been based on the use of the solid pyrolysis solver for 1-D heat conduction and simple models for the pool surface evaporation. Early versions of the evaporation routine were based on equilibrium gas pressure, but since FDS 6, a mass transfer number approach has been used.
 
-An important aspect of predicting the tempererature of liquid layers (or transparent solids) is the calculation of internal radiation. Recent works have shown that it is very difficult to specify a single mean absorption coefficient that would yield good predictions of radiation absorption both near-the-surface and deeper in the pool. Implementation of Full-Spectrum K-distribution (FSK) method for the internal 1D radiation is being implemented.
+An important aspect of predicting the temperature of liquid layers (or transparent solids) is the calculation of internal radiation. Recent works have shown that it is very difficult to specify a single mean absorption coefficient that would yield good predictions of radiation absorption both near-the-surface and deeper in the pool. Implementation of Full-Spectrum K-distribution (FSK) method for the internal 1D radiation is being implemented.
 
-*Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates. (Has been tried, but turns out to be difficult.)*
+> Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates. (Has been tried, but turns out to be difficult.)
 
-*Potential Research Topic: Use of FSK method requires a tool compute the k-values and integration quandrature weights from spectral data. Generation of such model parameters from a spectral data will require simple and well-documented support programs that travel and are maintained within the FDS repository.*
+> Potential Research Topic: Use of FSK method requires a tool compute the k-values and integration quadrature weights from spectral data. Generation of such model parameters from a spectral data will require simple and well-documented support programs that travel and are maintained within the FDS repository.
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
 Code development in the areas of spray dynamics, spray heat transfer, and other areas related to dispersed second phases has been modest in comparison to the gas and solid phase efforts. Future areas of work include improved tracking of droplets and particles, improved radiative heat transfer to and from droplets and particles, and improved interaction between droplets and particles and the gas phase and solid phase. These areas would encompass the ability to have combusting particles (fire brands) and to better account for surface wetting, surface suppression, and surface penetration by droplets.
 
-*Potential Research Topic: Validation of droplet evaporation rates at temperatures ranging from ambient to flame. Priority: High.*
+> Potential Research Topic: Validation of droplet evaporation rates at temperatures ranging from ambient to flame.
 
-*Potential Research Topic: Simulate standard ADD (Actual Delivered Density) and RDD (Required Delivered Density) sprinkler approval tests. Add to FDS Validation Guide chapter on Suppression. Priority: Medium.*
+> Potential Research Topic: Simulate standard ADD (Actual Delivered Density) and RDD (Required Delivered Density) sprinkler approval tests. Add to FDS Validation Guide chapter on Suppression.
 
-*Potential Research Topic: Improve modeling of dense water spray. Currently, water droplets do not interact each other. Priority: Medium.*
+> Potential Research Topic: Improve modeling of dense water spray. Currently, water droplets do not interact with each other.
 
-*Potential Research Topic: Computationally efficient methods to model droplet and film flow over solids.*
+> Potential Research Topic: Computationally efficient methods to model droplet and film flow over solids.
 
 
 ## Complex Geometry
