@@ -238,22 +238,22 @@ Ideally, we would prefer to compute absorptivity during the actual simulation ra
 
 One particular challenge of using the gray gas approximation is the need to specify a characteristic path length of radiation. The path length is an important parameter for gases with strongly non-uniform absorption spectra, such as water vapor. If the scenario includes many different geometrical length scales (such as a tunnel), defining a single value for the path length becomes cumbersome. Methods that avoid the use of path length are currently being investigated, including the Full-spectrum k-distribution method. Such methods should enable resolving the spectral content of the radiation with a relatively low cost, but the feasibility for FDS remains to be shown.
 
-*Potential Research Topic: Examine the means to reduce the ray-effect.*
+> Potential Research Topic: Examine the means to reduce the ray-effect.
 
-*Potential Research Topic: Determine a better way to define the radiation length scale or another way to calculate the 'path-mean' absorption coefficients from the narrow-band data.*
+> Potential Research Topic: Determine a better way to define the radiation length scale or another way to calculate the 'path-mean' absorption coefficients from the narrow-band data.
 
-*Potential Research Topic: Implementation of alternative methods for participating medium, including the k-distribution methods and WSGG methods.*
+> Potential Research Topic: Implementation of alternative methods for participating medium, including the k-distribution methods and WSGG methods.
 
 
 ## Building Systems
 
 The International Forum of Fire Research Directors (FORUM) has identified  the ability to determine the relationship between aspects of a buildings design and the safety of building occupants as one of the top five research priorities.  For whole building analysis, environmental control systems are a major contributor to the movement of toxic combustion products through a building.  FDS 6 was released with a first generation HVAC model as a first step in assessing the impact of HVAC systems on smoke movement.  Further development will be needed to account for control system behavior, transport delay of species, combustion within HVAC systems, deposition of aerosols, and to support modeling of in-duct, fire detection systems.
 
-*Potential Research Topic: Improved stability of the coupling between the HVAC solver and the FDS pressure solver Priority: High.*
+> Potential Research Topic: Improved stability of the coupling between the HVAC solver and the FDS pressure solver.
 
-*Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks, accounting for transport delays and mass storage in ducts. Priority: Medium.*
+> Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks, accounting for transport delays and mass storage in ducts.
 
-*Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks. Priority: Low*
+> Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks.
 
 
 ## Fire Toxicity
@@ -268,7 +268,7 @@ Asphyxiants: CO, HCN, Low O2, CO2
 
 Irritants: HCL, HBr, HF, SO2, NO2, CH2CHO (acrolein), CH2O (formaldehyde), X(user defined)
 
-*Potential Research Topic: Yields of these species under different conditions, in relation to CO2 or CO production.*
+> Potential Research Topic: Yields of these species under different conditions, in relation to CO2 or CO production.
 
 
 ## User Support
@@ -287,6 +287,6 @@ FDS has benefited from the contributions of many people from various sectors of 
   * obsessing over turbulence models
   * developing unnecessarily detailed heat transfer and boundary layer algorithms
 
-The Discussion Group and Issue Tracker should be the first line of communication between someone working on FDS and the user community. We ourselves spend a significant amount of time everyday participating the discussions, answering questions, fixing bugs, and so on. Any student who is working with FDS should be monitoring this traffic, and participating as well. 
+The [Discussion Group](https://groups.google.com/g/fds-smv) and [Issue Tracker](https://github.com/firemodels/fds/issues) should be the first line of communication between someone working on FDS and the user community. We ourselves spend a significant amount of time everyday participating the discussions, answering questions, fixing bugs, and so on. Any student who is working with FDS should be monitoring this traffic, and participating as well. 
 
  
