@@ -6,8 +6,7 @@ FDS and Smokeview were officially released in 2000. However, for two decades pri
 
 The early NIST LES model described the transport of smoke and hot gases in an enclosure using the Boussinesq approximation, where it is assumed that the density and temperature variations in the flow are relatively small. Much of the early work with this form of the model was devoted to the formulation of the low Mach number form of the Navier-Stokes equations and the development of the basic numerical algorithm. 
 
-Eventually, the Boussinesq approximation was dropped and simulations began to include more fire-specific phenomena, such as fire plumes, ceiling jets, sprinkler activation, warehouse fires, and large oil fires. 
-The early validation efforts were encouraging, but still pointed out the need to improve the hydrodynamic model. To address this, we introduced the Smagorinsky model to close the LES subgrid stress in 1998. This addition improved the stability of the model because of the relatively simple relation between the local strain rate and the turbulent viscosity. 
+Eventually, the Boussinesq approximation was dropped and simulations began to include more fire-specific phenomena, such as fire plumes, ceiling jets, sprinkler activation, warehouse fires, and large oil fires. The early validation efforts were encouraging, but still pointed out the need to improve the hydrodynamic model. To address this, we introduced the Smagorinsky model to close the LES subgrid stress in 1998. This addition improved the stability of the model because of the relatively simple relation between the local strain rate and the turbulent viscosity. 
 
 The first official version of FDS, released in 2000, was aimed at large scale simulations of smoke movement from prescribed, well-ventilated fires, ideal for design work where the fire's heat release rate is not predicted by the model, but rather specified by the Authority Having Jurisdiction, or AHJ. Over the next few years, Jason Floyd, then a NIST post-doctoral fellow, and Simo Hostikka of VTT, Finland, as a guest researcher at NIST, developed the basic combustion model and the finite volume radiation transport solver, respectively. These improvements were implemented in version 2 (2001). Versions 3 (2002) and 4 (2004) saw gradual improvements in these routines, along with the introduction of parallel processing and various fire-specific features. 
 
@@ -41,9 +40,11 @@ Along with developmental flexibility is the broad applicability of FDS. Proposed
 
 One reason for the success of FDS is the ability for a fire protection engineer with modest training to use FDS for traditional applications such as smoke control, detector layout, etc. While there are and always will be applications that require a high level of knowledge of FDS, its numerics, and the physics and chemistry behind fire, the developers do not wish that for traditional applications. Changes to the code that would make it difficult for a typical user to use FDS for traditional applications are not desired.
 
+
 # The Road Ahead
 
 The topics listed below are areas of potential research, listed in no particular order. 
+
 
 ## Large Outdoor Fire Modeling (LOFM)
 
@@ -53,6 +54,7 @@ In March of 2019, NIST held a workshop on [Large Outdoor Fire Modeling (LOFM)](h
 To demonstrate that physics-based fire models can be accurate, robust, and reliable tools for prescribed burns management and fire protection engineering at parcel to community scales.
 
 To this end, below we list several research areas we feel to be critical to achieving our objective.
+
 
 ## Atmospheric Flow Physics and Wind Boundary Conditions
 
@@ -75,6 +77,7 @@ FDS implements a simplified wildfire spread model based on level sets. This mode
 
 > Potential Research Topic: Compare FDS level set results to historical fire data in the United States and elsewhere.
 
+
 ## Ember Physics
 
 Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
@@ -84,6 +87,7 @@ Embers contribute to both short-range spotting and long-range spotting.  They al
 > Potential Research Topic: [Ember Transport] Determine the effect of turbulent transport on ember transport.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?
 
 > Potential Research Topic: [Ember Ignition] Formulate and test a stochastic model for long-range spotting.
+
 
 ## Physics-based Flame Spread
 
@@ -96,6 +100,7 @@ Additionally, FDS now has three different flame spread models that may be used. 
 > Potential Research Topic: Reconstructions of well-documented major fire events using LS, boundary fuel, and Lagrangian particle methods in FDS.
 
 > Potential Research Topic: Investigations of well-documented prescribed burns using LS, boundary fuel, and Lagrangian particle methods in FDS.
+
 
 ## High Performance Computing and Data Visualization
 
@@ -131,6 +136,7 @@ The FDS Validation Guide contains examples of fire scenarios that include a two-
 
 > Potential Research Topic: The two-step reaction scheme has the potential to predict CO and soot concentrations within the flame envelop and within oxygen vitiated gas layers. However, it is not clear from the simple mechanism how to determine the relative amounts of soot and CO produced in the first step.
 
+
 ## Smoke Transport
 
 Recent large scale experiments conducted at NIST under US NRC sponsorship included measurements of smoke concentration that were substantially lower than predictions of both FDS and CFAST, the NIST zone fire model (US NRC, NUREG-1824). A possible explanation has been suggested by researchers at Jensen Hughes, who have noted that significant amounts of smoke can be deposited on walls, an effect that is usually neglected by fire models. Starting in FDS 6, there is an optional soot deposition model implemented by Jason Floyd and Kris Overholt that uses empirical correlations to predict the rate of soot deposition onto walls as well as an optional model to predict the agglomeration of soot over time.
@@ -142,6 +148,7 @@ Recent large scale experiments conducted at NIST under US NRC sponsorship includ
 > Potential Research Topic: Algorithms for the oxidation of soot deposited onto surfaces.
 
 > Potential Research Topic: Visualization techniques to shade surfaces based upon the amount of soot deposited.
+
 
 ## Suppression
 
@@ -167,6 +174,7 @@ It should also be noted that _spurious re-ignition_ is currently still an issue 
 
 > Potential Research Topic: Treatment of turbulence/radiation interactions (TRI). TRI refers to the nonlinear effects of subgrid heterogeneity in species concentration and temperature on the rates of emission and absorption of radiation.  In fire modeling, we are interested in accurate *prediction* of the radiant fraction and the thermal feedback to a pyrolyzing surface.
 
+
 ## Pyrolysis and the Solid Phase
 
 Simo Hostikka of Aalto University, Finland, developed the basic framework for describing heat conduction and pyrolysis within bounding solids. The algorithm includes 1-D heat transfer through multiple layers of materials, and a generalized pyrolysis algorithm to allow for multiple materials undergoing multiple reactions.
@@ -189,6 +197,7 @@ Recently, we have added a 3D heat transfer model to the solid phase.  One of the
 
 > Potential Research Topic: With 3D transport comes the possibility of more accurate treatment of mass transport of chemical species, which can be important for char oxidation or smoldering peat fires.  Implement a porous media model for transport of gaseous species in the 3D solid.
 
+
 ## Liquid Pool Evaporation
 
 The capability to predict liquid pool burning rates has been based on the use of the solid pyrolysis solver for 1-D heat conduction and simple models for the pool surface evaporation. Early versions of the evaporation routine were based on equilibrium gas pressure, but since FDS 6, a mass transfer number approach has been used.
@@ -199,6 +208,7 @@ An important aspect of predicting the temperature of liquid layers (or transpare
 
 > Potential Research Topic: Use of FSK method requires a tool to compute the k-values and quadrature weights from spectral data. Generation of such model parameters from a spectral data will require simple and well-documented support programs that travel and are maintained within the FDS repository.
 
+
 ## Heat and Mass Transfer Coefficients
 
 In LES with near-wall modeling, which is the formulation used by FDS, we require "wall functions" to provide the correct wall fluxes for momentum (wall stress), energy (convective heat transfer), and species transport (mass transfer).  Most of the simple wall functions are derived and tested for forced convection flows using wind tunnel data.  In fires, the Rayleigh numbers can be very high and we are therefore often in a situation where we have mixed forced and natural convection phenomena to consider.
@@ -208,6 +218,7 @@ In LES with near-wall modeling, which is the formulation used by FDS, we require
 FDS uses Lagrangian particles to represent unresolved subgrid objects for applications such as electrical cable fires and for burning vegetation is wildland fires.  The form of the heat and mass transfer models used for these applications can have a leading order effect on the results.  To date, there is very little data on heat and mass transfer coefficients for burning objects in buoyant or forced convection flows.  Experimental techniques to directly measure heat transfer coefficients of complex vegetation have not been developed.  To further extend these methods to the case where the vegetation is burning would be a significant contribution to the field.
 
 > Potential Research Topic: Carry out wind tunnel tests on different types of vegetation to determine both heat and mass transfer coefficients under cold flow and burning conditions.
+
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
@@ -223,6 +234,7 @@ Code development in the areas of spray dynamics, spray heat transfer, and other 
 
 > Potential Research Topic: Improve modeling of heat transfer from droplets and films to solids.
 
+
 ## Complex Geometry
 
 FDS has always been tied to structured Cartesian block geometries. Given that the zeroth-order specification of the heat release is often the best that can be expected from a fire model, the block geometries have not typically been viewed as a limiting factor.  However, at a minimum, it is often a cumbersome process to input geometric information for something as simple as a cylinder.  As we begin to tackle more challenging problems with FDS (fire spread, atmospheric flows) we are gradually being forced to account for second-order physical processes and we therefore require second-order numerical treatments at solid interfaces.  For example, to first order the spread of wildfires is dictated by surface winds.  In mountainous regions where these fires occur, the terrain is complex and simulations using stair-stepped grids lead to spurious fluctuations in the wind field.
@@ -233,6 +245,7 @@ For upcoming FDS 7 we have developed a new geometry module which creates a solid
 
 > Potential Research Topic: Add validation cases for complex geometry.
 
+
 ## Structure-Fire Coupling
 
 Understanding structural response to fire is critical for building design.  The finite-element models used for structural analysis require thermal boundary conditions.  Often those boundary conditions are prescribed by time-temperature curves---the original fire model.  More and more, there is a desire to consider the thermal conditions from a fire simulation such as FDS.  At present, only a one-way couple between FDS and the FEM simulation is possible.  The [Structural Interaction](https://github.com/firemodels/fds/tree/master/Utilities/Structural_Interaction) scripts developed by Julio Caesar Goncalves da Silva represent the state of the art in this field.
@@ -241,6 +254,18 @@ Understanding structural response to fire is critical for building design.  The 
 
 > Potential Research Topic: Develop two-way coupling with a FEM model.
 
+
+## Computational Wind Engineering
+
+As FDS is being developed to handle wildland fire simulations, and specifically to accurately predict the behavior of fires at the parcel and community scales, it will necessarily need to handle the high winds typical of design parameters in computational wind engineering of large buildings.  For example, FDS must be capable of accurate prediction of pressure coefficients on the surfaces of structures in order to predict where low pressure zones will increase the likelihood of ember accumulation and ignition.
+
+FDS has demonstrated that with sufficient grid resolution it can capture mean, max, and rms (root mean square) pressure coefficients for rectilinear structures that align with the Cartesian mesh.
+
+> Potential Research Topic: Using complex geometry, conduct a thorough validation study using the University of Western Ontario wind tunnel data.
+>
+> Reference: T.C.E. Ho, D. Surry, and D. Morrish. NIST/TTU Cooperative Agreement—Windstorm Mitigation Initiative: Wind Tunnel Experiments on Generic Low Buildings. Technical Report BLWT-SS20- 2003, The Boundary Layer Wind Tunnel Laboratory, University of Western Ontario, London, On- tario, Canada, May 2003.
+
+
 ## Active Fire Protection Systems
 
 In the 2006 workshop of The International Forum of Fire Research Directors (FORUM), the improvement of the ability to predict the impact of active fire protection systems on fire growth and fate of combustion products was identified as the most important research topic of the fire research community. Many of the future developments in FDS will focus on this topic. The issues affecting the modeling of fire suppression systems have already been addressed in the sections concerning combustion (modeling gas phase suppression) and Droplets, Particles and Dispersed Second Phase (description of water sprays). The modeling of water mist systems in particular should be addressed because they are rapidly becoming common. In addition to the basic physical submodels of FDS, improvements are needed in the description of the suppression systems. For example, the simultaneous discharge from several sprinkler or water mist nozzles have effects on the pressure of the pipe system, and therefore on the mass flow of suppressant.
@@ -248,6 +273,7 @@ In the 2006 workshop of The International Forum of Fire Research Directors (FORU
 > Potential Research Topic: In cooperation with VTT, Finland, better characterize the spray of fine mist and validate FDS for mist suppression.
 
 > Potential Research Topic: Develop and validate methodologies (both for defining inputs and for assessing extinction) for non-aqueous suppression systems such as inert gas, aerosol generators, CO2, and fluorocarbons.  
+
 
 ## Radiation
 
