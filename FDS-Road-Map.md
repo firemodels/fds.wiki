@@ -197,7 +197,17 @@ An important aspect of predicting the temperature of liquid layers (or transpare
 
 > Potential Research Topic: Generalize the two-flux model based on the Schuster-Schwarzschild approximation for cylindrical and spherical coordinates. (Has been tried, but turns out to be difficult.)
 
-> Potential Research Topic: Use of FSK method requires a tool compute the k-values and integration quadrature weights from spectral data. Generation of such model parameters from a spectral data will require simple and well-documented support programs that travel and are maintained within the FDS repository.
+> Potential Research Topic: Use of FSK method requires a tool to compute the k-values and quadrature weights from spectral data. Generation of such model parameters from a spectral data will require simple and well-documented support programs that travel and are maintained within the FDS repository.
+
+## Heat and Mass Transfer Coefficients
+
+In LES with near-wall modeling, which is the formulation used by FDS, we require "wall functions" to provide the correct wall fluxes for momentum (wall stress), energy (convective heat transfer), and species transport (mass transfer).  Most of the simple wall functions are derived and tested for forced convection flows using wind tunnel data.  In fires, the Rayleigh numbers can be very high and we are therefore often in a situation where we have mixed forced and natural convection phenomena to consider.
+
+> Potential Research Topic: Development and testing of mixed convection heat and mass transfer models over curvilinear surfaces in the presence of blowing (mass transfer from the surface).
+
+FDS uses Lagrangian particles to represent unresolved subgrid objects for applications such as electrical cable fires and for burning vegetation is wildland fires.  The form of the heat and mass transfer models used for these applications can have a leading order effect on the results.  To date, there is very little data on heat and mass transfer coefficients for burning objects in buoyant or forced convection flows.  Experimental techniques to directly measure heat transfer coefficients of complex vegetation have not been developed.  To further extend these methods to the case where the vegetation is burning would be a significant contribution to the field.
+
+> Potential Research Topic: Carry out wind tunnel tests on different types of vegetation to determine both heat and mass transfer coefficients under cold flow and burning conditions.
 
 ## Droplets, Particles, and the Dispersed Second Phase
 
