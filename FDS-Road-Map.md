@@ -102,6 +102,13 @@ Additionally, FDS now has three different flame spread models that may be used. 
 > Potential Research Topic: Investigations of well-documented prescribed burns using LS, boundary fuel, and Lagrangian particle methods in FDS.
 
 
+## Smoke Plume Injection Height
+
+The National Oceanic and Atmospheric Administration (NOAA) in collaboration with the U.S. Forest Service maintains a Smoke Forecasting System that is responsible for 48 hour forecasts of air quality with the contiguous U.S.  Satellite detection of fires is accomplished through image analysis and the fire power is estimated based on pixel intensity.  As is well known in fire science, the power of a fire determines its plume height.  In the NOAA system, the smoke plume is modeled by the BlueSky model developed by Sim Larkin at the U.S. Forest Service.  BlueSky determines the smoke plume injection height, which is fed to the HYSPLIT code which is effectively a 2D transport model for the emissions.  The accuracy of the forecasts has been shown to be most sensitive the accuracy of the smoke plume injection height.
+
+> Potential Research Topic: Use FDS to refine BlueSky smoke plume injection models.
+
+
 ## High Performance Computing and Data Visualization
 
 Over the past several years FDS has developed into a successful HPC code.  It scales almost linearly up to 10,000 cores (done on Titan at Oak Ridge National Laboratories).  We routinely run validation cases in the 100s of cores range.  And we expect to expand our linux cluster to around 2,000 cores in the next few years.
@@ -112,7 +119,7 @@ We are fast approaching, and in some cases have already surpassed, the point whe
 
 > Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.
 
-> Potential Research Topic: Develop a proof-of-concept application in [QT](https://www.qt.io/) (or similar) to read and visualize FDS geometry, 3D smoke, and slice files.
+> Potential Research Topic: Develop a proof-of-concept application in [Qt](https://www.qt.io/) (or similar) to read and visualize FDS geometry, 3D smoke, and slice files.
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
