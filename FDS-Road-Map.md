@@ -233,6 +233,14 @@ For upcoming FDS 7 we have developed a new geometry module which creates a solid
 
 > Potential Research Topic: Add validation cases for complex geometry.
 
+## Structure-Fire Coupling
+
+Understanding structural response to fire is critical for building design.  The finite-element models used for structural analysis require thermal boundary conditions.  Often those boundary conditions are prescribed by time-temperature curves---the original fire model.  More and more, there is a desire to consider the thermal conditions from a fire simulation such as FDS.  At present, only a one-way couple between FDS and the FEM simulation is possible.  The [Structural Interaction](https://github.com/firemodels/fds/tree/master/Utilities/Structural_Interaction) scripts developed by Julio Caesar Goncalves da Silva represent the state of the art in this field.
+
+> Potential Research Topic: Write a script to utilize a boundary file (BNDF) instead of devices (DEVC) to output temperatures for one-way coupling to FEM models.
+
+> Potential Research Topic: Develop two-way coupling with a FEM model.
+
 ## Active Fire Protection Systems
 
 In the 2006 workshop of The International Forum of Fire Research Directors (FORUM), the improvement of the ability to predict the impact of active fire protection systems on fire growth and fate of combustion products was identified as the most important research topic of the fire research community. Many of the future developments in FDS will focus on this topic. The issues affecting the modeling of fire suppression systems have already been addressed in the sections concerning combustion (modeling gas phase suppression) and Droplets, Particles and Dispersed Second Phase (description of water sprays). The modeling of water mist systems in particular should be addressed because they are rapidly becoming common. In addition to the basic physical submodels of FDS, improvements are needed in the description of the suppression systems. For example, the simultaneous discharge from several sprinkler or water mist nozzles have effects on the pressure of the pipe system, and therefore on the mass flow of suppressant.
