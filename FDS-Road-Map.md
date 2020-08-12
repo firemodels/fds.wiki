@@ -84,11 +84,11 @@ FDS implements a simplified wildfire spread model based tracking the fire front 
 
 Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
 
-> Potential Research Topic: [Ember Yields] Determine ember yields for various vegetation types and fire conditions.
+> Potential Research Topic: Determine **ember yields** for various vegetation types and fire conditions.
 
-> Potential Research Topic: [Ember Transport] Determine the effect of turbulent transport on ember transport.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?
+> Potential Research Topic: Determine the effect of turbulent transport on **ember transport**.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?
 
-> Potential Research Topic: [Ember Ignition] Formulate and test a stochastic model for long-range spotting.
+> Potential Research Topic: Formulate and test a stochastic model for **ember ignition** and long-range spotting.
 
 
 ## Physics-based Flame Spread
