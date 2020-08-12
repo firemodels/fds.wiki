@@ -8,7 +8,7 @@ Before getting started, are you conversant in [Matlab](http://www.mathworks.com/
 
 The purpose of this page is to document, through example, all of the steps required to get a validation case from conception to full automation, such that the FDS Validation Guide can be built without error by pressing a single button.  Similar procedures also apply to the FDS Verification Guide.  
 
-The reader should take note of the files that need to be committed.  In the text below, these files will be highlighted with a *(commit)* tag.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
+The reader should take note of the files that need to be committed.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
 
 ### Directory Structure
 
