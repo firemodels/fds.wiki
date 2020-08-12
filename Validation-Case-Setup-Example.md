@@ -44,7 +44,7 @@ The experimental data should be organized in a simple, comma-delimited file (.cs
 
 ### Computing HGL Temperature and Height
 
-Important quantities when comparing FDS to an experiment is the HGL temperature and height. However, neither of these quantities is measured or computed directly. Rather, they are computed from vertical array(s) of thermocouples. When you run the `FDS_validation_script.m`, a script called `layer_height.m` is called. This script scans all of the `FDS_Output_Files` directories for all the cases listed in `Validation\Process_All_Output.sh`, and whenever it finds a file that ends with `_HGL.input`, it computes the HGL temperature and height for that particular case. This input file has the following format:
+Two important quantities when comparing FDS to an experiment are the HGL temperature and height. However, neither of these quantities is measured or computed directly. Rather, they are computed from vertical array(s) of thermocouples. When you run the `FDS_validation_script.m`, a script called `layer_height.m` is called. This script scans all of the `FDS_Output_Files` directories for all the cases listed in `Validation\Process_All_Output.sh`, and whenever it finds a file that ends with `_HGL.input`, it computes the HGL temperature and height for that particular case. This input file has the following format:
 
 ```  
 3                       Number of TC trees
