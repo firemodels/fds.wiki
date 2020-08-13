@@ -89,9 +89,10 @@ $ git log --oneline --no-merges Source
   * Use conventional (soft) wrapping! This means that there are no hard character returns embedded in your paragraphs.  Currently, the FDS documentation is riddled with this problem and we are slowly getting around to cleaning it up.  Please help us by reformatting any sections that you find yourself working on. (portability across text editors)
   * Add any custom commands or latex variables to [Bibliography/commoncommands.tex](https://github.com/firemodels/fds/blob/master/Manuals/Bibliography/commoncommands.tex).
   * Use \textbf, \texttt, etc., instead of \bf, \tt, etc. because [the latter are deprecated](http://www.tex.ac.uk/cgi-bin/texfaq2html?label=2letterfontcmd).
+  * In captions for sections, figures, and tables make sure the corresponding entries in the Table of Contents, List of Figures, and List of Tables are only one line (no wrapping), and that the line does not abut the page number (there should be at least one dot between the line and the page number).  If the full caption is too long, use an abbreviated caption in square brackets within the figure or table environment.  There are plenty of examples to follow in the guides. 
 
 
-## Verification and Validation Suites 
+## Verification and Validation Suites
 
   * Read the wiki pages that describes the process of compiling the V&V Guides. Make sure that you can compile the Guides before making any changes.
   * File naming convention: try not to use a hyphen (causes problems with tab completion in Cygwin).
