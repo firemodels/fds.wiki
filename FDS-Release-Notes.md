@@ -6,7 +6,7 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
-## FDS 6.7.5 (Under Construction)
+## FDS 6.7.5 (Aug 21, 2020)
 
 * Added four options for using the level set fire spread algorithm for wildfire spread.
 
