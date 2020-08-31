@@ -8,6 +8,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.5 (Aug 21, 2020)
 
+* Addressed issues running on AMD processors under Windows.
+
 * Added four options for using the level set fire spread algorithm for wildfire spread.
 
 * Fixed bug in burning rate with `BURN_AWAY` when an `OBST` abuts a mesh boundary.
