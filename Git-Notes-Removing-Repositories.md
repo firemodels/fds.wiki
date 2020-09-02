@@ -13,13 +13,12 @@ If you can live with getting rid of everything in the `fds` folder, then to dele
 $ cd ..
 $ pwd
 /Users/rmcdermo/GitHub/FireModels_rmcdermo
-$ rm -rf <repo name>
+$ rm -rf fds
 ```
-where, for example, `<repo name> = fds`.
 
 If you do not want to lose everything, it is possible to simply rename the directory.
 ```
 $ pwd
 /Users/rmcdermo/GitHub/FireModels_rmcdermo
-$ mv <old repo name> <new repo name>
+$ mv fds fds_backup
 ```
