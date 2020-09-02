@@ -29,7 +29,7 @@ $ git config --global user.email john.doe@example.com # same as GitHub account
 $ git config --global color.ui true
 ```
 
-Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see "modified" files this is most likely due to problems with [line endings](https://docs.github.com/en/github/using-git/configuring-git-to-handle-line-endings). To solve this problem, first delete the repository (see [removing repositories](https://github.com/firemodels/fds/wiki/Git-Notes-Removing-Repositories)), then add the following to your [git configuration](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration),
+Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see modified files this is most likely due to problems with [line endings](https://docs.github.com/en/github/using-git/configuring-git-to-handle-line-endings). To solve this problem, first delete the repository (see [removing repositories](https://github.com/firemodels/fds/wiki/Git-Notes-Removing-Repositories)), then add the following to your [git configuration](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration),
 ```
 $ git config --global core.autocrlf true
 ```
