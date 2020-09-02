@@ -29,10 +29,12 @@ $ git config --global user.email john.doe@example.com # same as GitHub account
 $ git config --global color.ui true
 ```
 
-Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see "modified" files this is most likely due to problems with [line endings](https://docs.github.com/en/github/using-git/configuring-git-to-handle-line-endings). To solve this problem, first delete the repository (see [removing repositories](https://github.com/firemodels/fds/wiki/Git-Notes-Removing-Repositories)), then add the following to your [git configuration](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration), and finally clone your fork again (see "Clone the forked repos" below).
+Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see "modified" files this is most likely due to problems with [line endings](https://docs.github.com/en/github/using-git/configuring-git-to-handle-line-endings). To solve this problem, first delete the repository (see [removing repositories](https://github.com/firemodels/fds/wiki/Git-Notes-Removing-Repositories)), then add the following to your [git configuration](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration),
 ```
 $ git config --global core.autocrlf true
 ```
+and finally clone your fork again (see "Clone the forked repos" below).  Cd to the repo directory and do another `git status`; hopefully there are no modified files.
+
 
 #### Fork repos from Fire Models
 Go to the [Fire Models](https://github.com/firemodels) organization GitHub page.  For each project you want to work with, fork the corresponding repo(s) over to *your* GitHub account by clicking the fork icon on the upper right.  Note that for FDS you will need three repos: [fds](https://github.com/firemodels/fds), [exp](https://github.com/firemodels/exp), and [out](https://github.com/firemodels/out).  For Smokeview, you need both [fds](https://github.com/firemodels/fds) and [smv](https://github.com/firemodels/smv). You will now have copies of the repos in \<username\>/\<repo\> on GitHub.  
