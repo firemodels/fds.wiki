@@ -29,6 +29,11 @@ $ git config --global user.email john.doe@example.com # same as GitHub account
 $ git config --global color.ui true
 ```
 
+Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see "modified" files then delete the repository (see [removing repositories]), add the following to your git configuration, and then again clone your fork (see "Clone the forked repos" below).
+```
+$ git config --global core.autocrlf true
+```
+
 #### Fork repos from Fire Models
 Go to the [Fire Models](https://github.com/firemodels) organization GitHub page.  For each project you want to work with, fork the corresponding repo(s) over to *your* GitHub account by clicking the fork icon on the upper right.  Note that for FDS you will need three repos: [fds](https://github.com/firemodels/fds), [exp](https://github.com/firemodels/exp), and [out](https://github.com/firemodels/out).  For Smokeview, you need both [fds](https://github.com/firemodels/fds) and [smv](https://github.com/firemodels/smv). You will now have copies of the repos in \<username\>/\<repo\> on GitHub.  
 
