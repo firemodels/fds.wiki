@@ -29,7 +29,7 @@ $ git config --global user.email john.doe@example.com # same as GitHub account
 $ git config --global color.ui true
 ```
 
-Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see "modified" files then delete the repository (see [removing repositories]), add the following to your git configuration, and then again clone your fork (see "Clone the forked repos" below).
+Windows users *may* need to add the following to their configuration file.  In theory, the `.gitattributes` file should take care of this.  However, if you are a Windows user and upon cloning the repo and doing a `git status` you immediately see "modified" files then delete the repository (see [removing repositories](https://github.com/firemodels/fds/wiki/Git-Notes-Removing-Repositories)), add the following to your git configuration, and then again clone your fork (see "Clone the forked repos" below).
 ```
 $ git config --global core.autocrlf true
 ```
