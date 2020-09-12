@@ -1,1 +1,1 @@
-[Download Count](https://api.github.com/repos/firemodels/fds/releases)
+[Download Count](https://somsubhra.com/github-release-stats/?username=firemodels&repository=fds)
