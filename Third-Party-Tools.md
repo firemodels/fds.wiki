@@ -145,6 +145,6 @@ Log out and log back in to have new setting take effect.
 
 [Sublime Text](https://www.sublimetext.com/) syntax highlighting for FDS input files. This syntax is based on the Sublime Fortran Namelist syntax. The main differences are that namelist groups and parameters must be valid FDS inputs to be highlighted and there is better treatment of comments.
 
-### [Notepad++](https://github.com/firetools/blenderfds-old/tree/master/syntax-highlight/notepad-plus-plus) - E. Gissi 
+### [Notepad++](https://github.com/firetools/notepad-plus-plus-fds) - E. Gissi 
 
 [Notepad++](https://notepad-plus-plus.org/) syntax highlighting for FDS input files, it is a text editor and source code editor for Microsoft Windows. It aims to be a lightweight and robust editor for a variety of programming and scripting languages. One advantage of Notepad++ over the built-in Windows text editor Notepad, is that Notepad++ supports tabbed editing, which allows working with multiple open files.
