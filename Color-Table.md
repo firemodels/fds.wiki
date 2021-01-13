@@ -297,6 +297,7 @@ For example: COLOR='AQUAMARINE' or RGB=127,255,212
 <tr><td>LIGHT BLUE 2</td><td><font color="#b2dfee"><b>LIGHT BLUE 2</b></font></td><td>178</td><td>223</td><td>238</td></tr>
 <tr><td>LIGHT BLUE 3</td><td><font color="#9ac0cd"><b>LIGHT BLUE 3</b></font></td><td>154</td><td>192</td><td>205</td></tr>
 <tr><td>LIGHT BLUE 4</td><td><font color="#68838b"><b>LIGHT BLUE 4</b></font></td><td>104</td><td>131</td><td>139</td></tr>
+<tr><td>LIGHT BLUE 5</td><td><font color="#b9d9Eb"><b>LIGHT BLUE 5</b></font></td><td>185</td><td>217</td><td>235</td></tr>
 <tr><td>LIGHT CORAL</td><td><font color="#f08080"><b>LIGHT CORAL</b></font></td><td>240</td><td>128</td><td>128</td></tr>
 <tr><td>LIGHT CYAN</td><td><font color="#e0ffff"><b>LIGHT CYAN</b></font></td><td>224</td><td>255</td><td>255</td></tr>
 <tr><td>LIGHT CYAN 1</td><td><font color="#d1eeee"><b>LIGHT CYAN 1</b></font></td><td>209</td><td>238</td><td>238</td></tr>
@@ -386,6 +387,7 @@ For example: COLOR='AQUAMARINE' or RGB=127,255,212
 <tr><td>ORANGE 2</td><td><font color="#ee9a00"><b>ORANGE 2</b></font></td><td>238</td><td>154</td><td>0</td></tr>
 <tr><td>ORANGE 3</td><td><font color="#cd8500"><b>ORANGE 3</b></font></td><td>205</td><td>133</td><td>0</td></tr>
 <tr><td>ORANGE 4</td><td><font color="#8b5a00"><b>ORANGE 4</b></font></td><td>139</td><td>90</td><td>0</td></tr>
+<tr><td>ORANGE 5</td><td><font color="#f56600"><b>ORANGE 5</b></font></td><td>245</td><td>102</td><td>0</td></tr>
 <tr><td>ORANGE RED</td><td><font color="#ff4500"><b>ORANGE RED</b></font></td><td>255</td><td>69</td><td>0</td></tr>
 <tr><td>ORANGE RED 1</td><td><font color="#ee4000"><b>ORANGE RED 1</b></font></td><td>238</td><td>64</td><td>0</td></tr>
 <tr><td>ORANGE RED 2</td><td><font color="#cd3700"><b>ORANGE RED 2</b></font></td><td>205</td><td>55</td><td>0</td></tr>
@@ -475,6 +477,7 @@ For example: COLOR='AQUAMARINE' or RGB=127,255,212
 <tr><td>SKY BLUE 2</td><td><font color="#7ec0ee"><b>SKY BLUE 2</b></font></td><td>126</td><td>192</td><td>238</td></tr>
 <tr><td>SKY BLUE 3</td><td><font color="#6ca6cd"><b>SKY BLUE 3</b></font></td><td>108</td><td>166</td><td>205</td></tr>
 <tr><td>SKY BLUE 4</td><td><font color="#4a708b"><b>SKY BLUE 4</b></font></td><td>74</td><td>112</td><td>139</td></tr>
+<tr><td>SKY BLUE 5</td><td><font color="#2e99f0"><b>SKY BLUE 5</b></font></td><td>46</td><td>154</td><td>240</td></tr>
 <tr><td>SLATE BLUE</td><td><font color="#6a5acd"><b>SLATE BLUE</b></font></td><td>106</td><td>90</td><td>205</td></tr>
 <tr><td>SLATE BLUE 1</td><td><font color="#836fff"><b>SLATE BLUE 1</b></font></td><td>131</td><td>111</td><td>255</td></tr>
 <tr><td>SLATE BLUE 2</td><td><font color="#7a67ee"><b>SLATE BLUE 2</b></font></td><td>122</td><td>103</td><td>238</td></tr>
