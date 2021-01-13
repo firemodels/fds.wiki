@@ -4,6 +4,8 @@ The colors listed to the left can be used in an FDS input file by name exactly a
 
 For example: COLOR='AQUAMARINE' or RGB=127,255,212
 
+Note: The FDS default color for water droplets is COLOR='SKY BLUE 5' or RGB=46,154,240
+
 <table cellspacing=5>
 <tr><td><h3>Color name</h3></td><td><h3>Color sample</h3></td><td align="center"><h3>R</h3></td><td align="center"><h3>G</h3></td><td align="center"><h3>B</h3></td></tr>
 <tr><td>ALICE BLUE</td><td><font color="#f0f8ff"><b>ALICE BLUE</b></font></td><td>240</td><td>248</td><td>255</td></tr>
