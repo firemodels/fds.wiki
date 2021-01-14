@@ -188,7 +188,7 @@ This is the name of the scatter plot that will contain the given comparison poin
  
 ***Metric***
 
- * all: Compares the values of all points along each curve. 
+ * all: Compares the values of all points along each curve. This is only appropriate when there are 10 or less points making up the curve.
 
  * area: Compares the value of the area under each curve. 
 
