@@ -5,6 +5,15 @@ These download webpage will then give you instructions on how to obtain the inst
 - [base toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html)
 - [HPC toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/hpc-toolkit/download.html)
 
+```
+source /opt/intel/oneapi/setvars.sh >& /dev/null
+# - needed to build smokeview
+export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/linux/compiler/lib/intel64_lin
+alias ifort=ifx
+alias icl=icx
+alias icpc=icpx
+```
+
 After installing the base and HPC toolkit,  
 [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation)
 for building FDS
