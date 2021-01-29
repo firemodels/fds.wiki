@@ -5,7 +5,7 @@ These download webpage will then give you instructions on how to obtain the inst
 - [base toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html)
 - [HPC toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/hpc-toolkit/download.html)
 
-If you are installing on a Linux system, add the following lines to your .bashrc file
+If you are installing on a Linux system and using a bash shell, add the following lines to your .bashrc file
 
 ```
 # oneAPI setup
