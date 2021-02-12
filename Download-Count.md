@@ -1,1 +1,1 @@
-[Download Count](curl -s https://api.github.com/repos/firemodels/fds/releases | egrep '"name"|"download_count"')
+[Download Count](https://api.github.com/repos/firemodels/fds/releases)
