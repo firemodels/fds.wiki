@@ -12,12 +12,12 @@ Once you have a list of files, double check that the command worked correctly.  
 ```
 $ vi -b filename
 ```
-If so, manually remove the `^M` with the following command to make sure it works on your system (on macOS do `$ brew install dos2unix`).
+If so, you may manually remove the `^M` with the following command to make sure it works on your system (on macOS do `$ brew install dos2unix`).
 ```
 $ dos2unix -o filename
 ```
-Again `^M` should be input via `ctrl-v ctrl-m`.  Double check your file to make sure the `^M` are now gone.  If so, you can move on to a bulk removal as follows.  Basically, you are just going to add your sed command into the bash do loop, like so:
+Double check your file to make sure the `^M` are now gone.  If so, you can move on to a bulk removal as follows.  Basically, you are just going to add your sed command into the bash do loop, like so:
 ```
 for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; dos2unix -o $i; done
 ```
-I emphasize again, make sure both `^M` are input via `ctrl-v ctrl-m`.
+I emphasize again, make sure `^M` is input via `ctrl-v ctrl-m`.
