@@ -6,18 +6,18 @@ The easiest way I have found to find and correct this problem in bulk is the fol
 ```
 for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; done
 ```
-Refer to the grep documentation (`man grep`) for a description of the options.  Note that the `^M` _must_ be entered via `ctrl-v ctrl-m`, otherwise the command will not work as intended.  At this point you have not made any changes to the files; you have only listed them.  Depending on the specific repo and file types you need to consider, you may need to amend the `--exclude` commands.  You can add patterns like this, for example, `--exclude="{*.pdf,*.exe}"`.
+Refer to the grep documentation (`man grep`) for a description of the options.  Note that the `^M` _must_ be entered via `ctrl-v ctrl-m`, otherwise the command will not work as intended.  At this point you have not made any changes to the files; you have only listed them.  Depending on the specific repo and file types you need to consider, you may need to amend the `--exclude` commands.  You can add patterns like this, for example, `--exclude="{*.pdf,*.exe}"`.  It may be easier to use `--include`.  For example, to only check line endings of `.csv` files do `--include="*.csv"`.
 
 Once you have a list of files, double check that the command worked correctly.  Open one of the files with vim and make sure you see `^M` at the end of the lines.
 ```
 $ vi -b filename
 ```
-If so, manually remove the `^M` with the following sed command to make sure it works on your system.
+If so, manually remove the `^M` with the following command to make sure it works on your system (on macOS do `$ brew install dos2unix`).
 ```
-$ sed -i "s/^M//g" filename
+$ dos2unix -o filename
 ```
 Again `^M` should be input via `ctrl-v ctrl-m`.  Double check your file to make sure the `^M` are now gone.  If so, you can move on to a bulk removal as follows.  Basically, you are just going to add your sed command into the bash do loop, like so:
 ```
-for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; sed -i "s/^M//g" $i; done
+for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; dos2unix -o $i; done
 ```
 I emphasize again, make sure both `^M` are input via `ctrl-v ctrl-m`.
