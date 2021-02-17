@@ -4,7 +4,7 @@ We try to automatically scrub the repo of these endings using the `.gitattribute
 
 The easiest way I have found to find and correct this problem in bulk is the following.  First, at the top level (directory) of the repo run the following bash shell command, which will give you a list of files with CRLF or `^M` line endings.
 ```
-for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M"); do echo $i; done
+for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; done
 ```
 Refer to the grep documentation (`man grep`) for a description of the options.  Note that the `^M` _must_ be entered via `ctrl-v ctrl-m`, otherwise the command will not work as intended.  At this point you have not made any changes to the files; you have only listed them.  Depending on the specific repo and file types you need to consider, you may need to amend the `--exclude` commands.  You can add patterns like this, for example, `--exclude="{*.pdf,*.exe}"`.
 
@@ -18,6 +18,6 @@ $ sed -i "s/^M//g" filename
 ```
 Again `^M` should be input via `ctrl-v ctrl-m`.  Double check your file to make sure the `^M` are now gone.  If so, you can move on to a bulk removal as follows.  Basically, you are just going to add your sed command into the bash do loop, like so:
 ```
-for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M"); do echo $i; sed -i "s/^M//g" $i; done
+for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; sed -i "s/^M//g" $i; done
 ```
 I emphasize again, make sure both `^M` are input via `ctrl-v ctrl-m`.
