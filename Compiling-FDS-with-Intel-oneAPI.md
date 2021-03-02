@@ -2,12 +2,15 @@
 
 oneAPI is the name of open, standards-based unified programming model. The versions of FDS and Smokeview released by NIST for Windows, Linux, and Mac OSX all use the Fortran (FDS) and C (Smokeview) oneAPI compilers provided by Intel, plus the Intel MPI libraries.
 
-To build FDS with the oneAPI compilers download and install the Base and HPC toolkits at the links below. After clicking on the links, select the platform (Windows, Linux or OSX) you wish to build FDS on, and then the type of download. The download webpage will then give you instructions on how to obtain the installation file and how to install it. 
+To build FDS with the oneAPI compilers download and install the Base and HPC toolkits at the links below. After clicking on the links, select the platform (Windows, Linux or OSX) you wish to build FDS on, and then the type of download. The download webpage will then give you instructions on how to obtain the installation file and how to install it.  Install the base toolkit first, then the HPC toolkit.
 
 - [base toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html)
 - [HPC toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/hpc-toolkit/download.html)
 
 ## Windows
+
+The Windows oneAPI toolkit installers create the environment variables needed by the FDS build scripts.  
+Reboot your computer after installing both toolkits. To build FDS cd into a FDS build directory and type make_fds.bat
 
 ## Linux
 
