@@ -10,7 +10,8 @@ To build FDS with the oneAPI compilers download and install the Base and HPC too
 ## Windows
 
 The Windows oneAPI toolkit installers create the environment variables needed by the FDS build scripts.  
-Reboot your computer after installing both toolkits. To build FDS cd into a FDS build directory and type make_fds.bat
+Reboot your PC after installing the toolkits. To build FDS, cd into an FDS build directory and type make_fds.bat .
+For more details [see these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation).
 
 ## Linux
 
