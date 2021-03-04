@@ -309,7 +309,7 @@ The International Forum of Fire Research Directors (FORUM) has identified  the a
 
 > Potential Research Topic: Algorithms for determining the flow loss through filters exposed to soot, simple approaches to model duct heat transfer, computationally efficient approaches to model mixing and combustion processes within HVAC duct networks, accounting for transport delays and mass storage in ducts.
 
-> Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks.
+> Potential Tool Development: User interfaces for developing the inputs to model complex HVAC networks and visualization tools to help understand the complex connectivity of the network system based on the user inputs (to help better diagnose problems).
 
 
 ## Fire Toxicity
