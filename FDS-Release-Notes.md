@@ -6,6 +6,10 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
+## Known Issues with FDS 6.7.5
+
+* A bug was introduced in FDS 6.7.5 that impacts the evaporation of droplets. In cases where the operation time of multiple sprinklers is being determined or where the cooling of gas from water droplets is being determine, it is recommended to use the latest test bundles or FDS 6.7.4.
+
 ## FDS 6.7.5 (Aug 21, 2020)
 
 * Addressed issues running on AMD processors under Windows.
