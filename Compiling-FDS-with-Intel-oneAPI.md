@@ -31,7 +31,7 @@ alias icpc=icpx
 
 Instructions for compiling FDS with Intel oneAPI on macOS:
 
-**NOTE: These steps are unnecessary if you are using the precompiled executable FDS/FDS6/bin/fds.  In that case, skip ahead to Step X.**
+**NOTE: These steps are unnecessary if you are using the precompiled executable FDS/FDS6/bin/fds.**  In that case, use the instructions posted [here](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-under-Mac-OS-X).
 
 The following is a workaround to include the correct custom blacs libraries needed for the Intel MKL (Math Kernel Libraries) GLMAT and Sparse Cluster linear solvers (pressure solver).
 
@@ -90,6 +90,8 @@ source /opt/intel/oneapi/setvars.sh >& /dev/null
 export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
 ```
 
-After installing the one API Base and HPC toolkits, [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation) for building FDS.
+## Finally, building the code
+
+After installing the oneAPI Base and HPC toolkits and handling the prerequisites, [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation) for building FDS.
 
 
