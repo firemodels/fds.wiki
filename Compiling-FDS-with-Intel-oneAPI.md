@@ -97,7 +97,7 @@ export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
 * Make sure **Xcode.app** is up-to-date.  [This blog](https://medium.com/faun/macos-catalina-xcode-homebrew-gems-developer-headaches-cf7b1edf10b7) post has some useful hints at fixing errors.  I had to do both `xcode-select --reset` in the terminal and also update the **Xcode.app** before all the latest `icc` header files were available.  The app updated itself automatically once I opened it.  But you will need an [Apple ID](https://support.apple.com/en-us/HT204316) to download and install a fresh version if it is not already on your system.
 
 
-## Finally, building the code
+## Building the code
 
 After installing the oneAPI Base and HPC toolkits and handling the prerequisites, [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation) for building FDS.
 
@@ -112,4 +112,12 @@ ifort version 2021.1
 ```
 You should notice the flag `-WITH_MKL` in the compile options if the MKL library has been correctly linked.
 
+## Testing your build
+
+Last, we want to check that the MKL libraries are working correctly.  Navigate to the `Pressure_Solver` verification folder and run the `duct_flow_uglmat.fds` case.  The commands below assume you have clone the `fds` repository into a directory `~/firemodels/`.  Also, the `-n 8` assumes you have 8 processes available on your mac.  You might need to reduce this number, but the case uses 8 meshes and therefore tests the sparse cluster solver from MKL.
+```
+cd ~/firemodels/fds/Verification/Pressure_Solver/
+mpirun -n 8 ~/firemodels/fds/Build/mpi_intel_osx_64/fds_mpi_intel_osx_64 duct_flow_uglmat.fds
+```
+If this runs, you have successfully built FDS with Intel oneAPI and MKL!
 
