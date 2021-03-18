@@ -114,7 +114,7 @@ You should notice the flag `-WITH_MKL` in the compile options if the MKL library
 
 ## Testing your build
 
-Last, we want to check that the MKL libraries are working correctly.  Navigate to the `Pressure_Solver` verification folder and run the `duct_flow_uglmat.fds` case.  The commands below assume you have clone the `fds` repository into a directory `~/firemodels/`.  Also, the `-n 8` assumes you have 8 processes available on your mac.  You might need to reduce this number or (as I have done) use `-oversubscribe` (not recommended, in general, for efficiency).  This test case uses 8 meshes and therefore tests the sparse cluster solver from MKL.
+Last, we want to check that the MKL libraries are working correctly.  Navigate to the `Pressure_Solver` verification folder and run the `duct_flow_uglmat.fds` case.  The commands below assume you have clone the `fds` repository into a directory `~/firemodels/`.  Also, the `-n 8` assumes you have 8 processes available on your mac.  You might need to reduce this number or (as I have done) use `-oversubscribe` (not recommended, in general, because it is inefficient).  This test case uses 8 meshes and therefore tests the sparse cluster solver from MKL.
 ```
 cd ~/firemodels/fds/Verification/Pressure_Solver/
 mpirun -n 8 -oversubscribe ~/firemodels/fds/Build/mpi_intel_osx_64/fds_mpi_intel_osx_64 duct_flow_uglmat.fds
