@@ -54,7 +54,7 @@ export OPAL_PREFIX=/opt/openmpi410_oneapi_64
 Step 3: Build the custom blacs library.
 ```
 cd /opt/intel/oneapi/mkl/latest/interfaces/mklmpi/
-sudo make libintel64 mpicc=/Applications/FDS/FDS6.X.X-123-gabc/bin/openmpi_64/bin/mpicc
+sudo make libintel64 mpicc=/Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/openmpi_64/bin/mpicc
 ```
 You should see this sort of output.
 ```
@@ -72,7 +72,7 @@ cp ./obj_lp64/libmkl_blacs_custom_lp64.a ../../lib//libmkl_blacs_custom_lp64.a
 
 Step 4: Confirm the location of your custom blacs libraries.
 ```
-/opt/intel/oneapi/mkl/latest/lib
+cd /opt/intel/oneapi/mkl/latest/lib
 ls -ltr *.a
 ...
 ...
