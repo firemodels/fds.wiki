@@ -27,7 +27,7 @@ alias icl=icx
 alias icpc=icpx
 ```
 
-## Mac OSX
+## macOS
 
 Instructions for compiling FDS with Intel oneAPI on macOS:
 
@@ -100,5 +100,16 @@ export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
 ## Finally, building the code
 
 After installing the oneAPI Base and HPC toolkits and handling the prerequisites, [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation) for building FDS.
+
+For macOS, open a fresh terminal (after the above changes to your `~/.bash_profile` have been saved).  Navigate to the build directory of the repository.  The run the make script as shown.
+```
+cd ~/firemodels/fds/Build/mpi_intel_osx_64/
+./make_fds.sh
+Building mpi_intel_osx_64
+
+ifort version 2021.1
+...
+```
+You should notice the flag `-WITH_MKL` in the compile options if the MKL library has been correctly linked.
 
 
