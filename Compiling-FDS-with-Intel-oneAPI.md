@@ -40,6 +40,12 @@ The instructions below assume you have installed a test version of the FDS bundl
 The `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin` directory comes with a oneAPI compiled version of [open-mpi](https://www.open-mpi.org/).
 
 Step 1: Copy the `openmpi_64` folder into `/opt` and rename the folder to `openmpi410_oneapi_64`. You should then have a copy of open-mpi built using Intel oneAPI in `/opt/openmpi410_oneapi_64`.
+```
+cd /opt
+sudo mkdir openmpi410_oneapi_64
+cd openmpi410_oneapi_64
+cp /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/openmpi_64/* .
+```
 
 Step 2: Change the `OPAL_PREFIX` in your `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/FDSVARS.sh` script to point to `/opt/openmpi410_oneapi_64`.
 
