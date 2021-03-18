@@ -29,7 +29,66 @@ alias icpc=icpx
 
 ## Mac OSX
 
-## Compiling FDS
+Instructions for compiling FDS with Intel oneAPI on macOS:
+
+**NOTE: These steps are unnecessary if you are using the precompiled executable FDS/FDS6/bin/fds.  In that case, skip ahead to Step X.**
+
+The following is a workaround to include the correct custom blacs libraries needed for the Intel MKL (Math Kernel Libraries) GLMAT and Sparse Cluster linear solvers (pressure solver).
+
+The instructions below assume you have installed a test version of the FDS bundle into a separate folder in your `/Applications` directory called `FDS/FDS6.7.5-1244_SMV6.7.15-882`.  Obviously, change this to reflect your specific bundle.  
+
+The `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin` directory comes with a oneAPI compiled version of [open-mpi](https://www.open-mpi.org/).
+
+Step 1: Copy the `openmpi_64` folder into `/opt` and rename the folder to `openmpi410_oneapi_64`. You should then have a copy of open-mpi built using Intel oneAPI in `/opt/openmpi410_oneapi_64`.
+
+Step 2: Change the `OPAL_PREFIX` in your `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/FDSVARS.sh` script to point to `/opt/openmpi410_oneapi_64`.
+
+```
+cd /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin
+```
+Edit `FDSVARS.sh` and change the following line:
+```
+export OPAL_PREFIX=/opt/openmpi410_oneapi_64
+```
+
+Step 3: Build the custom blacs library.
+```
+cd /opt/intel/oneapi/mkl/latest/interfaces/mklmpi/
+sudo make libintel64 mpicc=/Applications/FDS/FDS6.X.X-123-gabc/bin/openmpi_64/bin/mpicc
+```
+You should see this sort of output.
+```
+/Applications/Xcode.app/Contents/Developer/usr/bin/make clean mkobjdir wraplib ILP_EXT=_lp64 _IA=intel64
+rm -rf ./obj_lp64
+rm -f ../../lib//libmkl_blacs_custom_lp64
+mkdir -p ./obj_lp64
+mkdir -p ../../lib/
+mpicc -c -Wall -fPIC     -I../../include mklmpi-impl.c -o obj_lp64/mklmpi-impl.o
+cp ../../lib/libmkl_blacs_mpich_lp64.a ./obj_lp64/libmkl_blacs_custom_lp64.a
+cd ./obj_lp64 && ar rvu libmkl_blacs_custom_lp64.a mklmpi-impl.o
+r - mklmpi-impl.o
+cp ./obj_lp64/libmkl_blacs_custom_lp64.a ../../lib//libmkl_blacs_custom_lp64.a
+```
+
+Step 4: Confirm the location of your custom blacs libraries.
+```
+/opt/intel/oneapi/mkl/latest/lib
+ls -ltr *.a
+...
+...
+...
+-rw-r--r--  1 root  wheel     586824 Mar 18 16:48 libmkl_blacs_custom_lp64.a
+```
+
+Step 5: Update your `~/.bash_profile` to include the following:
+```
+# Intel shared compiler libraries needed when running repo built FDS
+source /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/FDS6VARS.sh
+source /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/SMV6VARS.sh
+# ONEAPI:
+source /opt/intel/oneapi/setvars.sh >& /dev/null
+export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
+```
 
 After installing the one API Base and HPC toolkits, [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation) for building FDS.
 
