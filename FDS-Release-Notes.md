@@ -6,6 +6,24 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
+## FDS 6.7.6 (April 2021)
+
+* A feature has been added that stabilizes simulations of fires or ventilation in long tunnels. The parameter, `TUNNEL_PRECONDITION=T` on the `PRES` line causes FDS to solve a 1-D equation for the pressure along the length of the tunnel, greatly speeding up the iterative solution of the Poisson equation for pressure.
+
+* Mean forcing for wind has been removed, but the basic input parameters for wind remain the same.
+
+* A gas phase device for `'GAUGE HEAT FLUX'` has been added, similar to `'RADIATIVE HEAT FLUX GAS'`.
+
+* The FDS source code now conforms to the 2018 standard.
+
+* FDS now uses the 2008 Fortran MPI bindings, i.e. `USE MPI_F08` instead of `USE MPI`.
+
+* Eight point linear interpolation of device output has been added.
+
+* Sprinklers and nozzles can be located on or near mesh boundaries.
+
+* One can create a conically-shaped fixed volumetric heat source.
+
 ## Known Issues with FDS 6.7.5
 
 * A bug was introduced in FDS 6.7.5 that impacts the evaporation of droplets. In cases where the operation time of multiple sprinklers is being determined or where the cooling of gas from water droplets is being determine, it is recommended to use the latest test bundles or FDS 6.7.4.
