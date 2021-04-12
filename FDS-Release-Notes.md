@@ -34,6 +34,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * HCN_YIELD added to REAC and FUEL_N__TO_HCN_FRACTION to COMB.
 
+* Add subgrid turbulent dispersion model for massive particles (in beta).
+
 ## Known Issues with FDS 6.7.5
 
 * A bug was introduced in FDS 6.7.5 that impacts the evaporation of droplets. In cases where the operation time of multiple sprinklers is being determined or where the cooling of gas from water droplets is being determine, it is recommended to use the latest test bundles or FDS 6.7.4.
