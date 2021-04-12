@@ -18,7 +18,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * FDS now uses the 2008 Fortran MPI bindings, i.e. `USE MPI_F08` instead of `USE MPI`.
 
-* Eight point linear interpolation of device output has been added.
+* Eight point linear interpolation of device output has been added.  Use `SPATIAL_STATISTIC='INTERPOLATION'`.
 
 * Sprinklers and nozzles can be located on or near mesh boundaries.
 
