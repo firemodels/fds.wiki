@@ -24,6 +24,16 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * One can create a conically-shaped fixed volumetric heat source.
 
+* Known droplet issue in FDS 6.7.5 was fixed.
+
+* Can now specify a PART_ID for a MATL reaction.
+
+* Can now specify VEL_PART on SURF to assign a velocity to particles being emitted by the surface that is different from any velocity due to gasses being introduced by the surface.
+
+* New outputs of SOLID CELL CONDUCTIVITY and SOLID CELL SPECIFIC HEAT
+
+* HCN_YIELD added to REAC and FUEL_N__TO_HCN_FRACTION to COMB.
+
 ## Known Issues with FDS 6.7.5
 
 * A bug was introduced in FDS 6.7.5 that impacts the evaporation of droplets. In cases where the operation time of multiple sprinklers is being determined or where the cooling of gas from water droplets is being determine, it is recommended to use the latest test bundles or FDS 6.7.4.
