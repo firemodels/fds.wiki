@@ -26,9 +26,9 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Known droplet issue in FDS 6.7.5 was fixed.
 
-* Can now specify a `PART_ID` for a MATL reaction.
+* Can now specify a `PART_ID` for a `MATL` reaction.
 
-* Can now specify `VEL_PART` on SURF to assign a velocity to particles being emitted by the surface that is different from any velocity due to gasses being introduced by the surface.
+* Can now specify `VEL_PART` on `SURF` to assign a velocity to particles being emitted by the surface that is different from any velocity due to gasses being introduced by the surface.
 
 * New outputs of `'SOLID CELL CONDUCTIVITY'` and `'SOLID CELL SPECIFIC HEAT'`
 
