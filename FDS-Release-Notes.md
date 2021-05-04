@@ -6,7 +6,7 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
-## FDS 6.7.6 (April 2021)
+## FDS 6.7.6 (May 2021)
 
 * A feature has been added that stabilizes simulations of fires or ventilation in long tunnels. The parameter, `TUNNEL_PRECONDITION=T` on the `PRES` line causes FDS to solve a 1-D equation for the pressure along the length of the tunnel, greatly speeding up the iterative solution of the Poisson equation for pressure.
 
@@ -35,6 +35,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 * `'HCN_YIELD'` added to `REAC` and `'FUEL_N__TO_HCN_FRACTION'` to `COMB`.
 
 * Add subgrid turbulent dispersion model for massive particles (in beta).
+
+* Add `TEMPORAL_STATISTIC='FAVRE AVERAGE'`.  Currently works with a single `QUANTITY` and no other statistics (in development).
 
 ## Known Issues with FDS 6.7.5
 
