@@ -20,7 +20,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2019      | jutrasi               | [#7588](https://github.com/firemodels/fds/issues/7588) |
 | 2020      | Mathieu Suzanne       | [#8210](https://github.com/firemodels/fds/issues/8210) |
 
-2021 nominees: H-Boehmer (Issue [#9485](https://github.com/firemodels/fds/issues/9485))
+2021 nominees: H-Boehmer (Issue [#9485](https://github.com/firemodels/fds/issues/9485)), Marc Fehling (Issue [#9468](https://github.com/firemodels/fds/issues/9468))
 
 2020 nominees: Richard O'Konski (Issue [#8001](https://github.com/firemodels/fds/issues/8001)), Mathieu Suzanne (Issue [#8210](https://github.com/firemodels/fds/issues/8210)), Morteza Haghighi (Issue [#8986](https://github.com/firemodels/fds/issues/8986))
 
