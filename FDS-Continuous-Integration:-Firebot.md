@@ -1,1 +1,1 @@
-The FDS continuous integration system is called **Firebot**.  The program lives separate repository [firemodels/bot/Firebot](https://github.com/firemodels/bot/tree/master/Firebot).  Notes on running Firebot can be found there.
+The FDS continuous integration system is called **Firebot**.  The program lives separate repository [firemodels/bot/Firebot](https://github.com/firemodels/bot/tree/master/Firebot).  Notes on running Firebot can be found [here](https://github.com/firemodels/bot/blob/master/Firebot/README.md).
