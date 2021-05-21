@@ -1,4 +1,4 @@
-This page describes how to compile FDS, which is written in Fortran (2008 standard). We use the latest version of the Intel Fortran compiler, but other compilers should work, such as the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
+This page describes how to compile FDS, which is written in Fortran (2018 standard). We use the latest version of the Intel Fortran compiler, but other compilers should work, such as the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
  
 ## Preliminaries
 
