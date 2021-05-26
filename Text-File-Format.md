@@ -11,3 +11,11 @@ when vi editing a file. To change the default behavior, add
 set encoding=utf-8
 ```
 to your `.vimrc` file. If you use PuTTY to remotely access a unix/linux computer, when setting up a session, go to `Category: Window > Translation` and change the character set to UTF-8 and make sure that the line drawing characters use Unicode as well.
+
+Here are some useful unicode characters:
+
+x² is made by typing x and then ALT+0178
+
+x³ is made by typing x and then ALT+0179
+
+°C is made by typing ALT+0176 and then C
