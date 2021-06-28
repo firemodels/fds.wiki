@@ -1,6 +1,6 @@
 This wiki discusses how to use *topic branches* to address user Issues.
 
-Suppose you have pushed changes to the master branch of your forked repository that are not ready to be merged to the central repo.  Then, for whatever reason, you want to make a quick minor change and have it merged with the central repo.  You cannot simply make the fix in your master branch and merge a single file.  The solution is to create a *topic* or *feature* branch.
+Suppose you have pushed changes to the master branch of your forked repository that are not ready to be merged to the central repo.  Then, for whatever reason, you need to make a quick minor change and have it merged with the central repo.  You cannot simply make the fix in your master branch and merge a single file.  The solution is to create a *topic* or *feature* branch.
 
 Let's assume you have forked the firemodels/fds repo and set it up for remote tracking as "firemodels" (see [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started)).
 
