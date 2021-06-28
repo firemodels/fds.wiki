@@ -17,7 +17,6 @@ Now look at your branches.
 ```
 $ git branch -a
   master
-  gh-pages
 * issue2440
   ...
 ```
