@@ -44,7 +44,7 @@ Step 1: Copy the `openmpi_64` folder into `/opt` and rename the folder to `openm
 cd /opt
 sudo mkdir openmpi410_oneapi_64
 cd openmpi410_oneapi_64
-cp /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/openmpi_64/* .
+sudo cp -r /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/openmpi_64/* .
 ```
 
 Step 2: Change the `OPAL_PREFIX` in your `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/FDSVARS.sh` script to point to `/opt/openmpi410_oneapi_64`.
