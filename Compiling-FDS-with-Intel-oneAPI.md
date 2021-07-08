@@ -35,7 +35,7 @@ Instructions for compiling FDS with Intel oneAPI on macOS:
 
 The following is a workaround to include the correct custom blacs libraries needed for the Intel MKL (Math Kernel Libraries) GLMAT and Sparse Cluster linear solvers (pressure solver).
 
-The instructions below assume you have installed a test version of the FDS bundle into a separate folder in your `/Applications` directory called `FDS/FDS6.7.5-1244_SMV6.7.15-882`.  Obviously, change this to reflect your specific bundle.  
+The instructions below assume you have installed a test version of the FDS bundle into a separate folder in your `/Applications` directory called `FDS/FDS6.7.5-1244_SMV6.7.15-882`.  Obviously, change this to reflect your specific bundle.  **NOTE: Do not use the "extract" option when installing the bundle.  First select Option 1 [default], then choose where to install (you can select any of the available options at this stage, or write to a custom directory).  If you do not go through this step, then the FDSVARS.sh script will not be written, which is required for completing the compilation.**
 
 The `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin` directory comes with a oneAPI compiled version of [open-mpi](https://www.open-mpi.org/).
 
