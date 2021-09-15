@@ -56,7 +56,7 @@ Inverse modeling framework, which handles communication between algorithms and s
 
 Originally developed by Kris Overholt and now maintained by Salah Benkorichi, this free, online tool allows a user to easily generate a MESH line for input into FDS. It finds the optimal (Poisson-friendly) MESH division numbers and returns a complete mesh line to be pasted into an FDS input file. It works by calculating cell sizes of different resolutions that will accurately resolve your fire simulation based on the total heat release rate.
 
-### [FDS Mesh-Splitter](https://github.com/MSalisbury/FDS_Mesh-Splitter/releases) - M. Salisbury
+### [FDS Mesh Splitter](https://github.com/MSalisbury/FDS_MeshSplitter) - M. Salisbury
 
 Simple utility to divide a domain into separate meshes; to help only with running cases faster on high CPU machines. It only works on simple mesh configurations (like cell sizes 0.1x0.1x0.1). It will attempt to solve multi-mesh cases with different cell sizes, but may not work on complex set ups with odd/even cell interface issues like half cells at mesh interfaces. If the case is set up 'simply' it can generate hundreds of meshes as needed.
 
