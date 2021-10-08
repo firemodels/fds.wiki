@@ -29,14 +29,6 @@ then generate an animation as before.
 
 [360 video examples](https://drive.google.com/drive/folders/0B-W-dkXwdHWNd3dzZEZza2ZQZUU?usp=sharing)
 
-----------
+[ffmpeg files](https://drive.google.com/drive/folders/0B-W-dkXwdHWNflBndXo3UmFTTmtORGlZU1VKTEduMno5c1NiRUFmcjFWZEZiTlFsWkpDWXM?resourcekey=0-oJEgDyv0kTIRhQxdcAFcdg&usp=sharing)
 
-### png2yuv
-
-An alternative way to make movies, at least on a linux computer is as follows:
-```
-png2yuv -f 25 -I p -j jobname_%04d.png | mpeg2enc -o jobname.m1v
-```
-where the individual images produced by Smokeview are named `jobname_0389.png`, for example. The string `%04d` indicates a field of 4 digits. This command also works for JPEGs, where you write `jpg2yuv ...`
- 
 
