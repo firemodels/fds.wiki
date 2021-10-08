@@ -5,9 +5,10 @@ image for each time step and then combining these images into a movie file.
 A dialog box for creating movies, opened using the Dialogs>Files>Make Movies menu item, is activated if Smokeview 
 finds the public domain program **ffmpeg** in your path.
 Versions of ffmpeg for Windows, Linux and Mac platforms may be downloaded 
-from [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/download.html).
+from [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/download.html) or
+[from here](https://drive.google.com/drive/folders/0B-W-dkXwdHWNflBndXo3UmFTTmtORGlZU1VKTEduMno5c1NiRUFmcjFWZEZiTlFsWkpDWXM?resourcekey=0-oJEgDyv0kTIRhQxdcAFcdg&usp=sharing).
 
-The program **ffmplay** may also be downloaded which is used as the name suggests to play the movies you create with ffmpeg. After downloading ffmpeg and ffmplay, copy them to a directory that is in your PATH.
+The program **ffplay** may also be downloaded which is used as the name suggests to play the movies you create with ffmpeg. After downloading ffmpeg and ffplay, copy them to a directory that is in your PATH.
 
 ffmpeg generates movies in avi, mp4 or wmv formats.  You may also select the frame rate and bit rate to control the quality and size of the generated movie. 
 
@@ -29,6 +30,6 @@ then generate an animation as before.
 
 [360 video examples](https://drive.google.com/drive/folders/0B-W-dkXwdHWNd3dzZEZza2ZQZUU?usp=sharing)
 
-[ffmpeg files](https://drive.google.com/drive/folders/0B-W-dkXwdHWNflBndXo3UmFTTmtORGlZU1VKTEduMno5c1NiRUFmcjFWZEZiTlFsWkpDWXM?resourcekey=0-oJEgDyv0kTIRhQxdcAFcdg&usp=sharing)
+
 
 
