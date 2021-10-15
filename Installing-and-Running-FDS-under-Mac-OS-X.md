@@ -71,7 +71,7 @@ and remove any changes you made to your startup file.
 *** Installation complete.
 ```
 
-At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  Open `~/.bash_profile` and add the following (in this order):
+At the end of the installation you will be given suggestions (based where you installed FDS) on how to update your startup file so that the fds command may be run from the command line.  Open `~/.bash_profile` or `~/.zshrc` (if you use the Z shell) and add the following (in this order):
 
 ```
 source /Applications/FDS/FDS6/bin/FDS6VARS.sh 
@@ -169,13 +169,8 @@ $ mv FDS_6.6.0-SMV_6.6.0_osx64 /Applications/
 
 (or simply drag-and-drop in Finder).
 
-Now set up an alias in your `.bash_profile` to point to fds and smv.
-
+Add these alias commands to your `.bash_profile` or `.zshrc` (if you use the Z shell) to point to fds and smv:
 ```
-$ vi ~/.bash_profile
-```
-
-```bash
 # aliases
 
 alias fds='/Applications/FDS_6.2.0-SMV_6.2.2_osx64/bin/fds'
