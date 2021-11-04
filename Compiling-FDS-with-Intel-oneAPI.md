@@ -100,7 +100,7 @@ export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
 
 **Issues:**
 
-* You will need a functional Intel developer account in order to download the toolkits.  But once you have them, installation was straightforward.
+* Intel will prompt you to sign in to download the toolkits. However, if you do not have an Intel developer account, it is also possible to download as a guest.
 
 * Make sure **Xcode.app** is up-to-date.  [This blog](https://medium.com/faun/macos-catalina-xcode-homebrew-gems-developer-headaches-cf7b1edf10b7) post has some useful hints at fixing errors.  I had to do both `xcode-select --reset` in the terminal and also update the **Xcode.app** before all the latest `icc` header files were available.  The app updated itself automatically once I opened it.  But you will need an [Apple ID](https://support.apple.com/en-us/HT204316) to download and install a fresh version if it is not already on your system.
 
