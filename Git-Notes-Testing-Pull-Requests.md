@@ -150,7 +150,7 @@ To check queue status do `qstat` at the terminal command line.  If the cluster l
 
 ```
 $ cd Verification/scripts/
-$ ./Run_FDS_Cases.sh # note: use -d option for debug version of the code
+$ ./Run_FDS_Cases.sh # note: use -d option for debug version of the code, -m 10 will run for 10 time steps, -q firebot will run in firebot queue
 ...
 ```
 
