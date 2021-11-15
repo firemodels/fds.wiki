@@ -6,9 +6,13 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
+## FDS 6.7.7 (Nov 2021, in preparation)
+
+* `TUNNEL_PRECONDITIONER` now works in serial mode.
+
 ## FDS 6.7.6 (June 1, 2021)
 
-* A feature has been added that stabilizes simulations of fires or ventilation in long tunnels. The parameter, `TUNNEL_PRECONDITION=T` on the `PRES` line causes FDS to solve a 1-D equation for the pressure along the length of the tunnel, greatly speeding up the iterative solution of the Poisson equation for pressure.
+* A feature has been added that stabilizes simulations of fires or ventilation in long tunnels. The parameter, `TUNNEL_PRECONDITIONER=T` on the `PRES` line causes FDS to solve a 1-D equation for the pressure along the length of the tunnel, greatly speeding up the iterative solution of the Poisson equation for pressure.
 
 * Mean forcing for wind has been removed, but the basic input parameters for wind remain the same.
 
