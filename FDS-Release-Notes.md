@@ -18,7 +18,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Add `TEMPORAL_STATISTIC` to record time to peak value.
 
-* Add 'SPATIAL_STATISTIC' to compute centroids.
+* Add `SPATIAL_STATISTIC` to compute centroids.
 
 ## FDS 6.7.6 (June 1, 2021)
 
