@@ -8,9 +8,17 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.7 (Nov 2021, in preparation)
 
-* `TUNNEL_PRECONDITIONER` now works in serial mode.
+* `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
 
 * Add `TEMPORAL_STATISTIC='FAVRE RMS'`; Favre statistics now work with `SPATIAL_STATISTIC='INTERPOLATION'`.
+
+* Add ability to evaporate liquid mixtures.
+
+* Allow `SPATIAL_STATISTIC` for a linear array of devices.
+
+* Add `TEMPORAL_STATISTIC` to record time to peak value.
+
+* Add 'SPATIAL_STATISTIC' to compute centroids.
 
 ## FDS 6.7.6 (June 1, 2021)
 
