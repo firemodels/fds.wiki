@@ -22,6 +22,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Add output for memory (`RAM`) usage on linux platforms.
 
+* Add `HRR_GAS_ONLY` to neglect surface oxidation reactions in total HRR output.
+
 ## FDS 6.7.6 (June 1, 2021)
 
 * A feature has been added that stabilizes simulations of fires or ventilation in long tunnels. The parameter, `TUNNEL_PRECONDITIONER=T` on the `PRES` line causes FDS to solve a 1-D equation for the pressure along the length of the tunnel, greatly speeding up the iterative solution of the Poisson equation for pressure.
