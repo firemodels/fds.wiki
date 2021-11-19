@@ -6,7 +6,7 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
-## FDS 6.7.7 (Nov 2021, in preparation)
+## FDS 6.7.7 (Nov 19, 2021)
 
 * `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
 
