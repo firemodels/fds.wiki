@@ -28,6 +28,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.6 (June 1, 2021)
 
+* Default `NEAR_WALL_TURBULENCE_MODEL` set to `'WALE'`.
+
 * A feature has been added that stabilizes simulations of fires or ventilation in long tunnels. The parameter, `TUNNEL_PRECONDITIONER=T` on the `PRES` line causes FDS to solve a 1-D equation for the pressure along the length of the tunnel, greatly speeding up the iterative solution of the Poisson equation for pressure.
 
 * Mean forcing for wind has been removed, but the basic input parameters for wind remain the same.
