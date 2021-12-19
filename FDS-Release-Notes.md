@@ -12,6 +12,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Added the `HVAC QUANTITY` of `NODE SENSIBLE ENTHALPY` which outputs the sensible enthalpy in kJ/kg of a duct node. Also renamed the `DUCT ENERGY FLOW` to `DUCT ENTHALPY FLOW` to be consistent in naming and calculation to the related gas phase quantity `ENTHALPY FLUX`.
 
+* If both `CONVECTIVE_HEAT_FLUX` and `TMP_FRONT` are specified for a surface type, FDS will now compute the heat transfer coefficient to achieve the desired flux rather than exiting on an error.
+
 ## FDS 6.7.7 (Nov 19, 2021)
 
 * `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
