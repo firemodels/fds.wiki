@@ -33,89 +33,72 @@ Instructions for compiling FDS with Intel oneAPI on macOS:
 
 **NOTE: These steps are unnecessary if you are using the precompiled executable FDS/FDS6/bin/fds.**  In that case, use the instructions posted [here](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-under-Mac-OS-X).
 
-The following is a workaround to include the correct custom blacs libraries needed for the Intel MKL (Math Kernel Libraries) GLMAT and Sparse Cluster linear solvers (pressure solver).
+### Step 1: Update Xcode
 
-The instructions below assume you have installed a test version of the FDS bundle into a separate folder in your `/Applications` directory called `FDS/FDS6.7.5-1244_SMV6.7.15-882`.  Obviously, change this to reflect your specific bundle.
+Go to Apple Store, search for the Xcode app and install. It is 12GB and may take more than an hour.
 
-**NOTE: Do not use the "extract" option when installing the bundle.**  First, select Option 1 [default], then choose where to install (you can select any of the available options at this stage, or write to a custom directory).  If you do not go through this step, then the FDSVARS.sh script will not be written, which is required for completing the compilation.
+### Step 2: Downlowd OpenMPI
 
-The `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin` directory comes with a oneAPI compiled version of [open-mpi](https://www.open-mpi.org/).
+Download the latest OpenMPI from [https://www.open-mpi.org/](https://www.open-mpi.org/).  In this example, we will use openmpi4.1.2.  Unzip the file in a local directory of your choice.
 
-Step 1: Copy the `openmpi_64` folder into `/opt` and rename the folder to `openmpi410_oneapi_64`. You should then have a copy of open-mpi built using Intel oneAPI in `/opt/openmpi410_oneapi_64`.
-```
-cd /opt
-sudo mkdir openmpi410_oneapi_64
-cd openmpi410_oneapi_64
-sudo cp -r /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/openmpi_64/* .
-```
+### Step 3: Build and Install OpenMPI
 
-Step 2: Change the `OPAL_PREFIX` in your `FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/FDSVARS.sh` script to point to `/opt/openmpi410_oneapi_64`.
+To configure and build OpenMPI, we recommend creating a script as follows.  Here we will name this script `confmake.sh` and save it within the local OpenMPI directory (should be at the same level as `configure`).  Note that we will be installing the libraries into `/opt/openmpi412_oneapiu2022u1` (we are here using OneAPI version 2022.1).
+```
+#!/bin/bash
+./configure --prefix /opt/openmpi412_oneapiu2022u1 \
+  CC=icc CXX=icpc F77=ifort FC=ifort \
+  CFLAGS="-m64 -O2" \
+  CXXFLAGS="-m64 -O2" \
+  FFLAGS="-m64 -O2" FCFLAGS="-m64 -O2" \
+  LDFLAGS="-m64" \
+  --without-tm \
+  --without-psm\
+  --enable-mpirun-prefix-by-default \
+  --without-verbs \
+  --enable-static --disable-shared | tee CONFIGURE.out
 
-```
-cd /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin
-```
-Edit `FDSVARS.sh` and change the following line:
-```
-export OPAL_PREFIX=/opt/openmpi410_oneapi_64
-```
-
-Step 3: Build the custom blacs library.
-```
-cd /opt/intel/oneapi/mkl/latest/interfaces/mklmpi/
-sudo make libintel64 mpicc=/Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/openmpi_64/bin/mpicc
-```
-You should see this sort of output.
-```
-/Applications/Xcode.app/Contents/Developer/usr/bin/make clean mkobjdir wraplib ILP_EXT=_lp64 _IA=intel64
-rm -rf ./obj_lp64
-rm -f ../../lib//libmkl_blacs_custom_lp64
-mkdir -p ./obj_lp64
-mkdir -p ../../lib/
-mpicc -c -Wall -fPIC     -I../../include mklmpi-impl.c -o obj_lp64/mklmpi-impl.o
-cp ../../lib/libmkl_blacs_mpich_lp64.a ./obj_lp64/libmkl_blacs_custom_lp64.a
-cd ./obj_lp64 && ar rvu libmkl_blacs_custom_lp64.a mklmpi-impl.o
-r - mklmpi-impl.o
-cp ./obj_lp64/libmkl_blacs_custom_lp64.a ../../lib//libmkl_blacs_custom_lp64.a
+make -j 4
 ```
 
-Step 4: Confirm the location of your custom blacs libraries.
+From the terminal in the local directory where you unzipped OpenMPI, run the `confmake.sh` script.  This may take from 1 to 3 hours depending on your system.
 ```
-cd /opt/intel/oneapi/mkl/latest/lib
-ls -ltr *.a
-...
-...
-...
--rw-r--r--  1 root  wheel     586824 Mar 18 16:48 libmkl_blacs_custom_lp64.a
+$ cd /Users/rmcdermo/Documents/Software/openmpi-4.1.2
+$ ./confmake.sh
 ```
 
-Step 5: Update your `~/.bash_profile` to include the following:
+Once finished, create the install directory and make install.
 ```
-# Intel shared compiler libraries needed when running repo built FDS
-source /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/FDS6VARS.sh
-source /Applications/FDS/FDS6.7.5-1244_SMV6.7.15-882/bin/SMV6VARS.sh
-# ONEAPI:
+$ sudo mkdir /opt/openmpi412_oneapi2022u1
+$ sudo make install
+```
+
+Step 4: Modify your startup script
+
+Once OpenMPI has been installed add the following in your `~/.bash_profile`:
+```
+# Intel Compilers:
 source /opt/intel/oneapi/setvars.sh >& /dev/null
 export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
+export MPIDIST=/opt/openmpi412_oneapi2022u1
+export PATH=$MPIDIST/bin:$PATH
+export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
 
-**Issues:**
+Step 5: Build the `mklmpi` wrapper
 
-* Intel will prompt you to sign in to download the toolkits. However, if you do not have an Intel developer account, it is also possible to download as a guest.
-
-* Make sure **Xcode.app** is up-to-date.  [This blog](https://medium.com/faun/macos-catalina-xcode-homebrew-gems-developer-headaches-cf7b1edf10b7) post has some useful hints at fixing errors.  I had to do both `xcode-select --reset` in the terminal and also update the **Xcode.app** before all the latest `icc` header files were available.  The app updated itself automatically once I opened it.  But you will need an [Apple ID](https://support.apple.com/en-us/HT204316) to download and install a fresh version if it is not already on your system.
-
-
-## Building the code
-
-After installing the oneAPI Base and HPC toolkits and handling the prerequisites, [follow these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation) for building FDS.
-
-For macOS, open a fresh terminal (after the above changes to your `~/.bash_profile` have been saved).  Navigate to the build directory of the repository.  The run the make script as shown.
+Open a new terminal window and do:
 ```
-cd ~/firemodels/fds/Build/mpi_intel_osx_64/
-./make_fds.sh
-Building mpi_intel_osx_64
+$ cd /opt/intel/oneapi/mkl/latest/interfaces/mklmpi/
+$ sudo make libintel64
+```
+This compiles quickly.
 
-ifort version 2021.1
+Step 6: Compile FDS
+
+From the top level of your FDS repository do:
+```
+$ cd Build/mpi_intel_osx_64XX
 ...
 ```
 You should notice the flag `-WITH_MKL` in the compile options if the MKL library has been correctly linked.
