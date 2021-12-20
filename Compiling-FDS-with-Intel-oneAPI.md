@@ -85,7 +85,7 @@ export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
 
-### Step 5: Build the `mklmpi` wrapper
+### Step 5: Build the **mklmpi** wrapper
 
 Open a new terminal window and do:
 ```
