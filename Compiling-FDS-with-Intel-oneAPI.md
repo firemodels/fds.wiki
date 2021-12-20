@@ -69,7 +69,7 @@ $ ./confmake.sh
 
 Once finished, create the install directory and make install.
 ```
-$ sudo mkdir /opt/openmpi412_oneapi2022u1
+$ sudo mkdir /opt/openmpi412_oneapi2022u1 # must match --prefix from OpenMPI configuration above
 $ sudo make install
 ```
 
