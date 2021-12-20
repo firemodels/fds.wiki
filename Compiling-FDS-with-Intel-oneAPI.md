@@ -73,7 +73,7 @@ $ sudo mkdir /opt/openmpi412_oneapi2022u1
 $ sudo make install
 ```
 
-###Step 4: Modify your startup script
+### Step 4: Modify your startup script
 
 Once OpenMPI has been installed add the following in your `~/.bash_profile`:
 ```
@@ -85,7 +85,7 @@ export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
 
-###Step 5: Build the `mklmpi` wrapper
+### Step 5: Build the `mklmpi` wrapper
 
 Open a new terminal window and do:
 ```
@@ -94,7 +94,7 @@ $ sudo make libintel64
 ```
 This compiles quickly.
 
-###Step 6: Compile FDS
+### Step 6: Compile FDS
 
 From the top level of your FDS repository do:
 ```
