@@ -37,6 +37,8 @@ Instructions for compiling FDS with Intel oneAPI on macOS:
 
 Go to Apple Store, search for the Xcode app and install. It is 12GB and may take more than an hour.
 
+_Note: Using the Apple Store to update Xcode seems to be a critical step.  Just doing a command line update does not get the latest version._
+
 ### Step 2: Downlowd OpenMPI
 
 Download the latest OpenMPI from [https://www.open-mpi.org/](https://www.open-mpi.org/).  In this example, we will use openmpi4.1.2.  Unzip the file in a local directory of your choice.
