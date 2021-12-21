@@ -35,7 +35,7 @@ Instructions for compiling FDS with Intel oneAPI on macOS:
 
 ### Step 1: Update Xcode
 
-Go to Apple Store, search for the Xcode app and install. It is 12GB and may take more than an hour.
+Go to the Apple Store, search for the Xcode app and install. It is 12GB and may take more than an hour.
 
 _Note: Using the Apple Store to update Xcode seems to be a critical step.  Just doing a command line update does not get the latest version._
 
