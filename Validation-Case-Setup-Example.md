@@ -146,6 +146,15 @@ If all is not well, you may see something like
 
 `! LaTeX Error: File SCRIPT_FIGURES/heated_channel_Tplus not found.`
 
+Note for Windows MikTek users: You may find it necessary to increase the `pool_size` in the config file.  Open a CMD window and type:
+```
+initexmf –edit-config-file=pdflatex
+```
+This opens a config file in notepad.  Next, add the line:
+```
+pool_size=5000000
+```
+and saved the file.   The guide should compiled without issue after that.
 
 ### Commit the Document
 
