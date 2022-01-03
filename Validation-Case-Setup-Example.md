@@ -154,7 +154,7 @@ This opens a config file in notepad.  Next, add the line:
 ```
 pool_size=5000000
 ```
-and saved the file.   The guide should compiled without issue after that.
+and save the file. The guide should compiled without issue after that.
 
 ### Commit the Document
 
