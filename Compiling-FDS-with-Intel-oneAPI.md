@@ -48,7 +48,7 @@ Download the latest OpenMPI from [https://www.open-mpi.org/](https://www.open-mp
 To configure and build OpenMPI, we recommend creating a script as follows.  Here we will name this script `confmake.sh` and save it within the local OpenMPI directory (should be at the same level as `configure`).  Note that we will be installing the libraries into `/opt/openmpi412_oneapiu2022u1` (we are here using OneAPI version 2022.1).
 ```
 #!/bin/bash
-./configure --prefix /opt/openmpi412_oneapiu2022u1 \
+./configure --prefix /opt/openmpi412_oneapi2022u1 \
   CC=icc CXX=icpc F77=ifort FC=ifort \
   CFLAGS="-m64 -O2" \
   CXXFLAGS="-m64 -O2" \
@@ -71,7 +71,7 @@ $ ./confmake.sh
 
 Once finished, create the install directory and make install.
 ```
-$ sudo mkdir /opt/openmpi412_oneapiu2022u1 # must match --prefix from OpenMPI configuration above
+$ sudo mkdir /opt/openmpi412_oneapi2022u1 # must match --prefix from OpenMPI configuration above
 $ sudo make install
 ```
 
@@ -82,7 +82,7 @@ Once OpenMPI has been installed add the following in your `~/.bash_profile`:
 # Intel Compilers:
 source /opt/intel/oneapi/setvars.sh >& /dev/null
 export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
-export MPIDIST=/opt/openmpi412_oneapiu2022u1
+export MPIDIST=/opt/openmpi412_oneapi2022u1
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
@@ -101,6 +101,7 @@ This compiles quickly.
 From the top level of your FDS repository do:
 ```
 $ cd Build/mpi_intel_osx_64XX
+$ ./make_fds.sh
 ...
 ```
 You should notice the flag `-WITH_MKL` in the compile options if the MKL library has been correctly linked.
