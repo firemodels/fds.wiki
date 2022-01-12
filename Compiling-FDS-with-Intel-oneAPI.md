@@ -71,7 +71,7 @@ $ ./confmake.sh
 
 Once finished, create the install directory and make install.
 ```
-$ sudo mkdir /opt/openmpi412_oneapi2022u1 # must match --prefix from OpenMPI configuration above
+$ sudo mkdir /opt/openmpi412_oneapiu2022u1 # must match --prefix from OpenMPI configuration above
 $ sudo make install
 ```
 
@@ -82,7 +82,7 @@ Once OpenMPI has been installed add the following in your `~/.bash_profile`:
 # Intel Compilers:
 source /opt/intel/oneapi/setvars.sh >& /dev/null
 export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/mac/compiler/lib
-export MPIDIST=/opt/openmpi412_oneapi2022u1
+export MPIDIST=/opt/openmpi412_oneapiu2022u1
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
