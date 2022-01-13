@@ -19,6 +19,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2018      | TopiR                 | [#6484](https://github.com/firemodels/fds/issues/6484) |
 | 2019      | jutrasi               | [#7588](https://github.com/firemodels/fds/issues/7588) |
 | 2020      | Mathieu Suzanne       | [#8210](https://github.com/firemodels/fds/issues/8210) |
+| 2021      | Timo Jokinen          | [#9951](https://github.com/firemodels/fds/issues/9951) and [#10101](https://github.com/firemodels/fds/issues/10101) |
 
 2022 nominees: Kristian (Issue [#10225](https://github.com/firemodels/fds/issues/10225))
 
