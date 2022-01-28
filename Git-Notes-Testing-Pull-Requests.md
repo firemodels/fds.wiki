@@ -20,7 +20,7 @@ From git://github.com/firemodels/fds-smv
  * [new branch]      refs/pull/2809/head -> test_2809
 ```
 
-Note that here `firemodels` is the name I gave to the upstream repository (in this case, it is the fds central repository set up under the [firemodels](https://github.com/firemodels) GitHub organization).  It is set up for remote tracking in the clone of my forked repository. If I were working directly within a clone of the central repository, I would refer the repo as `origin`.
+Note that here `firemodels` is the name I gave to the upstream repository (in this case, it is the fds central repository set up under the [firemodels](https://github.com/firemodels) GitHub organization).  It is set up for remote tracking in the clone of my forked repository. If I were working directly within a clone of the central repository, I would refer the the repo as `origin`.
 
 Now do a git branch to see what branches you have locally.
 
