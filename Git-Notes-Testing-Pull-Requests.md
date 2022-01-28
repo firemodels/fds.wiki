@@ -41,7 +41,7 @@ $ git checkout test_2809
 
 OK, now run your test to determine if the pull request does what it is supposed to do.  In this case, we go to Manuals/FDS_User_Guide/ and run `$ ./make_guide.sh`, and we should see `FDS User Guide built successfully!` in addition to the correct additions having been made to the guide.
 
-If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and Close and Comment the conversation (the author will need to make another pull request) or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there. We discuss this option next.
+If successful, then you can simply accept the pull request on GitHub.  If there is a problem, you can either write the author to make changes and "Close and Comment" the conversation (the author will need to make another pull request) or you can make the changes yourself in your local test repo and push those to YOUR origin and submit a pull request to the central repo from there. We discuss this option next.
 
 Often it is the case that the pull request is 99 % of the way there, but may need a few minor edits in order meet all the [Developer Commit Guidelines](https://github.com/firemodels/fds/wiki/Developer-Commit-Guidelines).  In this case, it is usually easier for the developer to make the local changes themselves and then push to their own forked repo.  If you are the developer and if you have followed the instructions to this point you will not have a copy of the new test branch in your GitHub repo.  Once you have made the changes in the test branch (add and commit them) you can push this new branch to GitHub via
 
