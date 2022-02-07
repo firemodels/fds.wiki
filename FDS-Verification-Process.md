@@ -37,7 +37,7 @@ The process has a number of prerequisite steps:
 
 Note that there are two steps in processing the output of the Verification Suite: a series of scripted Smokeview sessions to generate the pictures, and a Matlab script to generate the plots included in both the FDS User and Verification Guides.
 
-  * cd to the Verification/scripts/ folder of the Repository.
+  * cd to the `Verification/scripts/` folder of the Repository.
   * Type `./Make_FDS_Pictures.sh` (Linux) or execute `Make_FDS_Pictures.bat` (Windows). This should automatically generate the Smokeview pictures.
   * Start up Matlab and cd to the `Utilities/Matlab` folder of the Repository.
   * Type: `FDS_verification_script` at the Matlab command prompt.
