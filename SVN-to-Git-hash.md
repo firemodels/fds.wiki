@@ -21,4 +21,7 @@ Date:   Fri Sep 26 19:27:10 2014 +0000
     FDS Source: Revert change in 20337 and fix ADJUST_BURN_RATE problem.
 ```
 
-This identifies the Git hash you want: `689afcd4c59504cc031b860fd081d935a2a3351f`.
+This identifies the Git hash you want: `689afcd4c59504cc031b860fd081d935a2a3351f`. Take the first 7 characters of this string and do this:
+```
+git checkout 689afcd
+```
