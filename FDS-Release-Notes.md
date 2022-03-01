@@ -14,6 +14,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * If both `CONVECTIVE_HEAT_FLUX` and `TMP_FRONT` are specified for a surface type, FDS will now compute the heat transfer coefficient to achieve the desired flux rather than exiting on an error.
 
+* Solid phase reaction rate expression changed slightly for reactions that are not of first order. 
+
 ## FDS 6.7.7 (Nov 19, 2021)
 
 * `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
