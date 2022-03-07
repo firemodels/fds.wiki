@@ -62,7 +62,7 @@ While FDS is a variable density, low-Mach flow code, it was not designed with at
 
 > Potential Research Topic: Add any standard atmospheric flow verification or validation cases not yet implemented in the FDS manuals.
 
-The preferred method for simulating wind in FDS is via the "mean forcing" technique, in which the desired wind speed and direction are driven by a force vector in the momentum equation. Vertical profiles of velocity and temperature are generated using Monin-Obukhov similarity theory.  
+The preferred method for simulating wind in FDS is via special OPEN wind boundaries. Vertical profiles of velocity and temperature may be generated using Monin-Obukhov similarity theory.  
 
 > Potential Research Topic: The current methodology for generating wind a wind field works reasonably well for relatively flat terrain, but has not been rigorously studied for complex terrain.
 
