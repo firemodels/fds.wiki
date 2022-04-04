@@ -108,20 +108,20 @@ $ git remote rm <repo-name>
 
 Add tracking for firemodels/fds.  Here we will go ahead and name our "upstream" repo "firemodels".
 ```
-$ git remote add firemodels git://github.com/firemodels/fds.git
+$ git remote add firemodels git@github.com:firemodels/fds.git
 $ git fetch firemodels
 remote: Counting objects: 6, done.
 remote: Compressing objects: 100% (2/2), done.
 remote: Total 6 (delta 4), reused 5 (delta 3), pack-reused 0
 Unpacking objects: 100% (6/6), done.
-From git://github.com/firemodels/fds
+From github.com:firemodels/fds
  * [new branch]      master -> firemodels/master
 ```
 
 ```
 $ git remote -v
-firemodels	git://github.com/firemodels/fds.git (fetch)
-firemodels	git://github.com/firemodels/fds.git (push)
+firemodels	git@github.com:firemodels/fds.git (fetch)
+firemodels	git@github.com:firemodels/fds.git (push)
 origin	git@github.com:rmcdermo/fds.git (fetch)
 origin	git@github.com:rmcdermo/fds.git (push)
 ```
@@ -146,7 +146,7 @@ Fetching firemodels
 $ git checkout master              # make sure you are in your master branch
 $ git diff firemodels/master       # see what is different in your development branch
 $ git merge firemodels/master      # merge any changes from the central repo
-From git://github.com/firemodels/fds
+From git@github.com:firemodels/fds.git
  * branch            master -> FETCH_HEAD
 Already up-to-date.
 ```
@@ -164,12 +164,12 @@ If you are on the [firemodels/fds GitHub page](https://github.com/firemodels/fds
 Do another remote add:
 
 ```
-$ git remote add <gituser> git://github.com/<gituser>/fds.git
+$ git remote add <gituser> git@github.com:<gituser>/fds.git
 $ git remote update
 Fetching origin
 Fetching firemodels
 Fetching <gituser>
-From git://github.com/<gituser>/fds
+From git@github.com:<gituser>/fds
  * [new branch]      master -> <gituser>/master
 ```
 
