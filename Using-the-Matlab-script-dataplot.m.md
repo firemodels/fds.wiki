@@ -206,7 +206,9 @@ This is the name of the scatter plot that will contain the given comparison poin
 
  * threshold: Compares the independent value when the dependent value reaches some threshold. For example, to compare the time to threshold temperature for cables, the `d1_Comp_Start` value is set to the threshold temperature, and then the time at which this temperature is attained is reported.
 
-* slope: The slope of the curve within a window bounded by dn_Comp_Start/End and dn_Dep_Comp_Start/End, where n is 1 for the experimental data and 2 for FDS. The slope is determined by a fitting algorithm over all points within the window.
+ * tolerance: Compares the dependent absolute value against the tolerance value, the check passes if the value is below the tolerance.
+
+ * slope: The slope of the curve within a window bounded by dn_Comp_Start/End and dn_Dep_Comp_Start/End, where n is 1 for the experimental data and 2 for FDS. The slope is determined by a fitting algorithm over all points within the window.
 
 ***Error_Tolerance*** 
 
