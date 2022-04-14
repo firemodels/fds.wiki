@@ -16,6 +16,12 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Solid phase reaction rate expression changed slightly for reactions that are not of first order. 
 
+* A modified approach to setting the node pressure for HVAC was added to improve the stability of HVAC models.
+
+* `VOLUME FLOW`, `MASS FLOW`, and `HEAT FLOW` have been removed. See the User's Guide for details on how to obtain these outputs using other `QUANTITY` types.
+
+* `XB` on `ZONE` has been removed. `ZONE`s now use `XYZ` only.
+
 ## FDS 6.7.7 (Nov 19, 2021)
 
 * `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
