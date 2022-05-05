@@ -1,33 +1,21 @@
+There are several packages that are part of the Intel oneAPI HPC Toolkit that analyze code performance and structure. Each is described briefly below. At NIST, we typically use the command-line (cl) version of each package to "collect" information during the FDS simulation, and then we use the graphical user interface (gui) to analyze the results.
+
 # Intel Inspector
 
 [Intel Inspector](https://software.intel.com/content/www/us/en/develop/documentation/inspector-user-guide-linux/top.html) is a tool that can help detect improperly coded OpenMP directives.
 
-### Required Setup
+1. Compile FDS in debug mode with the following options `-shared-intel -check none -O0 -g`
 
-If the command `inspxe-cl` is not recognized, invoke the start-up script:
-```
-source /opt/intel/oneapi/inspxe-vars.sh
-```
+2. Add the string `inspxe-cl -collect ti2 -result-dir my_results --` just before the name of the executable in the `srun` command in the SLURM batch script. These commands invoke the command line (cl) version of Intel Inspector. The argument `ti2` is a particular level of detail. `my_results` is just a name given to the directory that is created within the current directory to hold the analysis information. You can call it anything you want. Note that the name of the cluster node that runs the case is appended to the directory name.
 
-### Collection Procedure
+3. Run the case using the `sbatch` command to launch the run script. Make sure that the case is relatively small and that you run just a few time steps. Inspector takes a long time to check for race conditions.
 
-Intel Inspector can be run from the command line or via a graphical user interface (GUI). To invoke the GUI, login to a virtual desktop and type `inspxe-gui` in a command shell. To run Inspector from the command line, type the following:
-```
-inspxe-cl -collect ti2 -- $HOME/firemodels/fds/Build/impi_intel_linux_64/fds_impi_intel_linux_64 simple_test.fds
-```
-The analysis-type, `ti2`, generates a reasonably balanced analysis for threading errors, identifying more errors than `ti1` in less time than `ti3`. 
+4. When the case is done, open up the Inspector graphical interface with the command `inspxe-gui`. You'll need to be at the console of the head node of the cluster to make this work.
 
-### Analysis Procedure using the Command Line option
-
-To analyze the results using command line form of Inspector, type:
-```
-inspxe-cl -report <report_type> -r <result_dir>
-```
-This will display results according to `report_type` to standard out. `problems` is a suitable `report_type`.
-
-### Analysis Procedure using the Graphical User Interface
-
-Alternatively, you can open the GUI via `inspxe-gui`. It can be run directly on a `inspxe` file, or, if a project was created, the result directories can be generated/placed in the project's folder, and viewed by clicking the names of the results on the left.
+5. Assuming the GUI opens, look at the list of errors and where in the code the errors occur. Typically, errors occur where the same variable is "touched" by multiple OpenMP threads. If you do not have access to the GUI, analyze the results using command line form of Inspector, type:
+   ```
+   `inspxe-cl -report problems -r my_results`
+   ```
 
 
 # Intel Trace Collector and Analyzer
