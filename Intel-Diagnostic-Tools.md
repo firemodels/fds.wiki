@@ -22,15 +22,20 @@ There are several packages that are part of the Intel oneAPI HPC Toolkit that an
 
 The Intel Trace [Collector](https://software.intel.com/content/www/us/en/develop/documentation/itc-user-and-reference-guide/top.html) and [Analyzer](https://software.intel.com/content/www/us/en/develop/documentation/ita-user-and-reference-guide/top.html) are two separate programs with a single purpose---to enable you to visualize the work flow of each MPI process of an FDS simulation. 
 
-The Collector step is done by adding a flag to the `qfds.sh` script
-```
-qfds.sh -p 6 -r jobname.fds
-```
-which produces a trace file called `fds_trace.stf` at the end of the FDS job. The Trace Analyzer is a visualization tool that reads the trace file and displays its contents graphically, assuming your command shell can open a graphics window:
-```
-traceanalyzer fds_trace.stf
-```
-The main consideration in tracing FDS is that the trace file can become enormous if you run a long job and trace each and every function and subroutine call. To prevent this, there is a configuration file called `fds_trace.conf` in the directory `Build/Scripts` that contains a list of the main subroutines called in FDS. Only these subroutines are traced, keeping the trace file to a reasonable size and enabling you to more easily visualize the work flow. Make sure that the job only runs a handful of time steps, as there's no need to make the trace file bigger than it already is. 
+1. Compile the fully-optimized code with the option `-tcollect`.
+
+2. Add these lines to the SLURM batch script for a job that uses multiple MPI processes:
+   ```
+   export LD_PRELOAD=/opt/intel/oneapi/itac/latest/slib/libVT.so
+   export VT_LOGFILE_FORMAT=stfsingle
+   export VT_PCTRACE=5
+
+3. Visualize the results by issuing this command at the console:
+   ```
+   traceanalyzer job_name.stf
+   ```
+
+4. The main consideration in tracing FDS is that the trace file can become enormous if you run a long job and trace each and every function and subroutine call. To prevent this, there is a configuration file called `fds_trace.conf` in the directory `Build/Scripts` that contains a list of the main subroutines called in FDS. Only these subroutines are traced, keeping the trace file to a reasonable size and enabling you to more easily visualize the work flow. Make sure that the job only runs a handful of time steps, as there's no need to make the trace file bigger than it already is. 
 
 The most important graphic in the Trace Analyzer is the timeline. Get this from the `Charts` menu, `Event Timeline`. You will first see the entire timeline, but you can click and drag over shorter time intervals to see details. You will also notice that the first time you use the Trace Analyzer, everything is either colored red (MPI) or blue (Application). Go to the chart in the lower left corner and right click on the `Groups`, and choose to ungroup them. You should see the modules and subroutines you've chosen to trace. Keep ungrouping until you get down to the subroutine level. If you right-click again, you can choose to color the various routines, making it much easier to visualize. Your chosen color scheme will be saved in a file called `.itarc` in your home directory.
 
@@ -78,14 +83,21 @@ Generally, unless directly interested in testing the suitability of several loca
 
 # Intel VTune Profiler
 
-Vtune is included with the Intel oneAPI Base Toolkit. It is most useful for profiling the code; that is, generating a list of the most frequently used subroutines. The easiest way to use it is to first create a SLURM script and add the verbiage below to the `srun` command between the `srun` options and the full path to the executable:
-```
-srun -N <nodes> -n <procs> --ntasks-per-node <procs per node> vtune -quiet -collect hotspots -trace-mpi -result-dir my_results <full path to fds executable> my_job.fds
-```
-When the job is done, issue the following command:
-```
-vtune -report hotspots -result-dir my_results.nodeXXX > my_report
-```
-Note that the results directory name is appended by the name of the node or nodes on which the case run. Also note that the text file `my_report` is not nicely formatted. I haven't figured that out yet.
+[Vtune Profiler](https://www.intel.com/content/www/us/en/develop/documentation/vtune-help/top.html) is included in the Intel oneAPI Base Toolkit. It is most useful for profiling the code; that is, generating a list of the most frequently used subroutines. The easiest way to use it is to 
+
+1. Compile the code in release mode; that is, with full optimizations. Add `-g` to the argument list so that Vtune can have access to code line numbers. 
+
+2. Create a SLURM script and add the verbiage below to the `srun` command between the `srun` options and the full path to the executable:
+   ```
+   srun ... vtune -quiet -collect hotspots -trace-mpi -result-dir my_results <full path to fds executable> my_job.fds
+   ```
+
+3. When the job is done, issue the following command at the console:
+   ```
+   vtune-gui
+   ```
+
+4. When the graphical user interface opens, click on the folder icon to the left that says something like "Open result". On the file menu, go into the directory you named to store the information. Open up the file with the "vtune" suffix. The most useful information is found by clicking the "Bottoms up" tab, which lists the most CPU intensive routines.
+
 
 
