@@ -125,6 +125,8 @@ We are fast approaching, and in some cases have already surpassed, the point whe
 
 > Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.
 
+> Potential Research Topic: Write [OpenVDB](https://www.openvdb.org/) output format for FDS, which is an open format for cinema-quality data visualization in [Blender Cycles](https://docs.blender.org/manual/en/latest/render/cycles/index.html).
+
 > Potential Research Topic: Develop a proof-of-concept application in [Qt](https://www.qt.io/) (or similar) to read and visualize FDS geometry, 3D smoke, and slice files.
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
