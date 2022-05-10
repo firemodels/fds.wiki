@@ -70,6 +70,10 @@ There is little to no data for wind fields at the parcel or community scales aro
 
 > Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.
 
+Special OPEN wind boundaries generate a "ceiling effect" that does not allow thermal or smoke plumes to exit the top boundary freely.  If the top boundary cannot be moved to sufficient elevation then the user can use a `PRESSURE_GRADIENT_FORCE` with standard OPEN boundaries to drive the flow.  While this method works well, it requires iteration to figure out the force needed to produce a certain wind speed.
+
+> Potential Research Topic: Eliminate the ceiling effect in wind OPEN boundaries.
+
 
 ## Wildland Fire Spread using the Level Set Method (FDS-LS)
 
