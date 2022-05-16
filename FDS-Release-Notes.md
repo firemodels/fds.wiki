@@ -8,19 +8,21 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.8 (in preparation)
 
+* `VOLUME FLOW`, `MASS FLOW`, and `HEAT FLOW` have been removed. See the User's Guide for details on how to obtain these outputs using other `QUANTITY` types.
+
 * Added the `TEMPORAL STATISTIC` of `SMOOTHED`. This outputs the value of a `DEVC` after applying `SMOOTHING FACTOR`; this is the value used in evaluating a `STEPOINT` or the input to a `CTRL`.
 
 * Added the output file `CHID_devc_ctrl_log.csv`. This output file logs each time a `DEVC` or `CTRL` changes state.
 
-* Added the `HVAC QUANTITY` of `NODE SENSIBLE ENTHALPY` which outputs the sensible enthalpy in kJ/kg of a duct node. Also renamed the `DUCT ENERGY FLOW` to `DUCT ENTHALPY FLOW` to be consistent in naming and calculation to the related gas phase quantity `ENTHALPY FLUX`.
+* Added the `HVAC QUANTITY` of `NODE SENSIBLE ENTHALPY` which outputs the sensible enthalpy in kJ/kg of a duct node. Added the `HVAC QUANTITY` of `DUCT LOSS` which outputs the loss coefficient for a duct (wall loss, plus duct fitting loss, plus node loss allocated to duct). Also renamed the `DUCT ENERGY FLOW` to `DUCT ENTHALPY FLOW` to be consistent in naming and calculation to the related gas phase quantity `ENTHALPY FLUX`.
+
+* Added `AREA` as an input for an `HVAC FILTER`.
 
 * If both `CONVECTIVE_HEAT_FLUX` and `TMP_FRONT` are specified for a surface type, FDS will now compute the heat transfer coefficient to achieve the desired flux rather than exiting on an error.
 
 * Solid phase reaction rate expression changed slightly for reactions that are not of first order. 
 
 * A modified approach to setting the node pressure for HVAC was added to improve the stability of HVAC models.
-
-* `VOLUME FLOW`, `MASS FLOW`, and `HEAT FLOW` have been removed. See the User's Guide for details on how to obtain these outputs using other `QUANTITY` types.
 
 * `XB` on `ZONE` has been removed. `ZONE`s now use `XYZ` only.
 
