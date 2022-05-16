@@ -10,7 +10,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * `VOLUME FLOW`, `MASS FLOW`, and `HEAT FLOW` have been removed. See the User's Guide for details on how to obtain these outputs using other `QUANTITY` types.
 
-* Added the `TEMPORAL STATISTIC` of `SMOOTHED`. This outputs the value of a `DEVC` after applying `SMOOTHING FACTOR`; this is the value used in evaluating a `STEPOINT` or the input to a `CTRL`.
+* Added the `TEMPORAL_STATISTIC` of `SMOOTHED`. This outputs the value of a `DEVC` after applying `SMOOTHING FACTOR`; this is the value used in evaluating a `SETPOINT` or the input to a `CTRL`.
 
 * Added the output file `CHID_devc_ctrl_log.csv`. This output file logs each time a `DEVC` or `CTRL` changes state.
 
