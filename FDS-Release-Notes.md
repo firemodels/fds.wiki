@@ -6,6 +6,8 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
+## FDS 6.7.8 (in preparation)
+
 * Added the `TEMPORAL STATISTIC` of `SMOOTHED`. This outputs the value of a `DEVC` after applying `SMOOTHING FACTOR`; this is the value used in evaluating a `STEPOINT` or the input to a `CTRL`.
 
 * Added the output file `CHID_devc_ctrl_log.csv`. This output file logs each time a `DEVC` or `CTRL` changes state.
@@ -21,6 +23,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 * `VOLUME FLOW`, `MASS FLOW`, and `HEAT FLOW` have been removed. See the User's Guide for details on how to obtain these outputs using other `QUANTITY` types.
 
 * `XB` on `ZONE` has been removed. `ZONE`s now use `XYZ` only.
+
+* Added a feature to import a `BULK_DENSITY_FILE` with information on the 3D distribution of vegetation bulk density. See the User's Guide for details of this feature, including the proper file format.
 
 ## FDS 6.7.7 (Nov 19, 2021)
 
