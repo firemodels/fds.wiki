@@ -28,6 +28,10 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Added a feature to import a `BULK_DENSITY_FILE` with information on the 3D distribution of vegetation bulk density. See the User's Guide for details of this feature, including the proper file format.
 
+* We now automatically perform the angular integration for 2D cylindrical mass loss rate output, including the heat release rate in the `CHID_hrr.csv` file.  Additionally, surface integrals in 2D cylindrical now account for angular integration.  These changes make the 2D cylindrical output nominally equivalent to a 3D case for easier comparison (the output is no longer dependent on the arbitrary choice of `DY` in the input file.)
+
+
+
 ## FDS 6.7.7 (Nov 19, 2021)
 
 * `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
