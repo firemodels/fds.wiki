@@ -32,6 +32,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Added a new pressure solver `PRESSURE_SOLVER='ULMAT'`, which stands for "Unstructured Local MATrix" solver.  For meshes with internal solid boundaries, this solver uses the PARDISO solver from Intel MKL as an unstructured solver.  For meshes in which the FFT solver boundary conditions are exact, CRAYFISHPAK is used.  Approximate boundary conditions are sill applied at mesh interfaces, but solid boundaries are treated exactly (no immersed boundary method), making this solver a good choice for cases with tight mass conservation requirements, like tightly sealed pressure zones.
 
+* Add `SPATIAL_STATISTIC='INTERPOLATION'` in the first off-wall grid cell.
+
 
 
 ## FDS 6.7.7 (Nov 19, 2021)
