@@ -30,7 +30,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * We now automatically perform the angular integration for 2D cylindrical mass loss rate output, including the heat release rate in the `CHID_hrr.csv` file.  Additionally, surface integrals in 2D cylindrical now account for angular integration.  These changes make the 2D cylindrical output nominally equivalent to a 3D case for easier comparison (the output is no longer dependent on the arbitrary choice of `DY` in the input file.)
 
-* Added a new pressure solver `PRESSURE_SOLVER='ULMAT'`, which stands for "Unstructured Local MATrix" solver.  For meshes with internal solid boundaries, this solver uses the PARDISO solver from Intel MKL as an unstructured solver.  For meshes in which the `FFT` solver boundary conditions are exact, `CRAYFISHPAK` is used.  Approximate boundary conditions are sill applied at mesh interfaces, but solid boundaries are treated exactly (no immersed boundary method).  This makes this solver a good choice for cases with tight mass conservation requirements, like tightly sealed pressure zones.
+* Added a new pressure solver `PRESSURE_SOLVER='ULMAT'`, which stands for "Unstructured Local MATrix" solver.  For meshes with internal solid boundaries, this solver uses the PARDISO solver from Intel MKL as an unstructured solver.  For meshes in which the FFT solver boundary conditions are exact, CRAYFISHPAK is used.  Approximate boundary conditions are sill applied at mesh interfaces, but solid boundaries are treated exactly (no immersed boundary method).  This makes this solver a good choice for cases with tight mass conservation requirements, like tightly sealed pressure zones.
 
 
 
