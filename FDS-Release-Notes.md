@@ -59,6 +59,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Add `EMBER_GENERATION_HEIGHT(2)` to generate embers at a given height over burning surfaces.
 
+* Fix bug in RESTART.
+
 ## FDS 6.7.6 (June 1, 2021)
 
 * Default `NEAR_WALL_TURBULENCE_MODEL` set to `'WALE'`.
