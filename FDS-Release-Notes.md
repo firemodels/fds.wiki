@@ -8,6 +8,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.8 (in preparation)
 
+* There are now two executables distributed in the bundle.  One is optimized for a single thread and should be used for MPI calculations without OpenMP.  The second executable, appended with `_openmp`, included OpenMP compile directives and should be used for multi-thread calculations.
+
 * `VOLUME FLOW`, `MASS FLOW`, and `HEAT FLOW` have been removed. See the User's Guide for details on how to obtain these outputs using other `QUANTITY` types.
 
 * Added the `TEMPORAL_STATISTIC` of `SMOOTHED`. This outputs the value of a `DEVC` after applying `SMOOTHING FACTOR`; this is the value used in evaluating a `SETPOINT` or the input to a `CTRL`.
