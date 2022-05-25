@@ -8,7 +8,7 @@ If you are new to the project, a good place to start is [Git Notes: Getting Star
 
 [Linux](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-on-a-Linux-Cluster)
 
-[macOS](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-under-Mac-OS-X)
+[macOS](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-under-macOS)
 
 ## Compiling FDS
 
