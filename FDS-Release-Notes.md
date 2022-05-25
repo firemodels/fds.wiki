@@ -22,12 +22,11 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
    * Renamed the `DUCT ENERGY FLOW` to `DUCT ENTHALPY FLOW` to be consistent in naming and calculation to the related gas phase quantity `ENTHALPY FLUX`.
    * Added `AREA` as an input for an `HVAC FILTER`.
    * Added a check to stop FDS when no losses are specified for an HVAC network without fixed flows.
+   * A modified approach to setting the node pressure for HVAC was added to improve the stability of HVAC models.
 
 * If both `CONVECTIVE_HEAT_FLUX` and `TMP_FRONT` are specified for a surface type, FDS will now compute the heat transfer coefficient to achieve the desired flux rather than exiting on an error.
 
 * Solid phase reaction rate expression changed slightly for reactions that are not of first order. 
-
-* A modified approach to setting the node pressure for HVAC was added to improve the stability of HVAC models.
 
 * `XB` on `ZONE` has been removed. `ZONE`s now use `XYZ` only.
 
@@ -38,8 +37,6 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 * Added a new pressure solver `PRESSURE_SOLVER='ULMAT'`, which stands for "Unstructured Local MATrix" solver.  For meshes with internal solid boundaries, this solver uses the PARDISO solver from Intel MKL as an unstructured solver.  For meshes in which the FFT solver boundary conditions are exact, CRAYFISHPAK is used.  Approximate boundary conditions are sill applied at mesh interfaces, but solid boundaries are treated exactly (no immersed boundary method), making this solver a good choice for cases with tight mass conservation requirements, like tightly sealed pressure zones.
 
 * Add `SPATIAL_STATISTIC='INTERPOLATION'` in the first off-wall grid cell.
-
-
 
 ## FDS 6.7.7 (Nov 19, 2021)
 
