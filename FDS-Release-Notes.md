@@ -6,7 +6,7 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
-## FDS 6.7.8 (in preparation)
+## FDS 6.7.8 (May 25, 2022)
 
 * There are now two executables distributed in the bundle.  One is optimized for a single thread (about 20 % faster) and should be used for MPI calculations without OpenMP.  The second executable, appended with `_openmp`, includes OpenMP compile directives and should be used for multi-thread calculations.
 
