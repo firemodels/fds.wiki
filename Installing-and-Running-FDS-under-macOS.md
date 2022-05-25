@@ -13,7 +13,7 @@
 After typing this bash command and entering your admin password you will be prompted to select one of two options for installation.
 
 ```
-Installing FDS  and Smokeview  for OSX
+Installing FDS and Smokeview for macOS
 
 Options:
   1) Press <Enter> to begin installation [default]
