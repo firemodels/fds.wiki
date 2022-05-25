@@ -1,4 +1,4 @@
-The official Windows release of FDS and Smokeview can be found at the [project home page](https://pages.nist.gov/fds-smv/downloads.html). The Windows download is a WinZip Self-Extracting Zip file that by default installs FDS and Smokeview into the folder called `C:\Program Files\firemodels`, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
+The official Windows release of FDS and Smokeview can be found at the [project home page](https://pages.nist.gov/fds-smv/downloads.html). The Windows download is an application that by default installs FDS and Smokeview into the folder called `C:\Program Files\firemodels`, copies documentation to the Start menu, and defines environment variables and file associations so that FDS and Smokeview may be run from the command line. All of the necessary libraries needed to run FDS and Smokeview are installed automatically.
 
 ### Running FDS on a Single Computer
 
@@ -6,7 +6,12 @@ After installing the program, open the command prompt window called CMDfds. Deci
 ```
 fds_local -p 4 -o 2 job_name.fds
 ```
-This command launches 4 MPI processes, each of which will use 2 cores. You cannot launch more MPI processes than the number of meshes in your job, but you can launch less.
+This command launches 4 MPI processes, each of which will use 2 OpenMP threads. 
+You cannot launch more MPI processes than the number of meshes in your job, but you can launch less.
+ 
+There are two versions of fds distributed with releases now, a versions which uses OpenMP named fds_openmp and a version which does not
+named fds. fds_local invokes fds if you specify 1 OpenMP thread and fds_openmp if you specify more than one OpenMP threads.
+The non-OpenMP version of fds is 20% faster than the OpenMP version of fds when run with one thread.
 
 ### Running FDS on Multiple Computers
 
