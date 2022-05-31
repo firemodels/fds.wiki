@@ -39,9 +39,25 @@ at the command prompt. You should see information about the version and date of 
 
 It is more than likely, however, that you are working on a Linux cluster, and if you just type `fds` at the command line, you will only launch a single process on the head node, which is not the way you want to use the cluster, except if you just have a short run that you want to debug or if you are developing an input file. Once you are ready to start longer jobs, you need to invoke the MPI (Message Passing Interface) functionality, which is taken up in the next section.
 
-### Writing a PBS job control script
+### Writing a job control script
 
-Starting with FDS 6.6.0, the Linux version uses Intel MPI. The libraries needed to run your job are installed with the downloaded installation package.  A typical job is launched using a bash script (call it `script.pbs`, for example) like the following:
+Suppose you want to run a job that uses 4 MPI processes, with 2 processes per node. If your compute cluster uses SLURM for scheduling, the job is launched using a bash script (call it `script.sh`, for example) like the following:
+```
+#!/bin/bash
+#SBATCH -J job_name
+#SBATCH -e /home/userid/.../job_name.err
+#SBATCH -o /home/userid/.../job_name.log
+#SBATCH --partition=<name of queue>
+#SBATCH --ntasks=4
+#SBATCH --nodes=2
+#SBATCH --cpus-per-task=1
+#SBATCH --ntasks-per-node=2
+#SBATCH --time=2:0:0
+export OMP_NUM_THREADS=1
+cd <pwd>
+srun -N 2 -n 4 --ntasks-per-node 2 /home/userid/FDS/FDS6/bin/fds job_name.fds 
+```
+If you use PBS, a typical job script is like the following:
 ```
 #!/bin/bash
 #PBS -N job_name
@@ -50,10 +66,10 @@ Starting with FDS 6.6.0, the Linux version uses Intel MPI. The libraries needed 
 #PBS -l nodes=2:ppn=2
 #PBS -l walltime=2:0:0
 export OMP_NUM_THREADS=1
-cd /home/userid/.../
+cd <pwd>
 mpiexec -np 4 /home/userid/FDS/FDS6/bin/fds job_name.fds
 ```
-The `job_name` is the base name of the input file, the `.err` and `.log` files contain what is usually spilled onto the screen when you run FDS. These files are typically created when the job is done. You can assign them to any directory you want because some Linux clusters have specific work spaces that are separate from the user directories. The parameter `nodes` indicates the name of nodes you want to use, and `ppn` is the number of processes per node. Our practice at NIST is to assign 2 MPI processes to each node because the nodes of our cluster have 2 sockets (i.e. chips), and jobs run fastest when we do not fill up the entire node. The `walltime` in this case is 2 hours. The job is typically killed after that, so choose wisely. The setting of `OMP_NUM_THREADS` is intended to overwrite any existing environment variable. For this example, we are not going to invoke OpenMP. The `cd` command changes directory to where the input file is located.
+The `job_name` is the base name of the input file, the `.err` and `.log` files contain what is usually spilled onto the screen when you run FDS. These files are typically created when the job is done. You can assign them to any directory you want because some Linux clusters have specific work spaces that are separate from the user directories. The parameter `nodes` indicates the name of nodes you want to use, and `ntasks-per-node` or `ppn` is the number of processes per node. The `time` or `walltime` in this case is 2 hours. The job is typically killed after that, so choose wisely. The setting of `OMP_NUM_THREADS` is intended to overwrite any existing environment variable. For this example, we are not going to invoke OpenMP. The `cd` command changes directory to the present working directory.
 
 If you are compiling FDS yourself, you can change the path to the executable file. The one given in the example is the one that comes with the installed version of FDS. 
 
@@ -61,17 +77,29 @@ If you are compiling FDS yourself, you can change the path to the executable fil
 
 Once you have written your job control script, submit the job using the command
 ```
-qsub script.pbs
+sbatch script.sh
 ```
-Monitor your job by typing 
+for SLURM, and 
+```
+qsub script.sh
+```
+for PBS. Monitor your job by typing
+```
+squeue -a
+```
+for SLURM and 
 ```
 qstat -a
 ```
 Kill your job by typing
 ```
+scancel jobid
+```
+for SLURM and
+```
 qdel jobid
 ```
-where the `jobid` is given by the `qstat` command. There are many more options for these commands. Just do an Internet search and you'll see that many computing centers have listed them in detail. The ones listed here are the most important.
+for PBS, where the `jobid` is given by the `squeue` or `qstat` command. There are many more options for these commands. Just do an Internet search and you'll see that many computing centers have listed them in detail. The ones listed here are the most important.
 
 ### Special Topic: A script that writes the job control script
 
