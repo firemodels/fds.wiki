@@ -6,6 +6,12 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
+## Known Issues with FDS 6.7.8
+
+* There is a problem running 6.7.8 on Windows from the FDS command prompt.  See Issue #10668.
+
+* There is a problem with the restart.  See Issue #10677.
+
 ## FDS 6.7.8 (May 25, 2022)
 
 * The treatment stress and vorticity at external "corner edges" has changed.  This change was made to fix issues with specified tangential velocity components applied at vents.  This change may result is noticeable differences in the flow field near vent outlets for coarse calculations.
