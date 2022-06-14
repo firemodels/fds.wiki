@@ -8,9 +8,9 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## Known Issues with FDS 6.7.8
 
-* There is a problem running 6.7.8 on Windows from the FDS command prompt.  See Issue #10668.
+* There is a problem running 6.7.8 on Windows from the FDS command prompt.  See Issue [#10668](https://github.com/firemodels/fds/issues/10668).
 
-* There is a problem with the restart.  See Issue #10677.
+* There is a problem with the restart.  See Issue [#10677](https://github.com/firemodels/fds/issues/10677).
 
 ## FDS 6.7.8 (May 25, 2022)
 
