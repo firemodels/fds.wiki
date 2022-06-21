@@ -6,9 +6,11 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
+## FDS 6.7.9 (In preparation)
+
 * There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that failed due to numerical instabilities. 
 
-* Restarts would fail if the original job finished. FDS was automatically outputting restart files at the last time step.
+* Per the "Known Issues" with 6.7.8, restarts would fail if the original job finished.  FDS was automatically outputting restart files at the last time step.  This issue has been resolved.
 
 ## Known Issues with FDS 6.7.8
 
