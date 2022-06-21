@@ -8,7 +8,13 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.9 (In preparation)
 
-* There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that failed due to numerical instabilities. 
+* There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that failed due to numerical instabilities.
+ 
+   * For the Loughborough cases, a pressure gradient force is now used rather than a specified wind. This improves numerical stability at the outlet, where a turbulent combusting jet interacted with an open boundary. [Input file commit](https://github.com/firemodels/fds/commit/a14dc65dfacab077c6c31c5baedf16bfbe7bf963)
+
+   * For the Prudue Flames cases, a minimum Nusselt number is needed at the burner surface. This had been accidentally removed during an overhaul of the convective heat transfer routine. [Source commit](https://github.com/firemodels/fds/commit/8c251a301bc51708b8e25af2419b320b8bcfdda1)
+
+   * For the SWJTU Tunnel cases, a bug had been introduced to the `ENTHALPY_ADVECTION` routine where thin obstructions were not handled properly. [Source commit](https://github.com/firemodels/fds/commit/5984999dfb11612b2a6ba8a3d006be53eda40dde)
 
 * Per the "Known Issues" with 6.7.8, restarts would fail if the original job finished.  FDS was automatically outputting restart files at the last time step.  This issue has been resolved.
 
