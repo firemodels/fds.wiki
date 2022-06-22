@@ -8,7 +8,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.9 (In preparation)
 
-* There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that failed due to numerical instabilities.
+* There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that had failed due to numerical instabilities:
  
    * For the Loughborough cases, a pressure gradient force is now used rather than a specified wind. This improves numerical stability at the outlet, where a turbulent combusting jet interacted with an open boundary. [Input file commit](https://github.com/firemodels/fds/commit/a14dc65dfacab077c6c31c5baedf16bfbe7bf963)
 
