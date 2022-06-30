@@ -26,6 +26,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.8 (May 25, 2022)
 
+* FDS+Evac no longer supported.
+
 * The treatment stress and vorticity at external "corner edges" has changed.  This change was made to fix issues with specified tangential velocity components applied at vents.  This change may result is noticeable differences in the flow field near vent outlets for coarse calculations.
 
 * There are now two executables distributed in the bundle.  One is optimized for a single thread (about 20 % faster) and should be used for MPI calculations without OpenMP.  The second executable, appended with `_openmp`, includes OpenMP compile directives and should be used for multi-thread calculations.
