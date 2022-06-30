@@ -6,7 +6,7 @@ The latest test bundles for FDS and Smokeview can be found [here](https://drive.
 
 We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
 
-## FDS 6.7.9 (In preparation)
+## FDS 6.7.9 (June 28, 2022)
 
 * There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that had failed due to numerical instabilities:
  
