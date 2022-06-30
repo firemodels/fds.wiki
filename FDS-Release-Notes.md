@@ -26,7 +26,7 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 ## FDS 6.7.8 (May 25, 2022)
 
-* FDS+Evac no longer supported.
+* FDS+Evac no longer supported.  This was a difficult decision, but it has become clear that we do not have the bandwidth to maintain FDS+Evac together with continued development of FDS.  Please refer to the [FDS+Evac website](http://virtual.vtt.fi/virtual/proj6/fdsevac/documents/FDS+Evac_textbased_homepage.txt) for further information.
 
 * The treatment stress and vorticity at external "corner edges" has changed.  This change was made to fix issues with specified tangential velocity components applied at vents.  This change may result is noticeable differences in the flow field near vent outlets for coarse calculations.
 
