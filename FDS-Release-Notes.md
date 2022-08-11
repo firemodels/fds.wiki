@@ -60,6 +60,8 @@ We have decided another maintenance release is necessary prior to FDS 7 beta.  P
 
 * Add `SPATIAL_STATISTIC='INTERPOLATION'` in the first off-wall grid cell.
 
+* `CHECK_HT=T` by default with HT3D.  This is needed to avoid numerical instabilities in the explicit scheme.  Note it will result in significant time step restrictions compared to previous versions.
+
 ## FDS 6.7.7 (Nov 19, 2021)
 
 * `TUNNEL_PRECONDITIONER` now works with an arbitrary number of MPI processes, including just one.
