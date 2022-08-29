@@ -21,7 +21,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2020      | Mathieu Suzanne       | [#8210](https://github.com/firemodels/fds/issues/8210) |
 | 2021      | Timo Jokinen          | [#9951](https://github.com/firemodels/fds/issues/9951) and [#10101](https://github.com/firemodels/fds/issues/10101) |
 
-2022 nominees: Kristian (Issue [#10225](https://github.com/firemodels/fds/issues/10225)), Ruggero Poletto (Issue [#9974](https://github.com/firemodels/fds/issues/9974)), Eric Mueller (Issue [#10573](https://github.com/firemodels/fds/issues/10573)), KingCZE (Issue [#10590](https://github.com/firemodels/fds/issues/10590)), gmsafir (Issue [#10750](https://github.com/firemodels/fds/issues/10750)), mst-lyubimov (Issue [#10889](https://github.com/firemodels/fds/issues/10889))
+2022 nominees: Kristian (Issue [#10225](https://github.com/firemodels/fds/issues/10225)), Ruggero Poletto (Issue [#9974](https://github.com/firemodels/fds/issues/9974)), Eric Mueller (Issue [#10573](https://github.com/firemodels/fds/issues/10573)), KingCZE (Issue [#10590](https://github.com/firemodels/fds/issues/10590)), gmsafir (Issue [#10750](https://github.com/firemodels/fds/issues/10750)), Er9y714 (Issue [#10884](https://github.com/firemodels/fds/issues/10884)), mst-lyubimov (Issue [#10889](https://github.com/firemodels/fds/issues/10889))
 
 2021 nominees: H-Boehmer (Issue [#9485](https://github.com/firemodels/fds/issues/9485)), Marc Fehling (Issue [#9468](https://github.com/firemodels/fds/issues/9468)), A-Milford (Issue [9504](https://github.com/firemodels/fds/issues/9504)), Timo Jokinen (Issues [#9951](https://github.com/firemodels/fds/issues/9951) and [#10101](https://github.com/firemodels/fds/issues/10101))
 
