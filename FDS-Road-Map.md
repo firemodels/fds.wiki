@@ -177,7 +177,7 @@ Current Activities: Led by Jason Floyd of Jensen Hughes, we are working on devel
 
 Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. The new lumped species approach will make possible development into these areas. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
 
-It should also be noted that _spurious re-ignition_ is currently still an issue in FDS because of the EDC combustion modeling approach where fuel instantly burns upon mixing (rates are limited by rate of turbulent mixing).  When unburnt fuel hits fresh air it will burn numerically unless the AIT parameter has been set so to a temperature above the ambient air temperature.  The current version of FDS allows for a small "pilot" zone near a fuel surface where AIT can be set to 0 K (default) and AIT can be set higher elsewhere to prevent spurious re-ignition.  This feature is obviously an *ad hoc* approach that is nevertheless practically necessary.
+It should also be noted that _spurious re-ignition_ is currently still an issue in FDS because of the Eddy Dissipation Concept (EDC) combustion modeling approach where fuel instantly burns upon mixing (rates are limited by rate of turbulent mixing).  When unburnt fuel hits fresh air it will burn numerically unless the AIT parameter has been set so to a temperature above the ambient air temperature.  The current version of FDS allows for a small "pilot" zone near a fuel surface where AIT can be set to 0 K (default) and AIT can be set higher elsewhere to prevent spurious re-ignition.  This feature is obviously an *ad hoc* approach that is nevertheless practically necessary.
 
 > Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaking by practicing engineers.
 
@@ -206,7 +206,7 @@ Recently, we have added a 3D heat transfer model to the solid phase.  One of the
 
 > Potential Research Topic: Develop internal refinement of solid OBSTructions.
 
-> Potential Research Topic: Implement and implicit time integration scheme for 3D heat transfer.
+> Potential Research Topic: Implement an implicit time integration scheme for 3D heat transfer.
 
 > Potential Research Topic: The current code requires at least one cell thickness in the solid phase.  Overhaul the transport scheme to enable 2D lateral thermal transport while using shell elements (the usual 1D approach) in the wall normal direction.
 
