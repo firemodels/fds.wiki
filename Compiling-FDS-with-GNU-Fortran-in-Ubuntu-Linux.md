@@ -61,9 +61,9 @@ Follow the instructions provided on this [wiki](https://github.com/firemodels/fd
 
 ### Compiling and running the code
 
-Go to your updated repo for FDS, you should be able to build the `mpi_gnu_linux_64` and `mpi_gnu_linux_64_db` typing:
+Go to your updated repo for FDS, you should be able to build the `ompi_gnu_linux` and `ompi_gnu_linux_db` typing:
 ```
-$ cd Build/mpi_gnu_linux_64
+$ cd Build/ompi_gnu_linux
 $ ./make_fds.sh
 ```
 Check that the preprocessor variable `-DWITH_MKL` is being passed to the compiler in both compile and link phases. For example, for the first file being compiled (prec.f90):
