@@ -2,9 +2,19 @@
 
 The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC).  These come with the usual disclaimer: **These bundles have passed verification testing but _not_ validation testing**.  These bundles are roughly equivalent to a maintenance release with the caveat that changes to the source worthy of a major or minor release may have been made and not yet thoroughly tested. 
 
-## Upcoming (FDS 7 beta)
+## FDS 7 beta planned for Jan 2023
 
-We have decided another maintenance release is necessary prior to FDS 7 beta.  Please see below.
+Planned major changes include:
+
+* Complex geometry option (the GEOM namelist)
+
+* 3D heat transfer (includes thin OBST, implicit time step, independent from gas phase resolution)
+
+* HVAC duct heat transfer and network visualization in Smokeview
+
+* Ability to specify multiple simple chemistry reactions
+
+* Identification of problematic void pressure zones and automatic pressure relief
 
 ## FDS 6.7.9 (June 28, 2022)
 
