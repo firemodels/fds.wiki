@@ -16,6 +16,14 @@ Planned major changes include:
 
 * Identification of problematic void pressure zones and automatic pressure relief
 
+Other changes:
+
+* Smoothing of heat flux for the CONE_HEAT_FLUX pyrolysis model using CONE_FLUX_SMOOTHING_WINDOW on SURF
+
+* New method for finding the operating point for a fan on its fan curve. Enabled by setting HVAC_QFAN on MISC
+
+* Add REFERENCE_ENTHALPY and REFERENCE_ENTHALPY_TEMPERATURE to MATL to set a material reference enthalpy. FDS now attempts to set references enthalpies automatically to ensure energy conservation when a MATL has a reaction. This can be disabled by setting ADJUST_H on MATL.
+
 ## FDS 6.7.9 (June 28, 2022)
 
 * There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that had failed due to numerical instabilities:
