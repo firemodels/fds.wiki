@@ -26,6 +26,8 @@ Other changes:
 
 * EVAP_MODEL moved from MISC to PART and changed from an integer to a character string 
 
+* `TIME_CONSTANT` option for thermocouples
+
 ## FDS 6.7.9 (June 28, 2022)
 
 * There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that had failed due to numerical instabilities:
