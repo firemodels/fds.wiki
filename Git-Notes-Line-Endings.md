@@ -7,7 +7,7 @@ For a local directory on a Linux machine, making changes to several files at onc
 perl -pi -e 's/^M//g' ./*.fds
 ```
 
-The easiest way I have found to find and correct this problem in bulk is the following.  First, at the top level (directory) of the repo run the following bash shell command, which will give you a list of files with CRLF or `^M` line endings.
+The easiest way I have found to find and correct this problem in bulk for the whole repository is the following.  First, at the top level (directory) of the repo run the following bash shell command, which will give you a list of files with CRLF or `^M` line endings.
 ```
 for i in $(grep -IURl --color --exclude="*.pdf" --exclude-dir=".git" "^M" .); do echo $i; done
 ```
