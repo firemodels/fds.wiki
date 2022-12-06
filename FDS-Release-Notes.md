@@ -22,7 +22,7 @@ Other changes:
 
 * EVAP_MODEL moved from MISC to PART and changed from an integer to a character string 
 
-* `TIME_CONSTANT` option for thermocouples
+* TIME_CONSTANT option for thermocouples
 
 ## FDS 6.7.9 (June 28, 2022)
 
