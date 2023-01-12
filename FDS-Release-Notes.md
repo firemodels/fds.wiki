@@ -24,7 +24,7 @@ Other changes:
 
 * TIME_CONSTANT option for thermocouples
 
-* OPTICALLY_THIN automatically sets KAPPA0=0
+* OPTICALLY_THIN=T automatically sets KAPPA0=0
 
 * All direct specification of front and back wall temperature values in 1D heat transfer solver
 
