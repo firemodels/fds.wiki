@@ -30,6 +30,9 @@ Other changes:
 
 * Allow variable specific heat in EXTINCTION 1 model
 
+* SUSPEND_PRESSURE_ITERATIONS=F by default
+
+
 ## FDS 6.7.9 (June 28, 2022)
 
 * There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that had failed due to numerical instabilities:
