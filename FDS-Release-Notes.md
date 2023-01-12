@@ -10,7 +10,7 @@ Planned major changes include:
 
 * Ability to specify multiple simple chemistry reactions
 
-* Identification of problematic void pressure zones and automatic pressure relief
+* Identification of problematic void pressure zones and optional filling of small void volumes
 
 Other changes:
 
@@ -23,6 +23,12 @@ Other changes:
 * EVAP_MODEL moved from MISC to PART and changed from an integer to a character string 
 
 * TIME_CONSTANT option for thermocouples
+
+* OPTICALLY_THIN automatically sets KAPPA0=0
+
+* All direct specification of front and back wall temperature values in 1D heat transfer solver
+
+* Allow variable specific heat in EXTINCTION 1 model
 
 ## FDS 6.7.9 (June 28, 2022)
 
