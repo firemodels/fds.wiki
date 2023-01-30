@@ -34,6 +34,8 @@ Other changes:
 
 * A new "pilot fuel model" allows different fuels to have different AIT values, hence one fuel may be set to burn without an ignition threshold (the "pilot fuel" with AIT=0 K) and other fuels may be subject to an ignition threshold to prevent spurious reignition in under-ventilated fires
 
+* Improved handling of "pressure zones", including diagnostic print-out for each zone, and a better treatment of normal velocity at thin obstructions bordering a pressure zone
+
 
 ## FDS 6.7.9 (June 28, 2022)
 
