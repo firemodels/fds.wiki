@@ -1,6 +1,6 @@
 ## Test Bundles
 
-The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC).  
+The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC?usp=sharing).  
 
 ## Disclaimer
 
