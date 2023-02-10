@@ -1,9 +1,9 @@
-This page describes how to compile FDS, which is written in Fortran (2018 standard). We use the latest version of the Intel Fortran compiler, but other compilers should work, such as the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
+This page describes how to compile FDS, which is written in Fortran (2018 standard). We use the latest version of the Intel oneAPI Base and HPC Toolkits, which include the Fortran compiler and MPI libraries. We also test our compilation with the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
  
 ## Preliminaries
 
   * Get an account on GitHub and fork the `firemodels/fds` Repository. See the [Git Notes Getting Started wiki](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) for more details. Clone your forked repository to your computer.
-  * Install a Fortran compiler and MPI libraries. At NIST, we use the Intel oneAPI "classic" Fortran compiler and the Intel MPI libraries. If you want to install GNU Fortran and Open MPI on a Linux compute cluster, there are installation guidelines for several Linux distributions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Linux). For Windows, we only have experience with Intel Fortran combined with the Intel MPI libraries. The Intel oneAPI tools are free. 
+  * Install a Fortran compiler and MPI libraries. At NIST, we use the Intel oneAPI "classic" Fortran compiler and the Intel MPI libraries that are part of the Base and HPC Toolkits. If you want to install GNU Fortran and Open MPI on a Linux compute cluster, there are installation guidelines for several Linux distributions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Linux). For Windows, we only have experience with the Intel oneAPI toolkits, which are now free of charge. 
   * If you are working on a Windows computer, install the [Gnu make utility](http://gnuwin32.sourceforge.net/downlinks/make.php). If the make command doesn't work, add the location of the make application to your PATH. Also, make sure you have a command line git application on your Windows computer. To test for both `make` and `git`, just type those commands at the prompt.
 
 ## Building FDS
