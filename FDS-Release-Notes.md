@@ -6,6 +6,8 @@ Planned major changes include:
 
 * 3D heat transfer (includes thin OBST, implicit time step, independent from gas phase resolution)
 
+* 1D heat transfer no longer limited to zero or one-cell thick obstructions
+
 * HVAC duct heat transfer and network visualization in Smokeview
 
 * Ability to specify multiple simple chemistry reactions
