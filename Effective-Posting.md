@@ -2,9 +2,9 @@
 
 The key to getting good answers is doing your homework and then asking good questions. Before you ask any questions you should have 
 
- * Read the [FDS User's Guide](https://drive.google.com/file/d/0B4528gcI9D3HUENXVXBWSTN1eWc/view).
- * Read the [FDS Technical Guide](https://drive.google.com/file/d/0B4528gcI9D3HakJSNDB5aVlKcXc/view).
- * Read the [Smokeview User's Guide](https://drive.google.com/file/d/0B4528gcI9D3HYnNBNm5mSXVkdVk/view) (If it is a Smokeview question).
+ * Read the [FDS User's Guide](https://github.com/firemodels/fds/releases/download/FDS6.7.9/FDS_User_Guide.pdf).
+ * Read the [FDS Technical Guide](https://github.com/firemodels/fds/releases/download/FDS6.7.9/FDS_Technical_Reference_Guide.pdf).
+ * Read the [Smokeview User's Guide](https://github.com/firemodels/fds/releases/download/FDS6.7.8/SMV_User_Guide.pdf) (If it is a Smokeview question).
  * Take time to review the example files that are provided with the [FDS installation package](https://pages.nist.gov/fds-smv/downloads.html).  
  * Made sure your documentation and software are up to date.  See [Downloads](https://pages.nist.gov/fds-smv/downloads.html).
  * Searched the [Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/fds-smv) and [Issues](https://github.com/firemodels/fds/issues) for relevant keywords (has someone else already asked your question, reported your bug?).
