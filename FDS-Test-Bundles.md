@@ -1,6 +1,6 @@
 ## Test Bundles
 
-The latest test bundles for FDS and Smokeview can be found [here](https://drive.google.com/drive/folders/1X-gRYGPGtcewgnNiNBuho3U8zDFVqFsC?usp=sharing).  
+The latest test bundles for FDS and Smokeview can be found [here](https://github.com/firemodels/test_bundles/releases/tag/FDS_TEST).  
 
 ## Disclaimer
 
