@@ -8,9 +8,9 @@ Planned major changes include:
 
 * 1D heat transfer no longer limited to zero or one-cell thick obstructions
 
-* HVAC duct heat transfer and network visualization in Smokeview
+* HVAC network visualization in Smokeview
 
-* Ability to specify multiple simple chemistry reactions
+* Ability to specify multiple simple chemistry reactions. To support this some inputs have moved from COMB to REAC. Addtionally, one can now use SPEC_ID and MASS_FRACTION with HRRPUA and MLRPUA to specify mixtures of fuels or mixtures of fuels and diluents.
 
 * Identification of problematic void pressure zones and optional filling of small void volumes
 
@@ -20,7 +20,7 @@ Other changes:
 
 * New method for finding the operating point for a fan on its fan curve. Enabled by setting HVAC_QFAN on MISC
 
-* Add REFERENCE_ENTHALPY and REFERENCE_ENTHALPY_TEMPERATURE to MATL to set a material reference enthalpy. FDS now attempts to set references enthalpies automatically to ensure energy conservation when a MATL has a reaction. This can be disabled by setting ADJUST_H on MATL.
+* Add REFERENCE_ENTHALPY and REFERENCE_ENTHALPY_TEMPERATURE to MATL to set a material reference enthalpy. FDS will now attempt to set references enthalpies automatically to ensure energy conservation when a MATL has a reaction. This can be disabled by setting ADJUST_H on MATL.
 
 * EVAP_MODEL moved from MISC to PART and changed from an integer to a character string 
 
@@ -40,6 +40,9 @@ Other changes:
 
 * Allow change of output frequency with RESTART=T.  For example, a change in DUMP line parameters DT_DEVC, etc., will overwrite whatever was previously stored in the restart file.  Any parameter that is set automatically (e.g., DT_HRR) will resume from the prior run unless explicitly set in the new input file.  Note, however, that DT_RESTART will not persist from the previous run unless explicitly set in the new run (this prevents accidental overwrite of the restart files).
 
+* A much larger selection of species (over 3000) are now predefined.
+
+* Finite rate chemistry now supports automatic specification of N_S, catalytic reactions, and third body reactions with non-unity collision efficiencies.  Reverse reactions no longer require specification of the reverse reaction with a seperate REAC input.
 
 ## FDS 6.7.9 (June 28, 2022)
 
