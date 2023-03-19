@@ -16,6 +16,8 @@ Planned major changes include:
 
 Other changes:
 
+* The default formula for SOOT is now C and SOOT_H_FRACTION has been removed from REAC. To specify a different formula for SOOT use FORMULA on SPEC.
+
 * Smoothing of heat flux for the CONE_HEAT_FLUX pyrolysis model using CONE_FLUX_SMOOTHING_WINDOW on SURF
 
 * New method for finding the operating point for a fan on its fan curve. Enabled by setting HVAC_QFAN on MISC
