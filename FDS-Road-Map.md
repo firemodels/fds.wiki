@@ -115,6 +115,11 @@ The National Oceanic and Atmospheric Administration (NOAA) in collaboration with
 > Potential Research Topic: Use FDS to refine BlueSky smoke plume injection models.
 
 
+## Robust Ignition Procedures and Models
+
+We continuously find ourselves in the situation where we have data and model results that can be tuned to match by playing with the ignition parameters.  This situation is prevalent in physics-based vegetative flame spread, but it is also true of canonical fire scenarios like the cup burner or upward flame spread in a parallel panel configuration.
+
+
 ## High Performance Computing and Data Visualization
 
 Over the past several years FDS has developed into a successful HPC code.  It scales almost linearly up to 10,000 cores (done on Titan at Oak Ridge National Laboratories).  We routinely run validation cases in the 100s of cores range.  And we expect to expand our linux cluster to around 2,000 cores in the next few years.
