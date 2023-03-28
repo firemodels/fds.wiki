@@ -151,6 +151,12 @@ The FDS Validation Guide contains examples of fire scenarios that include a two-
 
 > Potential Research Topic: The two-step reaction scheme has the potential to predict CO and soot concentrations within the flame envelop and within oxygen vitiated gas layers. However, it is not clear from the simple mechanism how to determine the relative amounts of soot and CO produced in the first step.
 
+The framework for detailed chemical kinetics calculations is functional in FDS but has not been exercised much.  Recently, we have improved the efficiency of the ODE solver for detailed finite-rate chemistry with the goal of accurately capturing chemical effects in flame suppression, most notably for sodium-bicarbonate suppression.
+
+> Potential Research Topic: Implementation of an implicit 4th order time integrator (e.g., [CVODE](https://computing.llnl.gov/projects/sundials/cvode) or [DASSL](https://github.com/SciML/DASSL.jl)) with testing comparing with [Cantera](https://cantera.org/).
+
+> Potential Research Topic: Scale up of detailed chemistry to LES.  Usually, the nonlinearity of the reaction rates with composition and temperature make coarse-grained cell temperatures and composition inadequate for accurate mean chemical source term calculations.  There are several ideas for scaling up, ranging from EDC to detailed PDF methods.  As always, we want to be application driven in terms of adding complexity to the code.  One of the first priorities is to show that detailed chemistry can accurately capture global heat release rates and hence large scale fire dynamics.
+
 
 ## Smoke Transport
 
