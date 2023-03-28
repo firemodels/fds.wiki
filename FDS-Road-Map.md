@@ -117,7 +117,7 @@ The National Oceanic and Atmospheric Administration (NOAA) in collaboration with
 
 ## Robust Ignition Procedures and Models
 
-We continuously find ourselves in the situation where we have data and model results that can be tuned to match by playing with the ignition parameters.  This situation is prevalent in physics-based vegetative flame spread, but it is also true of canonical fire scenarios like the cup burner or upward flame spread in a parallel panel configuration.
+We continuously find ourselves in the situation where we have data and model results that can be tuned to match by playing with the ignition parameters.  This situation is prevalent in physics-based vegetative flame spread, but it is also true of other fire scenarios like the cup burner, backdraft experiments, or upward flame spread in a parallel panel configuration.
 
 
 ## High Performance Computing and Data Visualization
