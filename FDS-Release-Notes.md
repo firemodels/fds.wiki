@@ -8,7 +8,7 @@ Planned major changes include:
 
 * 1D heat transfer no longer limited to zero or one-cell thick obstructions
 
-* HVAC network visualization in Smokeview
+* HVAC network component and data visualization in Smokeview
 
 * Ability to specify multiple simple chemistry reactions. To support this some inputs have moved from COMB to REAC. Addtionally, one can now use SPEC_ID and MASS_FRACTION with HRRPUA and MLRPUA to specify mixtures of fuels or mixtures of fuels and diluents.
 
@@ -30,7 +30,7 @@ Other changes:
 
 * OPTICALLY_THIN=T automatically sets KAPPA0=0
 
-* All direct specification of front and back wall temperature values in 1D heat transfer solver
+* Allow direct specification of front and back wall temperature values in 1D heat transfer solver
 
 * Allow variable specific heat in EXTINCTION 1 model
 
@@ -42,9 +42,9 @@ Other changes:
 
 * Allow change of output frequency with RESTART=T.  For example, a change in DUMP line parameters DT_DEVC, etc., will overwrite whatever was previously stored in the restart file.  Any parameter that is set automatically (e.g., DT_HRR) will resume from the prior run unless explicitly set in the new input file.  Note, however, that DT_RESTART will not persist from the previous run unless explicitly set in the new run (this prevents accidental overwrite of the restart files).
 
-* A much larger selection of species (over 3000) are now predefined.
+* A much larger selection of species (over 300) are now predefined inlcuding specific heat, Gibbs energy, heat of formation, and Lennard-Jones parameters.
 
-* Finite rate chemistry now supports automatic specification of N_S, catalytic reactions, and third body reactions with non-unity collision efficiencies.  Reverse reactions no longer require specification of the reverse reaction with a seperate REAC input.
+* Finite rate chemistry now supports automatic specification of N_S, catalytic reactions, and third body reactions with non-unity collision efficiencies.  Reverse reactions no longer require specification of the reverse reaction with a seperate REAC input and the standard concentration correction factor was added to the reverse rate.
 
 ## FDS 6.7.9 (June 28, 2022)
 
