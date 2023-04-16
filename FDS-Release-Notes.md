@@ -1,4 +1,4 @@
-## FDS 7 beta planned for April 2023
+## FDS 6.8.0 (v7 beta) planned for April 2023
 
 Planned major changes include:
 
