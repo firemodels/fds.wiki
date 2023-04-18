@@ -1,4 +1,4 @@
-## FDS 6.8.0 (v7 beta) planned for April 2023
+## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
 
@@ -10,7 +10,7 @@ Planned major changes include:
 
 * HVAC network component and data visualization in Smokeview. This adds WAYPOINTS for ducts (to better visualize the actual route) and DUCT_QUANTITY_ARRAY and NODE_QUANTITY_ARRAY to specify Smokeview outputs. Status of fans, dampers, and aircoils shown similar to sprinkler status.
 
-* Ability to specify multiple simple chemistry reactions. To support this some inputs have moved from COMB to REAC. Addtionally, one can now use SPEC_ID and MASS_FRACTION with HRRPUA and MLRPUA to specify mixtures of fuels or mixtures of fuels and diluents.
+* Ability to specify multiple simple chemistry reactions. To support this some inputs have moved from COMB to REAC. Additionally, one can now use SPEC_ID and MASS_FRACTION with HRRPUA and MLRPUA to specify mixtures of fuels or mixtures of fuels and diluents.
 
 * Identification of problematic void pressure zones and optional filling of small void volumes
 
