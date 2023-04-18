@@ -46,6 +46,10 @@ Other changes:
 
 * Finite rate chemistry now supports automatic specification of N_S, catalytic reactions, and third body reactions with non-unity collision efficiencies.  Reverse reactions no longer require specification of the reverse reaction with a seperate REAC input and the standard concentration correction factor was added to the reverse rate.
 
+* Char model for vegetation updated to include oxygen mass transfer to solid surface. This model is invoked by SURFACE_OXIDATION_MODEL and the parameters NU_O2_CHAR and BETA_CHAR are no longer used.
+
+* Values read in from a BULK_DENSITY_FILE can now be scaled with BULK_DENSITY_FACTOR.
+
 ## FDS 6.7.9 (June 28, 2022)
 
 * There were several validation cases (Loughborough Jets, Purdue Flames, SWJTU Tunnels) that had failed due to numerical instabilities:
