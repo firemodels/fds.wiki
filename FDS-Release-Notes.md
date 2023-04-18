@@ -48,6 +48,8 @@ Other changes:
 
 * Char model for vegetation updated to include oxygen mass transfer to solid surface. This model is invoked by SURFACE_OXIDATION_MODEL and the parameters NU_O2_CHAR and BETA_CHAR are no longer used.
 
+* Heat flux outputs that the outgoing radiation from a surface, such as NET HEAT FLUX, now use the linearized outgoing flux for thermally thick surfaces, without an ABSORPTION_COEFFICIENT, Eq. (L.8) in the Technical Reference.
+
 * Values read in from a BULK_DENSITY_FILE can now be scaled with BULK_DENSITY_FACTOR.
 
 ## FDS 6.7.9 (June 28, 2022)
