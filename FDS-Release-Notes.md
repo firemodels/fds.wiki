@@ -8,7 +8,7 @@ Planned major changes include:
 
 * 1D heat transfer no longer limited to zero or one-cell thick obstructions
 
-* HVAC network component and data visualization in Smokeview
+* HVAC network component and data visualization in Smokeview. This adds WAYPOINTS for ducts (to better visualize the actual route) and DUCT_QUANTITY_ARRAY and NODE_QUANTITY_ARRAY to specify Smokeview outputs. Status of fans, dampers, and aircoils shown similar to sprinkler status.
 
 * Ability to specify multiple simple chemistry reactions. To support this some inputs have moved from COMB to REAC. Addtionally, one can now use SPEC_ID and MASS_FRACTION with HRRPUA and MLRPUA to specify mixtures of fuels or mixtures of fuels and diluents.
 
