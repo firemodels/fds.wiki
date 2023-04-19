@@ -141,7 +141,7 @@ if has("autocmd")
   au BufNewFile,BufRead *.fds set filetype=fds
 endif
 ```
-Log out and log back in to have new setting take effect.
+Log out and log back in to have the new settings take effect.
 
 ### [SublimeFDS](https://github.com/rmcdermo/SublimeFDS) - R. McDermott
 
