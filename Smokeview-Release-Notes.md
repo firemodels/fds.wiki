@@ -1,4 +1,4 @@
-## [SMV-6.8.0-0-gd02fd6867-release Apr 17, 2023](https://github.com/firemodels/smv/releases/tag/SMV-6.8.0)
+## [Smokeview 6.8.0-0 Apr 17, 2023](https://github.com/firemodels/smv/releases/tag/SMV-6.8.0)
 
 ### Usability
 
