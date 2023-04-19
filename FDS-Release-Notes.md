@@ -8,7 +8,9 @@ Planned major changes include:
 
 * 1D heat transfer no longer limited to zero or one-cell thick obstructions
 
-* HVAC network component and data visualization in Smokeview. This adds WAYPOINTS for ducts (to better visualize the actual route) and DUCT_QUANTITY_ARRAY and NODE_QUANTITY_ARRAY to specify Smokeview outputs. Status of fans, dampers, and aircoils shown similar to sprinkler status.
+* Improved handling of "pressure zones", including diagnostic print-out for each zone, and a better treatment of normal velocity at thin obstructions bordering a pressure zone. There is also a new parameter that allows users to fill small voids whose volumes are less than a user-specified `MINIMUM_ZONE_VOLUME`. These small voids are often the source of numerical instabilities.
+
+* HVAC network component and data visualization in Smokeview. This adds WAYPOINTS for ducts (to better visualize the actual route) and DUCT_QUANTITY_ARRAY and NODE_QUANTITY_ARRAY to specify Smokeview outputs. Status of fans, dampers, and air coils is similar to sprinkler status.
 
 * Ability to specify multiple simple chemistry reactions. To support this some inputs have moved from COMB to REAC. Additionally, one can now use SPEC_ID and MASS_FRACTION with HRRPUA and MLRPUA to specify mixtures of fuels or mixtures of fuels and diluents.
 
@@ -37,8 +39,6 @@ Other changes:
 * SUSPEND_PRESSURE_ITERATIONS=F by default
 
 * A new "pilot fuel model" allows different fuels to have different AIT values, hence one fuel may be set to burn without an ignition threshold (the "pilot fuel" with AIT=0 K) and other fuels may be subject to an ignition threshold to prevent spurious reignition in under-ventilated fires
-
-* Improved handling of "pressure zones", including diagnostic print-out for each zone, and a better treatment of normal velocity at thin obstructions bordering a pressure zone
 
 * Allow change of output frequency with RESTART=T.  For example, a change in DUMP line parameters DT_DEVC, etc., will overwrite whatever was previously stored in the restart file.  Any parameter that is set automatically (e.g., DT_HRR) will resume from the prior run unless explicitly set in the new input file.  Note, however, that DT_RESTART will not persist from the previous run unless explicitly set in the new run (this prevents accidental overwrite of the restart files).
 
