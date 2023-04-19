@@ -112,11 +112,16 @@ Docker images [at this link](https://hub.docker.com/r/openbcl/fds) are available
 
 ## FDS/Smokeview Training
 
-### [FDS/PyroSim Workshops](https://www.thunderheadeng.com/training) - Thunderhead Engineering
+### [FDS/PyroSim Workshops](https://training.thunderheadeng.com/) - Thunderhead Engineering
 
 Thunderhead Engineering offers a 2-day Introduction to FDS/PyroSim Workshop and a 2-day Advanced FDS/PyroSim Workshop. These workshops are offered at various locations throughout the world. These are hands-on workshops combining  a mixture of FDS theory and PyroSim practical skills. Participants bring their own laptops and the workshops are limited to ~ 20 participants. The fee includes a 3 month license for PyroSim. 
 
 email: training@thunderheadeng.com
+
+### [SFPE](https://www.sfpe.org/events-education/liveeducation) - Society of Fire Protection Engineering
+
+SFPE’s live education connects fire protection and fire safety engineering professionals with the best and brightest experts in the industry.  These live, interactive programs provide best-in-class learning with the opportunity to ask questions and/or chat with instructors.
+
 
 ## Syntax Highlighting
 
