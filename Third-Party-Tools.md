@@ -60,10 +60,6 @@ Originally developed by Kris Overholt and now maintained by Salah Benkorichi, th
 
 Simple utility to divide a domain into separate meshes; to help only with running cases faster on high CPU machines. It only works on simple mesh configurations (like cell sizes 0.1x0.1x0.1). It will attempt to solve multi-mesh cases with different cell sizes, but may not work on complex set ups with odd/even cell interface issues like half cells at mesh interfaces. If the case is set up 'simply' it can generate hundreds of meshes as needed.
 
-### [FDS+Evac tools](http://lovreglio.altervista.org/) - R. Lovreglio
-
-In this site you can find different FDS+Evac tools. These tools allow the users to compile FDS code in a simple and fast way and to perform sensitivity analysis.
-
 ### [ParFDS](https://github.com/slink/ParFDS/)  - S. Link
 
 Parametric wrapper code for FDS. A small, open source code base to automate simple parametric studies in FDS using Python.
