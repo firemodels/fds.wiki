@@ -112,14 +112,6 @@ Docker images [at this link](https://hub.docker.com/r/openbcl/fds) are available
 
 ## FDS/Smokeview Training
 
-### [FDS Distance Education Supervised Project](http://firemodel.ca/distance_ed.html) - FireModel Inc, Ontario, Canada
-
-The School of Fire Protection at Seneca College has offered a distance education course on FDS since 2003. This was created and run by David McGill, who has since retired from Seneca. The course is still being offered through his consulting business, Firemodel Inc. 
-
-The Supervised Project is for fire protection practitioners with an understanding of fire dynamics. The course comprises a number of discrete topics that isolate the features that must be considered when simulating fires with FDS. There are small exercises to illustrate the important feature of each topic. In addition, you will gradually incorporate each feature into a more complicated model of your own choosing. A 6-month license for PyroSim is provided. This is a self-paced non-credit course.
-
-email: dave@firemodel.ca
-
 ### [FDS/PyroSim Workshops](https://www.thunderheadeng.com/training) - Thunderhead Engineering
 
 Thunderhead Engineering offers a 2-day Introduction to FDS/PyroSim Workshop and a 2-day Advanced FDS/PyroSim Workshop. These workshops are offered at various locations throughout the world. These are hands-on workshops combining  a mixture of FDS theory and PyroSim practical skills. Participants bring their own laptops and the workshops are limited to ~ 20 participants. The fee includes a 3 month license for PyroSim. 
