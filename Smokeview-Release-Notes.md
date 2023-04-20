@@ -1,12 +1,16 @@
 ## [Smokeview 6.8.0 Apr 17, 2023](https://github.com/firemodels/smv/releases/tag/SMV-6.8.0)
 
+### Enhancements
+
+* add option to display HVAC networks and HVAC data
+* add option to generate 2D plots of CFAST csv data
+* add option to output 2D slice data to a csv file
+
 ### Usability
 
 * add option to pause tour at a keyframe
 * add option to  generate 2D plots using slice file data averaged over a time interval and/or a region
 * speed up startup by reading csv data in the background
-* add option to generate 2D plots of CFAST csv data
-* add option to output 2D slice data to a csv file
 * add script commands for showing/hiding devices
 * add next/previous buttons to a colorbar dialog box
 * speed up slice, boundary, PLOT3D and particle color changes when bounds change by keeping caching data
