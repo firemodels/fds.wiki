@@ -10,6 +10,8 @@ K. McGrattan, R. McDermott.  [Response to ‘‘Unexpected Oscillations in Fire 
 
 M. Vanella, K. McGrattan, R. McDermott, G. Forney, W. Mell, E. Gissi, P. Fiorucci. [A Multi-Fidelity Framework for Wildland Fire Behavior Simulations over Complex Terrain](https://www.google.com/url?q=https%3A%2F%2Fwww.mdpi.com%2F2073-4433%2F12%2F2%2F273%3Ftype%3Dcheck_update%26version%3D1%23&sa=D&sntz=1&usg=AOvVaw1hBZt2ywebXt4XnzQy8YtY).  Atmosphere, 12:273, 2021.
 
+H. Guo, M. Vanella, R. E. Lyon, R. McDermott, S. Crowley, P. Scrofani.  [A Study on Experimental Tests and Numerical Simulations of Boeing 747 Overhead Inaccessible-Area Fires](http://www.google.com/url?q=http%3A%2F%2Fwww.tc.faa.gov%2Fits%2Fworldpac%2Ftechrpt%2Ftc21-8.pdf&sa=D&sntz=1&usg=AOvVaw0W0Dii1XByJc_q1UDQKBTI).  U.S. DOT Report DOT/FAA/TC-21/8, March 2021.
+
 ### 2020
 
 ### 2019
