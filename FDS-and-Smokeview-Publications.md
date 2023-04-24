@@ -49,6 +49,8 @@ R. J. McDermott. [A velocity divergence constraint for large-eddy simulation of 
 
 ### 2013
 
+K. McGrattan, S. Hostikka, R. McDermott, J. Floyd, C. Weinschenk, Fire Dynamics Simulator Technical Reference Guide, Volumes 1-5, Sixth Edition. NIST special publication 1018, 2013.
+
 ### 2012
 
 K. McGrattan, R. McDermott, J. Floyd, S. Hostikka, and H. Baum. [Computational fluid dynamics modelling of fire](https://www.google.com/url?q=https%3A%2F%2Fsites.google.com%2Fsite%2Frandymcdermott%2FMcGrattan_CFD_Fire2.pdf%3Fattredirects%3D0&sa=D&sntz=1&usg=AOvVaw2V5RgZPsYa08E7MeluFyYx). International Journal of Computational Fluid Dynamics, 2012.
