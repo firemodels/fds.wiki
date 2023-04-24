@@ -1,5 +1,3 @@
-## Relevant FDS Publications
-
 ### 2023
 
 ### 2022
