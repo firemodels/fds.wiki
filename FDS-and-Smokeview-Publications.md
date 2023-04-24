@@ -1,8 +1,17 @@
 ### 2023
 
+Marcos Vanella, Ryan Falkenstein-Smith and Thomas Cleary, "Backdraft Experiments and Large Eddy Simulations in a scaled compartment," submitted to IAFSS2023, October 22-27th 2023, Tsukuba, Japan
+
+K. McGrattan and J. Floyd, “Current and Future Parameters Used by the Fire Dynamics Simulator,”
+in Obtaining Data for Fire Growth Models, ed. M. C. Bruns and M. L. Janssens (West Conshohocken,
+PA: ASTM International, 2023), 161–169. http://doi.org/10.1520/STP164220210110
+
 ### 2022
 
 K. McGrattan, R. McDermott, J. Floyd.  [A two-step combustion scheme for predicting CO in under-ventilated compartment fires](https://drive.google.com/file/d/1Az-Pi4SdC-MZzdTochj5DLDpXtRnvYRM/view?usp=share_link).  In 10th International Symposium on Fire and Explosion Hazards, Oslo, Norway, May 22-27, 2022.
+
+K. McGrattan and I. Leventon, Oxygen-Limited Fires Inside Under-Ventilated Enclosures (OLIVE-FIRE), NIST Technical Note TN 2232-upd1, August 2022
+https://doi.org/10.6028/NIST.TN.2232-upd1
 
 ### 2021
 
