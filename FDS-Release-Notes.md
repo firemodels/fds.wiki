@@ -18,6 +18,8 @@ Planned major changes include:
 
 Other changes:
 
+* ASSUMED_GAS_TEMPERATURE on MISC has been replaced by TMP_GAS_FRONT and TMP_GAS_BACK on SURF with optional RAMP_TMP_GAS_FRONT and RAMP_TMP_GAS_BACK.
+
 * The default formula for SOOT is now C and SOOT_H_FRACTION has been removed from REAC. To specify a different formula for SOOT use FORMULA on SPEC.
 
 * Smoothing of heat flux for the CONE_HEAT_FLUX pyrolysis model using CONE_FLUX_SMOOTHING_WINDOW on SURF
