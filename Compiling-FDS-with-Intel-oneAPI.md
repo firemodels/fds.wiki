@@ -16,16 +16,18 @@ For more details [see these instructions](https://github.com/firemodels/fds/wiki
 ## Linux
 
 If you are installing on a Linux system and using a bash shell, add the following lines to your .bashrc file
-
 ```
 # oneAPI setup
 source /opt/intel/oneapi/setvars.sh >& /dev/null
-# - needed to build smokeview
-export IFORT_COMPILER_LIB=/opt/intel/oneapi/compiler/latest/linux/compiler/lib/intel64_lin
-alias ifort=ifx
-alias icl=icx
-alias icpc=icpx
 ```
+Next, clone the fds GitHub repository into a directory that is best named `firemodels`
+```
+git clone git@github.com:firemodels/fds.git
+```
+`cd` to `fds/Build/impi_intel_linux` and type `./make_fds.sh`
+
+After the compilation is done, you can follow the [procedure for running cases under linux.](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-on-a-Linux-Cluster)
+
 
 ## macOS
 
