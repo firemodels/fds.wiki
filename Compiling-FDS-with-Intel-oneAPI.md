@@ -1,8 +1,8 @@
 ## Overview
 
-oneAPI is the name of open, standards-based unified programming model. The versions of FDS and Smokeview released by NIST for Windows, Linux, and Mac OSX all use the Fortran (FDS) and C (Smokeview) oneAPI compilers provided by Intel, plus the Intel MPI libraries.
+oneAPI is the name of an open, standards-based unified programming model. The versions of FDS and Smokeview released by NIST for Windows, Linux, and Mac OSX all use the Fortran (FDS) and C (Smokeview) oneAPI compilers provided by Intel, plus the Intel MPI libraries.
 
-To build FDS with the oneAPI compilers download and install the Base and HPC toolkits at the links below. After clicking on the links, select the platform (Windows, Linux or OSX) you wish to build FDS on, and then the type of download. The download webpage will then give you instructions on how to obtain the installation file and how to install it.  Install the base toolkit first, then the HPC toolkit.
+To build FDS with the Intel oneAPI compilers, download and install the Base and HPC toolkits at the links below. After clicking on the links, select the platform (Windows, Linux or OSX) you wish to build FDS on, and then the type of download. The download webpage will then give you instructions on how to obtain the installation file and how to install it.  Install the base toolkit first, then the HPC toolkit.
 
 - [base toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html)
 - [HPC toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/hpc-toolkit/download.html)
@@ -10,23 +10,23 @@ To build FDS with the oneAPI compilers download and install the Base and HPC too
 ## Windows
 
 The Windows oneAPI toolkit installers create the environment variables needed by the FDS build scripts.  
-Reboot your PC after installing the toolkits. To build FDS, cd into an FDS build directory and type make_fds.bat .
+Reboot your PC after installing the toolkits. To build FDS, cd into an FDS build directory and type `make_fds`.
 For more details [see these instructions](https://github.com/firemodels/fds/wiki/FDS-Compilation).
 
 ## Linux
 
-If you are installing on a Linux system and using a bash shell, add the following lines to your .bashrc file
+If you are installing on a Linux system and using a bash shell, add the following lines to your `.bashrc` file
 ```
 # oneAPI setup
 source /opt/intel/oneapi/setvars.sh >& /dev/null
 ```
-Next, clone the fds GitHub repository into a directory that is best named `firemodels`
+Next, clone the `fds` GitHub repository. Because FDS uses other GitHub repositories all stored under the name `firemodels`, it is best that you clone the `fds` repository into a directory named `firemodels`. If you also want to compile Smokeview, you can clone the `smv` repository into `firemodels` as well.
 ```
 git clone git@github.com:firemodels/fds.git
 ```
 `cd` to `fds/Build/impi_intel_linux` and type `./make_fds.sh`
 
-After the compilation is done, you can follow the [procedure for running cases under linux.](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-on-a-Linux-Cluster)
+After the compilation is done, you can follow the [procedure for running cases under linux.](https://github.com/firemodels/fds/wiki/Installing-and-Running-FDS-on-a-Linux-Cluster). Note that the name of the fds executable is not `fds`, but rather `fds_impi_intel_linux` to denote that it was compiled with the Intel oneAPI compilers and libraries.
 
 
 ## macOS
