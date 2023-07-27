@@ -1,3 +1,17 @@
+## Next release
+
+* BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficient to account for inflow or outflow at the surface.
+
+* ORIENTATION_RAMP has been added to INIT. This controls the orientation of a group of particles placed with an INIT line.
+
+* CTRL_ID_DEP and DEVC_ID_DEP have been added to RAMP. During RAMP evaluation, specifying one of these will result in the RAMP output being the value of the CTRL or DEVC specified.
+
+* Fixed a bug related to clearing memory when particles were killed due to MAXIMUM_PARTICLES
+
+* Fixed a bug for DEVC using DB where the centriod of the whole domain was not in a MESH.
+
+* Re-add liquid properties for METHANOL which were inadvertently deleted during 6.8.0 source code reorganization.
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
