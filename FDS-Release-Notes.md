@@ -6,7 +6,7 @@
 
 * CTRL_ID_DEP and DEVC_ID_DEP have been added to RAMP. During RAMP evaluation, specifying one of these will result in the RAMP output being the value of the CTRL or DEVC specified.
 
-* Fixed a bug related to clearing memory when particles were killed due to MAXIMUM_PARTICLES
+* Fixed a bug that occured when particles were killed due to MAXIMUM_PARTICLES being reached.
 
 * Fixed a bug for DEVC using DB where the centriod of the whole domain was not in a MESH.
 
