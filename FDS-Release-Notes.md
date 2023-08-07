@@ -12,6 +12,8 @@
 
 * Re-add liquid properties for METHANOL which were inadvertently deleted during 6.8.0 source code reorganization.
 
+* It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the Section on External Control of FDS in the Chapter on Devices and Controls Logic. 
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
