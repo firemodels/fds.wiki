@@ -20,6 +20,10 @@
 
 * Added solid phase outputs for the SOLID CONDUCTIVITY (optional MATL_ID), SOLID MASS FRACTION, and SOLID ENTHALPY (optional MATL_ID) at a DEPTH. Added the gas phase output EFFECTIVE FLAME TEMPERATURE.
 
+* Can specifiy 3D temperature and species fields using TMPFILE and SPECFILE on CSVF.
+
+* The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
