@@ -14,6 +14,12 @@
 
 * It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the Section on External Control of FDS in the Chapter on Devices and Controls Logic. 
 
+* Improved the logic that checks for sufficient HVAC loss definitions in a duct network.
+
+* PROFile outputs can now use any solid phase QUANTITY that takes a DEPTH.
+
+* Added solid phase outputs for the SOLID CONDUCTIVITY (optional MATL_ID), SOLID MASS FRACTION, and SOLID ENTHALPY (optional MATL_ID) at a DEPTH. Added the gas phase output EFFECTIVE FLAME TEMPERATURE.
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
