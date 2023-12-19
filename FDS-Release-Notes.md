@@ -24,6 +24,8 @@
 
 * The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
 
+* Error messages written by FDS now have error codes that are tabulated in the User's Guide with cross references to applicable Guide section.
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
