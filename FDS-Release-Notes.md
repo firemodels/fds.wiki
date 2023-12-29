@@ -1,5 +1,7 @@
 ## Next release
 
+* STRETCH_FACTOR is now a scalar that applies to all layers of a SURF.
+
 * BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficient to account for inflow or outflow at the surface.
 
 * ORIENTATION_RAMP has been added to INIT. This controls the orientation of a group of particles placed with an INIT line.
