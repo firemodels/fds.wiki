@@ -1,4 +1,4 @@
-This wiki described building FDS natively on the new Apple M1 and M2 chips  macOS.  The process is actually a bit simpler than x86, as we cannot compile open-mpi and MKL.  So, we opt to install the open-mpi binaries from Homebrew and omit MKL (hence, the code will currently not work with GEOM, since this requires the ULMAT pressure solver based on MKL libraries from Intel).
+This wiki describes building FDS natively on the new Apple M1 and M2 chips on macOS.  The process is actually a bit simpler than x86, as we cannot compile open-mpi and MKL.  So, we opt to install the open-mpi binaries from Homebrew and omit MKL (hence, the code will currently not work with GEOM, since this requires the ULMAT pressure solver based on MKL libraries from Intel).
 
 ### Installing Homebrew
 
