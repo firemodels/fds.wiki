@@ -1,4 +1,4 @@
-This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution via [Homebrew](https://brew.sh), Open MPI from source, and linking to the Intel Performance Libraries in OSX.
+This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution via [Homebrew](https://brew.sh), Open MPI from source, and linking to the Intel Performance Libraries in OSX.  The following instructions were developed for an x86 hardware system.  If you are looking for compiling guidance for Apple chips please go [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-on-Apple-(M1-&-M2)-macOS).
 
 ### Installing Homebrew
 
