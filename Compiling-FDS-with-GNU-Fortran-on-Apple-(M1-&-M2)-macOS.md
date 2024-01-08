@@ -12,25 +12,38 @@ $ brew update
 $ brew install gcc
 $ brew install openmpi
 ```
-
+Make the open-mpi directories available to your environment by adding to your `~/.zprofile` (if using zsh) or `~/.bash_profile` (if using bash) startup file:
 ```
 # MPI Library:
-export MPIDIST=/usr/local/openmpi4.0gcc
+export MPIDIST=/opt/homebrew/Cellar/open-mpi/5.0.1
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
-Finally, either log out and log in, or open a new terminal to apply your environment changes. Check you are locating these executables:
+Finally, either log out and log in, or open a new terminal to apply your environment changes. Check you are locating these executables.
 ```
 $ which mpirun
-/usr/local/openmpi4.0gcc/bin/mpirun
+/opt/homebrew/Cellar/open-mpi/5.0.1/bin/mpirun
 ```
-This should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.  Note that if you do not see `/usr/local/openmpi4.0gcc/bin/mpirun` installed from source, you should check that your .bash_profile is not already pointing to a different MPI distribution, possibly from an FDS bundle installation.
+This should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.
+
+Also, make sure `mpifort` points to `gfortran` installed via Homebrew.
+```
+$ mpifort -v
+Using built-in specs.
+COLLECT_GCC=/opt/homebrew/bin/gfortran
+COLLECT_LTO_WRAPPER=/opt/homebrew/Cellar/gcc/13.2.0/bin/../libexec/gcc/aarch64-apple-darwin23/13/lto-wrapper
+Target: aarch64-apple-darwin23
+Configured with: ../configure --prefix=/opt/homebrew/opt/gcc --libdir=/opt/homebrew/opt/gcc/lib/gcc/current --disable-nls --enable-checking=release --with-gcc-major-version-only --enable-languages=c,c++,objc,obj-c++,fortran --program-suffix=-13 --with-gmp=/opt/homebrew/opt/gmp --with-mpfr=/opt/homebrew/opt/mpfr --with-mpc=/opt/homebrew/opt/libmpc --with-isl=/opt/homebrew/opt/isl --with-zstd=/opt/homebrew/opt/zstd --with-pkgversion='Homebrew GCC 13.2.0' --with-bugurl=https://github.com/Homebrew/homebrew-core/issues --with-system-zlib --build=aarch64-apple-darwin23 --with-sysroot=/Library/Developer/CommandLineTools/SDKs/MacOSX14.sdk
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 13.2.0 (Homebrew GCC 13.2.0) 
+```
 
 ### Compiling
 
 It is advisable to open a new terminal to ensure your `$PATH` is clean.
 
-Make sure that your `mpirun` command is the one installed previously in `/usr/local/openmpi4.0gcc/bin/mpirun`.
+Make sure that your `mpirun` command is the one installed previously in `/opt/homebrew/Cellar/open-mpi/5.0.1/bin/mpirun`.
 ```
 $ which mpirun
 /usr/local/openmpi4.0gcc/bin/mpirun
