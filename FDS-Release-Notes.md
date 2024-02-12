@@ -24,6 +24,8 @@
 
 * The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
 
+* Added RAMP_HEAT_TRANSFER_COEFFICIENT and RAMP_HEAT_TRANSFER_COEFFICIENT_BACK to SURF.
+
 * The sbpyro method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness. 
 
 * A table of common combustion, toxic, and reference species that are predefined has been created to make it easier to find common species.
