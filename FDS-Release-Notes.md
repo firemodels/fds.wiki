@@ -1,14 +1,14 @@
 ## Next release
 
-* BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficient to account for inflow or outflow at the surface.
+* BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficients to account for inflow or outflow at the surface.
 
 * ORIENTATION_RAMP has been added to INIT. This controls the orientation of a group of particles placed with an INIT line.
 
 * CTRL_ID_DEP and DEVC_ID_DEP have been added to RAMP. During RAMP evaluation, specifying one of these will result in the RAMP output being the value of the CTRL or DEVC specified.
 
-* Fixed a bug that occured when particles were killed due to MAXIMUM_PARTICLES being reached.
+* Fixed a bug that occurred when particles were killed due to MAXIMUM_PARTICLES being reached.
 
-* Fixed a bug for DEVC using DB where the centriod of the whole domain was not in a MESH.
+* Fixed a bug for DEVC using DB where the centroid of the whole domain was not in a MESH.
 
 * Re-add liquid properties for METHANOL which were inadvertently deleted during 6.8.0 source code reorganization.
 
@@ -20,13 +20,13 @@
 
 * Added solid phase outputs for the SOLID CONDUCTIVITY (optional MATL_ID), SOLID MASS FRACTION, and SOLID ENTHALPY (optional MATL_ID) at a DEPTH. Added the gas phase output EFFECTIVE FLAME TEMPERATURE.
 
-* Can specifiy 3D temperature and species fields using TMPFILE and SPECFILE on CSVF.
+* Can specify 3D temperature and species fields using TMPFILE and SPECFILE on CSVF.
 
 * The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
 
 * Added RAMP_HEAT_TRANSFER_COEFFICIENT and RAMP_HEAT_TRANSFER_COEFFICIENT_BACK to SURF.
 
-* The sbpyro method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness. 
+* The *S-PYRO* method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness. 
 
 * A table of common combustion, toxic, and reference species that are predefined has been created to make it easier to find common species.
 
