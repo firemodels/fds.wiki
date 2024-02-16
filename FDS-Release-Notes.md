@@ -36,6 +36,10 @@
 
 * General improvement of 3D heat transfer algorithm.
 
+* Alternative pressure solvers can now handle different pressure zones, pressure zone changes.
+
+* Several improvements and bug fixes to complex geometry routines.
+
 
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
