@@ -1,5 +1,7 @@
 ## Next release
 
+* RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
+
 * BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficients to account for inflow or outflow at the surface.
 
 * ORIENTATION_RAMP has been added to INIT. This controls the orientation of a group of particles placed with an INIT line.
