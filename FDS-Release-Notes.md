@@ -40,6 +40,10 @@
 
 * Several improvements and bug fixes to complex geometry routines.
 
+* Added FIRE_DEPTH output quantity.
+
+* Improved ember generation for use with LEVEL_SET_MODE=4 by adding new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO.
+
 
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
