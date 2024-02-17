@@ -12,6 +12,10 @@
 
 * Fixed a bug for DEVC using DB where the centroid of the whole domain was not in a MESH.
 
+* Fixed a bug where CTRL_ID or DEVC_ID did not correctly turn on/off a VOLUME_FLOW FAN.
+
+* Fixed a bug when applying SMOOTHING to a DEVC with a TEMPORAL STATISTIC other than INSTANT, TIME AVERAGE, or SMOOTHED.
+
 * Re-add liquid properties for METHANOL which were inadvertently deleted during 6.8.0 source code reorganization.
 
 * It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the Section on External Control of FDS in the Chapter on Devices and Controls Logic. 
@@ -30,7 +34,7 @@
 
 * The *S-PYRO* method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness. 
 
-* A table of common combustion, toxic, and reference species that are predefined has been created to make it easier to find common species.
+* A table of common combustion, toxic, and reference species that are predefined has been added to the User's Guide to make it easier to find common species.
 
 * Error messages written by FDS now have error codes that are tabulated in the User's Guide with cross references to applicable Guide section.
 
@@ -46,6 +50,9 @@
 
 * Implemented unstructured finite volume method to improve radiation solver with complex geometry. 
 
+* A particle with a SURF_ID can be defined as TARGET_ONLY. FDS will compute 1D heat transfer into the particle but the particle will not exchange energy with the gas phase.
+
+* RAMP_T_I added back as an input for SURF
 
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
