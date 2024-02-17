@@ -54,6 +54,14 @@
 
 * RAMP_T_I added back as an input for SURF
 
+* DIAGNOSTICS_INTERVAL may be specified by the user which controls the time step interval at which detailed mesh information is written to the .out file.
+
+* Fixed miscellaneous initialization errors leading to different behavior in gnu and intel build targets.
+
+* Added section on compartment fire growth predictions to validation guide including JH/FRA room-corner experiments.
+
+* Added section on S-Pyro bench-scale validation to validation guide.
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
