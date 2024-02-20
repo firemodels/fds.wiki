@@ -46,7 +46,7 @@
 
 * Added FIRE DEPTH output quantity.
 
-* Improved ember generation for use with LEVEL_SET_MODE=4 by adding new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO.
+* Improved ember generation for use with LEVEL_SET_MODE=4 by adding new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO. Renamed EMBER_POWER_MEAN and EMBER_POWER_SIGMA to EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA.
 
 * Implemented unstructured finite volume method to improve radiation solver with complex geometry. 
 
