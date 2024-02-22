@@ -1,12 +1,62 @@
 ## Next release
 
+### New Features
+
+* The S-PYRO method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness.
+
+* Improved ember generation for use with LEVEL_SET_MODE=4 by adding new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO. Renamed EMBER_POWER_MEAN and EMBER_POWER_SIGMA to EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA.
+
 * RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
 
+* It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the Section on External Control of FDS in the Chapter on Devices and Controls Logic. 
+
+### Enhancements
+
+* General improvement of 3D heat transfer algorithm.
+
+* Alternative pressure solvers can now handle different pressure zones, pressure zone changes.
+
+* Implemented unstructured finite volume method to improve radiation solver with complex geometry. 
+
 * BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficients to account for inflow or outflow at the surface.
+
+* Added 'IMPINGING JET' HEAT_TRANSFER_MODEL.
+
+* The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
+
+* Added RAMP_HEAT_TRANSFER_COEFFICIENT and RAMP_HEAT_TRANSFER_COEFFICIENT_BACK to SURF.
 
 * ORIENTATION_RAMP has been added to INIT. This controls the orientation of a group of particles placed with an INIT line.
 
 * CTRL_ID_DEP and DEVC_ID_DEP have been added to RAMP. During RAMP evaluation, specifying one of these will result in the RAMP output being the value of the CTRL or DEVC specified.
+
+* Improved the logic that checks for sufficient HVAC loss definitions in a duct network.
+
+* Can specify 3D temperature and species fields using TMPFILE and SPECFILE on CSVF.
+
+* A table of common combustion, toxic, and reference species that are predefined has been added to the User's Guide to make it easier to find common species.
+
+* Error messages written by FDS now have error codes that are tabulated in the User's Guide with cross references to applicable Guide section.
+
+* A particle with a SURF_ID can be defined as TARGET_ONLY. FDS will compute 1D heat transfer into the particle but the particle will not exchange energy with the gas phase.
+
+### Outputs
+
+* PROFile outputs can now use any solid phase QUANTITY that takes a DEPTH.
+
+* Added solid phase outputs for the SOLID CONDUCTIVITY (optional MATL_ID), SOLID MASS FRACTION, and SOLID ENTHALPY (optional MATL_ID) at a DEPTH. Added the gas phase output EFFECTIVE FLAME TEMPERATURE.
+
+* Added FIRE DEPTH output quantity.
+
+* DIAGNOSTICS_INTERVAL may be specified by the user which controls the time step interval at which detailed mesh information is written to the .out file.
+
+### Verification and Validation
+
+* Added section on compartment fire growth predictions to validation guide including JH/FRA room-corner experiments.
+
+* Added section on S-Pyro bench-scale validation to validation guide.
+
+### Bug Fixes
 
 * Fixed a bug that occurred when particles were killed due to MAXIMUM_PARTICLES being reached.
 
@@ -18,51 +68,11 @@
 
 * Re-add liquid properties for METHANOL which were inadvertently deleted during 6.8.0 source code reorganization.
 
-* It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the Section on External Control of FDS in the Chapter on Devices and Controls Logic. 
-
-* Improved the logic that checks for sufficient HVAC loss definitions in a duct network.
-
-* PROFile outputs can now use any solid phase QUANTITY that takes a DEPTH.
-
-* Added solid phase outputs for the SOLID CONDUCTIVITY (optional MATL_ID), SOLID MASS FRACTION, and SOLID ENTHALPY (optional MATL_ID) at a DEPTH. Added the gas phase output EFFECTIVE FLAME TEMPERATURE.
-
-* Can specify 3D temperature and species fields using TMPFILE and SPECFILE on CSVF.
-
-* The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
-
-* Added 'IMPINGING JET' HEAT_TRANSFER_MODEL.
-
-* Added RAMP_HEAT_TRANSFER_COEFFICIENT and RAMP_HEAT_TRANSFER_COEFFICIENT_BACK to SURF.
-
-* The *S-PYRO* method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness. 
-
-* A table of common combustion, toxic, and reference species that are predefined has been added to the User's Guide to make it easier to find common species.
-
-* Error messages written by FDS now have error codes that are tabulated in the User's Guide with cross references to applicable Guide section.
-
-* General improvement of 3D heat transfer algorithm.
-
-* Alternative pressure solvers can now handle different pressure zones, pressure zone changes.
-
 * Several improvements and bug fixes to complex geometry routines.
-
-* Added FIRE DEPTH output quantity.
-
-* Improved ember generation for use with LEVEL_SET_MODE=4 by adding new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO. Renamed EMBER_POWER_MEAN and EMBER_POWER_SIGMA to EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA.
-
-* Implemented unstructured finite volume method to improve radiation solver with complex geometry. 
-
-* A particle with a SURF_ID can be defined as TARGET_ONLY. FDS will compute 1D heat transfer into the particle but the particle will not exchange energy with the gas phase.
 
 * RAMP_T_I added back as an input for SURF
 
-* DIAGNOSTICS_INTERVAL may be specified by the user which controls the time step interval at which detailed mesh information is written to the .out file.
-
 * Fixed miscellaneous initialization errors leading to different behavior in gnu and intel build targets.
-
-* Added section on compartment fire growth predictions to validation guide including JH/FRA room-corner experiments.
-
-* Added section on S-Pyro bench-scale validation to validation guide.
 
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
