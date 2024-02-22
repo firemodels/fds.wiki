@@ -30,6 +30,8 @@
 
 * The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
 
+* Added 'IMPINGING JET' HEAT_TRANSFER_MODEL.
+
 * Added RAMP_HEAT_TRANSFER_COEFFICIENT and RAMP_HEAT_TRANSFER_COEFFICIENT_BACK to SURF.
 
 * The *S-PYRO* method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness. 
