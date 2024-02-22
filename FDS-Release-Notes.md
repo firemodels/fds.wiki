@@ -1,4 +1,4 @@
-## Next release
+## FDS 6.9.0 (v7 beta) (any day now...)
 
 ### New Features
 
