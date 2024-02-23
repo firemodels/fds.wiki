@@ -4,7 +4,7 @@
 
 * The S-PYRO method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness.
 
-* Improved ember generation for use with LEVEL_SET_MODE=4 by adding new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO. Renamed EMBER_POWER_MEAN and EMBER_POWER_SIGMA to EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA.
+* New features for ember generation and ignition for use with LEVEL_SET_MODE=4.
 
 * RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
 
