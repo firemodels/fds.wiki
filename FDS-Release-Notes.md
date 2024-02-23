@@ -2,9 +2,11 @@
 
 ### New Features
 
-* The S-PYRO method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness.
+* The **S-PYRO** (Scaling PRYOlysis) method is a new way to model pyrolysis in FDS.  You can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness and FDS will use the local incident heat flux on the surface to determine the mass flux of pyrolyzate gas into the domain.
 
-* New implementation of ember generation and ignition for use with LEVEL_SET_MODE=4.
+* New **ember generation** method for use with LEVEL_SET_MODE=4 by adding the new inputs: EMBER_YIELD and EMBER_TRACKING_RATIO.
+
+* New **ember ignition** method for spotting based on the distribution parameters EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA.
 
 * RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
 
