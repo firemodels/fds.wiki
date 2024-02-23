@@ -8,9 +8,9 @@
 
 * New **ember ignition** method for spotting with LEVEL_SET_MODE={1,2,3,4} based on the distribution parameters EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA on the SURF line.
 
-* RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
+* **RESULTS_DIR** may be added to DUMP to organize Smokeview files in your working directory.
 
-* It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the Section on External Control of FDS in the Chapter on Devices and Controls Logic. 
+* New **external ramp control**.  It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the section on External Control of FDS in the chapter on Devices and Controls Logic. 
 
 ### Enhancements
 
