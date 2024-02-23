@@ -16,6 +16,8 @@
 
 * General improvement of 3D heat transfer algorithm.
 
+* TUNNEL_PRECONDITIONER on PRES may be used with the ULMAT pressure solver.
+
 * Alternative pressure solvers can now handle different pressure zones, pressure zone changes.
 
 * Implemented unstructured finite volume method to improve radiation solver with complex geometry. 
