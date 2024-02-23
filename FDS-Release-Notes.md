@@ -4,7 +4,7 @@
 
 * The S-PYRO method can now take multiple sets of cone data that vary the reference flux and / or the tested sample thickness.
 
-* New features for ember generation and ignition for use with LEVEL_SET_MODE=4.
+* New implementation of ember generation and ignition for use with LEVEL_SET_MODE=4.
 
 * RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
 
