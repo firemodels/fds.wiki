@@ -2,7 +2,7 @@
 
 ### New Features
 
-* The **S-Pyro** (Scaling Pyrolysis) method is a new way to model pyrolysis in FDS.  You can now take multiple sets of cone data that vary the reference flux and/or the tested sample thickness and FDS will use the local incident heat flux on the surface to determine the mass flux of pyrolyzate gas into the domain.
+* The **SPyro** (Scaling Pyrolysis) method is a new way to model pyrolysis in FDS.  You can now take multiple sets of cone data that vary the reference flux and/or the tested sample thickness and FDS will use the local incident heat flux on the surface to determine the mass flux of pyrolyzate gas into the domain.
 
 * New **ember generation** method for use with LEVEL_SET_MODE=4.  See the new inputs EMBER_YIELD and EMBER_TRACKING_RATIO on the SURF line.
 
@@ -58,7 +58,7 @@
 
 * Added section on compartment fire growth predictions to validation guide including JH/FRA room-corner experiments.
 
-* Added section on S-Pyro bench-scale validation to validation guide.
+* Added section on SPyro bench-scale validation to validation guide.
 
 ### Bug Fixes
 
