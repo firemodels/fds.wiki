@@ -6,7 +6,7 @@
 
 * New **ember generation** method for use with LEVEL_SET_MODE=4.  See the new inputs EMBER_YIELD and EMBER_TRACKING_RATIO on the SURF line.
 
-* New **ember ignition** method for spotting based on the distribution parameters EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA on the SURF line.
+* New **ember ignition** method for spotting with LEVEL_SET_MODE={1,2,3,4} based on the distribution parameters EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA on the SURF line.
 
 * RESULTS_DIR may be added to DUMP to organize Smokeview files in your working directory.
 
