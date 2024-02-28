@@ -78,6 +78,8 @@
 
 * Fixed miscellaneous initialization errors leading to different behavior in gnu and intel build targets.
 
+* Require an explicit `ORIENTATION` for gas phase devices like `GUAGE HEAT FLUX GAS`.
+
 ## FDS 6.8.0 (v7 beta) April 18, 2023
 
 Planned major changes include:
