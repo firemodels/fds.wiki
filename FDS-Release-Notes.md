@@ -50,9 +50,9 @@
 
 * Added solid phase outputs for the 'SOLID CONDUCTIVITY' (optional `MATL_ID`), 'SOLID MASS FRACTION', and 'SOLID ENTHALPY' (optional `MATL_ID`) at a `DEPTH`.
 
-* Added the gas phase output 'EFFECTIVE FLAME TEMPERATURE'.
+* Added the gas phase output 'EFFECTIVE FLAME TEMPERATURE', the temperature consistent with the local radiant emission when using a specified radiative fraction.
 
-* Added 'FIRE DEPTH' output quantity.
+* Added 'FIRE DEPTH' output quantity, used in computing the depth of a fire line in wildland fires, for example.
 
 * `DIAGNOSTICS_INTERVAL` may be specified by the user which controls the time step interval at which detailed mesh information is written to the `.out` file.
 
