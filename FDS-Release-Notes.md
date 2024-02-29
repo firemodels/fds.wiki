@@ -4,55 +4,57 @@
 
 * The **SPyro** (Scaling Pyrolysis) method is a new, practical way to model pyrolysis in FDS when cone calorimeter data exists for the material of interest.  You can take multiple sets of cone data that vary the reference flux and/or the tested sample thickness and FDS will use the local incident heat flux on the surface to determine the mass flux of pyrolyzate gas into the domain.  See the `pyro_cone_demo` series in the `Examples\Pyrolysis\` folder.
 
-* New **ember generation** method for use with LEVEL_SET_MODE=4.  See the new inputs EMBER_YIELD and EMBER_TRACKING_RATIO on the SURF line.
+* New **ember generation** method for use with `LEVEL_SET_MODE=4`.  See the new inputs `EMBER_YIELD` and `EMBER_TRACKING_RATIO` on the `SURF` line.
 
-* New **ember ignition** method for spotting with LEVEL_SET_MODE={1,2,3,4} based on the distribution parameters EMBER_IGNITION_POWER_MEAN and EMBER_IGNITION_POWER_SIGMA on the SURF line.
+* New **ember ignition** method for spotting with `LEVEL_SET_MODE={1,2,3,4}` based on the distribution parameters `EMBER_IGNITION_POWER_MEAN` and `EMBER_IGNITION_POWER_SIGMA` on the `SURF` line.
 
-* **RESULTS_DIR** may be added to DUMP to organize Smokeview files in your working directory.
+* `RESULTS_DIR` may be added to `DUMP` to organize Smokeview files in your working directory.
 
-* New **external ramp control**.  It is now possible to externally control the value of a RAMP or the state of a CTRL during a simulation. This feature is a beta feature. See the section on External Control of FDS in the chapter on Devices and Controls Logic. 
+* New **external ramp control**.  It is now possible to externally control the value of a `RAMP` or the state of a `CTRL` during a simulation. This feature is a beta feature. See the section on External Control of FDS in the chapter on Devices and Controls Logic. 
 
 ### Enhancements
 
 * General improvement of 3D heat transfer algorithm.
 
-* TUNNEL_PRECONDITIONER on PRES may be used with the ULMAT pressure solver.
+* `TUNNEL_PRECONDITIONER` on `PRES` may be used with the `ULMAT` pressure solver.
 
 * Alternative pressure solvers can now handle different pressure zones, pressure zone changes.
 
 * Implemented unstructured finite volume method to improve radiation solver with complex geometry. 
 
-* BLOWING has been added to SURF. For non-DNS cases, this adjusts the computed heat transfer coefficients to account for inflow or outflow at the surface.
+* `BLOWING` has been added to `SURF`. For non-DNS cases, this adjusts the computed heat transfer coefficients to account for inflow or outflow at the surface.
 
-* Added 'IMPINGING JET' HEAT_TRANSFER_MODEL.
+* Added `HEAT_TRANSFER_MODEL='IMPINGING JET'`.  This affects flows with stagnation points where under-resolved velocity fields lead to low Reynolds numbers computed near the wall and hence a fictitiously low heat transfer coefficient with typical forced convection correlations.
 
 * The natural convection correlation for a horizontal surface now accounts for the direction of the temperature gradient.
 
-* Added RAMP_HEAT_TRANSFER_COEFFICIENT and RAMP_HEAT_TRANSFER_COEFFICIENT_BACK to SURF.
+* Added `RAMP_HEAT_TRANSFER_COEFFICIENT` and `RAMP_HEAT_TRANSFER_COEFFICIENT_BACK` to `SURF`.
 
-* ORIENTATION_RAMP has been added to INIT. This controls the orientation of a group of particles placed with an INIT line.
+* `ORIENTATION_RAMP` has been added to `INIT`. This controls the orientation of a group of particles placed with an `INIT` line.
 
-* CTRL_ID_DEP and DEVC_ID_DEP have been added to RAMP. During RAMP evaluation, specifying one of these will result in the RAMP output being the value of the CTRL or DEVC specified.
+* `CTRL_ID_DEP` and `DEVC_ID_DEP` have been added to `RAMP`. During `RAMP` evaluation, specifying one of these will result in the `RAMP` output being the value of the `CTRL` or `DEVC` specified.
 
 * Improved the logic that checks for sufficient HVAC loss definitions in a duct network.
 
-* Can specify 3D temperature and species fields using TMPFILE and SPECFILE on CSVF.
+* Can specify 3D temperature and species fields using `TMPFILE` and `SPECFILE` on `CSVF`.
 
 * A table of common combustion, toxic, and reference species that are predefined has been added to the User's Guide to make it easier to find common species.
 
-* Error messages written by FDS now have error codes that are tabulated in the User's Guide with cross references to applicable Guide section.
+* Error messages written by FDS now have error codes that are tabulated in the FDS User's Guide with cross references to applicable Guide section.
 
-* A particle with a SURF_ID can be defined as TARGET_ONLY. FDS will compute 1D heat transfer into the particle but the particle will not exchange energy with the gas phase.
+* A particle with a `SURF_ID` can be defined as `TARGET_ONLY`. FDS will compute 1D heat transfer into the particle but the particle will not exchange energy with the gas phase.
 
 ### Outputs
 
-* PROFile outputs can now use any solid phase QUANTITY that takes a DEPTH.
+* PROFile outputs can now use any solid phase `QUANTITY` that takes a `DEPTH`.
 
-* Added solid phase outputs for the SOLID CONDUCTIVITY (optional MATL_ID), SOLID MASS FRACTION, and SOLID ENTHALPY (optional MATL_ID) at a DEPTH. Added the gas phase output EFFECTIVE FLAME TEMPERATURE.
+* Added solid phase outputs for the 'SOLID CONDUCTIVITY' (optional `MATL_ID`), 'SOLID MASS FRACTION', and 'SOLID ENTHALPY' (optional `MATL_ID`) at a `DEPTH`.
 
-* Added FIRE DEPTH output quantity.
+* Added the gas phase output 'EFFECTIVE FLAME TEMPERATURE'.
 
-* DIAGNOSTICS_INTERVAL may be specified by the user which controls the time step interval at which detailed mesh information is written to the .out file.
+* Added 'FIRE DEPTH' output quantity.
+
+* `DIAGNOSTICS_INTERVAL` may be specified by the user which controls the time step interval at which detailed mesh information is written to the `.out` file.
 
 ### Verification and Validation
 
@@ -62,19 +64,19 @@
 
 ### Bug Fixes
 
-* Fixed a bug that occurred when particles were killed due to MAXIMUM_PARTICLES being reached.
+* Fixed a bug that occurred when particles were killed due to `MAXIMUM_PARTICLES` being reached.
 
-* Fixed a bug for DEVC using DB where the centroid of the whole domain was not in a MESH.
+* Fixed a bug for `DEVC` using `DB` where the centroid of the whole domain was not in a `MESH`.
 
-* Fixed a bug where CTRL_ID or DEVC_ID did not correctly turn on/off a VOLUME_FLOW FAN.
+* Fixed a bug where `CTRL_ID` or `DEVC_ID` did not correctly turn on/off a `VOLUME_FLOW` `FAN`.
 
-* Fixed a bug when applying SMOOTHING to a DEVC with a TEMPORAL STATISTIC other than INSTANT, TIME AVERAGE, or SMOOTHED.
+* Fixed a bug when applying `SMOOTHING` to a `DEVC` with a `TEMPORAL_STATISTIC` other than 'INSTANT VALUE', 'TIME AVERAGE', or 'SMOOTHED'.
 
-* Re-add liquid properties for METHANOL which were inadvertently deleted during 6.8.0 source code reorganization.
+* Re-add liquid properties for 'METHANOL' which were inadvertently deleted during 6.8.0 source code reorganization.
 
 * Several improvements and bug fixes to complex geometry routines.
 
-* RAMP_T_I added back as an input for SURF
+* `RAMP_T_I` added back as an input for `SURF`.
 
 * Fixed miscellaneous initialization errors leading to different behavior in gnu and intel build targets.
 
