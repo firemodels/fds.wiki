@@ -1,19 +1,21 @@
 These notes provide basic information about using FDS on `puhti.csc.fi`, one of the two super computers of [CSC](http://www.csc.fi), Finland. It is assumed you have an account and have logged in for the first time. 
 
-1. Add git to your environment 
+1. Clean your modules
     ```
-    module load git
+    module purge
     ```
    
 
 2. Clone the [firemodels/fds repo](https://github.com/firemodels/fds) to one of your `/scratch/project_xxx` folders as you would on any linux cluster. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). Follow GitHub's instructions for [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
-3. Replace default MPI with Intel MPI:
+3. Load Intel compiling environments:
    ```
-   $ module load intel-mpi
+   $ module load intel-oneapi-compilers
+   $ module load intel-oneapi-mpi
+   $ module load intel-oneapi-mkl
    ```
 
-4. In the directory `Build/impi_intel_linux_64`,  run the script to compile  
+4. In the directory `Build/impi_intel_linux`,  run the script to compile  
    ```
    ./make_fds.sh
    ```
@@ -49,7 +51,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
 
    To run using the queuing system, go to fds/Verification/scripts and run
    ```
-   $ module load intel-mpi
+   $ module load intel-oneapi-mpi
    $ export SLURM_MEMPERCPU=4G
    $ export SBATCH_ACCOUNT='project_XXX'
    $ export USE_MAX_CORES=1
