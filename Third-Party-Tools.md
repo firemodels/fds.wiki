@@ -84,6 +84,10 @@ _STEPS_ is a program developed by Mott MacDonald for simulating pedestrian dynam
 
 _Pathfinder_ is an agent based emergency egress simulator that includes an integrated user interface and animated 3D results. Pathfinder allows you to evaluate evacuation models more quickly and produce more realistic graphics than with other simulators.  Key Features: Import 2D/3D CAD, _PyroSim_ and FDS files, Continuous Movement Mesh, Multiple Simulation Modes (SFPE and Steering), Flexible Exit and Intermediate Movement Goals, Elevators, Stairways, Escalators, Moving Walkways, Ramps, Custom Occupant Populations, Turnstiles and Other Flow Constraints, High-quality 3D Visualization and Powerful Data Evaluation Tools.
 
+### [Viswalk](https://www.ptvgroup.com/en/products/pedestrian-simulation-software-ptv-viswalk) – PTV
+
+_Viswalk_ is a pedestrian simulator created by PTV Group. It reads FDS’s .q result files and computes FED and FIC values for pedestrians and visualizes the data in 3d, for an example see [this link](https://youtu.be/5Wt0li5OW0A?si=teA80G5aatQpdzhc). Editing, simulation and results visualization are integrated in one software. It includes vertical movement with stairs, escalators, and lifts and is integrated with Vissim road traffic and public transport simulation. The graphical user interface makes editing easy, the scripting interface and the possibility to calculate central properties dynamically with formulas makes it flexible.
+
 ## Fire-Structural Interaction
 
 ### [FDS2FTMI](https://drive.google.com/file/d/0BzJEIogPt2TydTV6LXBkSUZFOXM/view?usp=sharing) - Julio Cesar Silva
