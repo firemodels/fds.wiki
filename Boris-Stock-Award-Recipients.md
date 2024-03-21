@@ -21,6 +21,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2020      | Mathieu Suzanne       | [#8210](https://github.com/firemodels/fds/issues/8210) |
 | 2021      | Timo Jokinen          | [#9951](https://github.com/firemodels/fds/issues/9951) and [#10101](https://github.com/firemodels/fds/issues/10101) |
 | 2022      | mst-lyubimov          | [#10889](https://github.com/firemodels/fds/issues/10889) |
+| 2023      | KingCZE               | [#11430](https://github.com/firemodels/fds/issues/11430) |
 
 2023 nominees: KingCZE (Issue [#11430](https://github.com/firemodels/fds/issues/11430)), IFAB-AS (Issue [#11571](https://github.com/firemodels/fds/issues/11571))
 
