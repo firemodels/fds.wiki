@@ -70,11 +70,6 @@ There is little to no data for wind fields at the parcel or community scales aro
 
 > Potential Research Topic: Generate experimental data and perform model validation for wind fields around structures at the parcel and community scales.
 
-Special OPEN wind boundaries generate a "ceiling effect" that does not allow thermal or smoke plumes to exit the top boundary freely.  If the top boundary cannot be moved to sufficient elevation then the user can use a `PRESSURE_GRADIENT_FORCE` with standard OPEN boundaries to drive the flow.  While this method works well, it requires iteration to figure out the force needed to produce a certain wind speed.
-
-> Potential Research Topic: Eliminate the ceiling effect in wind OPEN boundaries.
-
-
 ## Wildland Fire Spread using the Level Set Method (FDS-LS)
 
 FDS implements a simplified wildfire spread model based tracking the fire front with the level set method. This model uses a catalog of 13 fuel types described in the [LANDFIRE](https://www.landfire.gov/) database that is maintained by the U.S. Geological Survey (USGS). The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools, such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) and Ruggero Poletto of CFD FEA Service (Verona, Italy) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
@@ -178,15 +173,15 @@ Recent large scale experiments conducted at NIST under US NRC sponsorship includ
 
 ## Suppression
 
-Modeling gas phase suppression (flame extinction) is also a long term goal. FDS 5 has a simple, empirically based model of flame extinction based on the concept of the _lower oxygen limit_ applied locally, grid cell by grid cell. Also available is the same concept for the fuel stream using the _lower flammability limit_. Validation work is on-going to test the simple model, and it is planned to also look at gaseous suppression agents and water mist.
+Modeling gas phase suppression (flame extinction) is also a long term goal. FDS by default uses a simple, empirically based model of flame extinction based on the concept of the _lower oxygen limit_ applied locally, grid cell by grid cell. Also available is the same concept for the fuel stream using the _lower flammability limit_. Validation work is on-going to test the simple model, and it is planned to also look at gaseous suppression agents and water mist.
 
 Current Activities: We are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
 
 > Potential Research Topic: Identify and perform simulations of full-scale or reduced-scale experiments where the fire self-extinguished or was extinguished by a diluent or suppressing agent. The results could be added to a new chapter on Suppression in the FDS Validation Guide.
 
-> Potential Research Topic: Generalize the extinction model to a Damk&ouml;hler number (Da) approach to capture effects of strain on flame extinction.
+> Potential Research Topic: Generalize the extinction model to capture effects of strain on flame extinction.
 
-Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. The new lumped species approach will make possible development into these areas. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
+Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. The lumped species approach will make possible development into these areas. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
 
 It should also be noted that _spurious re-ignition_ is currently still an issue in FDS because of the Eddy Dissipation Concept (EDC) combustion modeling approach where fuel instantly burns upon mixing (rates are limited by rate of turbulent mixing).  When unburnt fuel hits fresh air it will burn numerically unless the AIT parameter has been set so to a temperature above the ambient air temperature.  The current version of FDS allows for a small "pilot" zone near a fuel surface where AIT can be set to 0 K (default) and AIT can be set higher elsewhere to prevent spurious re-ignition.  This feature is obviously an *ad hoc* approach that is nevertheless practically necessary.
 
@@ -214,12 +209,6 @@ In addition to material properties, the problem of two-way coupling between the 
 > Potential Research Topic: Demonstrate accurate flame spread calculations on relatively coarse, engineering-level grids.  This will likely involve developing near-wall subgrid-scale models for flame surface interactions involving convective and radiative heat transfer.
 
 Recently, we have added a 3D heat transfer model to the solid phase.  One of the potential applications of this new method would be to model downward flame spread.  Several challenges remain for making the 3D model useful for practical engineering problems.
-
-> Potential Research Topic: Develop internal refinement of solid OBSTructions.
-
-> Potential Research Topic: Implement an implicit time integration scheme for 3D heat transfer.
-
-> Potential Research Topic: The current code requires at least one cell thickness in the solid phase.  Overhaul the transport scheme to enable 2D lateral thermal transport while using shell elements (the usual 1D approach) in the wall normal direction.
 
 > Potential Research Topic: With 3D transport comes the possibility of more accurate treatment of mass transport of chemical species, which can be important for char oxidation or smoldering peat fires.  Implement a porous media model for transport of gaseous species in the 3D solid.
 
