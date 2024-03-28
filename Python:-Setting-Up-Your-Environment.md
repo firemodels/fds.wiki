@@ -11,7 +11,7 @@ If you get an error, or have a version below 3.7, talk to your system administra
 
 ## Why Use a Python Environment?
 
-The simple answer to this question is that _environments_ avoid the "version hell" dilemma.  All the packages that you import, and their dependencies, must be compatible with the version of Python you are using to process your scripts.  The only sane way to accomplish this is with a package manager.  There is no need for a commercial package manager, pip (preferred installer program) works great.
+The simple answer to this question is that _environments_ avoid the "version hell" dilemma.  All the packages that you import, and their dependencies, must be compatible with the version of Python you are using to process your scripts.  The only sane way to accomplish this is with a package manager.  There is no need for a commercial package manager, pip (preferred installer program) works great, and it you include "ipython" in your requirements.txt file (which we do), then you will have the [IPython](https://ipython.org/) interactive shell and [Jupyter](https://docs.jupyter.org/en/latest/install.html) notebooks available.
 
 ## Setting Up Your Environment
 
