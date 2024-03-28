@@ -1,4 +1,4 @@
-These notes are based on the [Python - Installing Packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) documentation.  Here, we will focus on setting up a minimal environment for running the python scripts (soon to be) used in our continuous integration (CI) framework _firebot_.  The following instructions should work for macOS and Linux.  For Windows, please follow the same basic process, but look to the aforementioned documentation.
+These notes are based on the [Python - Installing Packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) documentation.  Here, we will focus on setting up a minimal environment for running the python scripts (soon to be) used in our continuous integration (CI) framework [Firebot](https://github.com/firemodels/bot/tree/master/Firebot).  The following instructions should work for macOS and Linux.  For Windows, please follow the same basic process, but look to the aforementioned documentation.
 
 ## Requirements
 
