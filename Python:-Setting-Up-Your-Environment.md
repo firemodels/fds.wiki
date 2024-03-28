@@ -33,7 +33,7 @@ Doing an `ls` shows that you have just created the environment folder "fds_pytho
 Now activate the environment with
 ```
 $ source fds_python_env/bin/activate
-(fds_python_env) rmcdermo@burn .github (master) $
+(fds_python_env) username@host .github (master) $
 ```
 You will notice your prompt now has the environment name prepended.
 
@@ -53,5 +53,22 @@ Successfully installed ... (lots of stuff)
 If you get to this point without any errors (warnings are ok; for example, you might get a warning about pip version), then you are good to go.  You can use this Python to run any of the FDS scripts.
 
 If you get an error, it is likely related to the Python version.
+
+If you no longer want to use this environment, simply deactivate it by typing
+```
+$ deactivate
+username@host .github (master) $
+```
+and you will see the prompt return to normal.
+
+## Activating Your Environment on Startup (optional)
+
+You can add the source command to your terminal startup script (`~/.bash_profile` on macOS or `~/.bashrc` on Linux).  Just make sure the path to the environment is correct.  For example, if your repo path is `~/GitHub/firemodels/` then add this to your startup.
+```
+# Start Python environment
+export FIREMODELS=~/GitHub/firemodels
+source $FIREMODELS/fds/.github/fds_python_env/bin/activate
+```
+
 
 
