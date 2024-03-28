@@ -64,7 +64,7 @@ username@host .github (master) $
 ```
 and you will see the prompt return to normal.
 
-To reactivate your environment or to activate it manually at any time simply source your environment from where ever your are on the system using
+To reactivate your environment or to activate it manually at any time simply source your environment from where ever you are on the system using
 ```
 $ source <path-to-env>/fds_python_env/bin/activate
 (fds_python_env) username@host <where ever you are> $
