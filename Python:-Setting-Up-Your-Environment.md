@@ -40,7 +40,7 @@ $ source fds_python_env/bin/activate
 ```
 You will notice your prompt now has the environment name prepended.
 
-Finally, run `pip` to install the packages listed in the FDS `requirements.txt` file. (Note: Since you have already activated your environment, which is running python3, `pip` has been aliased to `pip3`, which is what you want).
+Finally, run `pip` to install the packages listed in the FDS `requirements.txt` file. (Note: Since you have already activated your environment, which is running `python3`, `pip` has been aliased to `pip3`, which is what you want).
 ```
 $ pip install -r requirements.txt
 Collecting numpy
