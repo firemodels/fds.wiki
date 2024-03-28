@@ -1,0 +1,57 @@
+These notes are based on the [Python - Installing Packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) documentation.  Here, we will focus on setting up a minimal environment for running the python scripts (soon to be) used in our continuous integration (CI) framework _firebot_.  The following instructions should work for macOS and Linux.  For Windows, please follow the same basic process, but look to the aforementioned documentation.
+
+## Requirements
+
+First, make sure you have Python version 3.7 or higher installed. 
+```
+$ python3 --version
+Python 3.9.6
+```
+If you get an error, or have a version below 3.7, talk to your system administrator.  Installation instructions for Python can be found [here](https://docs.python-guide.org/starting/installation/#installation).
+
+## Why Use a Python Environment?
+
+The simple answer to this question is that _environments_ avoid the "version hell" dilemma.  All the packages that you import, and their dependencies, must be compatible with the version of Python you are using to process your scripts.  The only sane way to accomplish this is with a package manager.  There is no need for a commercial package manager, pip (preferred installer program) works great.
+
+## Setting Up Your Environment
+
+We are going to set up the environment we use to process scripts in firebot.  If you do not have the repo, see [Git Notes: Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
+
+First, `cd` to the top level of the FDS repository and into the `.github` subdirectory, which is where the `requirements.txt` file lives.  We will store our environment here, as this makes it convenient for use with GitHub Actions.
+```
+$ cd <path-to-repo>/fds/.github
+```
+
+Next, create your environment with this command:
+```
+$ python3 -m venv fds_python_env
+$ ls
+dependabot.yml  fds_python_env  ISSUE_TEMPLATE  requirements.txt  workflows
+```
+Doing an `ls` shows that you have just created the environment folder "fds_python_env".
+
+Now activate the environment with
+```
+$ source fds_python_env/bin/activate
+(fds_python_env) rmcdermo@burn .github (master) $
+```
+You will notice your prompt now has the environment name prepended.
+
+Finally, run `pip` to install the packages listed in the FDS `requirements.txt` file.
+```
+$ pip install -r requirements.txt
+Collecting numpy
+  Downloading numpy-1.26.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+     |████████████████████████████████| 18.2 MB 109.1 MB/s
+
+.
+.
+.
+
+Successfully installed ... (lots of stuff)
+```
+If you get to this point without any errors (warnings are ok; for example, you might get a warning about pip version), then you are good to go.  You can use this Python to run any of the FDS scripts.
+
+If you get an error, it is likely related to the Python version.
+
+
