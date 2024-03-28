@@ -66,8 +66,7 @@ and you will see the prompt return to normal.
 You can add the source command to your terminal startup script (`~/.bash_profile` on macOS or `~/.bashrc` on Linux).  Just make sure the path to the environment is correct.  For example, if your repo path is `~/GitHub/firemodels/` then add this to your startup.
 ```
 # Start Python environment
-export FIREMODELS=~/GitHub/firemodels
-source $FIREMODELS/fds/.github/fds_python_env/bin/activate
+source ~/GitHub/firemodels/fds/.github/fds_python_env/bin/activate
 ```
 
 
