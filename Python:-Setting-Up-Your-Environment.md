@@ -18,7 +18,7 @@ The simple answer to this question is that _environments_ avoid the "version hel
 > [!NOTE]
 > You only have to do this step once, not each time you use Python.  Subsequently, you either activate your environment on startup or whenever you decide (as discussed below).
 
-We are going to set up the environment we use to process scripts in [Firebot](), so it will be convenient to work inside the FDS project repository to ensure our environment works for each user and with GitHub Actions.  If you do not have the repo, see [Git Notes: Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
+We are going to set up the environment we use to process scripts in [Firebot](https://github.com/firemodels/bot/tree/master/Firebot), so it will be convenient to work inside the FDS project repository to ensure our environment works for each user and with GitHub Actions.  If you do not have the repo, see [Git Notes: Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
 
 First, `cd` to the top level of the FDS repository and into the `.github` subdirectory, which is where the `requirements.txt` file lives.  We will store our environment here, as this makes it convenient for use with GitHub Actions.
 ```
