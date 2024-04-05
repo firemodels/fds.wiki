@@ -4,7 +4,7 @@ These notes are based on the [Python - Installing Packages](https://packaging.py
 
 First, make sure you have Python version 3.7 or higher installed. 
 ```
-$ python3 --version
+$ python --version
 Python 3.9.6
 ```
 If you get an error, or have a version below 3.7, talk to your system administrator.  Installation instructions for Python can be found [here](https://docs.python-guide.org/starting/installation/#installation).
@@ -27,7 +27,7 @@ $ cd <path-to-repo>/fds/.github
 
 Next, create your environment with this command:
 ```
-$ python3 -m venv fds_python_env
+$ python -m venv fds_python_env
 $ ls
 dependabot.yml  fds_python_env  ISSUE_TEMPLATE  requirements.txt  workflows
 ```
@@ -40,7 +40,7 @@ $ source fds_python_env/bin/activate
 ```
 You will notice your prompt now has the environment name prepended.
 
-Finally, run `pip` to install the packages listed in the FDS `requirements.txt` file. (Note: Since you have already activated your environment, which is running `python3`, `pip` has been aliased to `pip3`, which is what you want).
+Finally, run `pip` to install the packages listed in the FDS `requirements.txt` file.
 ```
 $ pip install -r requirements.txt
 Collecting numpy
