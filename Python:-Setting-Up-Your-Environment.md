@@ -37,7 +37,7 @@ Now "python" and "python3" should behave the same way.
 
 Follow [these instructions](https://docs.python-guide.org/starting/install3/linux/#install3-linux).
 
-### (Enterprise Linux [e.g., CentOS])
+### (Enterprise Linux)
 
 Follow [these instructions](https://www.liquidweb.com/kb/how-to-install-python-3-on-centos-7/).
 
