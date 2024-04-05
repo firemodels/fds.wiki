@@ -33,6 +33,13 @@ export PATH="/opt/homebrew/opt/python@3.12/libexec/bin:$PATH"
 ```
 Now "python" and "python3" should behave the same way.
 
+### (Ubuntu Linux)
+
+Follow [these instructions](https://docs.python-guide.org/starting/install3/linux/#install3-linux).
+
+### (Enterprise Linux [e.g., CentOS])
+
+Follow [these instructions](https://www.liquidweb.com/kb/how-to-install-python-3-on-centos-7/).
 
 
 ## Why Use a Python Environment?
