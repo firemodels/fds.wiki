@@ -5,9 +5,35 @@ These notes are based on the [Python - Installing Packages](https://packaging.py
 First, make sure you have Python version 3.7 or higher installed. 
 ```
 $ python --version
-Python 3.9.6
+Python 3.12.2
 ```
-If you get an error, or have a version below 3.7, talk to your system administrator.  Installation instructions for Python can be found [here](https://docs.python-guide.org/starting/installation/#installation).
+If you get an error, or have a version below 3.7, talk to your system administrator or attempt the installation yourself (see the next section).  Installation instructions for Python can be found [here](https://docs.python-guide.org/starting/installation/#installation).
+
+## Installing Python (if necessary)
+
+The following is based on [this thread](https://ahmadawais.com/python-not-found-on-macos-install-python-with-brew-fix-path/).  If the command above does not return a version of Python greater than 3.7, then try:
+
+> [!macOS]
+```
+$ brew update
+$ brew install python
+$ brew info python
+...
+==> Caveats
+Python has been installed as
+  /opt/homebrew/bin/python3
+
+Unversioned symlinks `python`, `python-config`, `pip` etc. pointing to
+`python3`, `python3-config`, `pip3` etc., respectively, have been installed into
+  /opt/homebrew/opt/python@3.12/libexec/bin
+```
+This last line is useful.  Copy this and add it to your PATH in your `~/.bash_profile`.
+```
+export PATH="/opt/homebrew/opt/python@3.12/libexec/bin:$PATH"
+```
+Now "python" and "python3" should behave the same way.
+
+
 
 ## Why Use a Python Environment?
 
