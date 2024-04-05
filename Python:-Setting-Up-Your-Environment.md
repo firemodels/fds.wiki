@@ -4,10 +4,13 @@ These notes are based on the [Python - Installing Packages](https://packaging.py
 
 First, make sure you have Python version 3.7 or higher installed. 
 ```
-$ python --version
+$ python3 --version
 Python 3.9.6
 ```
 If you get an error, or have a version below 3.7, talk to your system administrator.  Installation instructions for Python can be found [here](https://docs.python-guide.org/starting/installation/#installation).
+
+> [!NOTE]
+> Windows users should use "python" instead of "python3".  Unfortunately, python3 is still necessary for macOS and Linux installs without going through more hassles of aliasing or symbolic links.
 
 ## Why Use a Python Environment?
 
@@ -27,7 +30,7 @@ $ cd <path-to-repo>/fds/.github
 
 Next, create your environment with this command:
 ```
-$ python -m venv fds_python_env
+$ python3 -m venv fds_python_env
 $ ls
 dependabot.yml  fds_python_env  ISSUE_TEMPLATE  requirements.txt  workflows
 ```
