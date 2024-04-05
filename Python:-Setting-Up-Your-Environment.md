@@ -13,7 +13,7 @@ If you get an error, or have a version below 3.7, talk to your system administra
 
 The following is based on [this thread](https://ahmadawais.com/python-not-found-on-macos-install-python-with-brew-fix-path/).  If the command above does not return a version of Python greater than 3.7, then try:
 
-> [!macOS]
+#### macOS
 ```
 $ brew update
 $ brew install python
