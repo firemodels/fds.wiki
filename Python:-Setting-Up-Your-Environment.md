@@ -41,6 +41,8 @@ Follow [these instructions](https://docs.python-guide.org/starting/install3/linu
 
 Follow [these instructions](https://www.liquidweb.com/kb/how-to-install-python-3-on-centos-7/).
 
+> [!NOTE]
+> If Python 2.7 is still active on your Linux system, the preferred way to point "python" to "python3" is to simply use an alias, as discussed [here](https://askubuntu.com/questions/320996/how-to-make-python-program-command-execute-python-3).
 
 ## Why Use a Python Environment?
 
