@@ -8,7 +8,7 @@
 
 ### Known Issues
 
-* (Unstructured Geometry) An issues remains with particles turning corners on non-grid aligned geometry.
+* (Unstructured Geometry) An issue remains with particles turning corners on non-grid aligned geometry.
 
 ## FDS 6.9.0 (v7 beta) (March 21, 2024)
 
