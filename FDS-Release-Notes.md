@@ -1,3 +1,15 @@
+## FDS 6.9.1 (v7 beta) (in preparation)
+
+### Bug Fixes
+
+* Fixed issue with particle initialization near mesh boundaries (affects sprinkler nozzles located directly on a mesh boundary).
+
+* (Unstructured Geometry) Fixed particle transport along surfaces of GEOM faces.
+
+### Known Issues
+
+* (Unstructured Geometry) An issues remains with particles turning corners on non-grid aligned geometry.
+
 ## FDS 6.9.0 (v7 beta) (March 21, 2024)
 
 ### New Features
