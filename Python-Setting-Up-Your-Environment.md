@@ -68,6 +68,9 @@ dependabot.yml  fds_python_env  ISSUE_TEMPLATE  requirements.txt  workflows
 ```
 Doing an `ls` shows that you have just created the environment folder "fds_python_env".
 
+> [!NOTE]
+> The name of the environment (here "fds_python_env") is your choice, as is where you decide to store it.  In this example, we are creating an environment that will be used by everyone on the development team *and* GitHub Actions, so it makes sense that it lives inside our repository.
+
 Now activate the environment with
 ```
 $ source fds_python_env/bin/activate
