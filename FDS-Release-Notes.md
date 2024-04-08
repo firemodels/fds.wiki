@@ -1,10 +1,18 @@
 ## FDS 6.9.1 (v7 beta) (in preparation)
 
+### Outputs
+
+* Add `VIEW_ANGLE` for particle-based flux gauges.
+
 ### Bug Fixes
+
+* Fixed bug related to `BURN_AWAY` of `OBST`s at mesh boundaries.
 
 * Fixed issue with particle initialization near mesh boundaries (affects sprinkler nozzles located directly on a mesh boundary).
 
 * (Unstructured Geometry) Fixed particle transport along surfaces of GEOM faces.
+
+* (Unstructured Geometry) Fixed `AIT_EXCLUSION_ZONE` for near GEOM surfaces.
 
 ### Known Issues
 
