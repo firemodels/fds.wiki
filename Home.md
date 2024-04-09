@@ -18,7 +18,7 @@ If you are new to the project, a good place to start is [Git Notes: Getting Star
 
 [FDS Release Notes](https://github.com/firemodels/fds/wiki/FDS-Release-Notes)
 
-[SMV Release Notes](https://github.com/firemodels/fds/wiki/Smokeview-Release-Notes)
+[SMV Release Notes](https://pages.nist.gov/fds-smv/smv_readme.html)
 
 ## Verification and Validation Process
 
