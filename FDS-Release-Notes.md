@@ -18,7 +18,7 @@
 
 * (Unstructured Geometry) An issue remains with particles turning corners on non-grid aligned geometry.
 
-* The default `MINIMUM_LAYER_THICKNESS` on `SURF` was changed from 1E-6 m to minimum of 1E-4 m or 10 % of the layer `THICKNESS`. This was done to address mumerical stiffness in the wall temperature solution when a pyrolyzing layer becomes very small. For very fine grids (e.g. mm scale) the new default may be too high and setting a smaller value may be required. 
+* The default `MINIMUM_LAYER_THICKNESS` on `SURF` was changed from 1E-6 m to minimum of 1E-4 m or 10 % of the layer `THICKNESS`. This was done to address numerical stiffness in the wall temperature solution when a pyrolyzing layer becomes very small. For very fine grids (e.g., mm scale) the new default may be too high and setting a smaller value may be required. 
 
 ## FDS 6.9.0 (v7 beta) (March 21, 2024)
 
