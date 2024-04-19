@@ -73,7 +73,12 @@ Finally, `make` and `make install`.
 $ make
 $ make install
 ```
-
+Step 4: Set Sundials environment variables in your `~/.bash_profile`.
+```
+# Sundials:
+export SUNDIALS_HOME=<path-to-sundials>/sundials-6.7.0/INSTDIR
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-sundials>/sundials-6.7.0/INSTDIR/lib
+```
 
 ### Compiling FDS
 
