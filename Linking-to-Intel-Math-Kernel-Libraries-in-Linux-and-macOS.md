@@ -65,4 +65,4 @@ source $INTEL_COMPILERS_AND_LIBS/mkl/bin/mklvars.sh intel64
 ```
 Don't forget to source the startup file `~/.bash_profile`. Again, note that if you installed version 2018, use `compilers_and_libraries_2018` in your above defined `INTEL_COMPILERS_AND_LIBS` path. Same for version 2020 (required by Catalina), `compilers_and_libraries_2020` in `INTEL_COMPILERS_AND_LIBS`.
 
-You can go back to instructions on compiling and running FDS with GNU Fortran in macOS [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-macOSX#compiling-and-running-the-code).
+You can go back to instructions on compiling and running FDS with GNU Fortran in macOS [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-macOS#compiling-and-running-the-code).
