@@ -134,7 +134,10 @@ $ fds_dv
 
  Consult FDS Users Guide Chapter, Running FDS, for further instructions.
 ```
-Notice here that the number of OpenMP threads is set to 4.  If you see a number here you did not explicitly set or if the number of threads is different than you expect, make sure your have the following line in either your `.bashrc` file:
+
+#### A note on OpenMP
+
+The above example is run without OpenMP enabled.  We discovered that the overhead to evaluate OpenMP directives is actually not trivial, costing roughly 20 \% slowdown of the code for single OMP thread case.  Since many of our use cases involve MPI with a single cpu core per mesh, we do not want to pay this penalty.  Hence, we now compile two versions of the code, one with OpenMP enabled and one without.  If you want to use the OpenMP version of the code, look in the build directory and select a target with "openmp" in its name.  Further, you need to explicitly set the number of OpenMP threads in your startup script.  For example, to use 4 cup cores for OpenMP set the following in your `.bashrc` file:
 ```
 export OMP_NUM_THREADS=4
 ```
