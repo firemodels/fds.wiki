@@ -34,7 +34,7 @@ This information can be also defined in a bash startup shell (on a Linux or MAC 
 
 `git config --global --add color.ui true`
 
-### Set the executable file property using a Linux/OSX command
+### Set the executable file property using a Linux/macOS command
 
 `chmod +x file`
 
