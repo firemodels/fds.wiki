@@ -1,4 +1,4 @@
-Setting the stack size on a Linux or OSX system
+Setting the stack size on a Linux or macOS system
 
 ## Introduction 
 
@@ -6,7 +6,7 @@ The _stack_ is a region of memory used to store variables local to an FDS subrou
 
 ## Details 
 
-To remove the stack size limit on a non-Windows system (i.e. Linux, Unix or OSX), use one of the following commands.
+To remove the stack size limit on a non-Windows system (i.e. Linux, Unix or macOS), use one of the following commands.
 
 If you your shell is sh, bash or ksh use
 
