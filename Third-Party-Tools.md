@@ -12,7 +12,7 @@ Xtralis _AspireSDS_ provides a Windows based graphical interface for users to se
 
 ### [BlenderFDS](http://www.blenderfds.org/) - Emanuele Gissi
 
-_BlenderFDS_ is an open source, cross-platform graphical user interface for FDS, which has been developed over the past several months by a group of FDS users. _BlenderFDS_ is a tool that allows for the graphical creation of simple or complex geometry and exports an FDS input file. BlenderFDS is a add-on to the Blender software package, which is a free and open source 3D modeling tool. It is free and open source, was developed in Python, and is available for the Windows, Linux, and Mac OS X platforms. Pre-existing 2D and 3D data of buildings can be imported from many CAD tools into Blender.
+_BlenderFDS_ is an open source, cross-platform graphical user interface for FDS, which has been developed over the past several months by a group of FDS users. _BlenderFDS_ is a tool that allows for the graphical creation of simple or complex geometry and exports an FDS input file. BlenderFDS is a add-on to the Blender software package, which is a free and open source 3D modeling tool. It is free and open source, was developed in Python, and is available for the Windows, Linux, and macOS platforms. Pre-existing 2D and 3D data of buildings can be imported from many CAD tools into Blender.
 
 ### [CYPE-Building Services](http://www.fds.en.cype.com) - CYPE
 
