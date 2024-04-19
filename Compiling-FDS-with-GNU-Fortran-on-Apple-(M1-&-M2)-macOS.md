@@ -11,7 +11,6 @@ In your command window type:
 $ brew update
 $ brew install gcc
 $ brew install openmpi
-$ brew install llvm
 ```
 Make the open-mpi directories available to your environment by adding to your `~/.zprofile` (if using zsh) or `~/.bash_profile` (if using bash) startup file:
 ```
@@ -40,7 +39,43 @@ Supported LTO compression algorithms: zlib zstd
 gcc version 13.2.0 (Homebrew GCC 13.2.0) 
 ```
 
-### Compiling
+### Compiling Sundials (optional)
+
+To run finite-rate chemistry using the CVODE solver you need to install [Sundials](https://computing.llnl.gov/projects/sundials) from Lawrence Livermore National Laboratory.
+
+Step 1: Brew install LLVM.
+```
+$ brew install llvm
+```
+Step 2: Download the [sundials-6.7.0.tar.gz](https://github.com/LLNL/sundials/releases/download/v6.7.0/sundials-6.7.0.tar.gz) file (currently this is the only version that is supported in FDS) and unzip it in a local directory in your user account, `<path-to-sundials>`.
+Step 3: Run Cmake on Sundials.
+```
+$ cd <path-to-sundials>/sundials-6.7.0
+$ mkdir BUILDDIR
+$ mkdir INSTDIR
+$ cd BUILDDIR
+```
+Next, copy the following to a text file and replace `<path-to-sundials>` with the full path of the Sundials parent directory.  Then copy it back to your terminal and hit `enter`.
+```
+$ cmake ../ \
+-DCMAKE_INSTALL_PREFIX=<path-to-sundials>/sundials-6.7.0/INSTDIR \
+-DEXAMPLES_INSTALL_PATH=<path-to-sundials>/sundials-6.7.0/INSTDIR/examples \
+-DCMAKE_C_COMPILER=/opt/homebrew/opt/llvm/bin/clang \
+-DCMAKE_CXX_COMPILER=/opt/homebrew/opt/llvm/bin/clang++ \
+-DBUILD_FORTRAN_MODULE_INTERFACE=ON \
+-DEXAMPLES_ENABLE_CXX=ON \
+-DEXAMPLES_ENABLE_CUDA=OFF \
+-DEXAMPLES_ENABLE_F2003=ON \
+-DENABLE_OPENMP=ON
+```
+Finally, `make` and `make install`.
+```
+$ make
+$ make install
+```
+
+
+### Compiling FDS
 
 Go to your updated repo for FDS. You should be able to build the `ompi_gnu_osx`, `ompi_gnu_osx_dv`, and `ompi_gnu_osx_db` targets by typing, for example,
 ```
