@@ -1,4 +1,4 @@
-This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution via [Homebrew](https://brew.sh), Open MPI from source, and linking to the Intel Performance Libraries in OSX.  The following instructions were developed for an x86 hardware system.  If you are looking for compiling guidance for Apple chips please go [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-on-Apple-(M1-&-M2)-macOS).
+This tutorial should help the advanced users who are interested in compiling the FDS source code using the latest GNU Fortran distribution via [Homebrew](https://brew.sh), Open MPI from source, and linking to the Intel Performance Libraries in macOS.  The following instructions were developed for an x86 hardware system.  If you are looking for compiling guidance for Apple chips please go [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-on-Apple-(M1-&-M2)-macOS).
 
 ### Installing Homebrew
 
@@ -13,7 +13,7 @@ $ brew install gcc
 ```
 ### Installing OpenMPI from source:
 
-If you have openmpi installed through Homebrew you will need to uninstall it (incompatible with the MKL-MPI library wrapper compilation described [here](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-OSX)). Download the compressed OpenMPI source (for me stable release openmpi-4.0.2.tar.gz) from https://www.open-mpi.org/software/ompi/v4.0, then place it on a compilation directory of your choice (I have a Software directory in ~/Documents) and type:
+If you have openmpi installed through Homebrew you will need to uninstall it (incompatible with the MKL-MPI library wrapper compilation described [here](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-macOS)). Download the compressed OpenMPI source (for me stable release openmpi-4.0.2.tar.gz) from https://www.open-mpi.org/software/ompi/v4.0, then place it on a compilation directory of your choice (I have a Software directory in ~/Documents) and type:
 ```
 $ tar -xvf openmpi-4.0.2.tar.gz
 $ cd openmpi-4.0.2
@@ -43,7 +43,7 @@ This should show where your open-mpi executables (`mpifort`, `mpicc` compiler wr
 
 ### Installing Intel Math Kernel Library
 
-Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-OSX) for Mac OSX users.
+Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-macOS) for macOS users.
 
 ### Compiling Sundials (optional)
 
