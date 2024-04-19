@@ -11,18 +11,19 @@ In your command window type:
 $ brew update
 $ brew install gcc
 $ brew install openmpi
+$ brew install llvm
 ```
 Make the open-mpi directories available to your environment by adding to your `~/.zprofile` (if using zsh) or `~/.bash_profile` (if using bash) startup file:
 ```
 # MPI Library:
-export MPIDIST=/opt/homebrew/Cellar/open-mpi/5.0.1
+export MPIDIST=/opt/homebrew/Cellar/open-mpi/5.0.3
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
 Finally, either log out and log in, or open a new terminal to apply your environment changes. Check you are locating these executables.
 ```
 $ which mpirun
-/opt/homebrew/Cellar/open-mpi/5.0.1/bin/mpirun
+/opt/homebrew/Cellar/open-mpi/5.0.3/bin/mpirun
 ```
 This should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.
 
