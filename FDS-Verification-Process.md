@@ -28,7 +28,7 @@ The process has a number of prerequisite steps:
   * (Linux) At the command prompt, type: `./Run_FDS_Cases.sh`. On a Linux or Mac system without queuing software, type: `./Run_FDS_Cases.sh -q none` .  The utility `background` is required when using the `none` queue.  To make this utility available, make sure that FDS and Smokeview are installed.
   * (Windows) Edit `Run_FDS_Cases.bat` and make sure that the various folders and scripts exist. Then type `Run_FDS_Cases` or double-click on the file.
   * Depending on your system, the cases should run overnight.
-  * BUT WAIT! I've launched all these cases on my pc or mac, my machine is crawling, and I still need to get work done.  Here's how to kill your cases on OSX.  Open a terminal.  Type `top -o cpu`.  This will show you the processes that are running.  You will see PIDs, etc.  You should see several `fds_mpi_intel_osx_64` processes (or whatever executable you are running).  To kill these type
+  * BUT WAIT! I've launched all these cases on my pc or mac, my machine is crawling, and I still need to get work done.  Here's how to kill your cases on macOS.  Open a terminal.  Type `top -o cpu`.  This will show you the processes that are running.  You will see PIDs, etc.  You should see several `fds_mpi_intel_osx_64` processes (or whatever executable you are running).  To kill these type
     ```
     $ killall fds_mpi_intel_osx_64
     ```
