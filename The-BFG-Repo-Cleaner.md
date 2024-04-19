@@ -15,7 +15,7 @@ Java(TM) SE Runtime Environment (build 1.8.0_101-b13)
 Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)
 ```
 
-Once Java has successfully installed, move on to installing (really just downloading) [The BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/).  In the link provided, the download button is at the upper-right.  Move the bfg-1.12.13.jar (or whatever the current version is) file to where ever you keep your program files (e.g., /Applications on OSX).  Next, it is convenient to create an alias to the run command in your .bash_profile or .bashrc.  For example, add the following line for OSX:
+Once Java has successfully installed, move on to installing (really just downloading) [The BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/).  In the link provided, the download button is at the upper-right.  Move the bfg-1.12.13.jar (or whatever the current version is) file to where ever you keep your program files (e.g., /Applications on macOS).  Next, it is convenient to create an alias to the run command in your .bash_profile or .bashrc.  For example, add the following line for macOS:
 
 ```
 alias bfg="java -jar /Applications/bfg-1.12.13.jar"
