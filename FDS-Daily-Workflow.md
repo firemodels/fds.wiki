@@ -20,8 +20,8 @@ $ vi .bashrc
 and make sure your have the following lines.
 ```
 export FDS_Repo=/<PATTH TO YOUR REPO>/<YOUR REPO NAME>
-alias fds_db="$FDS_Repo/Build/mpi_intel_linux_64_db/fds_mpi_intel_linux_64_db"
-alias fds_dv="$FDS_Repo/Build/mpi_intel_linux_64_dv/fds_mpi_intel_linux_64_dv"
+alias fds_db="$FDS_Repo/Build/impi_intel_linux_db/fds_impi_intel_linux_db"
+alias fds_dv="$FDS_Repo/Build/impi_intel_linux_dv/fds_impi_intel_linux_dv"
 alias qfds.sh="$FDS_Repo/Utilities/Scripts/qfds.sh"
 ```
 If you do not have any of these lines, type `i` to enter "insert mode" and copy these lines into your file.  Then type `:wq` to "write" and "quit" the file.
@@ -50,7 +50,7 @@ First, make sure you are on the master branch of your repo.  Type
 $ git branch -a
 * master
   remotes/firemodels/master
-  remotes/origin/HEAD -> origin/development
+  remotes/origin/HEAD -> origin/master
   remotes/origin/master
 ```
 If you do not see the output shown above -- most importantly the asterisk next to `master` -- then something went wrong in your repo setup; revisit [Git Notes Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
@@ -78,7 +78,7 @@ This is an important step because if and when you find a problem with the code o
 If all has gone well at this point you can check the status of your repo and see the following:
 ```
 $ git status -uno
-# On branch development
+# On branch master
 nothing to commit (use -u to show untracked files)
 ```
 Let's now move on to compiling the latest code.
@@ -91,10 +91,10 @@ $ cd Build
 $ ls
 ...
 ```
-If you are not doing development work you probably just want to compile the release target that works by default with `qfds.sh`.  That target is `mpi_intel_linux_64`.
+If you are not doing development work you probably just want to compile the release target that works by default with `qfds.sh`.  That target is `impi_intel_linux`.
 
 ```
-$ cd mpi_intel_linux_64
+$ cd impi_intel_linux
 ```
 Now do an `ls` of this directory.  The first time you enter into this directory you will only see this
 ```
@@ -111,7 +111,7 @@ Note the `./` before `make_fds.sh`.  This says you are running the script from t
 
 If you need to do any development or debug work, you will have to compile the debug (_db) or development (_dv) versions of the code.  CD up one level, `cd ..`, and back down into whichever target you want to compile.  I usually work with the (_dv) version because this version compiles reasonably fast and yet still runs reasonably fast.  If I am debugging pesky errors that I cannot find with fds_dv then I will resort to the _db version.  The process for compiling each of these versions is the same:
 ```
-$ cd mpi_intel_linux_64_dv
+$ cd impi_intel_linux_dv
 $ rm *.o *.mod
 $ ./make_fds.sh
 ...
@@ -122,22 +122,17 @@ $ fds_dv
 
  Fire Dynamics Simulator
 
- Current Date     : October  6, 2017  13:14:52
- Version          : FDS 6.5.3
- Revision         : FDS6.5.3-2910-gac8eed8-master
- Revision Date    : Thu Oct 5 15:41:24 2017 -0400
- Compiler         : Intel ifort 17.0.4
- Compilation Date : Oct 05, 2017  15:50:52
+ Current Date     : April 19, 2024  14:13:11
+ Revision         : FDS-6.9.1-55-g307c7a9-master
+ Revision Date    : Sun Apr 14 07:19:02 2024 -0400
+ Compiler         : Intel(R) Fortran Intel(R) 64 Compiler Classic for applications running on Intel(R) 64, Version 2021.7.1 Build 20221019_000000
+ Compilation Date : Apr 19, 2024 14:09:54
 
- MPI Enabled;    Number of MPI Processes:       1
- OpenMP Enabled; Number of OpenMP Threads:      4
 
  MPI version: 3.1
- MPI library version: Open MPI v3.0.0, package: Open MPI gforney@burn Distribution, ident: 3.0.0, repo rev: v3.0.0, Sep 12, 2017
+ MPI library version: Intel(R) MPI Library 2021.7 for Linux* OS
 
  Consult FDS Users Guide Chapter, Running FDS, for further instructions.
-
- Hit Enter to Escape...
 ```
 Notice here that the number of OpenMP threads is set to 4.  If you see a number here you did not explicitly set or if the number of threads is different than you expect, make sure your have the following line in either your `.bashrc` file:
 ```
