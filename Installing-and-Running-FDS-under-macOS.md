@@ -81,7 +81,7 @@ source /Applications/FDS/FDS6/bin/SMV6VARS.sh
 #  system_profiler SPHardwareDataType
 export OMP_NUM_THREADS=4
 
-# unlimit stack for OSX
+# unlimit stack for macOS
 ulimit -s 65532
 ```
 Add the above lines to one of your startup file, then log out and log back in so the changes will take effect.
