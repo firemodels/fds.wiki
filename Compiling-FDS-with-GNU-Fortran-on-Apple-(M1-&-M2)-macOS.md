@@ -135,11 +135,3 @@ $ mpirun -n 4 /Users/rmcdermo/GitHub/firemodels/fds/Build/ompi_gnu_osx/fds_ompi_
 STOP: FDS completed successfully (CHID: dancing_eddies_default)
 ```
 
-### Visualization with Smokeview
-
-Thanks to the Rosetta Stone technology in macOS, you can actually run the x86 compiled Smokeview on the Apple hardware.  I downloaded the latest Smokeviews from the website (both release and nightly bundle) and installed them on my system.  For me, the only hiccup was that I needed to use the `-1x` option when visualizing the case so the scene would display correctly with the Smokeview dialog.  I made this permanent by adding an alias in my startup script:
-```
-export SMV_bin="/Applications/SMV/SMV-6.8.0-1807-gba3b57c_osx/smvbin"
-alias smv="$SMV_bin/smokeview -1x"
-```
-
