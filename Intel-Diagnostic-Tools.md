@@ -1,10 +1,10 @@
 There are several packages that are part of the Intel oneAPI HPC Toolkit that analyze code performance and structure. Each is described briefly below. At NIST, we typically use the command-line (cl) version of each package to "collect" information during the FDS simulation, and then we use the graphical user interface (gui) to analyze the results.
 
-# Intel Inspector
+# Intel Inspector in a computing Cluster:
 
 [Intel Inspector](https://software.intel.com/content/www/us/en/develop/documentation/inspector-user-guide-linux/top.html) is a tool that can help detect improperly coded OpenMP directives.
 
-1. Compile FDS in debug mode with the following options `-shared-intel -check none -O0 -g`
+1. Compile FDS in debug mode with the following options `-shared-intel -check none -O0 -g`, to check for data races you can also use `-O1`.
 
 2. Add the string `inspxe-cl -collect ti2 -result-dir my_results --` just before the name of the executable in the `srun` command in the SLURM batch script. These commands invoke the command line (cl) version of Intel Inspector. The argument `ti2` is a particular level of detail. `my_results` is just a name given to the directory that is created within the current directory to hold the analysis information. You can call it anything you want. Note that the name of the cluster node that runs the case is appended to the directory name.
 
@@ -16,7 +16,18 @@ There are several packages that are part of the Intel oneAPI HPC Toolkit that an
    ```
    `inspxe-cl -report problems -r my_results`
    ```
+# Intel Inspector in a workstation (from the Graphical User Interface):
 
+1. Compile FDS in debug mode with the following options `-shared-intel -check none -O0 -g`, to check for data races you can also use `-O1`.
+
+2. Login to the directory where your case is and type inspxe-gui.
+
+3. Go to the File tab and select new project. Add in the pop up window the FDS executable with full path in the Application window, and your FDS input file name in Application parameters. In the User-defined environment variables select modify and add a variable OMP_NUM_THREADS with 2 or 4 as value. Select Ok.
+
+3. Go to the File tab and select new analysis. In the Analysis Type drop down menu select Threading Error Analysis. Move the analysis dial to Detect Deadlocks and Data Races. Click START.
+
+4. Once the case is run (might take a long time depending on the case and computer). Check on the results for data races detected. 
+ 
 
 # Intel Trace Collector and Analyzer
 
