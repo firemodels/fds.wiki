@@ -14,7 +14,7 @@ There are several packages that are part of the Intel oneAPI HPC Toolkit that an
 
 5. Assuming the GUI opens, look at the list of errors and where in the code the errors occur. Typically, errors occur where the same variable is "touched" by multiple OpenMP threads. If you do not have access to the GUI, analyze the results using command line form of Inspector, type:
    ```
-   `inspxe-cl -report problems -r my_results`
+   inspxe-cl -report problems -r my_results
    ```
 # Intel Inspector in a workstation (from the Graphical User Interface):
 
