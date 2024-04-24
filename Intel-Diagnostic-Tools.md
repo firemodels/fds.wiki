@@ -1,10 +1,10 @@
 There are several packages that are part of the Intel oneAPI HPC Toolkit that analyze code performance and structure. Each is described briefly below. At NIST, we typically use the command-line (cl) version of each package to "collect" information during the FDS simulation, and then we use the graphical user interface (gui) to analyze the results.
 
-# Intel Inspector in a computing Cluster:
+# Intel Inspector on a Linux Cluster:
 
 [Intel Inspector](https://software.intel.com/content/www/us/en/develop/documentation/inspector-user-guide-linux/top.html) is a tool that can help detect improperly coded OpenMP directives.
 
-1. Compile FDS in debug mode with the following options `-shared-intel -check none -O0 -g`, to check for data races you can also use `-O1`.
+1. Compile FDS in debug mode with the following options `-shared-intel -check none -O1 -g`.
 
 2. Add the string `inspxe-cl -collect ti2 -result-dir my_results --` just before the name of the executable in the `srun` command in the SLURM batch script. These commands invoke the command line (cl) version of Intel Inspector. The argument `ti2` is a particular level of detail. `my_results` is just a name given to the directory that is created within the current directory to hold the analysis information. You can call it anything you want. Note that the name of the cluster node that runs the case is appended to the directory name.
 
