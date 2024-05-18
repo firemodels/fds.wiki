@@ -2,4 +2,35 @@ The _Visualization Toolkit_ (VTK) establishes a data format which is designed fo
 
 # Data format
 
-The VTK framework uses separate files and pointers to organize the data. The pointer files are small and contain the information required by the visualization to identify which files have sections of data. This allows individual computing processes to identify which files are needed to fulfill a data request by the software without having to read the files containing the data. By convention, the pointer files (or parallel file formats) include the letter _p_ at the front of the extension (e.g., _pvtu_ indicates a parallel vtu file).
+The VTK framework uses separate files and pointers to organize the data. The pointer files are small and contain the information required by the visualization to identify which files have sections of data. This allows individual computing processes to identify which files are needed to fulfill a data request by the software without having to read the files containing the data. By convention, the pointer files (or parallel file formats) include the letter _p_ at the front of the extension (e.g., _pvtu_ indicates a parallel vtu file). An example _pvtu_ file for boundary data is shown below.
+
+`<?xml version="1.0"?>`<br />
+`<VTKFile type="PUnstructuredGrid" version="1.0" byte_order="LittleEndian">`<br />
+`  <PUnstructuredGrid GhostLevel="0">`<br />
+`    <PPoints>`<br />
+`      <PDataArray type="Float32" NumberOfComponents="3" NAME="POINTS"/>`<br />
+`    </PPoints>`<br />
+`    <PPointData>`<br />
+`      <PDataArray type="Float32" Name="water drops AMPUA" NumberOfComponents="1"/>`<br />
+`      <PDataArray type="Float32" Name="WALL TEMPERATURE" NumberOfComponents="1"/>`<br />
+`      <PDataArray type="Float32" Name="HRRPUA" NumberOfComponents="1"/>`<br />
+`    </PPointData>`<br />
+`    <PCellData>`<br />
+`    </PCellData>`<br />
+`    <Piece Source="storage_BNDF_1_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_2_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_3_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_4_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_5_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_6_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_7_0000000112.vtu"/>`<br />
+`    <Piece Source="storage_BNDF_8_0000000112.vtu"/>`<br />
+`  </PUnstructuredGrid>`<br />
+`</VTKFile>`<br />
+
+The example shows a parallel VTK file for boundary data. Each block contains a pointer to the type of data stored within the individual pieces linked at the bottom of the file. The data files contain three quantities "water drops AMPUA", "WALL TEMPERATURE", and "HRRPUA" stored at the nodes (indicated by the definition within the `<PPointData>` block) and no data stored at the cell-centers (indicated by the blank `<PCellData>` block). FDS outputs a separate piece for each mesh at each time step.
+
+The individual data files store the data output by FDS. For a detailed discussion of how the data is stored, see the [VTK File Formats](https://docs.vtk.org/en/latest/design_documents/VTKFileFormats.html).
+
+# Paraview State File
+
