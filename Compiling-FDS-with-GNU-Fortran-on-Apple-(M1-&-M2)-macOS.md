@@ -43,9 +43,10 @@ gcc version 13.2.0 (Homebrew GCC 13.2.0)
 
 To run finite-rate chemistry using the CVODE solver you need to install [Sundials](https://computing.llnl.gov/projects/sundials) from Lawrence Livermore National Laboratory.
 
-#### Step 1: Brew install LLVM.
+#### Step 1: Brew install LLVM and Cmake.
 ```
 $ brew install llvm
+$ brew install cmake
 ```
 
 #### Step 2: Download the [sundials-6.7.0.tar.gz](https://github.com/LLNL/sundials/releases/download/v6.7.0/sundials-6.7.0.tar.gz) file (currently this is the only version that is supported in FDS) and unzip it in a local directory in your user account, `<path-to-sundials>`.
