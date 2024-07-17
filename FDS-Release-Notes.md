@@ -1,3 +1,9 @@
+## Future Release
+
+### Bug Fixes
+
+* Fixed bug where a user specified RADCAL_ID was ignored
+
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
 
 ### Outputs
