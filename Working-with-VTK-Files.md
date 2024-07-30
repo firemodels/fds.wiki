@@ -67,11 +67,11 @@ Add the flag VTK_BINARY=F to the &MISC to change from binary to ASCII output in 
 
 See the [Paraview User's Guide](https://docs.paraview.org/en/latest/UsersGuide/index.html).
 
-## How do I do <processing operation> in Paraview? 
+## How do I do [processing operation] in Paraview? 
 
 See the [Paraview User's Guide](https://docs.paraview.org/en/latest/UsersGuide/index.html).
 
-## <Processing operation> crashed in Paraview, what can I do?
+## [Processing operation] crashed in Paraview, what can I do?
 
 The process flow for reporting issues with the VTK output are the following:
 * Verify that the VTK data output by FDS is valid. Swap to ASCII output for the files and verify the crash still occurs.
