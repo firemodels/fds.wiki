@@ -24,4 +24,35 @@ Note: You can use other "make" programs as well such as GNUMake and Ninja.
 ```
 
 
-* 
+* Go to BUILDDIR and execute following cmake command. The cmake.exe should be available through Visual Studio installation.
+```
+cd BUILDDIR
+
+cmake ..\  ^
+-G "MinGW Makefiles" ^
+-DCMAKE_INSTALL_PREFIX=”..\INSTDIR” ^
+-DEXAMPLES_INSTALL_PATH=”..\INSTDIR\examples”  ^
+-DBUILD_FORTRAN_MODULE_INTERFACE=ON ^
+-DCMAKE_C_COMPILER=icx ^
+-DCMAKE_Fortran_COMPILER=ifort ^
+-DEXAMPLES_ENABLE_C=OFF ^
+-DEXAMPLES_ENABLE_CXX=OFF ^
+-DEXAMPLES_ENABLE_F2003=OFF ^
+-DENABLE_OPENMP=ON  ^
+-DBUILD_SHARED_LIBS=OFF ^
+-DCMAKE_C_FLAGS_RELEASE="${CMAKE_C_FLAGS_RELEASE} /MT" ^
+-DCMAKE_C_FLAGS_DEBUG="${CMAKE_C_FLAGS_DEBUG} /MTd"
+```
+
+* Then run make and make install.
+
+```
+make
+make install
+```
+
+* Finally, you should able to see C:\
+
+
+
+
