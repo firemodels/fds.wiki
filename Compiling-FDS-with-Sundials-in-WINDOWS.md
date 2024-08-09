@@ -1,11 +1,27 @@
 ## Step 1: Install required softwares
-1. Install Visual Studio With “Desktop development with C++” component (https://visualstudio.microsoft.com/downloads/). 
-2. Install Intel base and HPC toolkit (https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html).
-3. Install Git and ensure its "bin" directory is included in the PATH environment variable. (https://git-scm.com/download/win)
-4. Install MinGW for Windows (https://mingw.en.softonic.com/). Select only "mingw32-base" package. Add its "bin" directory in the PATH environment variable.
-   MinGW provides the make utility with "mingw32-make.exe". Create an alias "make" which will execute the "mingw32-make.exe". For that create a file "make.bat" in the <MinGW Install Dir>\bin folder, and add the following lines:
+* Install Visual Studio With “Desktop development with C++” component (https://visualstudio.microsoft.com/downloads/). Visual Studio is actually not directly required for FDS and Sundial build, but it is  neccessary for installing intel base toolkit.
+* Install Intel base and HPC toolkit (https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html).
+* Install Git and ensure its "bin" directory is included in the PATH environment variable. (https://git-scm.com/download/win)
+* Install MinGW for Windows (https://mingw.en.softonic.com/). Select only "mingw32-base" package. Add its "bin" directory in the PATH environment variable.
+   MinGW provides the make utility with "mingw32-make.exe". Create an alias "make" which will execute the "mingw32-make.exe". For that create a file "make.bat" in the MinGW_Install_Dir\bin folder, and add the following lines:
 ```
 @echo off
 mingw32-make %*
 ```
-    Note: You can use other "make" utility programs as well such as GNUMake and Ninja. 
+
+
+Note: You can use other "make" programs as well such as GNUMake and Ninja. 
+
+## Step 2: Build Sundials
+* Download Sundials-6.7.0 (https://github.com/LLNL/sundials/releases/download/v6.7.0/sundials-6.7.0.tar.gz). Currently, FDS is interfaced with  Sundials-6.7.0 using Fortran.
+* Unzip the sundials-6.7.0.tar.gz to a folder (say C:\sundials-6.7.0)
+* Open "Intel oneAPI command prompt for Intel 64 for Visual Studio X". Here, X could be 2019, 2022 etc.
+* Go to  C:\sundials-6.7.0 and create two folders named "BUILDDIR" and "INSTDIR".
+```
+ cd C:\sundials-6.7.0
+ mkdir BUILDDIR
+ mkdir INSTDIR
+```
+
+
+* 
