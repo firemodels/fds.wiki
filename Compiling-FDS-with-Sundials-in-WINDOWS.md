@@ -68,7 +68,7 @@ cd fds\Build\impi_intel_win
 make_fds.bat
 ```
 
-* This will generate the fds_impi_intel_win.exe executable, which you can use to test any of the ignition_delay cases that utilize CVODE from Sundials, located in the fds\verification\Chemistry folder.
+* This will generate the fds_impi_intel_win.exe executable, which you can use to test any of the ignition_delay cases that utilize CVODE from Sundials, located in the fds\Verification\Chemistry folder.
 
 
 
