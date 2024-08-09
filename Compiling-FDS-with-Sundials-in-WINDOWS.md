@@ -53,7 +53,7 @@ make install
 * Add SUNDIALS_HOME=C:\sundials-6.7.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Sundials support.
 
 
-## Build FDS
+## Step 3: Build FDS
 
 * Launch the "Intel oneAPI command prompt for Intel 64 for Visual Studio X". 
 * Navigate to the directory where you want to download FDS (e.g., C:\firemodels\), and run the following git clone command. This will create a fds folder:
