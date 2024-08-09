@@ -51,7 +51,11 @@ make
 make install
 ```
 
-* Finally, you should able to see C:\
+* Finally, you should able to see C:\sundials-6.7.0\INSTDIR contains "fortran", "include" and "lib" folder.
+
+## Installing FDS
+
+
 
 
 
