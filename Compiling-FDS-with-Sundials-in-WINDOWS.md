@@ -54,7 +54,7 @@ make install
 * Finally, you should able to see C:\sundials-6.7.0\INSTDIR contains "fortran", "include" and "lib" folder.
 * Add SUNDIALS_HOME=C:\sundials-6.7.0\INSTDIR to your environment variable. If this variable is not declared, FDS will be built without Sundials.
 
-## Installing FDS
+## Build FDS
 
 * Open "Intel oneAPI command prompt for Intel 64 for Visual Studio X". Here, X could be 2019, 2022 etc.
 * Go to the folder where you want to download FDS (say C:\firemodels\), and execute the following "git clone" command. It will create a "fds" folder.
