@@ -52,11 +52,23 @@ make install
 ```
 
 * Finally, you should able to see C:\sundials-6.7.0\INSTDIR contains "fortran", "include" and "lib" folder.
+* Add SUNDIALS_HOME=C:\sundials-6.7.0\INSTDIR to your environment variable. If this variable is not declared, FDS will be built without Sundials.
 
 ## Installing FDS
 
+* Open "Intel oneAPI command prompt for Intel 64 for Visual Studio X". Here, X could be 2019, 2022 etc.
+* Go to the folder where you want to download FDS (say C:\firemodels\), and execute the following "git clone" command. It will create a "fds" folder.
+```
+cd C:\firemodels
+git clone https://github.com/firemodels/fds.git
+```
 
-
+* Then go to the appropriate "Windows" build target (say impi_intel_win) inside the "fds" folder and execute make_fds.bat script.
+```
+cd fds\Build\impi_intel_win
+make_fds.bat
+```
+It should generate fds_impi_intel_win.exe, which can be used to test any of the ignition_delay cases under fds\verification\Chemistry folder.
 
 
 
