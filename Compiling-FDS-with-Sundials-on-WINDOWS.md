@@ -11,12 +11,18 @@ mingw32-make %*
 Note: You can use other "make" programs as well such as GNUMake and Ninja. 
 
 ## Step 2: Build Sundials
-* Download Sundials-6.7.0 package from [this link](https://github.com/LLNL/sundials/releases/download/v6.7.0/sundials-6.7.0.tar.gz). Note: FDS currently interfaces with Sundials-6.7.0 using Fortran.
-* Extract the Package by unzipping the sundials-6.7.0.tar.gz file to a folder (e.g., C:\sundials-6.7.0).
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
-* Navigate to the Sundials directory and create two folders named BUILDDIR and INSTDIR:
+
+* Navigate to the folder where you want to install Sundials (say C:\Sundials), and run the following git clone command to get Sundials-6.7.0. It will create a "sundials" folder. Rename it to "sundials-6.7.0". Note: FDS currently interfaces with Sundials-6.7.0 using Fortran.
 ```
-cd C:\sundials-6.7.0
+git clone https://github.com/LLNL/sundials.git
+ren sundials sundials-6.7.0
+cd sundials-6.7.0
+git checkout v6.7.0
+```
+
+* Create two folders named BUILDDIR and INSTDIR under sundials-6.7.0:
+```
 mkdir BUILDDIR
 mkdir INSTDIR
 `````
@@ -51,6 +57,8 @@ make install
 
 * After installation, you should find the fortran, include, and lib directories in C:\sundials-6.7.0\INSTDIR.
 * Add SUNDIALS_HOME=C:\sundials-6.7.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Sundials support.
+
+Note that the "fds" code repository (described in the next Section) does have a "build_sundials.bat" script under\Utilities\Scripts folder that will autometically download and install Sundials-6.7.0 under C:\sundials_test folder. You can directly use that and set SUNDIALS_HOME=C:\sundials_test to your environment variable.
 
 
 ## Step 3: Build FDS
