@@ -58,7 +58,7 @@ make install
 * After installation, you should find the fortran, include, and lib directories in C:\sundials-6.7.0\INSTDIR.
 * Add SUNDIALS_HOME=C:\sundials-6.7.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Sundials support.
 
-Note that the "fds" code repository (described in the next Section) does have a "build_sundials.bat" script under\Utilities\Scripts folder that will autometically download and install Sundials-6.7.0 under C:\sundials_test folder. The script should directly set SUNDIALS_HOME=C:\sundials_test to your environment variable. If not, please set it yourself.
+Note that the "fds" code repository (described in the next Section) has a "build_sundials.bat" script under the Utilities\Scripts directory that will clone the sundials repo the build and install sundials under the C:\sundials-6.7.0 directory. This script will also set the SUNDIALS_HOME environment variable to C:\sundials-6.7.0 if the setx command is available on your computer.  If it is not, you will need to set this variable manually.
 
 
 ## Step 3: Build FDS
