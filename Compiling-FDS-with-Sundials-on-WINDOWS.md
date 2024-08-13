@@ -15,6 +15,7 @@ Note: You can use other "make" programs as well such as GNUMake and Ninja.
 
 * Navigate to the folder where you want to install Sundials (say C:\Sundials), and run the following git clone command to get Sundials-6.7.0. It will create a "sundials" folder. Rename it to "sundials-6.7.0". Note: FDS currently interfaces with Sundials-6.7.0 using Fortran.
 ```
+cd C:\Sundials
 git clone https://github.com/LLNL/sundials.git
 ren sundials sundials-6.7.0
 cd sundials-6.7.0
