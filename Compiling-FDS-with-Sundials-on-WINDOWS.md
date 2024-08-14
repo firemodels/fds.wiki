@@ -8,7 +8,7 @@ Create a file named make.bat in the MinGW_Install_Dir\bin folder and add the fol
 @echo off
 mingw32-make %*
 ```
-Note: You can use other "make" programs as well such as GNUMake and Ninja. 
+Note: You can use other "make" programs as well such as MinGW64, GNUMake and Ninja. 
 
 ## Step 2: Build Sundials
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
