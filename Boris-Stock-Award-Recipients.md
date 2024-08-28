@@ -23,6 +23,8 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2022      | mst-lyubimov          | [#10889](https://github.com/firemodels/fds/issues/10889) |
 | 2023      | KingCZE               | [#11430](https://github.com/firemodels/fds/issues/11430) |
 
+2024 nominees: Vojta-Salek (Issue [#13361](https://github.com/firemodels/fds/issues/13361)
+
 2023 nominees: KingCZE (Issue [#11430](https://github.com/firemodels/fds/issues/11430)), IFAB-AS (Issue [#11571](https://github.com/firemodels/fds/issues/11571))
 
 2022 nominees: Kristian (Issue [#10225](https://github.com/firemodels/fds/issues/10225)), Ruggero Poletto (Issue [#9974](https://github.com/firemodels/fds/issues/9974)), Eric Mueller (Issue [#10573](https://github.com/firemodels/fds/issues/10573)), KingCZE (Issue [#10590](https://github.com/firemodels/fds/issues/10590)), gmsafir (Issue [#10750](https://github.com/firemodels/fds/issues/10750)), Er9y714 (Issue [#10884](https://github.com/firemodels/fds/issues/10884)), mst-lyubimov (Issue [#10889](https://github.com/firemodels/fds/issues/10889))
