@@ -49,7 +49,7 @@ cmake ..\  ^
 -DCMAKE_C_FLAGS_DEBUG="${CMAKE_C_FLAGS_DEBUG} /MTd"
 
 ```
-* You may need to tell cmake your specific make program defining the variable CMAKE_MAKE_PROGRAM as follows (add this to the list of commands above):
+* You may need to tell cmake your specific make program defining the variable CMAKE_MAKE_PROGRAM as follows (add this to the list of commands above and replace make if needed by the name of your specific make program executable):
 
 ```
 -DCMAKE_MAKE_PROGRAM=make ^
