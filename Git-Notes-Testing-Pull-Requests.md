@@ -146,7 +146,7 @@ This will take a little longer to compile.  Notice that here we are compiling wi
 
 Step 2: Check queue status and launch cases.
 
-To check queue status do `qstat` at the terminal command line.  If the cluster looks reasonably open go ahead and launch cases.  CD into the Verification/scripts directory and type
+To check queue status do `squeue` at the terminal command line (assuming you are using SLURM for job scheduling).  If the cluster looks reasonably open go ahead and launch cases.  CD into the Verification/scripts directory and type
 
 ```
 $ cd Verification/scripts/
@@ -154,7 +154,7 @@ $ ./Run_FDS_Cases.sh # note: use -d option for debug version of the code, -m 10 
 ...
 ```
 
-Now do another `qstat` and you should see all the cases either in Q status or R status for "running".
+Now do another `squeue` and you should see all the cases either in Q status or R status for "running".
 
 Step 3: Check for errors and numerical instabilities.
 
