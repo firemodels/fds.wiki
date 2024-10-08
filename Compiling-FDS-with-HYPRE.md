@@ -6,3 +6,27 @@ The steps to include the [HYPRE](https://computing.llnl.gov/projects/hypre-scala
 ## Step 1: Clone the HYPRE repo
 
 The hypre repo can be obtained [here](https://github.com/hypre-space/hypre).  Clone (or first fort, then clone) this repo to your local system.
+
+## Step 2: Build and install hypre.
+
+Change directories to the `$HYPRE_repo/src/` directory and create a file called `confmake.sh`, then give this file executable permissions.
+```
+cd <hypre>/src/
+touch confmake.sh
+chmod +x confmake.sh
+```
+Edit this file with the following depending on your build:
+#### For Intel...
+Make sure you have OneAPI installed on your system (see ...).
+```
+./configure CC=mpiicx FC=mpiifort CFLAGS="-O3" FFLAGS="-O3" \
+            --prefix=/path/to/hypre/intel/install
+make install
+```
+#### For GNU...
+Make sure you have gcc and openmpi installed on your system.
+```
+./configure CC=mpicc FC=mpifort CFLAGS="-O3 -ffast-math" FFLAGS="-O3 -ffast-math" \
+            --prefix=/path/to/hypre/gnu/install
+make install
+```
