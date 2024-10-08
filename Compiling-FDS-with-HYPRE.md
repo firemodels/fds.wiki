@@ -7,7 +7,7 @@ The steps to include the [HYPRE](https://computing.llnl.gov/projects/hypre-scala
 
 The hypre repo can be obtained [here](https://github.com/hypre-space/hypre).  Clone (or first fort, then clone) this repo to your local system.
 
-## Step 2: Build and install hypre.
+## Step 2: Build and install hypre
 
 Change directories to the `$HYPRE_repo/src/` directory and create a file called `confmake.sh`, then give this file executable permissions.
 ```
@@ -39,4 +39,20 @@ Make the test cases and run.
 make test
 cd test/
 ./ij
+```
+If all goes well, you should have an installation of hypre in, for example, `/path/to/hypre/gnu/install`.
+
+## Step 3: Modify your startup script
+
+Add the following to your `~/.bashrc` (Linux).
+```
+#HYPRE:
+export HYPRE_HOME=/path/to/hypre/gnu/install
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HYPRE_HOME/lib
+```
+Then restart your terminal for the changes to take effect.
+
+With `$HYPRE_HOME` defined, the FDS makefile will link the hypre.  This then allows the 'ULMAT HYPRE' solver to be used as the pressure solver.  For example, in your input file you would do,
+```
+&PRES SOLVER='ULMAT HYPRE'/
 ```
