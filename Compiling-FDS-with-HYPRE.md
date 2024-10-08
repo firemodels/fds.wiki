@@ -30,3 +30,13 @@ Make sure you have gcc and openmpi installed on your system.
             --prefix=/path/to/hypre/gnu/install
 make install
 ```
+Next, run `confmake.sh`.
+```
+./confmake.sh
+```
+Make the test cases and run.
+```
+make test
+cd test/
+./ij
+```
