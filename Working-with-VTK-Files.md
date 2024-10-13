@@ -7,9 +7,27 @@ This section describes the process to compile FDS with HDF5 support with the Ubu
 * Install prerequisites 
 <br /> `sudo apt install zlib1g-dev cmake libhwloc-dev` <br />
 * Make sure openmpi is built with --enable-shared (default instructions in FDS compilation use --disable-shared) and --with-hwloc
-<br /> `./configure FC=gfortran-9 CC=gcc-9 --prefix=/shared/openmpi_64 --enable-mpirun-prefix-by-default -enable-mpi-fortran --enable-static --enable-shared --with-hwloc` <br />
-* Set CXXFLAGS to support shared libraries
-<br /> `export CXXFLAGS="$CXXFLAGS -fPIC"` <br />
+<br /> `./configure --prefix=/shared/openmpi_64 -enable-mpi-fortran` <br />
+* Download HDF5 library and extract to build directory
+<br /> `mkdir HDF5 && cd HDF5`<br />
+<br /> `wget https://github.com/HDFGroup/hdf5/releases/download/hdf5_1.14.4.3/hdf5-1.14.4-3.tar.gz` <br />
+<br /> `wget https://github.com/madler/zlib/releases/download/v1.3/zlib-1.3.tar.gz` <br />
+<br /> `wget https://github.com/zlib-ng/zlib-ng/archive/refs/tags/2.1.6.tar.gz` <br />
+<br /> `wget https://github.com/MathisRosenhauer/libaec/releases/download/v1.1.3/libaec-1.1.3.tar.gz` <br />
+<br /> `tar -zvxf hdf5-1.14.4-3.tar.gz` <br />
+* Copy build config files
+<br /> `cp hdf5-1.14.4-3/config/cmake/scripts/*.cmake .` <br />
+* Edit HDF5options.cmake to enable fortran (just uncomment/comment the relevant lines)
+* Build the HDF5 library with cmake
+<br /> `ctest -S HDF5config.cmake,BUILD_GENERATOR=Unix -C Release -VV -O hdf5.log` <br />
+* enter build directory 
+<br /> `cd build` <br />
+* install using shell script
+<br /> `./HDF5-1.14.4.3-Linux.sh` <br />
+* set HDF5_HOME directory in your .bashrc
+<br /> `export HDF5_HOME=<HDF5>/build/HDF5-1.14.4.3-Linux/HDF_Group/HDF5/1.14.4.3` <br />
+* build FDS with the ompi_gnu_linux or ompi_gnu_linux_db target. The build should include the -DWITH_HDF5 flag similar to 
+<br /> `mpifort -c -m64 -O2 -std=f2018 -frecursive -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS-6.9.1-1053-ga2ec224-vtkhdf\" -DGITDATE_PP=\""Sun Oct 13 17:33:39 2024 -0400\"" -DBUILDDATE_PP=\""Oct 13, 2024  18:09:24\""     -DWITH_HDF5 -I"/home/jhodges/HDF5/build/HDF5-1.14.4.3-Linux/HDF_Group/HDF5/1.14.4.3/mod/static" -L"/home/jhodges/HDF5/build/HDF5-1.14.4.3-Linux/HDF_Group/HDF5/1.14.4.3/lib" -lhdf5_fortran ../../Source/prec.f90` <br />
 
 # Quick-start
 
