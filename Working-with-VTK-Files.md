@@ -15,19 +15,21 @@ This section describes the process to compile FDS with HDF5 support with the Ubu
 <br /> `wget https://github.com/zlib-ng/zlib-ng/archive/refs/tags/2.1.6.tar.gz` <br />
 <br /> `wget https://github.com/MathisRosenhauer/libaec/releases/download/v1.1.3/libaec-1.1.3.tar.gz` <br />
 <br /> `tar -zvxf hdf5-1.14.4-3.tar.gz` <br />
-* Copy build config files
-<br /> `cp hdf5-1.14.4-3/config/cmake/scripts/*.cmake .` <br />
-* Edit HDF5options.cmake to enable fortran (just uncomment/comment the relevant lines)
-* Build the HDF5 library with cmake
-<br /> `ctest -S HDF5config.cmake,BUILD_GENERATOR=Unix -C Release -VV -O hdf5.log` <br />
-* enter build directory 
-<br /> `cd build` <br />
-* install using shell script
-<br /> `./HDF5-1.14.4.3-Linux.sh` <br />
+* Navigate to build directory
+<br /> `mkdir hdf5-1.14.4-3/build && cd hdf5-1.14.4-3/build` <br />
+* Configure the HDF5 library with autotools
+<br /> `../configure  --enable-fortran --enable-parallel CXX="$(which mpiicpc) -cc=$(which icpx)" CC="$(which mpiicc) -cc=$(which icx)" FC="$(which mpiifort) -fc=$(which ifort)" LDFLAGS="-L/opt/intel/oneapi/mpi/2021.11/lib -L/opt/intel/oneapi/mpi/2021.11/lib/release/" --prefix=/path/to/install/directory` <br />
+* Build the library
+<br /> `make -j 8` <br />
+* install library
+<br /> `make install` <br />
 * set HDF5_HOME directory in your .bashrc
-<br /> `export HDF5_HOME=<HDF5>/build/HDF5-1.14.4.3-Linux/HDF_Group/HDF5/1.14.4.3` <br />
-* build FDS with the ompi_gnu_linux or ompi_gnu_linux_db target. The build should include the -DWITH_HDF5 flag similar to 
-<br /> `mpifort -c -m64 -O2 -std=f2018 -frecursive -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS-6.9.1-1053-ga2ec224-vtkhdf\" -DGITDATE_PP=\""Sun Oct 13 17:33:39 2024 -0400\"" -DBUILDDATE_PP=\""Oct 13, 2024  18:09:24\""     -DWITH_HDF5 -I"/home/jhodges/HDF5/build/HDF5-1.14.4.3-Linux/HDF_Group/HDF5/1.14.4.3/mod/static" -L"/home/jhodges/HDF5/build/HDF5-1.14.4.3-Linux/HDF_Group/HDF5/1.14.4.3/lib" -lhdf5_fortran ../../Source/prec.f90` <br />
+<br /> `export HDF5_HOME=/path/to/install/directory` <br />
+* add runtime library directory to LD_LIBRARY_PATH in your .bashrc
+<br /> `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HDF5_HOME/lib` <br />
+* build FDS with supported target (impi_intel_linux*, ompi_gnu_linux*) target. The build should include the -DWITH_HDF5 flag similar to 
+<br /> `mpiifort -c -m64 -fc=ifort -O2 -ipo -no-wrap-margin -fpp -DGITHASH_PP=\"FDS-6.9.1-1053-ga2ec224-vtkhdf\" -DGITDATE_PP=\""Sun Oct 13 17:33:39 2024 -0400\"" -DBUILDDATE_PP=\""Oct 14, 2024  11:56:22\"" -DWITH_MKL -I"/data/opt/intel/oneapi/mkl/2024.0/include"  -DWITH_HDF5 -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/mod/static" -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/include" -L"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/lib" -lhdf5_fortran -DUSE_IFPORT  -diag-disable=10448 ../../Source/vtkf.f90
+` <br />
 
 # Quick-start
 
