@@ -17,7 +17,7 @@ chmod +x confmake.sh
 ```
 Edit this file with the following depending on your build:
 #### For Intel...
-Make sure you have OneAPI installed on your system (see ...).
+Make sure you have OneAPI installed on your system (see [Compiling FDS with Intel oneAPI](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-Intel-oneAPI)).
 ```
 ./configure CC=mpiicx FC=mpiifort CFLAGS="-O3 -fno-unsafe-math-optimizations -fp-model=precise" FFLAGS="-O3 -fno-unsafe-math-optimizations -fp-model=precise" \
             --prefix=/path/to/hypre/intel/install
