@@ -4,10 +4,10 @@ The _Visualization Toolkit_ (VTK) establishes a data format which is designed fo
 
 This section describes the process to compile FDS with HDF5 support with the Ubuntu linux distribution.
 
+## Intel compilers (impi_intel_linux*)
+
 * Install prerequisites 
 <br /> `sudo apt install zlib1g-dev cmake libhwloc-dev` <br />
-* Make sure openmpi is built with --enable-shared (default instructions in FDS compilation use --disable-shared) and --with-hwloc
-<br /> `./configure --prefix=/shared/openmpi_64 -enable-mpi-fortran` <br />
 * Download HDF5 library and extract to build directory
 <br /> `mkdir HDF5 && cd HDF5`<br />
 <br /> `wget https://github.com/HDFGroup/hdf5/releases/download/hdf5_1.14.4.3/hdf5-1.14.4-3.tar.gz` <br />
@@ -27,9 +27,38 @@ This section describes the process to compile FDS with HDF5 support with the Ubu
 <br /> `export HDF5_HOME=/path/to/install/directory` <br />
 * add runtime library directory to LD_LIBRARY_PATH in your .bashrc
 <br /> `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HDF5_HOME/lib` <br />
-* build FDS with supported target (impi_intel_linux*, ompi_gnu_linux*) target. The build should include the -DWITH_HDF5 flag similar to 
+* build FDS with supported target (impi_intel_linux*) target. The build should include the -DWITH_HDF5 flag similar to 
 <br /> `mpiifort -c -m64 -fc=ifort -O2 -ipo -no-wrap-margin -fpp -DGITHASH_PP=\"FDS-6.9.1-1053-ga2ec224-vtkhdf\" -DGITDATE_PP=\""Sun Oct 13 17:33:39 2024 -0400\"" -DBUILDDATE_PP=\""Oct 14, 2024  11:56:22\"" -DWITH_MKL -I"/data/opt/intel/oneapi/mkl/2024.0/include"  -DWITH_HDF5 -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/mod/static" -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/include" -L"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/lib" -lhdf5_fortran -DUSE_IFPORT  -diag-disable=10448 ../../Source/vtkf.f90
 ` <br />
+
+
+## Openmpi compilers (ompi_gnu_linux*)
+
+* Install prerequisites 
+<br /> `sudo apt install zlib1g-dev cmake libhwloc-dev` <br />
+* Download HDF5 library and extract to build directory
+<br /> `mkdir HDF5 && cd HDF5`<br />
+<br /> `wget https://github.com/HDFGroup/hdf5/releases/download/hdf5_1.14.4.3/hdf5-1.14.4-3.tar.gz` <br />
+<br /> `wget https://github.com/madler/zlib/releases/download/v1.3/zlib-1.3.tar.gz` <br />
+<br /> `wget https://github.com/zlib-ng/zlib-ng/archive/refs/tags/2.1.6.tar.gz` <br />
+<br /> `wget https://github.com/MathisRosenhauer/libaec/releases/download/v1.1.3/libaec-1.1.3.tar.gz` <br />
+<br /> `tar -zvxf hdf5-1.14.4-3.tar.gz` <br />
+* Navigate to build directory
+<br /> `mkdir hdf5-1.14.4-3/build && cd hdf5-1.14.4-3/build` <br />
+* Configure the HDF5 library with autotools
+<br /> `../configure  --enable-fortran --enable-parallel CXX="$(which mpicxx)" CC="$(which mpicc)" FC="$(which mpifort)" LDFLAGS="-L$OMPI_HOME/lib" --prefix=/path/to/install/directory` <br />
+* Build the library
+<br /> `make -j 8` <br />
+* install library
+<br /> `make install` <br />
+* set HDF5_HOME directory in your .bashrc
+<br /> `export HDF5_HOME=/path/to/install/directory` <br />
+* add runtime library directory to LD_LIBRARY_PATH in your .bashrc
+<br /> `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HDF5_HOME/lib` <br />
+* build FDS with supported target (ompi_gnu_linux*) target. The build should include the -DWITH_HDF5 flag similar to 
+<br /> `mpiifort -c -m64 -fc=ifort -O2 -ipo -no-wrap-margin -fpp -DGITHASH_PP=\"FDS-6.9.1-1053-ga2ec224-vtkhdf\" -DGITDATE_PP=\""Sun Oct 13 17:33:39 2024 -0400\"" -DBUILDDATE_PP=\""Oct 14, 2024  11:56:22\"" -DWITH_MKL -I"/data/opt/intel/oneapi/mkl/2024.0/include"  -DWITH_HDF5 -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/mod/static" -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/include" -L"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/lib" -lhdf5_fortran -DUSE_IFPORT  -diag-disable=10448 ../../Source/vtkf.f90
+` <br />
+
 
 # Quick-start
 
