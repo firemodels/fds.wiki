@@ -19,14 +19,14 @@ Edit this file with the following depending on your build:
 #### For Intel...
 Make sure you have OneAPI installed on your system (see ...).
 ```
-./configure CC=mpiicx FC=mpiifort CFLAGS="-O3" FFLAGS="-O3" \
+./configure CC=mpiicx FC=mpiifort CFLAGS="-O3 -fno-unsafe-math-optimizations -fp-model=precise" FFLAGS="-O3 -fno-unsafe-math-optimizations -fp-model=precise" \
             --prefix=/path/to/hypre/intel/install
 make install
 ```
 #### For GNU...
 Make sure you have gcc and openmpi installed on your system.
 ```
-./configure CC=mpicc FC=mpifort CFLAGS="-O3 -ffast-math" FFLAGS="-O3 -ffast-math" \
+./configure CC=mpicc FC=mpifort CFLAGS="-O3" FFLAGS="-O3" \
             --prefix=/path/to/hypre/gnu/install
 make install
 ```
@@ -44,7 +44,7 @@ If all goes well, you should have an installation of hypre in, for example, `/pa
 
 ## Step 3: Modify your startup script
 
-Add the following to your `~/.bashrc` (Linux).
+Add the following to your `~/.bashrc` (Linux).  This example uses the GNU build, modify as needed for Intel.
 ```
 #HYPRE:
 export HYPRE_HOME=/path/to/hypre/gnu/install
