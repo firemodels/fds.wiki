@@ -56,7 +56,7 @@ This section describes the process to compile FDS with HDF5 support with the Ubu
 * add runtime library directory to LD_LIBRARY_PATH in your .bashrc
 <br /> `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HDF5_HOME/lib` <br />
 * build FDS with supported target (ompi_gnu_linux*) target. The build should include the -DWITH_HDF5 flag similar to 
-<br /> `mpiifort -c -m64 -fc=ifort -O2 -ipo -no-wrap-margin -fpp -DGITHASH_PP=\"FDS-6.9.1-1053-ga2ec224-vtkhdf\" -DGITDATE_PP=\""Sun Oct 13 17:33:39 2024 -0400\"" -DBUILDDATE_PP=\""Oct 14, 2024  11:56:22\"" -DWITH_MKL -I"/data/opt/intel/oneapi/mkl/2024.0/include"  -DWITH_HDF5 -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/mod/static" -I"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/include" -L"/raid/jhodges/HDF5/hdf5-1.14.4-3/build/install/lib" -lhdf5_fortran -DUSE_IFPORT  -diag-disable=10448 ../../Source/vtkf.f90
+<br /> `mpifort -c -m64 -O2 -std=f2018 -frecursive -ffpe-summary=none -fall-intrinsics -cpp -DGITHASH_PP=\"FDS-6.9.1-1132-g766c7f6-vtkhdf\" -DGITDATE_PP=\""Wed Oct 16 20:09:09 2024 -0400\"" -DBUILDDATE_PP=\""Oct 17, 2024  11:10:52\""     -DWITH_HDF5 -I"/raid/jhodges/HDF5_ompi/hdf5-1.14.4-3/build/hdf5/mod/static" -I"/raid/jhodges/HDF5_ompi/hdf5-1.14.4-3/build/hdf5/include" -L"/raid/jhodges/HDF5_ompi/hdf5-1.14.4-3/build/hdf5/lib" -lhdf5_fortran ../../Source/vtkf.f90
 ` <br />
 
 
