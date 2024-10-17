@@ -9,7 +9,7 @@ The hypre repo can be obtained [here](https://github.com/hypre-space/hypre).  Cl
 
 ## Step 2: Build and install hypre
 
-Change directories to the `$HYPRE_repo/src/` directory and create a file called `confmake.sh`, then give this file executable permissions.
+Change directories to the `$HYPRE_repo/src/` directory and create a file called `confmake.sh`, then give this file executable permissions.  Note: If you have built hypre previously, it is a good idea to `make clean` before rerunning your `confmake.sh`.
 ```
 cd <hypre>/src/
 touch confmake.sh
@@ -30,8 +30,9 @@ Make sure you have [gcc](https://gcc.gnu.org/) and [openmpi](https://github.com/
             --prefix=/path/to/hypre/gnu/install
 make install
 ```
-Next, run `confmake.sh`.
+Next, run `make clean` and then `confmake.sh`.
 ```
+make clean
 ./confmake.sh
 ```
 Make the test cases and run.
