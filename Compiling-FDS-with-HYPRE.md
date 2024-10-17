@@ -24,7 +24,7 @@ Make sure you have OneAPI installed on your system (see [Compiling FDS with Inte
 make install
 ```
 #### For GNU...
-Make sure you have gcc and [openmpi](https://github.com/firemodels/fds/wiki/Installing-Open-MPI-on-a-Linux-Cluster) installed on your system.
+Make sure you have [gcc](https://gcc.gnu.org/) and [openmpi](https://github.com/firemodels/fds/wiki/Installing-Open-MPI-on-a-Linux-Cluster) installed on your system.
 ```
 ./configure CC=mpicc FC=mpifort CFLAGS="-O3" FFLAGS="-O3" \
             --prefix=/path/to/hypre/gnu/install
