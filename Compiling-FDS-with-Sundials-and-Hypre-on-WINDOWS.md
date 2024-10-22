@@ -2,15 +2,20 @@
 * Download and install Visual Studio with "Desktop Development with C++" Component from [here](https://visualstudio.microsoft.com/downloads/). Note that  Visual Studio itself is not directly required for building FDS and Sundials, but it is necessary for installing the Intel Base Toolkit.
 * Download and install the Intel Base and HPC Toolkit from [this link](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html).
 * Download and install Git from [here](https://git-scm.com/download/win) and ensure that its "bin" directory is included in the PATH environment variable.
-* Download and install MinGW for Windows from [here](https://mingw.en.softonic.com/), selecting only the "mingw32-base" package. Add the "bin" directory of MinGW to the PATH environment variable. MinGW provides the mingw32-make.exe utility. To make it easier to use, create an alias "make" that executes mingw32-make.exe:
+* Download and install MinGW for Windows from [here](https://mingw.en.softonic.com/), selecting only the "mingw32-base" package. MinGW provides the mingw32-make.exe utility. To make it easier to use, create an alias "make" that executes mingw32-make.exe:
 Create a file named make.bat in the MinGW_Install_Dir\bin folder and add the following lines:
 ```
 @echo off
 mingw32-make %*
 ```
+* Add the "bin" directory of MinGW to the PATH environment variable.
+```
+Set PATH=%PATH%;<path to MinGW_Install_Dir\bin>
+```
 Note: You can use other "make" programs as well such as MinGW64, GNUMake and Ninja. 
 
-## Step 2: Build Sundials
+## Step 2: Build Sundials (Optional)
+* Note: Building Sundials for FDS is optional. However, without Sundials, the CVODE ODE solver functionality in FDS will be unavailable.  
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
 
 * Navigate to the folder where you want to install Sundials (say C:\Sundials), and run the following git clone command to get Sundials-6.7.0. It will create a "sundials" folder. Rename it to "sundials-6.7.0". Note: FDS currently interfaces with Sundials-6.7.0 using Fortran.
@@ -68,7 +73,10 @@ make install
 **Alternatively,** the "fds" code repository (described in the next Section) has a "build_sundials.bat" script under the Utilities\Scripts directory that will clone the sundials repo then build and install sundials under the directory C:\sundials-6.7.0 . This script will also set the SUNDIALS_HOME environment variable to C:\sundials-6.7.0 if the setx command is available on your computer.  If it is not, you will need to set this variable manually.
 
 
-## Step 3: Build FDS
+## Step 3: Build Hypre(Optional)
+
+
+## Step 4: Build FDS
 
 * Launch the "Intel oneAPI command prompt for Intel 64 for Visual Studio X". 
 * Navigate to the directory where you want to download FDS (e.g., C:\firemodels\), and run the following git clone command. This will create a fds folder:
