@@ -74,7 +74,39 @@ make install
 
 
 ## Step 3: Build Hypre(Optional)
+* Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
 
+* Navigate to the folder where you want to install Hypre (say C:\Hypre), and run the following git clone command to get Hypre-2.31.0. It will create a "hypre" folder. Rename it to "hypre-2.31.0". 
+```
+cd C:\Hypre
+git clone https://github.com/hypre-space/hypre.git
+ren hypre hypre-2.31.0
+cd hypre-2.31.0
+git checkout v2.31.0
+```
+
+* Create a INSTDIR folder under hypre-2.31.0.
+```
+mkdir INSTDIR
+```
+* Modify the src\config\HYPRE_config.h.cmake.in under hypre-2.31.0 as follows. Without this Fortran to C interface function name will not be matched.
+```
+#define HYPRE_FMANGLE 4
+```
+* Execute cmake from cmbuild folder as follows. This will create include and lib directory under hypre-2.31.0\INSTDIR folder.
+```
+cd cmbuild
+
+cmake ..\  ^
+-G "MinGW Makefiles" ^
+-DCMAKE_INSTALL_PREFIX="..\..\INSTDIR" ^
+-DCMAKE_C_COMPILER=icx ^
+-DCMAKE_C_FLAGS="/DWIN32 -O3 /fp:precise" ^
+-DCMAKE_MSVC_RUNTIME_LIBRARY="MultiThreaded"
+
+make install
+```
+* Add HYPRE_HOME=C:\Hypre\hypre-2.31.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Hypre support.
 
 ## Step 4: Build FDS
 
