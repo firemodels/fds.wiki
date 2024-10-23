@@ -73,7 +73,7 @@ make install
 **Alternatively,** the "fds" code repository (described in the next Section) has a "build_sundials.bat" script under the Utilities\Scripts directory that will clone the sundials repo then build and install sundials under the directory C:\sundials-6.7.0 . This script will also set the SUNDIALS_HOME environment variable to C:\sundials-6.7.0 if the setx command is available on your computer.  If it is not, you will need to set this variable manually.
 
 
-## Step 3: Build Hypre(Optional)
+## Step 3: Build Hypre (Optional)
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
 
 * Navigate to the folder where you want to install Hypre (say C:\Hypre), and run the following git clone command to get Hypre-2.31.0. It will create a "hypre" folder. Rename it to "hypre-2.31.0". 
