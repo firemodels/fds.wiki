@@ -18,9 +18,9 @@ Note: You can use other "make" programs as well such as MinGW64, GNUMake and Nin
 * Note: Building Sundials for FDS is optional. However, without Sundials, the CVODE ODE solver functionality in FDS will be unavailable.  
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
 
-* Navigate to the folder where you want to install Sundials (say C:\Sundials), and run the following git clone command to get Sundials-6.7.0. It will create a "sundials" folder. Rename it to "sundials-6.7.0". Note: FDS currently interfaces with Sundials-6.7.0 using Fortran.
+* Navigate to the folder where you want to install Sundials (<path_to_your_space>\Sundials), and run the following git clone command to get Sundials-6.7.0. It will create a "sundials" folder. Rename it to "sundials-6.7.0". Note: FDS currently interfaces with Sundials-6.7.0 using Fortran.
 ```
-cd C:\Sundials
+cd <path_to_your_space>\Sundials
 git clone https://github.com/LLNL/sundials.git
 ren sundials sundials-6.7.0
 cd sundials-6.7.0
@@ -67,18 +67,18 @@ make
 make install
 ```
 
-* After installation, you should find the fortran, include, and lib directories in C:\Sundials\sundials-6.7.0\INSTDIR.
-* Add SUNDIALS_HOME=C:\Sundials\sundials-6.7.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Sundials support.
+* After installation, you should find the fortran, include, and lib directories in <path_to_your_space>\Sundials\sundials-6.7.0\INSTDIR.
+* Add SUNDIALS_HOME=<path_to_your_space>\Sundials\sundials-6.7.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Sundials support.
 
-**Alternatively,** the "fds" code repository (described in the next Section) has a "build_sundials.bat" script under the Utilities\Scripts directory that will clone the sundials repo then build and install sundials under the directory C:\sundials-6.7.0 . This script will also set the SUNDIALS_HOME environment variable to C:\sundials-6.7.0 if the setx command is available on your computer.  If it is not, you will need to set this variable manually.
+**Alternatively,** the "fds" code repository (described in the next Section) has a "build_sundials.bat" script under the Utilities\Scripts directory that will clone the sundials repo then build and install sundials under the directory C:\sundials-6.7.0. This script will also set the SUNDIALS_HOME environment variable to C:\sundials-6.7.0 if the setx command is available on your computer.  If it is not, you will need to set this variable manually. You can modify the script to install sundials to a location in your space (instead of C:\sundials-6.7.0)
 
 
 ## Step 3: Build Hypre (Optional)
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
 
-* Navigate to the folder where you want to install Hypre (say C:\Hypre), and run the following git clone command to get Hypre-2.31.0. It will create a "hypre" folder. Rename it to "hypre-2.31.0". 
+* Navigate to the folder where you want to install Hypre (say <path_to_your_space>\Hypre), and run the following git clone command to get Hypre-2.31.0. It will create a "hypre" folder. Rename it to "hypre-2.31.0". 
 ```
-cd C:\Hypre
+cd <path_to_your_space>\Hypre
 git clone https://github.com/hypre-space/hypre.git
 ren hypre hypre-2.31.0
 cd hypre-2.31.0
@@ -106,14 +106,14 @@ cmake ..\  ^
 
 make install
 ```
-* Add HYPRE_HOME=C:\Hypre\hypre-2.31.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Hypre support.
+* Add HYPRE_HOME=<path_to_your_space>\Hypre\hypre-2.31.0\INSTDIR to your environment variables. If this variable is not set, FDS will be built without Hypre support.
 
 ## Step 4: Build FDS
 
 * Launch the "Intel oneAPI command prompt for Intel 64 for Visual Studio X". 
-* Navigate to the directory where you want to download FDS (e.g., C:\firemodels\), and run the following git clone command. This will create a fds folder:
+* Navigate to the directory where you want to download FDS (e.g., <path_to_your_space>\firemodels\), and run the following git clone command. This will create a fds folder:
 ```
-cd C:\firemodels
+cd <path_to_your_space>\firemodels
 git clone https://github.com/firemodels/fds.git
 ```
 
