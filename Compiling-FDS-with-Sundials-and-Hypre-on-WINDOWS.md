@@ -93,9 +93,9 @@ mkdir INSTDIR
 ```
 #define HYPRE_FMANGLE 4
 ```
-* Execute cmake from cmbuild folder as follows. This will create include and lib directory under hypre-2.31.0\INSTDIR folder.
+* Execute cmake from src\cmbuild folder as follows. This will create include and lib directory under hypre-2.31.0\INSTDIR folder.
 ```
-cd cmbuild
+cd src\cmbuild
 
 cmake ..\  ^
 -G "MinGW Makefiles" ^
