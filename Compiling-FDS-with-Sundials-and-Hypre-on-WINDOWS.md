@@ -149,7 +149,7 @@ git clone https://github.com/firemodels/fds.git
 
 * Navigate to the appropriate "Windows" build target directory (e.g., impi_intel_win) inside the fds\Build folder, and execute the make_fds.bat script 
 ```
-cd <firemodels>fds\Build\impi_intel_win
+cd <firemodels>\fds\Build\impi_intel_win
 make_fds.bat
 ```
 
