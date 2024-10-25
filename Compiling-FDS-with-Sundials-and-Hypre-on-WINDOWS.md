@@ -1,4 +1,4 @@
-Table of contents 
+## Table of contents 
  1. [Step 1: Install required softwares](#step-1-install-required-softwares)
  2. [Step 2: Build Sundials (Optional)](#step-2-build-sundials-optional)
  3. [Step 3: Build Hypre (Optional)](#step-3-build-hypre-optional)
