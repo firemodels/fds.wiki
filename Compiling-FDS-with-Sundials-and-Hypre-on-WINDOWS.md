@@ -27,9 +27,9 @@ cd <path_to_your_workspace>
 mkdir firemodels
 ```
 
-* (**Important**) Create a folder named libs under firemodels folder. 
+* (**Important**) Create a folder named libs under &lt;firemodels&gt; folder. 
 ```
-cd firemodels
+cd <firemodels>
 mkdir libs
 ```
 
