@@ -1,11 +1,11 @@
 ## Table of contents 
- 1. [Step 1: Install required softwares](#step-1-install-required-softwares)
+ 1. [Step 1: Install Required Softwares](#step-1-install-required-softwares)
  2. [Step 2: Build Sundials (Optional)](#step-2-build-sundials-optional)
  3. [Step 3: Build Hypre (Optional)](#step-3-build-hypre-optional)
  4. [Step 4: Build FDS](#step-4-build-fds)
 
 
-## Step 1: Install required softwares
+## Step 1: Install Required Softwares
 * Download and install Visual Studio with "Desktop Development with C++" Component from [here](https://visualstudio.microsoft.com/downloads/). Note that  Visual Studio itself is not directly required for building FDS and Sundials, but it is necessary for installing the Intel Base Toolkit.
 * Download and install the Intel Base and HPC Toolkit from [this link](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html).
 * Download and install Git from [here](https://git-scm.com/download/win) and ensure that its "bin" directory is included in the PATH environment variable.
