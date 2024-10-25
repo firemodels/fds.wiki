@@ -17,7 +17,7 @@ mingw32-make %*
 ```
 * Add the "bin" directory of MinGW to the PATH environment variable.
 ```
-Set PATH=%PATH%;<path to MinGW_Install_Dir\bin>
+Set PATH=%PATH%;<path to MinGW_Install_Dir>\bin
 ```
 Note: You can use other "make" programs as well such as MinGW64, GNUMake and Ninja. 
 
