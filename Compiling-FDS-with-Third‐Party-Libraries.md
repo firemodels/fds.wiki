@@ -6,12 +6,12 @@ Pick a local directory where you will clone `fds`, `hypre`, and `sundials`.  Opt
 ```
 export FIREMODELS=~/firemodels
 ```
-Next, clone the repos.  I use the forks of each repo, but this is not necessary for Hypre and Sundials.
+Next, clone the repos.  Here I am using the central repos for each code, but you may use your fork if you wish.
 ```
 cd $FIREMODELS
-git clone git@github.com:rmcdermo/fds.git
-git clone git@github.com:rmcdermo/hypre.git
-git clone git@github.com:rmcdermo/sundials.git
+git clone git@github.com:firemodels/fds.git
+git clone git@github.com:hypre-space/hypre.git
+git clone git@github.com:LLNL/sundials.git
 ```
 
 ## Step 2. Build
