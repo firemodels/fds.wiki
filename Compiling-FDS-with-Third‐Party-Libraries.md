@@ -1,6 +1,6 @@
 As FDS moves into the realm of high-performance computing, we are more and more jumping onto new systems and need to build the code from scratch and link to the requisite libraries: MPI, Hypre, and Sundials.  This wiki outlines our new approach to managing the Hypre and Sundials build and linking process.  MPI libraries are typically handled by the local system administrator and loaded via modules.  See the documentation for your system.
 
-## Step 1. Clone the repositories
+## Step 1. Clone
 
 Pick a local directory where you will clone `fds`, `hypre`, and `sundials`.  Optionally, you can name this directory `$FIREMODELS` in your startup script (e.g., `~/.bashrc`).
 ```
