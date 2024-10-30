@@ -20,7 +20,7 @@ Here we will use the Intel MPI Linux target as an example, but all the other tar
 cd fds/Build/impi_intel_linux
 ./make_fds.sh
 ```
-Go get a coffee.  In five or ten minutes you should be done.
+Go get a coffee.  In five or ten minutes you should be done.  Note that the next time you compile FDS only it will be much faster to build since you will already have the libraries compiled.
 
 ## What just happened?
 
