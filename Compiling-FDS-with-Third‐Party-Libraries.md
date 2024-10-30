@@ -26,7 +26,7 @@ Go get a coffee.  In five or ten minutes you should be done.
 
 The FDS Makefile looks for `$HYPRE_HOME` and `$SUNDIALS_HOME` path variables.  If those were already set to an external shared library, then there is no need to clone and build the libraries.  However, even if the libraries exist on your system, they may be old versions and you may want to rebuild them yourself.
 
-The FDS `make_fds.sh` script first looks to see if the libraries exist in `$FIREMODELS/libs`.  If a library exists, then the make script assumes you do not need to rebuild it unless you explicitly say so (more on this later).  If the library does not exist, then the make script looks for the repository and if it finds it it builds and installs the library into `libs`.  If the libraries are rebuilt then the make scripts set (or redefine) `$HYPRE_HOME` and `$SUNDIALS_HOME` accordingly to point to `$FIREMODELS/libs`.
+The FDS `make_fds.sh` script first looks to see if the libraries exist in `$FIREMODELS/libs`.  If a library exists, then the make script assumes you do not need to rebuild it unless you explicitly say so (more on this later).  If the library does not exist, then the make script looks for the repository and if it finds it it builds and installs the library into `libs`.  If the libraries are rebuilt then the make scripts set (or redefine) `$HYPRE_HOME` and `$SUNDIALS_HOME` accordingly to point to the versions of the libraries in `$FIREMODELS/libs`.
 
 Usually, the first time you run the `make_fds.sh` script you will be building both Hypre and Sundials and then FDS.  The next time you run `make_fds.sh` the libs will be found and you skip straight to rebuilding FDS.
 
