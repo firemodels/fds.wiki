@@ -37,4 +37,4 @@ If, for whatever reason, you want to rebuild the libraries, just add the flag `-
 
 ## Library Versions
 
-FDS requires certain versions of the libraries for compatibility.  For example, the Sundials interface changed at `v7.0.0` so FDS requires `v6.7.0`.  The make scripts explicitly do a `git checkout v6.7.0` to make sure the right version is compiled.  Similarly for Hypre we checkout `v2.32.0`.
+FDS requires certain versions of the libraries for compatibility.  For example, the Sundials interface changed at `v7.0.0` so FDS requires `v6.7.0`.  The make script explicitly does a `git checkout v6.7.0` to make sure the right version is compiled.  Similarly for Hypre we checkout `v2.32.0`.
