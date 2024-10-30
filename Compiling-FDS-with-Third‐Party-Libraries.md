@@ -2,9 +2,9 @@ As FDS moves into the realm of high-performance computing, we are more and more 
 
 ## Step 1. Clone
 
-Pick a local directory where you will clone `fds`, `hypre`, and `sundials`.  Optionally, you can name this directory `$FIREMODELS` in your startup script (e.g., `~/.bashrc`).
+Pick a local directory where you will clone `fds`, `hypre`, and `sundials`.  Optionally, you can name this directory `$FIREMODELS` in your startup script (e.g., `~/.bashrc`).  For example,
 ```
-export FIREMODELS=<path-to-firemodels-directory>
+export FIREMODELS=~/firemodels
 ```
 Next, clone the repos.  I use the forks of each repo, but this is not necessary for Hypre and Sundials.
 ```
