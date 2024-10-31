@@ -132,7 +132,15 @@ cmake ..\  ^
 -DCMAKE_MSVC_RUNTIME_LIBRARY="MultiThreaded"
 
 make install
+
 ```
+* You may need to tell cmake your specific make program defining the variable CMAKE_MAKE_PROGRAM as follows (add this to the list of commands above and replace make if needed by the name of your specific make program executable):
+
+```
+-DCMAKE_MAKE_PROGRAM=make ^
+
+```
+
 * Add HYPRE_HOME=&lt;firemodels&gt;\libs\hypre\2.31.0 to your environment variables. If this variable is not set, FDS will be built without Hypre support.
 
 **Alternatively,** the "fds" code repository (described in the last Section) has a "build_hypre.bat" script under the Build/Scripts/HYPRE directory that will clone the hypre repo then build and install hypre under the directory &lt;firemodels&gt;\libs. This script will also set the HYPRE_HOME environment variable if the setx command is available on your computer.  If it is not, you will need to set this variable manually.
