@@ -105,7 +105,7 @@ make install
 cd <firemodels>\Hypre
 git clone https://github.com/hypre-space/hypre.git
 ren hypre hypre-2.32.0
-cd hypre-2.31.0
+cd hypre-2.32.0
 git checkout v2.32.0
 ```
 * Create following folder under &lt;firemodels&gt;\libs directory to save the final hypre library files.
