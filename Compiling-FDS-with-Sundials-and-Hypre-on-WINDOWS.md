@@ -100,33 +100,33 @@ make install
 ## Step 3: Build Hypre (Optional)
 * Open the "Intel oneAPI command prompt for Intel 64 for Visual Studio X" from Start menu, where X could be 2019, 2022, etc.
 
-* Navigate to the folder where you want to install Hypre (say &lt;firemodels&gt;\Hypre), and run the following git clone command to get hypre-2.31.0. It will create a "hypre" folder. Rename it to "hypre-2.31.0". 
+* Navigate to the folder where you want to install Hypre (say &lt;firemodels&gt;\Hypre), and run the following git clone command to get hypre-2.32.0. It will create a "hypre" folder. Rename it to "hypre-2.32.0". 
 ```
 cd <firemodels>\Hypre
 git clone https://github.com/hypre-space/hypre.git
-ren hypre hypre-2.31.0
+ren hypre hypre-2.32.0
 cd hypre-2.31.0
-git checkout v2.31.0
+git checkout v2.32.0
 ```
 * Create following folder under &lt;firemodels&gt;\libs directory to save the final hypre library files.
 ```
-mkdir <firemodels>\libs\hypre\2.31.0
+mkdir <firemodels>\libs\hypre\2.32.0
 ```
 
-* Modify the src\config\HYPRE_config.h.cmake.in under hypre-2.31.0 as follows. Without this Fortran to C interface function name will not be matched.
+* Modify the src\config\HYPRE_config.h.cmake.in under hypre-2.32.0 as follows. Without this Fortran to C interface function name will not be matched.
 ```
-Manually edit <firemodels>\Hypre\hypre-2.31.0\src\config\HYPRE_config.h.cmake.in to change the HYPRE_FMANGLE to 4.
+Manually edit <firemodels>\Hypre\hypre-2.32.0\src\config\HYPRE_config.h.cmake.in to change the HYPRE_FMANGLE to 4.
 
 #define HYPRE_FMANGLE 4
 ```
 * Execute cmake from src\cmbuild folder as follows. This will create include and lib directory under hypre-2.31.0\INSTDIR folder.
 ```
-cd <firemodels>\Hypre\hypre-2.31.0
+cd <firemodels>\Hypre\hypre-2.32.0
 cd src\cmbuild
 
 cmake ..\  ^
 -G "MinGW Makefiles" ^
--DCMAKE_INSTALL_PREFIX="<firemodels>\libs\hypre\2.31.0" ^
+-DCMAKE_INSTALL_PREFIX="<firemodels>\libs\hypre\2.32.0" ^
 -DCMAKE_C_COMPILER=icx ^
 -DCMAKE_C_FLAGS="/DWIN32 -O3 /fp:precise" ^
 -DCMAKE_MSVC_RUNTIME_LIBRARY="MultiThreaded"
@@ -141,7 +141,7 @@ make install
 
 ```
 
-* Add HYPRE_HOME=&lt;firemodels&gt;\libs\hypre\2.31.0 to your environment variables. If this variable is not set, FDS will be built without Hypre support.
+* Add HYPRE_HOME=&lt;firemodels&gt;\libs\hypre\2.32.0 to your environment variables. If this variable is not set, FDS will be built without Hypre support.
 
 **Alternatively,** the "fds" code repository (described in the last Section) has a "build_hypre.bat" script under the Build/Scripts/HYPRE directory that will clone the hypre repo then build and install hypre under the directory &lt;firemodels&gt;\libs. This script will also set the HYPRE_HOME environment variable if the setx command is available on your computer.  If it is not, you will need to set this variable manually.
 
