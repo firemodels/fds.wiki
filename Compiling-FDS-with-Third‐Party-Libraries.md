@@ -34,6 +34,7 @@ If, for whatever reason, you want to rebuild the libraries, just add the flag `-
 ```
 ./make_fds.sh --clean-hypre --clean-sundials
 ```
+Additionally, You can also use the `--clean-fds` flag to remove the *.o and *.mod files for the current target. To clean and rebuild all repositories, use the `--clean-all` flag. 
 
 ## Library Versions
 
