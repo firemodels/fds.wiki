@@ -1,9 +1,8 @@
 ## Table of contents 
  1. [Identify type of macOS](#identify-type-of-macos)
- 2. [Setting up environment on Apple Silicon (M1-M4) macOS](#setting-up-environment-on-apple-m1-m4-macos)
+ 2. [Setting up environment on Apple Silicon (M1-M4) macOS](#setting-up-environment-on-apple-silicon-m1-M4-macos)
  3. [Setting up environment on x86 macOS](#setting-up-environment-on-x86-macOS)
- 4. [Step 4: Build FDS](#step-4-build-fds)
-
+ 
 ## Identify type of macOS
 * Click the Apple logo in the top-left corner of your screen.
 * Select About This Mac.
@@ -12,9 +11,9 @@
    If it says Apple M1, M1 Pro, M1 Max, M2, etc., you have an Apple Silicon Mac.
 
 ## Setting up environment on Apple Silicon (M1-M4) macOS
-1. **Installing Homebrew:** Navigate to the [Homebrew website](https://brew.sh) and follow install instructions.
+**1. Installing Homebrew:** Navigate to the [Homebrew website](https://brew.sh) and follow install instructions.
 
-2. **Installing GNU Fortran and OpenMPI using Homebrew:**
+**2. Installing GNU Fortran and OpenMPI using Homebrew:**
 
 In your command window type:
 ```
@@ -50,16 +49,16 @@ gcc version 13.2.0 (Homebrew GCC 13.2.0)
 ```
 
 ## Setting up environment on x86 macOS
-1. **Installing Homebrew:** Navigate to the Homebrew website https://brew.sh and follow install instructions.
+**1. Installing Homebrew:** Navigate to the Homebrew website https://brew.sh and follow install instructions.
 
-2. **Installing GNU Fortran using Homebrew:**
+**2. Installing GNU Fortran using Homebrew:**
 
 In your command window type:
 ```
 $ brew update
 $ brew install gcc
 ```
-### Installing OpenMPI from source:
+**3. Installing OpenMPI from source:**
 
 If you have openmpi installed through Homebrew you will need to uninstall it (incompatible with the MKL-MPI library wrapper compilation described [here](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-macOS)). Download the compressed OpenMPI source (for me stable release openmpi-4.0.2.tar.gz) from https://www.open-mpi.org/software/ompi/v4.0, then place it on a compilation directory of your choice (I have a Software directory in ~/Documents) and type:
 ```
@@ -89,6 +88,19 @@ $ which mpirun
 ```
 This should show where your open-mpi executables (`mpifort`, `mpicc` compiler wrappers, `mpirun`, etc.) are located.  Note that if you do not see `/usr/local/openmpi4.0gcc/bin/mpirun` installed from source, you should check that your .bash_profile is not already pointing to a different MPI distribution, possibly from an FDS bundle installation.
 
-### Installing Intel Math Kernel Library
+Also, make sure `mpifort` points to `gfortran` installed via Homebrew.
+```
+$ mpifort -v
+Using built-in specs.
+COLLECT_GCC=/usr/local/bin/gfortran
+COLLECT_LTO_WRAPPER=/usr/local/Cellar/gcc/9.2.0_1/libexec/gcc/x86_64-apple-darwin18/9.2.0/lto-wrapper
+Target: x86_64-apple-darwin18
+Configured with: ../configure --build=x86_64-apple-darwin18 --prefix=/usr/local/Cellar/gcc/9.2.0_1 --libdir=/usr/local/Cellar/gcc/9.2.0_1/lib/gcc/9 --disable-nls --enable-checking=release --enable-languages=c,c++,objc,obj-c++,fortran --program-suffix=-9 --with-gmp=/usr/local/opt/gmp --with-mpfr=/usr/local/opt/mpfr --with-mpc=/usr/local/opt/libmpc --with-isl=/usr/local/opt/isl --with-system-zlib --with-pkgversion='Homebrew GCC 9.2.0_1' --with-bugurl=https://github.com/Homebrew/homebrew-core/issues --disable-multilib --with-native-system-header-dir=/usr/include --with-sysroot=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+Thread model: posix
+gcc version 9.2.0 (Homebrew GCC 9.2.0_1) 
+```
+
+**4. Installing Intel Math Kernel Library:**
 
 Follow the instructions provided on this [wiki](https://github.com/firemodels/fds/wiki/Linking-to-Intel-Math-Kernel-Libraries-in-Linux-and-macOS) for macOS users.
+
