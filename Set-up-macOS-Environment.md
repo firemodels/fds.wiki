@@ -1,7 +1,7 @@
 ## Table of contents 
  1. [Identify type of macOS](#identify-type-of-macos)
- 2. [Setting up environment on Apple Silicon (M1-M4) macOS](#setting-up-environment-on-apple-silicon-m1-M4-macos)
- 3. [Setting up environment on x86 macOS](#setting-up-environment-on-x86-macOS)
+ 2. [Set up environment on Apple Silicon (M1-M4) macOS](#set-up-environment-on-apple-silicon-m1-M4-macos)
+ 3. [Set up environment on x86 macOS](#set-up-environment-on-x86-macOS)
  
 ## Identify type of macOS
 * Click the Apple logo in the top-left corner of your screen.
@@ -10,7 +10,7 @@
    If it says Intel, your macOS is x86-based.
    If it says Apple M1, M1 Pro, M1 Max, M2, etc., you have an Apple Silicon Mac.
 
-## Setting up environment on Apple Silicon (M1-M4) macOS
+## Set up environment on Apple Silicon (M1-M4) macOS
 **1. Installing Homebrew:** Navigate to the [Homebrew website](https://brew.sh) and follow install instructions.
 
 **2. Installing GNU Fortran and OpenMPI using Homebrew:**
@@ -48,7 +48,7 @@ Supported LTO compression algorithms: zlib zstd
 gcc version 13.2.0 (Homebrew GCC 13.2.0) 
 ```
 
-## Setting up environment on x86 macOS
+## Set up environment on x86 macOS
 **1. Installing Homebrew:** Navigate to the Homebrew website https://brew.sh and follow install instructions.
 
 **2. Installing GNU Fortran using Homebrew:**
