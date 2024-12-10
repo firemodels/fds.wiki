@@ -31,8 +31,7 @@ Supported LTO compression algorithms: zlib zstd
 gcc version 13.2.0 (Homebrew GCC 13.2.0) 
 ```
 
-By default, `mpirun` and `mpifort` should be in your `PATH` variable after installation through homebrew. If not, you can explicitly  
-add them to your environment by editing your `~/.bash_profile` (if using bash) or `~/.zprofile` (if using zsh) startup file:
+By default, `mpirun` and `mpifort` should be in your `PATH` variable after installation through homebrew. If not, you can explicitly add them to your environment by editing your `~/.bash_profile` (if using bash) or `~/.zprofile` (if using zsh) startup file:
 ```
 # MPI Library:
 export MPIDIST=/opt/homebrew/Cellar/open-mpi/5.0.5
