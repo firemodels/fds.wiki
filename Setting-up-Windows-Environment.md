@@ -6,7 +6,7 @@ For Windows, we only have experience with the Intel oneAPI toolkits, which provi
 
 **3. Install Git:** Download and install Git from [here](https://git-scm.com/download/win) and ensure that its "bin" directory is included in the PATH environment variable.
 
-**4. Install CMake:** Generally cmake should be available through Visual studio installation. If not install it from [here](https://cmake.org/download/). Add the "bin" directory of cmake installation to the PATH environment variable.
+**4. Install CMake:** Generally cmake should be available through Visual studio installation. If not, install it from [here](https://cmake.org/download/). Add the "bin" directory of cmake installation to the PATH environment variable.
 
 **5. Install a make utility:** Download and install [Gnu make utility](http://gnuwin32.sourceforge.net/downlinks/make.php). If you have installed [MinGW for Windows](https://mingw.en.softonic.com/), MinGW provides the mingw32-make.exe utility (instead of make). To make it easier to use, create an alias "make" that executes mingw32-make.exe:
 Create a file named make.bat in the MinGW_Install_Dir\bin folder and add the following lines:
