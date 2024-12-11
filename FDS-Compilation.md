@@ -1,23 +1,62 @@
 This page describes how to compile FDS, which is written in Fortran (2018 standard). We use the latest version of the Intel oneAPI Base and HPC Toolkits, which include the Fortran compiler and MPI libraries. We also test our compilation with the Gnu Fortran compiler. If you find an up-to-date Fortran compiler that does not work, let us know.
+
+As FDS moves into the realm of high-performance computing, we are more and more jumping onto new systems and need to build the code from scratch and link to the requisite libraries: MPI, Hypre, and Sundials. This wiki outlines our new approach to managing the Hypre and Sundials build and linking process. More often for computing clusters, MPI libraries are typically handled by the local system administrator and loaded via modules.  See the documentation for your system.
  
 ## Preliminaries
-
-  * Get an account on GitHub and fork the `firemodels/fds` Repository. See the [Git Notes Getting Started wiki](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) for more details. Clone your forked repository to your computer.
-  * Install a Fortran compiler and MPI libraries. At NIST, we use the Intel oneAPI "classic" Fortran compiler and the Intel MPI libraries that are part of the Base and HPC Toolkits. If you want to install GNU Fortran and Open MPI on a Linux compute cluster, there are installation guidelines for several Linux distributions [here](https://github.com/firemodels/fds/wiki/Compiling-FDS-with-GNU-Fortran-in-Linux). For Windows, we only have experience with the Intel oneAPI toolkits, which are now free of charge. 
-  * If you are working on a Windows computer, install the [Gnu make utility](http://gnuwin32.sourceforge.net/downlinks/make.php). If the make command doesn't work, add the location of the make application to your PATH. Also, make sure you have a command line git application on your Windows computer. To test for both `make` and `git`, just type those commands at the prompt.
+  Before compiling FDS, ensure that Fortran compiler and MPI libraries are installed. 
+  * [Setting up Windows environment](https://github.com/firemodels/fds/wiki/Setting-up-Windows-Environment)
+  * [Setting up macOS environment](https://github.com/firemodels/fds/wiki/Setting-up-macOS-Environment)
+  * [Setting up Linux environment](https://github.com/firemodels/fds/wiki/Setting-up-Linux-environment)
+  * [Setting up environment in Supercomputing Clusters](https://github.com/firemodels/fds/wiki/Setting-up-Supercomputing-clusters)
 
 ## Building FDS
 
-  * `cd` to the directory in the `fds` repository called `Build`.
-  * `cd` to the appropriate directory within `Build`, such as `ompi_intel_linux` for the Intel compiler and Open MPI libraries under linux or `impi_intel_win` and for the Intel compiler and Intel MPI libraries under Windows.
-  * Type `make_fds.bat` or `make_fds.sh`, depending on your OS.
+### Step 1. Clone
+It is recommended to get an account on GitHub and fork the `firemodels/fds` Repository. See the [Git Notes Getting Started wiki](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started) for more details. 
 
-Alternatively on a Windows PC you may
+Pick a local directory where you will clone `fds`, `hypre`, and `sundials`.  Optionally, you can name this directory `$FIREMODELS` in your startup script (e.g., `~/.bashrc`).  For example,
+```
+export FIREMODELS=~/firemodels
+```
+Next, clone the repos.  Here I am using the central repos for each code, but you may use your fork if you wish. If you don't have a GitHub account, you can use HTTPS protocol to clone these repositories.
+```
+cd $FIREMODELS
+git clone git@github.com:firemodels/fds.git
+git clone git@github.com:hypre-space/hypre.git
+git clone git@github.com:LLNL/sundials.git
+```
 
-  * Open the directory `Build\impi_intel_win` directory within using the Windows Explorer interface
-  * Double-click on the `make_fds.bat` batch file
 
-If you get stuck, take a look at the `make_fds` script to better understand what is actually happening. Chances are that there a different path name or compiler version number installed on your machine. Look at the `makefile` and ensure that everything associated with your build target is defined. In particular, make sure that `mpifort` is defined when using Open MPI and `mpiifort` is defined when using Intel MPI. 
+### Step 2. Build
+Here we will use the Intel MPI Linux target as an example, but all the other targets should compile the same way.
+```
+cd fds/Build/impi_intel_linux
+./make_fds.sh
+```
+Go get a coffee.  In five or ten minutes you should be done.  Note that the next time you compile FDS only it will be much faster to build since you will already have the libraries compiled.
 
-Also, on a Windows computer, make sure that you have command line `git` and `make`.
+### What just happened?
+
+The FDS Makefile looks for `$HYPRE_HOME` and `$SUNDIALS_HOME` path variables.  If those were already set to an external shared library, then there is no need to clone and build the libraries.  However, even if the libraries exist on your system, they may be old versions and you may want to rebuild them yourself.
+
+The FDS `make_fds.sh` script first looks to see if the libraries exist in `$FIREMODELS/libs`.  If a library exists, then the make script assumes you do not need to rebuild it unless you explicitly say so (more on this later).  If the library does not exist, then the make script looks for the repository and if it finds it it builds and installs the library into `libs`.  If the libraries are rebuilt then the make scripts set (or redefine) `$HYPRE_HOME` and `$SUNDIALS_HOME` accordingly to point to the versions of the libraries in `$FIREMODELS/libs`.
+
+Usually, the first time you run the `make_fds.sh` script you will be building both Hypre and Sundials and then FDS.  The next time you run `make_fds.sh` the libs will be found and you skip straight to rebuilding FDS.
+
+If, for whatever reason, you want to rebuild the libraries, just add the flag `--clean-hypre` or `--clean-sundials` to the make command.  For example,
+```
+./make_fds.sh --clean-hypre --clean-sundials
+```
+Additionally, You can also use the `--clean-fds` flag to remove the *.o and *.mod files for the current target. To clean and rebuild all repositories, use the `--clean-all` flag.
+
+For Windows users, the steps and flags remain the same, except the executable is `make_fds.bat`.
+```
+make_fds --clean-hypre --clean-sundials
+```
+
+### Library Versions
+
+FDS requires certain versions of the libraries for compatibility.  For example, the Sundials interface changed at `v7.0.0` so FDS requires `v6.7.0`.  The make script explicitly does a `git checkout v6.7.0` to make sure the right version is compiled.  Similarly for Hypre we checkout `v2.32.0`.
+
+If you get stuck, take a look at the `make_fds` script to better understand what is actually happening. Chances are that there a different path name or compiler version number installed on your machine. Look at the `makefile` and ensure that everything associated with your build target is defined. 
 
