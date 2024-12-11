@@ -23,6 +23,8 @@ source /opt/intel/oneapi/setvars.sh >& /dev/null
 ### 2.1 Set up environment Ubuntu (Debian distros)
 ```
 sudo apt update
+sudo apt install git
+sudo apt install cmake
 sudo apt install build-essential
 sudo apt install gfortran
 sudo apt install openmpi-bin openmpi-common libopenmpi-dev
