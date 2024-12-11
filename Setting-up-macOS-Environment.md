@@ -7,6 +7,8 @@ In macOS we recommend using GNU fortran compiler with open-mpi. The latest relea
 In your command window type:
 ```
 $ brew update
+$ brew install git
+$ brew install cmake
 $ brew install gcc
 $ brew install openmpi
 ```
