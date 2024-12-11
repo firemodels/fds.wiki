@@ -4,7 +4,7 @@
 3. [Polaris-ALCF](#polaris-alcf)
 4. [Frontier-OLCF](#frontier-olcf)
 
-Here are the steps to set up the FDS compilation environment for building the required libraries—MPI, Hypre, and Sundials—on certain supercomputers. Please note that we do not continuously monitor module updates on these supercomputing clusters, so some of the modules listed below may have newer versions available.
+Here are the steps to set up the FDS compilation environment for building the required libraries—Hypre and Sundials—on certain supercomputers. Please note that we do not continuously monitor module updates on these supercomputing clusters, so some of the modules listed below may have newer versions available.
 
 ## [Frontera-TACC](https://tacc.utexas.edu/systems/frontera/)
 * To use Intel oneAPI toolkit add following lines to your ~/.bash_profile file.
