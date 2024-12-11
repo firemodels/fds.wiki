@@ -21,5 +21,5 @@ Add the "bin" directory of Gnu-make or MinGW to the PATH environment variable. Y
 ```
 Set PATH=%PATH%;<path to Gnu-make or MinGW Install_Dir>\bin
 ```
-Note: You can use other "make" programs as well such as MinGW64 in a similar way. 
+ 
 
