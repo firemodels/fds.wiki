@@ -4,7 +4,8 @@
    - 2.1 [Set up environment Ubuntu (Debian distros)](#21-set-up-environment-ubuntu-debian-distros)
    - 2.2 [Set up environment CentOS (RedHat-based distros)](#22-set-up-environment-centos-redhat-based-distros)
    - 2.3 [Other distros](#23-other-distros)
-   - 2.4 [Check the environment](#24-check-the-environment)
+   - 2.4 [Linking to Intel MKL library (optional)](#24-linking-to-intel-mkl-library-optional)
+   - 2.5 [Check the environment](#25-check-the-environment)
 
 ## 1. Setting up environment using Intel oneAPI toolkit
 Ensure that `git` and `CMake` is installed. If not, depending on your linux distribution execute the `git` and `CMake` installation commands from the next section. 
@@ -77,12 +78,11 @@ export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 
 Check the Linux distribution manual about how to install git, CMake, GNU compilers, and openmpi.
 
-### 2.4 Linking to Intel MKL library
+### 2.4 Linking to Intel MKL library (optional)
 
-In order to have the ompi_gnu_linux targets link to mkl source the OneAPI environment setup script:
+In order to use Intel MKL library with GNU compilers,  export the MKLROOT with Intel MKL installed path:
 ```
-# oneAPI setup
-source /opt/intel/oneapi/setvars.sh >& /dev/null
+export MKLROOT=/opt/intel/oneapi/mkl/2023.1.0/
 ```
 
 
