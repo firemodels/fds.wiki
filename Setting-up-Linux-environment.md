@@ -85,8 +85,7 @@ In order to use Intel MKL library with GNU compilers,  export the MKLROOT with I
 export MKLROOT=/opt/intel/oneapi/mkl/2023.1.0/
 ```
 
-
-### 2.4 Check the environment
+### 2.5 Check the environment
 Now check if `mpirun` and `mpifort` executable exist in your environment. 
 ```
 $ which mpirun
