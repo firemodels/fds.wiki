@@ -17,7 +17,7 @@ mingw32-make %*
 Add the "bin" directory of Gnu-make or MinGW to the PATH environment variable. You can use other "make" programs as well such as MinGW64 in a similar way. 
 
 
-**Note:** To add bin directories (for git, cmake, and make) to PATH variable you can either use following command from the Windows Command Prompt (Start menu -> cmd) or through Windows Start Menu (from the Start menu, search for "environment variables", select "Edit the system environment variables", then navigate to the "Advanced" tab and click "Environment Variables"). The second option is permanent, and recommended.
+**Note:** To add bin directories (for git, cmake, and make) to PATH variable you can either use following command from the Windows Command Prompt (Start menu -> cmd) or through Windows Start Menu (from the Start menu, search for "environment variables", select "Edit the system environment variables", then navigate to the "Advanced" tab and click "Environment Variables"). The second option is permanent and recommended.
 ```
 Set PATH=%PATH%;<path to Gnu-make or MinGW Install_Dir>\bin
 ```
