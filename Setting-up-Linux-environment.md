@@ -77,6 +77,15 @@ export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 
 Check the Linux distribution manual about how to install git, CMake, GNU compilers, and openmpi.
 
+### 2.4 Linking to Intel MKL library
+
+In order to have the ompi_gnu_linux targets link to mkl source the OneAPI environment setup script:
+```
+# oneAPI setup
+source /opt/intel/oneapi/setvars.sh >& /dev/null
+```
+
+
 ### 2.4 Check the environment
 Now check if `mpirun` and `mpifort` executable exist in your environment. 
 ```
