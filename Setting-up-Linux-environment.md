@@ -61,8 +61,16 @@ sudo yum install cmake -y
 ```
 sudo yum update -y
 sudo yum groupinstall "Development Tools" -y
-sudo yum install gfortran -y
+sudo yum install gcc-gfortran -y
 sudo yum install openmpi openmpi-devel -y
+```
+
+Add following lines to you ~/.bash_profile:
+```
+# MPI Library:
+export MPIDIST=/usr/lib64/openmpi/bin
+export PATH=$MPIDIST/bin:$PATH
+export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
 
 ### 2.3 Other distros
@@ -73,9 +81,9 @@ Check the Linux distribution manual about how to install git, CMake, GNU compile
 Now check if `mpirun` and `mpifort` executable exist in your environment. 
 ```
 $ which mpirun
-/opt/intel/oneapi/mpi/2021.14/bin/mpirun
+/usr/lib64/openmpi/bin/mpirun
 
 $ mpifort -show
-ifx -I"/opt/intel/oneapi/mpi/2021.14/include/mpi" -I"/opt/intel/oneapi/mpi/2021.14/include" -I"/opt/intel/oneapi/mpi/2021.14/include/mpi" -L"/opt/intel/oneapi/mpi/2021.14/lib" -L"/opt/intel/oneapi/mpi/2021.14/lib" -Xlinker --enable-new-dtags -Xlinker -rpath -Xlinker "/opt/intel/oneapi/mpi/2021.14/lib" -Xlinker -rpath -Xlinker "/opt/intel/oneapi/mpi/2021.14/lib" -lmpifort -lmpi -ldl -lrt -lpthread
+gfortran -I/usr/include/openmpi-x86_64 -pthread -I/usr/lib64/openmpi/lib -Wl,-rpath -Wl,/usr/lib64/openmpi/lib -Wl,--enable-new-dtags -L/usr/lib64/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 ```
 
