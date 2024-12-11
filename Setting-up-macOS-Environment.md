@@ -27,4 +27,12 @@ $ mpifort -show
 gfortran -I/opt/homebrew/Cellar/open-mpi/5.0.5/include -Wl,-flat_namespace -I/opt/homebrew/Cellar/open-mpi/5.0.5/lib -L/opt/homebrew/Cellar/open-mpi/5.0.5/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 ```
 
+By default, `mpirun` and `mpifort` should be in your `PATH` variable after installation through homebrew. If not, you can explicitly add them to your environment by editing your `~/.bash_profile` (if using bash) or `~/.zprofile` (if using zsh) startup file:
+```
+# MPI Library:
+export MPIDIST=/opt/homebrew/Cellar/open-mpi/5.0.5/bin/
+export PATH=$MPIDIST/bin:$PATH
+export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
+```
+Then log out and log in, or open a new terminal to check again output of above commands.
 
