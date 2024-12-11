@@ -40,9 +40,9 @@ export FIREMODELS_FC=ftn
 ```
 
 ## [Frontier-OLCF](https://www.olcf.ornl.gov/frontier/)
-* To use Cray compilers add following lines to your ~/.bash_profile file.
+* To use GNU compilers add following lines to your ~/.bash_profile file.
 ```
-module load PrgEnv-cray
+module load PrgEnv-gnu
 export FIREMODELS_CC=cc
 export FIREMODELS_CXX=CC
 export FIREMODELS_FC=ftn
