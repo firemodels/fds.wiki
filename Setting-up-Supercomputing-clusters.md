@@ -25,7 +25,7 @@ module load intel/23.1.0
 
 * To use GNU compilers add following lines to your ~/.bash_profile file.
 ```
-module load gcc/9.1.0 mvapich2-x/2.3
+module load gcc/13.2.0 mvapich/3.0
 export FIREMODELS_FC=mpif90
 ```
 
