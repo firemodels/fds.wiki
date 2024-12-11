@@ -15,6 +15,7 @@ module load intel/23.1.0
 * To use GNU compilers add following lines to your ~/.bash_profile file.
 ```
 module load gcc/9.1.0 mvapich2-x/2.3
+export FIREMODELS_FC=mpif90
 ```
 
 ## [Stampede-TACC](https://tacc.utexas.edu/systems/stampede3/)
