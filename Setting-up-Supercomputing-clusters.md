@@ -20,7 +20,7 @@ module load gcc/9.1.0 mvapich2-x/2.3
 ## [Stampede-TACC](https://tacc.utexas.edu/systems/stampede3/)
 * To use Intel oneAPI toolkit add following lines to your ~/.bash_profile file.
 ```
-module load intel/23.1.0
+module load intel/23.1
 ```
 
 * To use GNU compilers add following lines to your ~/.bash_profile file.
