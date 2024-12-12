@@ -53,17 +53,17 @@ sudo apt install openmpi-bin openmpi-common libopenmpi-dev -y
 
 * To install `git` and `CMake`:
 ```
-sudo yum update -y
-sudo yum install git -y
-sudo yum install cmake -y
+sudo dnf update -y
+sudo dnf install git -y
+sudo dnf install cmake -y
 ```
 
 * To install GNU compilers and openmpi:
 ```
-sudo yum update -y
-sudo yum groupinstall "Development Tools" -y
-sudo yum install gcc-gfortran -y
-sudo yum install openmpi openmpi-devel -y
+sudo dnf update -y
+sudo dnf groupinstall "Development Tools" -y
+sudo dnf install gcc-gfortran -y
+sudo dnf install openmpi openmpi-devel -y
 ```
 
 Add following lines to you ~/.bash_profile:
