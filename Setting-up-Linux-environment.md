@@ -61,8 +61,8 @@ sudo dnf install cmake -y
 * To install GNU compilers and openmpi:
 ```
 sudo dnf update -y
-sudo dnf groupinstall "Development Tools" -y
-sudo dnf install gcc-gfortran -y
+sudo dnf install gcc-toolset-14
+source /opt/rh/gcc-toolset-14/enable
 sudo dnf install openmpi openmpi-devel -y
 ```
 
