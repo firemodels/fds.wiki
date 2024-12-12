@@ -3,7 +3,7 @@ This page describes how to compile FDS, which is written in Fortran (2018 standa
 As FDS moves into the realm of high-performance computing, we are more and more jumping onto new systems and need to build the code from scratch and link to the requisite libraries: MPI, Hypre, and Sundials. This wiki outlines our new approach to managing the Hypre and Sundials build and linking process. More often for computing clusters, MPI libraries are typically handled by the local system administrator and loaded via modules.  See the documentation for your system.
  
 ## Preliminaries
-  Before compiling FDS, ensure that Fortran compiler and MPI libraries are installed. 
+  Before compiling FDS, ensure that you have installed the necessary compilers and MPI libraries. To compile FDS, a Fortran compiler is sufficient. However, building Hypre and Sundials requires both C and C++ compilers. Refer to these links for detailed instructions on setting up your environment. 
   * [Setting up Windows environment](https://github.com/firemodels/fds/wiki/Setting-up-Windows-Environment)
   * [Setting up macOS environment](https://github.com/firemodels/fds/wiki/Setting-up-macOS-Environment)
   * [Setting up Linux environment](https://github.com/firemodels/fds/wiki/Setting-up-Linux-environment)
