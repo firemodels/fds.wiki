@@ -69,7 +69,7 @@ sudo yum install openmpi openmpi-devel -y
 Add following lines to you ~/.bash_profile:
 ```
 # MPI Library:
-export MPIDIST=/usr/lib64/openmpi/bin
+export MPIDIST=/usr/lib64/openmpi
 export PATH=$MPIDIST/bin:$PATH
 export LD_LIBRARY_PATH=$MPIDIST/lib:$LD_LIBRARY_PATH
 ```
