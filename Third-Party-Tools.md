@@ -68,6 +68,19 @@ Parametric wrapper code for FDS. A small, open source code base to automate simp
 
 This is a free open source web-based Python tool to generate MULT lines based on a single MESH line. 
 
+### [StreamCFD FDS Tools](https://tools.streamcfd.in/) - StreamCFD
+
+**FDS MPI Optimization Tool** is a free solution for optimizing mesh distribution across MPI processes in Fire Dynamics Simulator (FDS) simulations. It removes restrictions tied to logical processor counts and MPI processes, enabling seamless allocation of any number of meshes or processes. Key features include:
+
+- **Bypassing Logical Processor Limits**: Freely define meshes without CPU core count constraints.
+- **Balanced Load Distribution**: Ensures even workload sharing across MPI processes for greater computation efficiency.
+- **Maximized Resource Utilization**: Enhances hardware performance without remeshing, reducing resource waste, runtime, and hardware demands for large-scale projects.
+
+**Fire Growth Calculator** provides tools for fire growth modeling in FDS simulations, including:
+
+- **T-squared fire growth**: HRR increases proportionally to the square of time since ignition, following standard patterns.
+- **Radially spreading fire**: Fire originates from a point on a vent and expands outward at a defined radial rate.
+
 ## Video and Image Tools
 
 ### [VideoEncoderGui](http://virtual.vtt.fi/veg/)  - VTT, Finland
