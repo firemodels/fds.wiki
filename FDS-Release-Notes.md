@@ -1,8 +1,26 @@
 ## Future Release
 
+* FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechasisms to FDS format.
+* FDS complied with HYPRE library to support which enables `ULMAT HYPRE` pressure solver.
+* Added `RAMP_IHS` for `INTERNAL_HEAT_SOURCE`.
+* Reduce cost of wall renoding. Replaces `RENODE_DELTA_T` on `SURF` with `REMESH_RATIO` on `SURF` and `REAC_RATE_DELTA` on `MATL`.
+* Added `REAL_REFRACTIVE_INDEX` and `COMPLEX_REFRACTIVE_INDEX` to `SPEC`.
+* Added `BACK` namelist as an alternate means to define initial mass fractions.
+
 ### Bug Fixes
 
-* Fixed bug where a user specified RADCAL_ID was ignored
+* Fixed bug where a user specified `RADCAL_ID` was ignored.
+* Fixed bug in setting CFL for `HVAC_MASS_TRANSPORT`.
+* Fixed bug in applying `BULK_DENSITY` to thin obstructions.
+* Fixed computation of area adjustment factor for circular vents split over mutiple meshes.
+
+### Outputs
+
+* Added `BLOWING CORRECTION` output.
+* Added `MOLECULAR CONDUCTIVITY` output.
+* Added `SMOOTHING_TIME` as an alternatve to `SMOOTHING_FACTOR`.
+* Added `LP_TAG` to `PROF` to output in-depth profiles for a particle.
+
 
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
 
