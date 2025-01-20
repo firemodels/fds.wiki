@@ -1,7 +1,7 @@
 ## Future Release
 
-* FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechasisms to FDS format.
-* FDS complied with HYPRE library to support which enables `ULMAT HYPRE` pressure solver.
+* FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechanisms to FDS format.
+* FDS compiled with HYPRE library to support which enables `ULMAT HYPRE` pressure solver.
 * Added `RAMP_IHS` for `INTERNAL_HEAT_SOURCE`.
 * Reduce cost of wall renoding. Replaces `RENODE_DELTA_T` on `SURF` with `REMESH_RATIO` on `SURF` and `REAC_RATE_DELTA` on `MATL`.
 * Added `REAL_REFRACTIVE_INDEX` and `COMPLEX_REFRACTIVE_INDEX` to `SPEC`.
