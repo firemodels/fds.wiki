@@ -6,6 +6,8 @@
 * Reduce cost of wall renoding. Replaces `RENODE_DELTA_T` on `SURF` with `REMESH_RATIO` on `SURF` and `REAC_RATE_DELTA` on `MATL`.
 * Added `REAL_REFRACTIVE_INDEX` and `COMPLEX_REFRACTIVE_INDEX` to `SPEC`.
 * Added `BACK` namelist as an alternate means to define initial mass fractions.
+* Added `ALT_ID` to `SPEC`. Allows for use of an alternate ID for other FDS inputs that require a species (`&SPEC ID='OXYGEN',ALT_ID='O2'`).
+* Added a heartbeat to the external control of FDS (inputs of `DT_EXTERNAL_HEARTBEAT`, `EXTERNAL_HEARTBEAT_FILENAME`, and `HEARTBEAT_FAIL` on `TIME`).
 
 ### Bug Fixes
 
