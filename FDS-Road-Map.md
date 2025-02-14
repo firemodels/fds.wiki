@@ -117,7 +117,7 @@ We continuously find ourselves in the situation where we have data and model res
 
 ## High Performance Computing and Data Visualization
 
-Over the past several years FDS has developed into a successful HPC code.  It scales almost linearly up to 10,000 cores (done on Titan at Oak Ridge National Laboratories).  We routinely run validation cases in the 100s of cores range.  And we expect to expand our linux cluster to around 2,000 cores in the next few years.
+Over the past several years FDS has developed into a successful HPC code.  It scales almost linearly up to 10,000 cores (done on Titan at Oak Ridge National Laboratories).  Over the past years we have run wildfire computations with meshes containing up to billions of cells on flagship parallel computing clusters. We routinely run validation cases in the 100s of cores range in our 2000+ core Linux cluster.
 
 Outdoor flows are prime candidates for HPC codes.  The domains tend to be rectangular and simple domain decomposition with uniform block size is a natural way to set up the problem, leading to good load balancing and scaling of the code.
 
@@ -139,6 +139,8 @@ We still need to improve the coupling of the pressure solver across mesh boundar
 > Potential Research Topic: Improve efficiency of parallel version of FDS on very large computing clusters (100+ processors). Document scalability using conventional parallel computing terminology.
 
 We have developed and interfaced a global Pressure solver with Intel MKL and HYPRE libraries. These solvers use either direct matrix factorization or multigrid solution algorithms and are agnostic to the type of mesh used. They also provide the advantage that velocity errors in solid surfaces and in mesh boundaries are eliminated. Optimizing and generalizing global elliptic PDE solution algorithms is of great interest to us. We are also pursuing research in OpenMP parallelization on shared memory machines.  Initial OpenMP efforts were led by Christian Rogsch of the University of Wuppertal.  Later, Daniel Haarhoff of Juelich Supercomputing Centre added OpenMP for FDS 6.  As we move forward both these approaches will be extremely important in establishing a robust algorithm with optimal performance.
+
+> Potential Research Topic: Optimize and generalize global Pressure solution algorithms, in particular in grids with mesh refinement and parallel fast global solvers in Cartesian grids. 
 
 > Potential Research Topic: Adaptive Mesh Refinement (AMR). Explore strategies for structured grid refinement in a low-Mach LES solver and develop refinement criteria for fire applications.  A key aspect of this research will focus on load balancing for parallel calculations.
 
