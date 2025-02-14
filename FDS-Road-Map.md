@@ -232,6 +232,8 @@ In LES with near-wall modeling, which is the formulation used by FDS, we require
 
 > Potential Research Topic: Development and testing of mixed convection heat and mass transfer models over curvilinear surfaces in the presence of blowing (mass transfer from the surface).
 
+> Potential Researh Topic: Development of heat transfer models for cases of fire plumes impinging on solid surfaces. Study of their effect in smoke deposition computations.
+
 FDS uses Lagrangian particles to represent unresolved subgrid objects for applications such as electrical cable fires and for burning vegetation is wildland fires.  The form of the heat and mass transfer models used for these applications can have a leading order effect on the results.  To date, there is very little data on heat and mass transfer coefficients for burning objects in buoyant or forced convection flows.  Experimental techniques to directly measure heat transfer coefficients of complex vegetation have not been developed.  To further extend these methods to the case where the vegetation is burning would be a significant contribution to the field.
 
 > Potential Research Topic: Carry out wind tunnel tests on different types of vegetation to determine both heat and mass transfer coefficients under cold flow and burning conditions.
@@ -256,11 +258,15 @@ Code development in the areas of spray dynamics, spray heat transfer, and other 
 
 FDS has always been tied to structured Cartesian block geometries. Given that the zeroth-order specification of the heat release is often the best that can be expected from a fire model, the block geometries have not typically been viewed as a limiting factor.  However, at a minimum, it is often a cumbersome process to input geometric information for something as simple as a cylinder.  As we begin to tackle more challenging problems with FDS (fire spread, atmospheric flows) we are gradually being forced to account for second-order physical processes and we therefore require second-order numerical treatments at solid interfaces.  For example, to first order the spread of wildfires is dictated by surface winds.  In mountainous regions where these fires occur, the terrain is complex and simulations using stair-stepped grids lead to spurious fluctuations in the wind field.
 
-For upcoming FDS 7 we have developed a new geometry module which creates a solid surface interface based on triangular facets as the primitive geometry element.  The research needs in this area mainly involve ensuring consistency with the 3D Cartesian solver (OBST) and invariance of the numerical solutions (to second-order) under rotations of the domain.
+For upcoming FDS 7 we have developed a new geometry module which creates a solid surface interface based on triangular facets as the primitive geometry element.  The research needs in this area mainly involve ensuring consistency of the numerical solutions under rotations of the domain, grid refinement and rectangular block solutions with OBSTs.
 
-> Potential Research Topic: Develop verification tests using GEOM lines.
+> Potential research topic: Study effects of small cell treatment and merging of control volumes in quality of solutions.
 
-> Potential Research Topic: Add validation cases for complex geometry.
+> Potential research topic: Optimization of cut-cell computation and parallel algorithms for species and momentum transport.
+
+> Potential research topic: Develop a cut-cell discretization of momentum equations that allows for the imposition of inflow velocities in generally oriented surfaces and any directions. Allow for corner effects when corners are not aligned with the Cartesian grid and distorted control volumes are present.
+ 
+> Potential Research Topic: Develop verification tests using GEOM lines. Add validation cases for complex geometry.
 
 
 ## Structure-Fire Coupling
