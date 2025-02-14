@@ -123,15 +123,15 @@ Outdoor flows are prime candidates for HPC codes.  The domains tend to be rectan
 
 We are fast approaching, and in some cases have already surpassed, the point where data visualization is a bottleneck in our computing capabilities.  We are in the process of analyzing Smokeview for areas where we can make use of parallel computing algorithms (in space or time), areas where we can improve data compression and data transfer rates, and reduce Smokeview's dependency on outdated (and in some cases completely unsupported) libraries.
 
-> Potential Research Topic: Apply acceleration through GPUs for computationally intensive areas of the code. Depending on the problem these can include pressure solution, combustion chemistry, radiation, solid phase heat transfer, and pyrolysis. Currently, one of the FDS research branch (FireX) supports GPU acceleration for the pressure solver across multiple architectures (NVIDIA, AMD, INTEL). In future, chemistry, radiation and other physics will be ported to GPU, further enhancing the speed of fire simulations.
+> Potential Research Topic: Apply acceleration through GPUs for computationally intensive areas of the code. Depending on the problem these can include pressure solution, combustion chemistry, radiation, solid phase heat transfer, and pyrolysis. Currently, our FDS research branch supports GPU acceleration for the pressure solver across multiple architectures (NVIDIA, AMD, INTEL). In future, chemistry, radiation and other physics will be ported to GPU, further enhancing the speed of fire simulations.
 
-> Potential Research Topic: To get rid of visualization bottleneck in large simulations with hundreds of processes, FireX already have VTK output compressed with HDF5, significantly reducing the number of output files in large simulations while overcoming file limit restrictions on physical hard drives. This enables seamless visualization of FDS output in widely used tools like ParaView. However, further development is needed to reduce the output VTK file size. 
+> Potential Research Topic: To alleviate the visualization bottleneck in simulations with thousands of processes, we are exploring having VTK output compressed with HDF5, significantly reducing the number of output files in large simulations. This enables visualization of FDS output in widely used tools like ParaView. However, further development is needed to reduce the output VTK file size. 
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
 > Potential Research Topic: Write [OpenVDB](https://www.openvdb.org/) output format for FDS, which is an open format for cinema-quality data visualization in [Blender Cycles](https://docs.blender.org/manual/en/latest/render/cycles/index.html).
 
-> Adding support for a parameter optimization tool capable of running multiple FDS simulations while systematically varying a set of user-defined parameters. The tool will compute the final objective function output, aiding in the design and analysis of fire protection engineering problems by identifying optimal configurations efficiently.
+> Potential Research Topic: Add support for a parameter optimization tool capable of running multiple FDS simulations while systematically varying a set of user-defined parameters. The tool will assist in the design and analysis of fire protection engineering problems by identifying optimal configurations efficiently.
 
 
 ## The Pressure Solver
@@ -140,14 +140,15 @@ We still need to improve the coupling of the pressure solver across mesh boundar
 
 > Potential Research Topic: Improve efficiency of parallel version of FDS on very large computing clusters (100+ processors). Document scalability using conventional parallel computing terminology.
 
-We have developed and interfaced a global Pressure solver with Intel MKL and HYPRE libraries. These solvers use either direct matrix factorization or multigrid solution algorithms and are agnostic to the type of mesh used. They also provide the advantage that velocity errors in solid surfaces and in mesh boundaries are eliminated. Optimizing and generalizing global elliptic PDE solution algorithms is of great interest to us. We are also pursuing research in OpenMP parallelization on shared memory machines.  Initial OpenMP efforts were led by Christian Rogsch of the University of Wuppertal.  Later, Daniel Haarhoff of Juelich Supercomputing Centre added OpenMP for FDS 6.  As we move forward both these approaches will be extremely important in establishing a robust algorithm with optimal performance.
+We have developed and interfaced a global Pressure solver with Intel [MKL](https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl.html#gs.kdqvg6) and [HYPRE](https://computing.llnl.gov/projects/hypre-scalable-linear-solvers-multigrid-methods) libraries. These solvers use either direct matrix factorization or multigrid solution algorithms and are agnostic to the type of mesh used. They also provide the advantage that velocity errors in solid surfaces and in mesh boundaries are eliminated. Optimizing and generalizing global elliptic PDE solution algorithms is of great interest to us. We are also pursuing research in OpenMP parallelization on shared memory machines.  Initial OpenMP efforts were led by Christian Rogsch of the University of Wuppertal.  Later, Daniel Haarhoff of Juelich Supercomputing Centre added OpenMP for FDS 6.  As we move forward both these approaches will be extremely important in establishing a robust algorithm with optimal performance.
 
 > Potential Research Topic: Optimize and generalize global Pressure solution algorithms, in particular in grids with mesh refinement and parallel fast global solvers in Cartesian grids. 
 
 > Potential Research Topic: Adaptive Mesh Refinement (AMR). Explore strategies for structured grid refinement in a low-Mach LES solver and develop refinement criteria for fire applications.  A key aspect of this research will focus on load balancing for parallel calculations.
 
 
-## Combustion
+## Combustion and Soot
+
 The lumped species framework and eddy dissipation model have proven robust and accurate over the course of FDS 6 development. However, improvements to the methods to allow for better in-flame and post-flame prediction of CO and soot concentrations is desired.
  
 To address this, we have already integrated support for detailed chemistry using Sundials [CVODE](https://computing.llnl.gov/projects/sundials/cvode) integrator, validated against [Cantera](https://cantera.org/). Additionally, an efficient load-balancing strategy has been implemented to accelerate chemistry computations, which often represent a major portion of the total simulation time.
