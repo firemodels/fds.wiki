@@ -123,15 +123,14 @@ Outdoor flows are prime candidates for HPC codes.  The domains tend to be rectan
 
 We are fast approaching, and in some cases have already surpassed, the point where data visualization is a bottleneck in our computing capabilities.  We are in the process of analyzing Smokeview for areas where we can make use of parallel computing algorithms (in space or time), areas where we can improve data compression and data transfer rates, and reduce Smokeview's dependency on outdated (and in some cases completely unsupported) libraries.
 
+> Potential Research Topic: Apply acceleration through GPUs for computation intensive areas of the code. Depending on the problem these can include pressure solution, combustion and radiation models, solid phase heat transfer and pyrolysis.
+
 > Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.
-
-> Potential Research Topic: Write [OpenVDB](https://www.openvdb.org/) output format for FDS, which is an open format for cinema-quality data visualization in [Blender Cycles](https://docs.blender.org/manual/en/latest/render/cycles/index.html).
-
-> Potential Research Topic: Develop a proof-of-concept application in [Qt](https://www.qt.io/) (or similar) to read and visualize FDS geometry, 3D smoke, and slice files.
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
-> Potential Research Topic: Apply acceleration through GPUs for computation intensive areas of the code. Depending on the problem these can include pressure solution, combustion and radiation models, solid phase heat transfer and pyrolysis.
+> Potential Research Topic: Write [OpenVDB](https://www.openvdb.org/) output format for FDS, which is an open format for cinema-quality data visualization in [Blender Cycles](https://docs.blender.org/manual/en/latest/render/cycles/index.html).
+
 
 ## The Pressure Solver
 
