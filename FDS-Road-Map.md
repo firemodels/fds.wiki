@@ -123,13 +123,15 @@ Outdoor flows are prime candidates for HPC codes.  The domains tend to be rectan
 
 We are fast approaching, and in some cases have already surpassed, the point where data visualization is a bottleneck in our computing capabilities.  We are in the process of analyzing Smokeview for areas where we can make use of parallel computing algorithms (in space or time), areas where we can improve data compression and data transfer rates, and reduce Smokeview's dependency on outdated (and in some cases completely unsupported) libraries.
 
-> Potential Research Topic: Apply acceleration through GPUs for computation intensive areas of the code. Depending on the problem these can include pressure solution, combustion and radiation models, solid phase heat transfer and pyrolysis.
+> Potential Research Topic: Apply acceleration through GPUs for computationally intensive areas of the code. Depending on the problem these can include pressure solution, combustion chemistry, radiation, solid phase heat transfer, and pyrolysis. Currently, one of the FDS research branch (FireX) supports GPU acceleration for the pressure solver across multiple architectures (NVIDIA, AMD, INTEL). In future, chemistry, radiation and other physics will be ported to GPU, further enhancing the speed of fire simulations.
 
-> Potential Research Topic: Write [VTK](https://vtk.org/) output format for FDS, which is a standard format for HPC data visualization.
+> Potential Research Topic: To get rid of visualization bottleneck in large simulations with hundreds of processes, FireX already have VTK output compressed with HDF5, significantly reducing the number of output files in large simulations while overcoming file limit restrictions on physical hard drives. This enables seamless visualization of FDS output in widely used tools like ParaView. However, further development is needed to reduce the output VTK file size. 
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
 > Potential Research Topic: Write [OpenVDB](https://www.openvdb.org/) output format for FDS, which is an open format for cinema-quality data visualization in [Blender Cycles](https://docs.blender.org/manual/en/latest/render/cycles/index.html).
+
+> Adding support for a parameter optimization tool capable of running multiple FDS simulations while systematically varying a set of user-defined parameters. The tool will compute the final objective function output, aiding in the design and analysis of fire protection engineering problems by identifying optimal configurations efficiently.
 
 
 ## The Pressure Solver
@@ -146,19 +148,19 @@ We have developed and interfaced a global Pressure solver with Intel MKL and HYP
 
 
 ## Combustion
+The lumped species framework and eddy dissipation model have proven robust and accurate over the course of FDS 6 development. However, improvements to the methods to allow for better in-flame and post-flame prediction of CO and soot concentrations is desired.
+ 
+To address this, we have already integrated support for detailed chemistry using Sundials [CVODE](https://computing.llnl.gov/projects/sundials/cvode) integrator, validated against [Cantera](https://cantera.org/). Additionally, an efficient load-balancing strategy has been implemented to accelerate chemistry computations, which often represent a major portion of the total simulation time.
 
-The lumped species framework and eddy dissipation model have proven robust and accurate over the course of FDS 6 development.  However, improvements to the methods to allow for better in-flame and post-flame *prediction* of CO and soot concentrations is desired.
+Down the line the goal is to develop compact yet accurate chemical mechanisms (as few steps as possible) for various fuels. These mechanisms should provide reliable predictions of critical species such as CO, Acetylene (C2H2 -needed for soot prediction), HCN (toxic) in various realistic fire simulations. Also, it will enable simulating fire suppression techniques, such as sodium-bicarbonate suppression.
 
-The FDS Validation Guide contains examples of fire scenarios that include a two-step reaction that generates soot and CO in the first step and oxidation to CO<sub>2</sub> in the second. Both reactions are fast, but the first reaction has precedence over the second. Examples include Smyth Burner, Waterloo Methanol, UMD Line Burner, NIST RSE 1994 and 2007, and NIST FSE 2008.
+>Potential Research Topic: Develop reduced reaction mechanisms with very few steps for different fuels to predict CO and other key species within the flame and in oxygen-depleted gas layers.
 
-> Potential Research Topic: The two-step reaction scheme has the potential to predict CO and soot concentrations within the flame envelop and within oxygen vitiated gas layers. However, it is not clear from the simple mechanism how to determine the relative amounts of soot and CO produced in the first step.
+Additionally, radiative heat transfer plays a crucial role in fire spread and fuel consumption efficiency. In fires, radiation is mainly emitted by soot and gases such as CO2, H2O, and CO, with soot often being the dominant contributor. However, FDS has yet to fully leverage a physics-based soot model.
 
-The framework for detailed chemical kinetics calculations is functional in FDS but has not been exercised much.  Recently, we have improved the efficiency of the ODE solver for detailed finite-rate chemistry with the goal of accurately capturing chemical effects in flame suppression, most notably for sodium-bicarbonate suppression.
+>Potential Research Topic: Develop a simple yet physics-based formulation of key soot processes—formation, surface growth, agglomeration, and coagulation—that can provide reasonably accurate soot predictions across different fire conditions.
 
-> Potential Research Topic: Implementation of an implicit 4th order time integrator (e.g., [CVODE](https://computing.llnl.gov/projects/sundials/cvode) or [DASSL](https://github.com/SciML/DASSL.jl)) with testing comparing with [Cantera](https://cantera.org/).
-
-> Potential Research Topic: Scale up of detailed chemistry to LES.  Usually, the nonlinearity of the reaction rates with composition and temperature make coarse-grained cell temperatures and composition inadequate for accurate mean chemical source term calculations.  There are several ideas for scaling up, ranging from EDC to detailed PDF methods.  As always, we want to be application driven in terms of adding complexity to the code.  One of the first priorities is to show that detailed chemistry can accurately capture global heat release rates and hence large scale fire dynamics.
-
+>Potential Research Topic: The overall goal will be to validate the detailed chemistry and soot models within LES simulations. The strong nonlinearity of reaction rates with respect to composition and temperature often makes coarse-grained cell-averaged temperatures and composition inadequate for accurately computing mean chemical source terms. Several approaches, such as the EDC and PDF methods, can be explored to incorporate turbulence-chemistry interactions more effectively. As always, our approach will be application-driven, ensuring that any added complexity serves a clear purpose. One of the first priorities will be to demonstrate that detailed chemistry accurately predicts global heat release rates, which are essential for capturing large-scale fire dynamics.
 
 ## Smoke Transport
 
@@ -314,6 +316,7 @@ One particular challenge of using the gray gas approximation is the need to spec
 
 > Potential Research Topic: Implementation of alternative methods for participating medium, including the k-distribution methods and WSGG methods.
 
+> Potential Research Topic: Implementing a detailed Radiative Transfer Equation (RTE) solver, such as Photon Monte Carlo (PMC), to adaptively compute accurate heat flux on target surfaces. This approach aims to mitigate the ray-effect errors inherent in finite-volume radiation solvers, improving the accuracy of radiation modeling in fire simulations.
 
 ## Building Systems
 
