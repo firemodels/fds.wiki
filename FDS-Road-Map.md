@@ -131,6 +131,7 @@ We are fast approaching, and in some cases have already surpassed, the point whe
 
 > Potential Research Topic: Demonstrate improved data compression and visualization for massive FDS cases (100s of cores, millions of particles) in Smokeview.
 
+> Potential Research Topic: Apply acceleration through GPUs for computation intensive areas of the code. Depending on the problem these can include pressure solution, combustion and radiation models, solid phase heat transfer and pyrolysis.
 
 ## The Pressure Solver
 
@@ -138,7 +139,7 @@ We still need to improve the coupling of the pressure solver across mesh boundar
 
 > Potential Research Topic: Improve efficiency of parallel version of FDS on very large computing clusters (100+ processors). Document scalability using conventional parallel computing terminology.
 
-A key component of the FDS algorithm is the projection scheme which enforces the velocity divergence constraint implied by combining the continuity and energy equations.  The projection requires the solution of an elliptic PDE and this constraint poses problems for efficient distributed memory parallel computing.  We are working in collaboration with Susanne Kilian of hhpberlin to develop a fast global pressure solver.  We are also pursuing research in OpenMP parallelization on shared memory machines.  Initial OpenMP efforts were led by Christian Rogsch of the University of Wuppertal.  Later, Daniel Haarhoff of Juelich Supercomputing Centre added OpenMP for FDS 6.  As we move forward both these approaches will be extremely important in establishing a robust algorithm with optimal performance.
+We have developed and interfaced a global Pressure solver with Intel MKL and HYPRE libraries. These solvers use either direct matrix factorization or multigrid solution algorithms and are agnostic to the type of mesh used. They also provide the advantage that velocity errors in solid surfaces and in mesh boundaries are eliminated. Optimizing and generalizing global elliptic PDE solution algorithms is of great interest to us. We are also pursuing research in OpenMP parallelization on shared memory machines.  Initial OpenMP efforts were led by Christian Rogsch of the University of Wuppertal.  Later, Daniel Haarhoff of Juelich Supercomputing Centre added OpenMP for FDS 6.  As we move forward both these approaches will be extremely important in establishing a robust algorithm with optimal performance.
 
 > Potential Research Topic: Adaptive Mesh Refinement (AMR). Explore strategies for structured grid refinement in a low-Mach LES solver and develop refinement criteria for fire applications.  A key aspect of this research will focus on load balancing for parallel calculations.
 
