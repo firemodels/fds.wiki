@@ -300,7 +300,7 @@ FDS has demonstrated that with sufficient grid resolution it can capture mean, m
 
 In the 2006 workshop of The International Forum of Fire Research Directors (FORUM), the improvement of the ability to predict the impact of active fire protection systems on fire growth and fate of combustion products was identified as the most important research topic of the fire research community. Many of the future developments in FDS will focus on this topic. The issues affecting the modeling of fire suppression systems have already been addressed in the sections concerning combustion (modeling gas phase suppression) and Droplets, Particles and Dispersed Second Phase (description of water sprays). The modeling of water mist systems in particular should be addressed because they are rapidly becoming common. In addition to the basic physical submodels of FDS, improvements are needed in the description of the suppression systems. For example, the simultaneous discharge from several sprinkler or water mist nozzles have effects on the pressure of the pipe system, and therefore on the mass flow of suppressant.
 
-> Potential Research Topic: In cooperation with VTT, Finland, better characterize the spray of fine mist and validate FDS for mist suppression.
+> Potential Research Topic: Better characterize the spray of fine mist and validate FDS for mist suppression.
 
 > Potential Research Topic: Develop and validate methodologies (both for defining inputs and for assessing extinction) for non-aqueous suppression systems such as inert gas, aerosol generators, CO2, and fluorocarbons.  
 
@@ -315,11 +315,11 @@ Ideally, we would prefer to compute absorptivity during the actual simulation ra
 
 One particular challenge of using the gray gas approximation is the need to specify a characteristic path length of radiation. The path length is an important parameter for gases with strongly non-uniform absorption spectra, such as water vapor. If the scenario includes many different geometrical length scales (such as a tunnel), defining a single value for the path length becomes cumbersome. Methods that avoid the use of path length are currently being investigated, including the Full-spectrum k-distribution method. Such methods should enable resolving the spectral content of the radiation with a relatively low cost, but the feasibility for FDS remains to be shown.
 
-> Potential Research Topic: Examine the means to reduce the ray-effect.  This may include further verification and validation efforts to support the default ANGLE_INCREMENT and TIME_INCREMENT used in the finite volume solver.  It is possible that in-flame radiation (and hence radiation feedback to pyrolyzing surfaces) is over-resolved in angular space, but under-resolved in time.  Conversely, the angular resolution for radiation to distant targets is too low, while the time resolution is too high.  It would be interesting to explore an adaptive radiation solver that would be optimal for both in-flame radiation and radiation at a distance.
+> Potential Research Topic: Reduce the ray-effect.  This may include further verification and validation efforts to support the default ANGLE_INCREMENT and TIME_INCREMENT used in the finite volume solver.  It is possible that in-flame radiation (and hence radiation feedback to pyrolyzing surfaces) is over-resolved in angular space, but under-resolved in time.  Conversely, the angular resolution for radiation to distant targets is too low, while the time resolution is too high.  It would be interesting to explore an adaptive radiation solver that would be optimal for both in-flame radiation and radiation at a distance.
 
 > Potential Research Topic: Determine a better way to define the radiation length scale or another way to calculate the 'path-mean' absorption coefficients from the narrow-band data.
 
-> Potential Research Topic: Implementation of alternative methods for participating medium, including the k-distribution methods and WSGG methods.
+> Potential Research Topic: Implementation of alternative methods for participating media, including the k-distribution methods and WSGG methods.
 
 > Potential Research Topic: Implementing a detailed Radiative Transfer Equation (RTE) solver, such as Photon Monte Carlo (PMC), to adaptively compute accurate heat flux on target surfaces. This approach aims to mitigate the ray-effect errors inherent in finite-volume radiation solvers, improving the accuracy of radiation modeling in fire simulations.
 
