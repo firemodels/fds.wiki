@@ -96,7 +96,7 @@ Embers contribute to both short-range spotting and long-range spotting.  They al
 
 A branch of FDS, named WFDS (Wildland FDS), was developed by Ruddy Mell of the U.S. Forest Service to simulate fires in the Wildland-Urban Interface (WUI). This branch has been merged back into FDS---going forward **WFDS is deprecated**.
 
-Two key application areas for physics-based fire models are forensic reconstructions and predicting fire behavior of prescribed burns.  Both rely on robust and accurate models.  In this phase of the LOFM project the objective is to ensure reliability of the physics-based model results.  This can only be achieved through a rigorous verification and validation process.
+Two key application areas for physics-based fire models are forensic reconstructions and predicting fire behavior of prescribed burns.  Both rely on robust and accurate models.  In this phase of the project the objective is to ensure reliability of the physics-based model results.  This can only be achieved through a rigorous verification and validation process.
 
 Additionally, FDS now has three different flame spread models that may be used.  Ostensibly, these models increase in fidelity from level set (coarsest level, 5 m to 100 m resolution), to the boundary fuel method (1 m to 10 m resolution), to Lagrangian particle methods (highest level, 1 cm to 2 m resolution).  Theoretically, the model results should improve.  However, at present there is no guarantee of convergence of the methods (which would require numerical consistency at overlapping scales), nor is there any reason to expect the highest fidelity models to give more accurate results for flame spread rates.
 
@@ -155,7 +155,7 @@ The lumped species framework and eddy dissipation model have proven robust and a
  
 To address this, we have already integrated support for detailed chemistry using Sundials [CVODE](https://computing.llnl.gov/projects/sundials/cvode) integrator, verified against [Cantera](https://cantera.org/). Additionally, an efficient load-balancing strategy has been implemented to accelerate chemistry computations, which often represent a major portion of the total simulation time.
 
-To improve radiation predictions we need accurate soot fields.  And to improve soot predictions we are developing compact yet accurate chemical mechanisms for fire-relevant fuels. These mechanisms should provide reliable predictions of critical species such as carbon monoxide (CO), Acetylene (C2H2), and hydrogen cyanide (HCN) in realistic fire simulations.  Detailed chemistry will also enable simulating chemical fire suppression techniques, such as use of sodium-bicarbonate powder, which is useful in the aerospace industry because the mass loading required for suppression is less than 20% that required with water.
+To improve radiation predictions we need accurate soot fields.  And to improve soot predictions we are developing compact yet accurate chemical mechanisms for fire-relevant fuels. These mechanisms should provide reliable predictions of critical species such as carbon monoxide (CO), Acetylene (C2H2), and hydrogen cyanide (HCN) in realistic fire simulations.  Detailed chemistry will also enable simulating chemical fire suppression techniques, such as use of sodium-bicarbonate (NaHCO3) powder, which is useful in the aerospace industry because the mass loading required for suppression is less than 20% that required with water.
 
 >Potential Research Topic: Develop minimal reaction mechanisms for fire-relevant fuels.
 
@@ -180,7 +180,7 @@ Recent large scale experiments conducted at NIST under US NRC sponsorship includ
 
 ## Suppression
 
-Modeling gas phase suppression (flame extinction) is also a long term goal. FDS by default uses a simple, empirically based model of flame extinction based on the concept of the _lower oxygen limit_ applied locally, grid cell by grid cell. Also available is the same concept for the fuel stream using the _lower flammability limit_. Validation work is on-going to test the simple model, and it is planned to also look at gaseous suppression agents and water mist.
+Modeling gas phase suppression (flame extinction) is also a long term goal. FDS by default uses a simple, empirically based model of flame extinction based on the concept of the _lower oxygen limit_ applied locally, cell by cell. Also available is the same concept for the fuel stream using the _lower flammability limit_. Validation work is on-going to test the simple model, and it is planned to also look at gaseous suppression agents and water mist.
 
 Current Activities: We are working on development of a consistent extinction model for multi-step fast reaction schemes.  It has been shown that a simple set of fast reactions of the form Fuel + Air => CO + Other Products followed by CO + (1/2) O2 => CO2 can do a reasonable job of predicting global CO concentrations for under-ventilated compartment fires.  However, the original thermal extinction model (Vaari et al., IAFSS, 2011) was designed to work with only a single reaction.
 
@@ -188,17 +188,17 @@ Current Activities: We are working on development of a consistent extinction mod
 
 > Potential Research Topic: Generalize the extinction model to capture effects of strain on flame extinction.
 
-Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. The lumped species approach will make possible development into these areas. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
+Modeling of ignition or re-ignition (deflagrations and backdrafts) is also a long term goal. It is noted that the low-Mach number limitations of FDS means that computations on flows that approach a detonation event will not be possible.
 
 It should also be noted that _spurious re-ignition_ is currently still an issue in FDS because of the Eddy Dissipation Concept (EDC) combustion modeling approach where fuel instantly burns upon mixing (rates are limited by rate of turbulent mixing).  When unburnt fuel hits fresh air it will burn numerically unless the AIT parameter has been set so to a temperature above the ambient air temperature.  The current version of FDS allows for a small "pilot" zone near a fuel surface where AIT can be set to 0 K (default) and AIT can be set higher elsewhere to prevent spurious re-ignition.  This feature is obviously an *ad hoc* approach that is nevertheless practically necessary.
 
-> Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaking by practicing engineers.
+> Potential Research Topic: Explore reduced mechanisms for the prediction of CO and soot formation and oxidation (identified as a need by the International Forum of Fire Research Directors (FORUM)).  These mechanisms must be computationally efficient and capable of being used for the room and building scale modeling efforts typically undertaken by practicing engineers.
 
 > Potential Research Topic: Algorithms for the re-ignition of combustible gases that have undergone extinction.  Currently, FDS will burn fuel if it encounters sufficient oxygen whether or not some form of ignition source is present.
 
 > Potential Research Topic: Modeling backdraft experiments, noting that FDS currently lacks certain necessary physical mechanisms that would need to be developed in cooperation with us.
 
-> Potential Research Topic: Treatment of turbulence/chemistry interactions (TCI). TCI refers to the nonlinear effects of subgrid heterogeneity in species concentration and temperature on the production rates of chemical species.  In fire modeling, we are interested in the impacts of TCI on the formation and oxidation of CO and soot and on flame suppression.
+> Potential Research Topic: Treatment of turbulence/chemistry interactions, the nonlinear effects of subgrid heterogeneity in species concentration and temperature on the production rates of chemical species.  In fire modeling, we are interested in the impacts of turbulence/chemistry interactions on the formation and oxidation of CO and soot and on flame suppression.
 
 > Potential Research Topic: Treatment of turbulence/radiation interactions (TRI). TRI refers to the nonlinear effects of subgrid heterogeneity in species concentration and temperature on the rates of emission and absorption of radiation.  In fire modeling, we are interested in accurate *prediction* of the radiant fraction and the thermal feedback to a pyrolyzing surface.
 
