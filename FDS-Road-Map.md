@@ -14,7 +14,7 @@ During the NIST Investigations of the World Trade Center collapse and the Statio
 
 Plans for FDS 7 include the ability to handle complex, unstructured geometries where transport equations near the surface of an immersed object are handled with a _cut-cell_ method. Unstructured grids require unstructured solvers, in particular for the Pressure equation which are implemented. In addition, complex chemistry for combustion processes, wildland fire spread models and three dimensional heat transfer capabilities are also being developed.
 
-In 2023, work began on a high-performance computhing (HPC) branch of FDS called FireX, aimed at [Exascale](https://www.energy.gov/science/doe-explainsexascale-computing) fire modeling, GPU acceleration, and general performance improvements to the core FDS algorithms, including the solid phase, particles, chemistry, and radiation.  The frontier of fire modeling research is _prediction_ of fire growth, flame spread, smoke emissions and deposition, and fire suppression.  FireX will tackle these phenomena at unprecedented resolution.
+In 2023, work began on a high-performance computhing (HPC) branch of FDS called FireX, aimed at [Exascale](https://www.energy.gov/science/doe-explainsexascale-computing) fire modeling, GPU acceleration, and general performance improvements to the core FDS algorithms, including the solid phase, particles, chemistry, and radiation.  The frontier of fire modeling research is _prediction_ of fire growth, flame spread, smoke emissions and deposition, and fire suppression.  FireX is tackling these phenomena at unprecedented resolution.
 
 # Proposing New Construction
 
