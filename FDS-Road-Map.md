@@ -340,7 +340,7 @@ In the context of FDS+Evac development we use the Fractional Effective Dose meth
 
 Since some gases are produced in well-ventilated conditions and some in under-ventilated, it might be reasonable to let the user define if the gas appears in fixed proportion to major carbon carrying species, as discussed in Combustion section above. Assuming the CO model works, this would introduce under-ventilated products.
 
-In FDS6, the FED/FEC algorithm will recognize the following species:
+In FDS 6, the FED/FEC algorithm will recognize the following species:
 
 Asphyxiants: CO, HCN, Low O2, CO2
 
@@ -351,7 +351,7 @@ Irritants: HCL, HBr, HF, SO2, NO2, CH2CHO (acrolein), CH2O (formaldehyde), X(use
 
 ## User Support
 
-Current Activities: FDS is developed and maintained using fairly common software development tools. The source code and manuals are stored in an external repository and can be accessed by all members of the team. User support is provided via a [Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/fds-smv) hosted by Google Groups and an [Issues](https://github.com/firemodels/fds/issues) page hosted by GitHub. 
+Current Activities: FDS is developed and maintained using fairly common software development tools. The source code and manuals are stored in an external repository and can be accessed by all members of the team. User support is provided via [Discussions](https://github.com/firemodels/fds/discussions) and [Issues](https://github.com/firemodels/fds/issues) pages hosted by GitHub. 
 
 Contributions to FDS and Smokeview can be made by forking the [FDS](https://github.com/firemodels/fds) and [Smokeview](https://github.com/firemodels/smv) repositories and submitting pull requests to the code developers.
 
@@ -365,6 +365,6 @@ FDS has benefited from the contributions of many people from various sectors of 
   * obsessing over turbulence models
   * developing unnecessarily detailed heat transfer and boundary layer algorithms
 
-The [Discussion Group](https://groups.google.com/g/fds-smv) and [Issue Tracker](https://github.com/firemodels/fds/issues) should be the first line of communication between someone working on FDS and the user community. We ourselves spend a significant amount of time everyday participating the discussions, answering questions, fixing bugs, and so on. Any student who is working with FDS should be monitoring this traffic, and participating as well. 
+The [Discussions](https://github.com/firemodels/fds/discussions) and [Issues](https://github.com/firemodels/fds/issues) pages should be the first line of communication between someone working on FDS and the user community. We ourselves spend a significant amount of time everyday participating the discussions, answering questions, fixing bugs, and so on. Any student who is working with FDS should be monitoring this traffic, and participating as well. 
 
  
