@@ -155,9 +155,9 @@ The lumped species framework and eddy dissipation model have proven robust and a
  
 To address this, we have already integrated support for detailed chemistry using Sundials [CVODE](https://computing.llnl.gov/projects/sundials/cvode) integrator, verified against [Cantera](https://cantera.org/). Additionally, an efficient load-balancing strategy has been implemented to accelerate chemistry computations, which often represent a major portion of the total simulation time.
 
-Down the line the goal is to develop compact yet accurate chemical mechanisms (as few steps as possible) for various fuels. These mechanisms should provide reliable predictions of critical species such as CO, Acetylene (C2H2 -needed for soot prediction), HCN (toxic) in various realistic fire simulations. Also, it will enable simulating fire suppression techniques, such as sodium-bicarbonate suppression.
+To improve radiation predictions we need accurate soot fields.  And to improve soot predictions we are developing compact yet accurate chemical mechanisms for fire-relevant fuels. These mechanisms should provide reliable predictions of critical species such as carbon monoxide (CO), Acetylene (C2H2), and hydrogen cyanide (HCN) in realistic fire simulations.  Detailed chemistry will also enable simulating chemical fire suppression techniques, such as use of sodium-bicarbonate powder, which is useful in the aerospace industry because the mass loading required for suppression is less than 20% that required with water.
 
->Potential Research Topic: Develop reduced reaction mechanisms with very few steps for different fuels to predict CO and other key species within the flame and in oxygen-depleted gas layers.
+>Potential Research Topic: Develop minimal reaction mechanisms for fire-relevant fuels.
 
 Additionally, radiative heat transfer plays a crucial role in fire spread and fuel consumption efficiency. In fires, radiation is mainly emitted by soot and gases such as CO2, H2O, and CO, with soot often being the dominant contributor. However, FDS has yet to fully leverage a physics-based soot model.
 
