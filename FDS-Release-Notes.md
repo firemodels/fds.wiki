@@ -1,20 +1,24 @@
 ## Future Release
 
 * FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechanisms to FDS format.
-* FDS compiled with HYPRE library to support which enables `ULMAT HYPRE` pressure solver.
+* FDS compiled with HYPRE library which enables `ULMAT HYPRE` local and `UGLMAT HYPRE` global pressure solvers. Algebraic Multigrid preconditioned conjugate gradient iterative solver provided by HYPRE is used. 
 * Added `RAMP_IHS` for `INTERNAL_HEAT_SOURCE`.
 * Reduce cost of wall renoding. Replaces `RENODE_DELTA_T` on `SURF` with `REMESH_RATIO` on `SURF` and `REAC_RATE_DELTA` on `MATL`.
 * Added `REAL_REFRACTIVE_INDEX` and `COMPLEX_REFRACTIVE_INDEX` to `SPEC`.
 * Added `BACK` namelist as an alternate means to define initial mass fractions.
 * Added `ALT_ID` to `SPEC`. Allows for use of an alternate ID for other FDS inputs that require a species (`&SPEC ID='OXYGEN',ALT_ID='O2'`).
 * Added a heartbeat to the external control of FDS (inputs of `DT_EXTERNAL_HEARTBEAT`, `EXTERNAL_HEARTBEAT_FILENAME`, and `HEARTBEAT_FAIL` on `TIME`).
+* Added OpenMP acceleration capability to computation of heat and mass transfer boundary conditions.
+* Dropped `SHARED_FILE_SYSTEM` from `MISC`. Single CHID.smv file is written with collective MPI-IO by default, or with a gather operation and single POSIX write by MPI Rank 0 when `SMV_PARALLEL_WRITE=F` is added in `DUMP`. 
 
 ### Bug Fixes
 
 * Fixed bug where a user specified `RADCAL_ID` was ignored.
 * Fixed bug in setting CFL for `HVAC_MASS_TRANSPORT`.
 * Fixed bug in applying `BULK_DENSITY` to thin obstructions.
-* Fixed computation of area adjustment factor for circular vents split over mutiple meshes.
+* Fixed computation of area adjustment factor for circular vents split over multiple meshes.
+* (Unstructured geometry) Several bug fixes and updates on cut-cell and face treatment in mesh boundaries, cut-face linking.
+* (Unstructured geometry) Dropped use of interpolation for gasphase variables associated to boundaries.
 
 ### Outputs
 
