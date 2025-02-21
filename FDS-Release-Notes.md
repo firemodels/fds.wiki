@@ -1,5 +1,7 @@
 ## Future Release
 
+### New Features
+
 * FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechanisms to FDS format.
 * FDS compiled with HYPRE library which enables `ULMAT HYPRE` local and `UGLMAT HYPRE` global pressure solvers. Algebraic Multigrid preconditioned conjugate gradient iterative solver provided by HYPRE is used. 
 * Added `RAMP_IHS` for `INTERNAL_HEAT_SOURCE`.
