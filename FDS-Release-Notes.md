@@ -2,6 +2,7 @@
 
 ### New Features
 
+* The auto-ignition temperature (`AIT`) may now be set per `AIT_EXCLUSION_ZONE`.  Search `Piloted Ignition` in the FDS User Guide.
 * A new model for oxidative solid phase reactions has been implemented which enforces conistency between the surface mass flux of oxygen and the rate of oxygen consumption in the solid phase reactions.  See `Solid Phase >> Pyrolysis Models >> Solid Fuels` in the FDS Tech Guide.
 * When the sand-grain roughness is larger than the first off-wall grid cell the wall stress is automatically converted to `NO_SLIP`.
 * FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechanisms to FDS format.
