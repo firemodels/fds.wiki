@@ -5,7 +5,7 @@
 * A new model for oxidative solid phase reactions has been implemented which enforces conistency between the surface mass flux of oxygen and the rate of oxygen consumption in the solid phase reactions.  See `Solid Phase >> Pyrolysis Models >> Solid Fuels` in the FDS Tech Guide.
 * When the sand-grain roughness is larger than the first off-wall grid cell the wall stress is automatically converted to `NO_SLIP`.
 * FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechanisms to FDS format.
-* FDS compiled with HYPRE library which enables `ULMAT HYPRE` local and `UGLMAT HYPRE` global pressure solvers. Algebraic Multigrid preconditioned conjugate gradient iterative solver provided by HYPRE is used. 
+* FDS compiled with HYPRE library which enables `ULMAT HYPRE` local and `UGLMAT HYPRE` global pressure solvers. Algebraic Multigrid Preconditioned Conjugate Gradient iterative solver provided by HYPRE is used.  Search `Optional Pressure Solvers` in the FDS User Guide.
 * Added `RAMP_IHS` for `INTERNAL_HEAT_SOURCE`.
 * Reduce cost of wall renoding. Replaces `RENODE_DELTA_T` on `SURF` with `REMESH_RATIO` on `SURF` and `REAC_RATE_DELTA` on `MATL`.
 * Added `REAL_REFRACTIVE_INDEX` and `COMPLEX_REFRACTIVE_INDEX` to `SPEC`.
