@@ -5,6 +5,7 @@
 * The auto-ignition temperature (`AIT`) may now be set per `AIT_EXCLUSION_ZONE`.  Search `Piloted Ignition` in the FDS User Guide.
 * A new model for oxidative solid phase reactions has been implemented which enforces conistency between the surface mass flux of oxygen and the rate of oxygen consumption in the solid phase reactions.  See `Solid Phase >> Pyrolysis Models >> Solid Fuels` in the FDS Tech Guide.
 * When the sand-grain roughness is larger than the first off-wall grid cell the wall stress is automatically converted to `NO_SLIP`.
+* In `SIMULATION_MODE='LES'`, a new flux limiter correction is implemented that enforces isothermal flow for multi-component transport of species with different molecular weights.
 * FDS compiled with SUNDIALS library to support detailed fire chemistry. Includes additional `REAC` inputs and python scripts to convert Cantera chemical mechanisms to FDS format.
 * FDS compiled with HYPRE library which enables `ULMAT HYPRE` local and `UGLMAT HYPRE` global pressure solvers. Algebraic Multigrid Preconditioned Conjugate Gradient iterative solver provided by HYPRE is used.  Search `Optional Pressure Solvers` in the FDS User Guide.
 * Added `RAMP_IHS` for `INTERNAL_HEAT_SOURCE`.
