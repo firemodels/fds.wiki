@@ -72,22 +72,11 @@ There is little to no data for wind fields at the parcel or community scales aro
 
 ## Wildland Fire Spread using the Level Set Method (FDS-LS)
 
-FDS implements a simplified wildfire spread model based tracking the fire front with the level set method. This model uses a catalog of 13 fuel types described in the [LANDFIRE](https://www.landfire.gov/) database that is maintained by the U.S. Geological Survey (USGS). The fuels database is stored in a GIS format. The data can be loaded as a layer in dedicated GIS tools, such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) and Ruggero Poletto of CFD FEA Service (Verona, Italy) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
+FDS implements a simplified wildfire spread model based tracking the fire front with the level set method. This model uses a catalog of 13 fuel types described in the [LANDFIRE](https://www.landfire.gov/) database that is maintained by the U.S. Geological Survey (USGS). The data can be loaded as a layer in dedicated GIS tools, such as QGIS (open source). The LANDFIRE database provides 30-meter spatial resolution “tiles” with a temporal resolution for means on the order of 10 years. A plug-in for QGIS known as [QGIS2FDS](https://github.com/firetools/qgis2fds) developed by Emanuele Gissi of Corpo Nazionale dei Vigili del Fuoco (CNVVF, Italian Fire and Rescue Service) and Ruggero Poletto of CFD FEA Service (Verona, Italy) currently reads in the U.S. digital elevation map (DEM) and the LANDFIRE fuels database as GIS data layers. With this tool, one can quickly create FDS input files and run level set simulations of fire spread with a variety of options for coupling the fire and wind.
 
 > Potential Research Topic: Add to QGIS2FDS the ability to assimilate historical weather conditions for fire simulations.
 
 > Potential Research Topic: Compare FDS level set results to historical fire data in the United States and elsewhere.
-
-
-## Ember Physics
-
-Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
-
-> Potential Research Topic: Determine **ember yields** for various vegetation types and fire conditions.
-
-> Potential Research Topic: Determine the effect of turbulent transport on **ember transport**.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?
-
-> Potential Research Topic: Formulate and test a stochastic model for **ember ignition** and long-range spotting.
 
 
 ## Physics-based Flame Spread
@@ -101,6 +90,23 @@ Additionally, FDS now has three different flame spread models that may be used. 
 > Potential Research Topic: Reconstructions of well-documented major fire events using LS, boundary fuel, and Lagrangian particle methods in FDS.
 
 > Potential Research Topic: Investigations of well-documented prescribed burns using LS, boundary fuel, and Lagrangian particle methods in FDS.
+
+In particular, the particle method provides the potential to model flame spread in complex three-dimensional vegetation structures. We are working to ensure this technique can take advantage of state-of-the-art fuel modeling research and tools, such as [FastFuels](https://github.com/silvxlabs/fastfuels-sdk-python), by streamlining spatial fuel inputs. However, the origins for the vegetation formulation in FDS are based on the assumption of a highly dispersed media (high porosity) and there is work remaining to improve the implementation and ensure consistency between this approach and that of using particles to directly represent vegetation elements, such as trunks or branches - particularly with increasing capabilities for grid resolution and fuel structure detail. 
+
+> Potential Research Topic: Implementation of a rigorous porous media formulation for moderate and low porosity media.
+
+> Potential Research Topic: Improvement of model consistency for flow and heat transfer around well-resolved objects, those on the order of grid resolution, and those much smaller than grid resolution (classical Lagrangian particle).
+
+
+## Ember Physics
+
+Embers contribute to both short-range spotting and long-range spotting.  They also play a major role in structure to structure ignition.  General ember models are broken down into three categories: (1) ember generation, (2) ember transport, and (3) ember ignition (of another surface or fuel package).  FDS currently has a very simple ember generation model based on prescribed threshold density and velocity difference with the local wind field.  Ember transport is done in the same way as water droplet transport for sprinklers.  And there is currently no ember ignition model in FDS.
+
+> Potential Research Topic: Determine **ember yields** for various vegetation types and fire conditions.
+
+> Potential Research Topic: Determine the effect of turbulent transport on **ember transport**.  Currently, embers are transported via filtered velocity fields without considering subgrid velocity fluctuations.  How important are subgrid fluctuations and random Magnus effects to **predicability** for long-range spotting?
+
+> Potential Research Topic: Formulate and test a stochastic model for **ember ignition** and long-range spotting.
 
 
 ## Smoke Plume Injection Height
