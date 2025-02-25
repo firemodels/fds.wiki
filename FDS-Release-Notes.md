@@ -16,6 +16,9 @@
 * Added a heartbeat to the external control of FDS (inputs of `DT_EXTERNAL_HEARTBEAT`, `EXTERNAL_HEARTBEAT_FILENAME`, and `HEARTBEAT_FAIL` on `TIME`).
 * Added OpenMP acceleration capability to computation of heat and mass transfer boundary conditions.
 * Dropped `SHARED_FILE_SYSTEM` from `MISC`. Single CHID.smv file is written with collective MPI-IO by default, or with a gather operation and single POSIX write by MPI Rank 0 when `SMV_PARALLEL_WRITE=F` is added in `DUMP`. 
+* Added the option to customize fuel height, load, and/or packing ratio for the 13 pre-defined level set fuel models.
+* Compute surface vegetation drag for level set fuel following the approach of the boundary fuel model.
+* Added `VEG_LSET_ROS_FIXED` option to make level set spread invariant with wind or slope, particularly for reproducing ignition procedures.   
 
 ### Bug Fixes
 
@@ -23,6 +26,7 @@
 * Fixed bug in setting CFL for `HVAC_MASS_TRANSPORT`.
 * Fixed bug in applying `BULK_DENSITY` to thin obstructions.
 * Fixed computation of area adjustment factor for circular vents split over multiple meshes.
+* Several bug fixes related to intersection volumes for meshes and particle `INIT` regions.
 * (Unstructured geometry) Several bug fixes and updates on cut-cell and face treatment in mesh boundaries, cut-face linking.
 * (Unstructured geometry) Dropped use of interpolation for gasphase variables associated to boundaries.
 
@@ -32,6 +36,7 @@
 * Added `MOLECULAR CONDUCTIVITY` output.
 * Added `SMOOTHING_TIME` as an alternatve to `SMOOTHING_FACTOR`.
 * Added `LP_TAG` to `PROF` to output in-depth profiles for a particle.
+* Added `FIRE ARRIVAL TIME` and `FIRE RESIDENCE TIME` boundary quantities for wildland fire spread.
 
 
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
