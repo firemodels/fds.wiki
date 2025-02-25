@@ -55,6 +55,8 @@
 
 * (Unstructured Geometry) Fixed `AIT_EXCLUSION_ZONE` for near `GEOM` surfaces.
 
+* Fixed issue where deposition would not occur for surfaces with `LEAK_PATH` set.
+
 ### Known Issues
 
 * (Unstructured Geometry) An issue remains with particles turning corners on non-grid aligned geometry.
