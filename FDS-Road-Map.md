@@ -93,7 +93,7 @@ Additionally, FDS now has three different flame spread models that may be used. 
 
 The particle method, in particular, provides the potential to model flame spread in complex three-dimensional vegetation structures. We are working to ensure this technique can take advantage of state-of-the-art fuel modeling research and tools, such as [FastFuels](https://github.com/silvxlabs/fastfuels-sdk-python), by streamlining spatial fuel inputs. However, the origins for the vegetation formulation in FDS are based on the assumption of a highly dispersed media (high porosity) and there is work remaining to improve the implementation and ensure consistency between this approach and that of using particles to directly represent vegetation elements, such as trunks or branches - particularly with increasing capabilities for grid resolution and fuel structure detail. 
 
-> Potential Research Topic: Implementation of a rigorous porous media formulation for moderate and low porosity media.
+> Potential Research Topic: Implementation of a rigorous porous media formulation for moderate and low porosity vegetation.
 
 > Potential Research Topic: Improvement of model consistency for flow and heat transfer around well-resolved objects, those on the order of grid resolution, and those much smaller than grid resolution (classical Lagrangian particle).
 
