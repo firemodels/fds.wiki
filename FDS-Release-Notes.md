@@ -15,7 +15,7 @@
 * Added `ALT_ID` to `SPEC`. Allows for use of an alternate ID for other FDS inputs that require a species (`&SPEC ID='OXYGEN',ALT_ID='O2'`).
 * Added a heartbeat to the external control of FDS (inputs of `DT_EXTERNAL_HEARTBEAT`, `EXTERNAL_HEARTBEAT_FILENAME`, and `HEARTBEAT_FAIL` on `TIME`).
 * Added OpenMP acceleration capability to computation of heat and mass transfer boundary conditions.
-* Dropped `SHARED_FILE_SYSTEM` from `MISC`. Single CHID.smv file is written with collective MPI-IO by default, or with a gather operation and single POSIX write by MPI Rank 0 when `SMV_PARALLEL_WRITE=F` is added in `DUMP`. 
+* Dropped `SHARED_FILE_SYSTEM` from `MISC`. Single CHID.smv file is written with a gather operation and single POSIX write by MPI Rank 0 by default, or with collective MPI-IO write operation when `SMV_PARALLEL_WRITE=T` is added in `DUMP`. 
 * Added the option to customize fuel height, load, and/or packing ratio for the 13 pre-defined level set fuel models.
 * Compute surface vegetation drag for level set fuel following the approach of the boundary fuel model.
 * Added `VEG_LSET_ROS_FIXED` option to make level set spread invariant with wind or slope, particularly for reproducing ignition procedures.   
