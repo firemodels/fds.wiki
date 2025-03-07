@@ -37,6 +37,7 @@
 * Added `SMOOTHING_TIME` as an alternatve to `SMOOTHING_FACTOR`.
 * Added `LP_TAG` to `PROF` to output in-depth profiles for a particle.
 * Added `FIRE ARRIVAL TIME` and `FIRE RESIDENCE TIME` boundary quantities for wildland fire spread.
+* Added `RADIATION ABSORPTION` and `RADIATION EMISSION`, which are the components of `RADIATION LOSS`.
 
 
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
