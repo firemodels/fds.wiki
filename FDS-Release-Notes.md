@@ -38,7 +38,7 @@
 * Added `LP_TAG` to `PROF` to output in-depth profiles for a particle.
 * Added `FIRE ARRIVAL TIME` and `FIRE RESIDENCE TIME` boundary quantities for wildland fire spread.
 * Added `RADIATION ABSORPTION` and `RADIATION EMISSION`, which are the components of `RADIATION LOSS`.
-* Added a `HRR_OX` column to the `CHID_hrr.csv` file. This column gives the total energy release rate from any surface oxidation reactions, while the `HRR` column only refers to gas phase combustion.
+* Added an `HRR_OX` column to the `CHID_hrr.csv` file. This column gives the total energy release rate from any surface oxidation reactions, while the `HRR` column only refers to gas phase combustion.
 
 
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
