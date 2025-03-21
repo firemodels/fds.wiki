@@ -40,9 +40,9 @@
 * Added `RADIATION ABSORPTION` and `RADIATION EMISSION`, which are the components of `RADIATION LOSS`.
 * Added an `HRR_OX` column to the `CHID_hrr.csv` file. This column gives the total energy release rate from any surface oxidation reactions, while the `HRR` column only refers to gas phase combustion.
 
-### GLIBC version for Linux OS
+### Known Issues
 
-* FDS for Linux was build with (GNU libc) 2.34.
+* GLIBC version for Linux OS : FDS for Linux was built with (GNU libc) 2.34. You will need to update your Linux system GLIBC library to at least 2.34, or compile the FDS executable yourself from source. Instructions to do the latter are found [here](https://github.com/firemodels/fds/wiki/FDS-Compilation).
 
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
 
