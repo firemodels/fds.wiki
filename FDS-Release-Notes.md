@@ -43,6 +43,8 @@
 ### Known Issues
 
 * GLIBC version for Linux OS : FDS for Linux was built with (GNU libc) 2.34. You will need to update your Linux system GLIBC library to at least 2.34, or compile the FDS executable yourself from source. Instructions to do the latter are found [here](https://github.com/firemodels/fds/wiki/FDS-Compilation).
+* Several OpenMP race conditions have been fixed since the release of 6.10.0. However, it has been noticed that sometimes the OpenMP version of FDS yields slightly different results than the non-OpenMP version because loop optimization is different between the two. 
+* Simulations involving over 500 cores sometimes stop due to a hang in an MPI gather operation. This bug is fixed in the latest source code, but not the 6.10.0 release.
 
 ## FDS 6.9.1 (v7 beta) (April 9, 2024)
 
