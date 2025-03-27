@@ -2,6 +2,7 @@
 
 * Fixes an MPI communication issue when large (500+) numbers of meshes were being used.
 * Fixes an output format issue that caused simulations using more than one waypoint for an HVAC duct to fail.
+* Fixes `Q_TOTAL` column in `CHID_hrr.csv` file to exclude `HRR_OX` column in the summation.
 
 ## FDS 6.10.0 (v7 beta) (March 12, 2025)
 
