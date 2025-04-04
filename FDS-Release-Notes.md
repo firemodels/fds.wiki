@@ -1,4 +1,4 @@
-## FDS 6.10.1 (v7 beta) (In preparation)
+## FDS 6.10.1 (v7 beta) (April 4, 2025)
 
 * Fixes an MPI communication issue when large (500+) numbers of meshes were being used.
 * Fixes an output format issue that caused simulations using more than one waypoint for an HVAC duct to fail.
