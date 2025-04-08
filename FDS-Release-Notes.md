@@ -76,6 +76,8 @@
 
 * The default `MINIMUM_LAYER_THICKNESS` on `SURF` was changed from 1E-6 m to minimum of 1E-4 m or 10 % of the layer `THICKNESS`. This was done to address numerical stiffness in the wall temperature solution when a pyrolyzing layer becomes very small. For very fine grids (e.g., mm scale) the new default may be too high and setting a smaller value may be required. 
 
+* A bug was discovered in the `TUNNEL_PRECONDITIONER` algorithm that affects only version 6.9.1. It was corrected in 6.10.0.
+
 ## FDS 6.9.0 (v7 beta) (March 21, 2024)
 
 ### New Features
