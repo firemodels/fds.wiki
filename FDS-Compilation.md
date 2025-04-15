@@ -56,7 +56,7 @@ make_fds --clean-hypre --clean-sundials
 
 ### Library Versions
 
-FDS requires certain versions of the libraries for compatibility.  For example, the Sundials interface changed at `v7.0.0` so FDS requires `v6.7.0`.  The make script explicitly does a `git checkout v6.7.0` to make sure the right version is compiled.  Similarly for Hypre we checkout `v2.32.0`.
+FDS requires certain versions of the libraries for compatibility.  For example, the Sundials interface changed at `v7.0.0` so FDS requires `v6.7.0`.  The make script explicitly does a `git checkout v6.7.0` to make sure the right version is compiled.  Similarly for Hypre we checkout `v2.33.0`.
 
 If you get stuck, take a look at the `make_fds` script to better understand what is actually happening. Chances are that there a different path name or compiler version number installed on your machine. Look at the `makefile` and ensure that everything associated with your build target is defined. 
 
