@@ -28,12 +28,24 @@ git clone git@github.com:LLNL/sundials.git
 
 
 ### Step 2. Build
-Here we will use the Intel MPI Linux target as an example, but all the other targets should compile the same way.
+For Linux users with Intel MPI Linux release target execute the following commands. All the other targets (debug, gnu etc) should compile the same way.
 ```
 cd fds/Build/impi_intel_linux
 ./make_fds.sh
 ```
+For MacOS users:
+```
+cd fds/Build/ompi_gnu_osx
+./make_fds.sh
+```
+For Windows users, the executable is make_fds.bat:
+```
+cd fds/Build/impi_intel_win
+make_fds
+```
 Go get a coffee.  In five or ten minutes you should be done.  Note that the next time you compile FDS only it will be much faster to build since you will already have the libraries compiled.
+
+
 
 ### What just happened?
 
