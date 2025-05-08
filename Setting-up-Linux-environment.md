@@ -30,7 +30,7 @@ ifx -I"/opt/intel/oneapi/mpi/2021.14/include/mpi" -I"/opt/intel/oneapi/mpi/2021.
 
 
 ## 2. Setting up environment using GNU compiler
-If you already have `git` and `CMake` installed, skip the `git` and `CMake` installation step.
+If you already have `git` and `CMake` installed, skip the `git` and `CMake` installation step. Ensure you are using CMake version 3.21 or later.
 
 ### 2.1 Set up environment Ubuntu (Debian distros)
 
