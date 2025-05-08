@@ -3,7 +3,7 @@ In macOS we recommend using GNU fortran compiler with open-mpi. The latest relea
 **1. Installing Homebrew:** Navigate to the [Homebrew website](https://brew.sh) and follow install instructions.
 
 **2. Installing Git and CMake using Homebrew:**
-If your system doesn't have git and cmake, install them using following commands:
+If your system doesn't have git and cmake, install them using following commands. Ensure you are using CMake version 3.21 or later.
 ```
 $ brew update
 $ brew install git
