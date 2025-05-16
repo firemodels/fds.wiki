@@ -22,6 +22,10 @@ CYPE Building Services is a GUI designed for architects and engineers. The softw
 
 WizFDS is Graphical User Interface for Fire Dynamics Simulator. The software is open-source project released under GNU v3.0 license. GUI is divided into 2 separated tools. All geometrical entities are created in AutoCAD plugin. Other boundary conditions are set in web application which communicate with AutoCAD through websocket protocol.
 
+### [Fenix+ 3](https://mst.software/) - MSTSoft
+
+_Fenix+ 3_ is an all-in-one software for fire simulation, evacuation and result analysis. It uses FDS for fire modeling and MSTSoft’s own model for evacuation. _Fenix+ 3_ acts as a graphical interface for FDS. It lets users easily build complex scenarios. These can include door and window leakages, wind, multiple buildings and complex MESH configurations. One key feature of Fenix+ 3 is its tightly connected modules. Simulation results from one module can be used in another. For example, evacuation can take into account fire events such as fire alarm activation. Fire simulation can also account for human behaviour, such as opening doors during evacuation.
+
 ## CAD File Conversion Tools
 
 ### [3dsolid2fds](https://cas.net.nz/index.html#link) - J. Dimyadi (AutoCAD)
