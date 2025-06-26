@@ -5,7 +5,7 @@ These are notes for setting up a Visual Studio project on a Windows computer to 
 username is your name (gforney in my case) in the following notes
 
 * Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/express/)
-* Download and install the Base and [HPC oneAPI](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html)
+* Download and install the [Base and HPC oneAPI](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html)
 * Clone fds repo 
 
 ## Creating an FDS project
