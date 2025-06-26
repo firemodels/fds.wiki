@@ -15,7 +15,7 @@ username is your name (gforney in my case) in the following notes
 * Name project fds in location `C:\users\username\fds_build `
 * Click on `Place solution and project in the same directory` checkbox
 * Click `Create`
-* Select Project>Add Existing Item menu item and select fds source files at fds\Source
+* Select `Project>Add Existing Item` menu item and select fds source files in the fds repo at fds\Source
 
 ## Configuring the FDS project
 
