@@ -6,7 +6,7 @@ username is your name (gforney in my case) in the following notes
 
 * Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/express/)
 * Download and install the Base and [HPC oneAPI](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html)
-* Clone fds repo under C:\Users\username\FireModels_fork
+* Clone fds repo 
 
 ## Creating an FDS project
 
