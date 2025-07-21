@@ -1,3 +1,10 @@
+## Upcomming release
+
+* Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
+* Fixes a bug for `LEAK_ENTHALPY=.TRUE.`.
+* `TOTAL_MASS_FLUX` devices in the gas phase can be used without `SPEC_ID`.
+* HVAC can now be used with `GEOM`.
+
 ## FDS 6.10.1 (v7 beta) (April 4, 2025)
 
 * Fixes an MPI communication issue when large (500+) numbers of meshes were being used.
