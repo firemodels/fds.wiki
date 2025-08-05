@@ -40,7 +40,7 @@ When you make a report to Issues:
 When you receive email updates on your report:
 
 * If we request additional information from you, please respond promptly.
-* Once we have fixed your report, please verify the fix once we release a new version.
+* Once we have, hopefully, fixed your problem, please verify the fix once we release a new version. To do this, you might have to install either the [latest official release of FDS](https://github.com/firemodels/fds/releases), or what we call the ["nightly build"](https://github.com/firemodels/test_bundles/releases/tag/FDS_TEST). The latest official release has been completely tested using all verification and validation test cases. The nightly build has been tested using only the verification cases that can be run over the course of a single night. If your problem resulted in us making a code change, this code would then be tested that night and, if successful, released the next day. Some might refer to this as a "patch", even though it is a full installation in its own right.
 
 ## Use of Copyrighted Material 
 
