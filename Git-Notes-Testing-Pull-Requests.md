@@ -126,8 +126,7 @@ Step 1: Do a clean compile of both MPI debug and MPI release versions of the cod
 
 ```
 $ cd Build/impi_intel_linux_64_db
-$ rm *.o *.mod
-$ ./make_fds.sh
+$ ./make_fds.sh --clean-fds # use --clean-all if you need to rebuild Hypre and Sundials libraries
 ...
 ```
 
@@ -137,8 +136,7 @@ Next, compile the MPI release version.  Again, from the top level do
 
 ```
 $ cd Build/impi_intel_linux_64
-$ rm *.o *.mod
-$ ./make_fds.sh
+$ ./make_fds.sh --clean-fds # use --clean-all if you need to rebuild Hypre and Sundials libraries
 ...
 ```
 
