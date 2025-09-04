@@ -166,6 +166,7 @@ Once all the cases have cleared the queue (this may take an hour or several hour
 
 ```
 $ cd ..
+$ grep runtime */*.err
 $ grep forrtl */*.err
 $ grep Numerical */*.out
 ```
