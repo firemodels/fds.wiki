@@ -1,9 +1,15 @@
 ## Upcomming release
 
-* Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
-* Fixes a bug for `LEAK_ENTHALPY=.TRUE.`.
+### New Features
 * `TOTAL_MASS_FLUX` devices in the gas phase can be used without `SPEC_ID`.
 * HVAC can now be used with `GEOM`.
+* Added `BI-DIRECTIONAL PROBE` output which models the ouptut of a typical bi-directional probe correcting for Reynolds number and flow angle.
+* Added `MINIMUM_LAYER_MASS_FRACTION` to `SURF` which will remove an entire layer if its mass drops below the specified fraction of its initial mass.
+
+### Bug Fixes
+* Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
+* Fixes a bug for `LEAK_ENTHALPY=.TRUE.`.
+* Fixes a bug for the `ONLY` control function.
 
 ## FDS 6.10.1 (v7 beta) (April 4, 2025)
 
