@@ -1,4 +1,10 @@
-## Upcomming release
+## FDS 7.0 (in preparation, planned Spring 2026)
+
+### Major Changes
+* Flux limiter overhaul
+* Mesh refinement with UGLMAT solver
+* New mixing and chemistry formulation
+* And more...
 
 ### New Features
 * `TOTAL_MASS_FLUX` devices in the gas phase can be used without `SPEC_ID`.
@@ -11,6 +17,10 @@
 * Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
 * Fixes a bug for `LEAK_ENTHALPY=.TRUE.`.
 * Fixes a bug for the `ONLY` control function.
+
+### Notes
+* Unstructured geometry, 3D heat transfer remain in Beta
+* Continuous integration migrated to Python
 
 ## FDS 6.10.1 (v7 beta) (April 4, 2025)
 
