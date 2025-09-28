@@ -60,7 +60,11 @@ First, `cd` to the top level of the FDS repository and into the `.github` subdir
 $ cd <path-to-repo>/fds/.github
 ```
 > [!NOTE]
-> If you are rebuilding your environment, first remove the old one (or copy it to another name or use a new name for the new one), `rm -rf fds_python_env`.
+> If you are rebuilding your environment, first deactivate and remove the old one (or copy it to another name or use a new name for the new one),
+>```
+>deactivate
+>rm -rf fds_python_env
+>```
 
 Next, create your environment with this command:
 ```
