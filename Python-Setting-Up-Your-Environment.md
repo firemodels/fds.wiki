@@ -1,4 +1,4 @@
-These notes are based on the [Python - Installing Packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) documentation.  Here, we will focus on setting up a minimal environment for running the python scripts (soon to be) used in our continuous integration (CI) framework [Firebot](https://github.com/firemodels/bot/tree/master/Firebot).  The following instructions should work for macOS and Linux.  For Windows, please follow the same basic process, but look to the aforementioned documentation.
+These notes are based on the [Python - Installing Packages](https://packaging.python.org/en/latest/tutorials/installing-packages/) documentation.  Here, we will focus on setting up a minimal environment for running the python scripts used in our continuous integration (CI) framework [Firebot](https://github.com/firemodels/bot/tree/master/Firebot).  The following instructions should work for macOS and Linux.  For Windows, please follow the same basic process, but look to the aforementioned documentation.
 
 ## Requirements
 
@@ -77,14 +77,14 @@ Doing an `ls` shows that you have just created the environment folder "fds_pytho
 > [!NOTE]
 > The name of the environment (here "fds_python_env") is your choice, as is where you decide to store it.  In this example, we are creating an environment that will be used by everyone on the development team *and* GitHub Actions, so it makes sense that it lives inside our repository.
 
-Under linux or Mac OSX, activate the environment with
+Under linux or macOS, activate the environment with
 ```
 $ source fds_python_env/bin/activate
 (fds_python_env) username@host .github (master) $
 ```
 You will notice your prompt now has the environment name prepended.
 
-Under Windows PowerShell (like with Git for Windows), activate the environment with
+Under Windows PowerShell (which comes with Git for Windows), activate the environment with
 ```
 $ .\fds_python_env\Scripts\activate
 ```
