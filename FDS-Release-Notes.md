@@ -12,6 +12,7 @@
 * Added `BI-DIRECTIONAL PROBE` output which models the ouptut of a typical bi-directional probe correcting for Reynolds number and flow angle.
 * Added `MINIMUM_LAYER_MASS_FRACTION` to `SURF` which will remove an entire layer if its mass drops below the specified fraction of its initial mass.
 * Can now specify a `SPECIFIC_HEAT_RAMP` for a thermocouple output. Default thermocouple properties modified from pure nickel to a 50/50 mix of Chromel and Alumel.
+* Can now use `DRY` for HVAC outputs and for `SLCF` files.
 
 ### Bug Fixes
 * Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
