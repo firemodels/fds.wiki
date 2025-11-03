@@ -2,7 +2,7 @@ This is a summary of how to run the FDS Verification cases. These cases are desi
 
 **You must run the entire FDS Verification Suite to compile either the FDS Verification or User's Guide. These Guides contain plots and Smokeview pictures that are not committed to the Repository and must be generated after running the cases.**
 
-All of the case input files are located in the Verification folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are either shell scripts that are appropriate for a unix or linux operating system or ".bat" files for a Windows/DOS machine. You may need to modify these scripts to conform to your specific environment. The Windows scripts are rarely used and probably do not work without errors. It is best to run the verification cases on a linux cluster.
+All of the case input files are located in the Verification folder of the [FDS Repository](https://github.com/firemodels/fds). The routines used to automate this process are shell scripts that are appropriate for a unix or linux operating system. You may need to modify these scripts to conform to your specific environment. 
 
 Note that this wiki describes how to run the cases that have already been set up. To set up your own case(s), follow the guidance given in the wiki [Verification Case Setup Example](https://github.com/firemodels/fds/wiki/Verification-Case-Setup-Example).
 
@@ -11,8 +11,8 @@ Note that this wiki describes how to run the cases that have already been set up
   * Git client and an account on [GitHub](https://github.com/)
   * [Fortran 2018](http://fortranwiki.org/fortran/show/Fortran+2008+status) compliant compiler (You need this only if you are going to run cases)
   * SLURM for job scheduling. (You only need the job scheduler if you plan to run the verification cases on a cluster.)
-  * [Matlab](http://www.mathworks.com/products/matlab/)
-  * [LaTeX](https://www.latex-project.org/), preferably PDF-LaTeX.
+  * Python
+  * [LaTeX](https://www.latex-project.org/), preferably pdfLaTeX.
 
 ## Initial Tasks
 
@@ -39,8 +39,8 @@ Note that there are two steps in processing the output of the Verification Suite
 
   * cd to the `Verification/scripts/` folder of the Repository.
   * Type `./Make_FDS_Pictures.sh` (Linux) or execute `Make_FDS_Pictures.bat` (Windows). This should automatically generate the Smokeview pictures.
-  * Start up Matlab and cd to the `Utilities/Matlab` folder of the Repository.
-  * Type: `FDS_verification_script` at the Matlab command prompt.
+  * cd to the `Utilities/Python` folder of the Repository.
+  * Type: `python FDS_verification_script.py` at the command prompt.
 
 ## Compiling the FDS Verification and User Guides
 
