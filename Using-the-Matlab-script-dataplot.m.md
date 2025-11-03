@@ -1,10 +1,10 @@
-There is a useful Matlab script called `dataplot.m` that is used to create plots for the various CFAST and FDS manuals. It is highly recommended that you use this script when making plots for the Verification or Validation Guides because it has built in tolerance checking and it works with another Matlab script called `scatplot.m` to create scatter plots like those in the CFAST and FDS Validation Guides.
+There is a useful function within `fdsplotlib.py` called `dataplot` that is used to create plots for the various CFAST and FDS manuals. It is highly recommended that you use this script when making plots for the Verification or Validation Guides because it has built in tolerance checking and it works with another script called `scatplot` to create scatter plots like those in the CFAST and FDS Validation Guides.
 
-The advantage of `dataplot.m`  is that all the fonts, line widths, etc., are handled automatically.  To make a plot via dataplot, you must add a line to the spreadsheet `FDS_validation_dataplot_inputs.csv`, `FDS_verification_dataplot_inputs.csv`, or the analogous CFAST spreadsheets. 
+The advantage of `dataplot`  is that all the fonts, line widths, etc., are handled automatically.  To make a plot via `dataplot`, you must add a line to the spreadsheet `FDS_validation_dataplot_inputs.csv`, `FDS_verification_dataplot_inputs.csv`, or the analogous CFAST spreadsheets. 
 
 To best understand all of the columns in the file `FDS_validation_dataplot_inputs.csv`, just use an existing line as an example. Each line names the experimental data file, the CFAST or FDS output file, and the various plot parameters. A short explanation of the columns is listed below.
 
-The key is to note the column where the plot will be saved.  _It will be saved in the Manuals directory, NOT the Validation or Verification directory_.  For validation cases, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`. For verification cases, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf` or to `Manuals/FDS_User_Guide/SCRIPT_FIGURES/plotname.pdf`. Note: DO NOT COMMIT THE PDF PLOTS TO THE `fds` or `cfast` repository.  They are generated automatically by scripts that run each night. 
+The key is to note the column where the plot will be saved.  It will be saved in the `Manuals` directory, NOT the `Validation` or `Verification` directory.  For validation cases, the plot should be printed to `Manuals/FDS_Validation_Guide/SCRIPT_FIGURES/[Series Name]/plotname.pdf`. For verification cases, the plot should be printed to `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/plotname.pdf` or to `Manuals/FDS_User_Guide/SCRIPT_FIGURES/plotname.pdf`. Note: DO NOT COMMIT THE PDF PLOTS TO THE `fds` or `cfast` repository.  They are generated automatically by scripts that run each night. 
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
@@ -16,14 +16,7 @@ Code that indicates whether the row is to skipped (s), processed (d), or is a fo
 
 ***Dataname***
 
-A text string that would appear in the legend of the scatter plots. This is typically the name of the set of experiments. This text string is important if you want to run `dataplot.m` for only this set of experiments. To do this, edit `FDS_validation_script.m` or `CFAST_validation_script.m` and change the following line:
-```
-[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Working_Dir, Manuals_Dir);
-```
-to this:
-```
-[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Working_Dir, Manuals_Dir, `My experiments`);
-```
+A text string that would appear in the legend of the scatter plots. This is typically the name of the set of experiments. This text string is important if you want to run `dataplot` for only this set of experiments by setting the `dataplot` argument `plot_range` in `FDS_validation_script.py`.
 
 ***d1_Filename*** 
 
