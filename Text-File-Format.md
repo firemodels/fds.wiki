@@ -1,6 +1,6 @@
 Most files in the `firemodels` repositories are text files adhering to unix/linux formatting conventions; that is, they don't have line feed, LF, or carriage return/line feed, CRLF, characters embedded at the end of each line. 
 
-The files in the repository make use of unicode UTF-8 encoding, but most, especially source code, by and large stick to the 256 ASCII character set. Use special characters only when absolutely necessary. For example, Matlab supports the UTF-16 character set, and so many of the Matlab plotting scripts and input files contain UTF-8 characters like the degree symbol, Greek letters, and so on. We encourage end users to avoid using special characters in FDS input files because we worry how these characters are interpreted by the Fortran compiler. 
+The files in the repository make use of unicode UTF-8 encoding, but most, especially source code, conform to the 256 ASCII character set. Use special characters only when absolutely necessary, in particular within FDS input files because it is not always clear how these characters are interpreted by the Fortran compiler. 
 
 Most modern text editors support UTF-8 encoding. However, the default for the editor `vim` used within the unix/linux operating system is not always UTF-8. You can see what your default encoding is by typing
 ```
