@@ -2,13 +2,13 @@ An example step-by-step procedure for authoring a validation case, from setting 
 
 ### Prerequisites
 
-Before getting started, are you conversant in [Matlab](http://www.mathworks.com/help/techdoc/) and [LaTeX](http://www.latex-project.org/).  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
+Before getting started, are you conversant in Python and [LaTeX](http://www.latex-project.org/).  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
 
 ### Introduction
 
 The purpose of this page is to document, through example, all of the steps required to get a validation case from conception to full automation, such that the FDS Validation Guide can be built without error by pressing a single button.  Similar procedures also apply to the FDS Verification Guide.  
 
-The reader should take note of the files that need to be committed.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
+Take note of the files that need to be committed.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
 
 ### Directory Structure
 
@@ -16,7 +16,7 @@ Each validation case has a sub-directory in the `Validation` directory of the `f
 
 For each validation case, there are corresponding directories in the `firemodels/exp` repository and the `firemodels/out` repository to hold the experimental data the FDS output files, respectively. Name these directories exactly the same as you did in the `fds` repository. Simply follow the existing structure. 
 
-Similarly, in the `Validation` folder of the `fds` repository, enter the name of your case into the file called `Process_All_Output.sh` following the existing syntax, in alphabetical order. This script has two purposes. First, it is read (not run) by `firebot` to compile the section at the end of the FDS Validation Guide called "Summary of FDS Validation Git Statistics". This is the master list of validation cases. Second, this script is run by the person who runs all the validation cases before a release. It has a handy feature by which it only processes cases that have run to completion, and indicates if there are problems with a given case.
+Similarly, in the `Validation` folder of the `fds` repository, enter the name of your case into the file called `Process_All_Output.sh` following the existing syntax, in alphabetical order. This script has two purposes. First, it is used to compile the section at the end of the FDS Validation Guide called "Summary of FDS Validation Git Statistics". This is the master list of validation cases. Second, this script is run by the person who runs all the validation cases before a release. It has a handy feature by which it only processes cases that have run to completion, and indicates if there are problems with a given case.
 
 There are two other useful scripts in the `Validation` folder: `Run_Parallel.sh` and `Run_Serial.sh`. As their names suggest, these scripts are used to launch all the parallel and serial jobs at once. These scripts are not used by `firebot`, but they do make it easy for the person running the validation cases to launch the cases en masse.
 
@@ -36,7 +36,7 @@ The input and experimental data files ought to include the basic series name. Th
 
 ### Post-processing
 
-In this section we will discuss the process of comparing the FDS results with experimental data.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the `fds/Utilities/Matlab/scripts/dataplot.m` Matlab script. This is usually the case if we are just looking at time histories of temperature, heat flux, and so on.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Matlab script to generate the plots for the FDS Validation Guide.  Note that at present Matlab is the standard.  This is the only way we have to make everything look identical throughout the guides.
+In this section we will discuss the process of comparing the FDS results with experimental data.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the `fds/Utilities/Python/fdsplotlib.py` script. This is usually the case if we are just looking at time histories of temperature, heat flux, and so on.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Python script to generate the plots for the FDS Validation Guide. This specialized script should import the module `fdsplotlib.py` and make use of the `plot_to_fig` template.  This is the only way we have to make everything look identical throughout the guides. Use existing scripts within `fds/Utilities/Python/scripts` as examples.
 
 ### Organize the Experimental Data File 
 
@@ -44,7 +44,7 @@ The experimental data should be organized in a simple, comma-delimited file (.cs
 
 ### Computing HGL Temperature and Height
 
-Two important quantities when comparing FDS to an experiment are the HGL temperature and height. However, neither of these quantities is measured or computed directly. Rather, they are computed from vertical array(s) of thermocouples. When you run the `FDS_validation_script.m`, a script called `layer_height.m` is called. This script scans all of the `FDS_Output_Files` directories for all the cases listed in `Validation\Process_All_Output.sh`, and whenever it finds a file that ends with `_HGL.input`, it computes the HGL temperature and height for that particular case. This input file has the following format:
+Two important quantities when comparing FDS to an experiment are the HGL temperature and height. However, neither of these quantities is measured or computed directly. Rather, they are computed from vertical array(s) of thermocouples. When you run the `FDS_validation_script.py`, a script called `layer_height.py` is called. This script scans all of the `FDS_Output_Files` directories for all the cases listed in `Validation\Process_All_Output.sh`, and whenever it finds a file that ends with `_HGL.input`, it computes the HGL temperature and height for that particular case. This input file has the following format:
 
 ```  
 3                       Number of TC trees
@@ -75,31 +75,31 @@ PRS_D1_devc.csv         The file containing the TC data
 -60                     Time to begin reading the data
 PRS_D1_Room_2_HGL.csv   File to hold the computed layer height and temperatures
 ```
-You only need to commit these `_HGL.input` scripts to the repository. The `layer_height.m` script will automatically create the `_HGL.csv` file. You can then invoke this file when running the `dataplot.m` script or your own special script.
+You only need to commit these `_HGL.input` scripts to the repository. The `layer_height.py` script will automatically create the `_HGL.csv` file. You can then invoke this file when running the `dataplot.py` script or your own special script.
 
-### Using dataplot.m
+### Using the module `fdsplotlib.py`
 
-The preferred method for plotting comparisons of experimental data and FDS predictions is by using the Matlab script called `fds/Utilities/Matlab/scripts/dataplot.m`. This script assumes that there are two comma-delimited spreadsheet files containing columnated data that can be plotted side by side on the same graph. Multiple pairs of columns can be plotted. If the structure of the experimental and/or FDS data is more complicated than this, then you must write your own Matlab script to process the output. That is described in the next section.
+The preferred method for plotting comparisons of experimental data and FDS predictions is by using the Python module called `fds/Utilities/Python/fdsplotlib.py`. The routine `dataplot` within this module assumes that there are two comma-delimited spreadsheet files containing columnated data that can be plotted side by side on the same graph. Multiple pairs of columns can be plotted. If the structure of the experimental and/or FDS data is more complicated than this, then you must write your own Python script to process the output. That is described in the next section.
 
-In `fds/Utilities/Matlab` there is a file called `FDS_validation_dataplot_inputs.csv` which contains all of the information to make the majority of plots you find in the FDS Validation Guide. The entries are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. 
+In `fds/Utilities/Python` there is a file called `FDS_validation_dataplot_inputs.csv` which contains all of the information to make the majority of plots you find in the FDS Validation Guide. The entries are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. 
 
 A detailed explanation of the columns within the dataplot input file is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m)
 
 ### Adding Matlab Scripts 
 
-If the plots produced by `dataplot.m` are not appropriate for your case, you might have to write your own Matlab script to process the data.  If you are Matlab savvy, this is not too hard.  If not, it is a great way to learn Matlab!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
+If the plots produced by `dataplot` are not appropriate for your case, you might have to write your own Python script to process the data.  If you are Python savvy, this is not too hard.  If not, it is a great way to learn Python!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
 
-`Utilities/Matlab/scripts`
+`Utilities/Python/scripts`
 
-But... it will be launched via the master script (`FDS_validation_script.m`) which lives here:
+But... it will be launched via the master script (`FDS_validation_script.py`) which lives here:
 
-`Utilities/Matlab/`
+`Utilities/Python/`
 
 These relative directories can be confusing at first.  But follow this example, and you will get things right from here on.
 
 The first thing to do is read in the experimental data and the FDS data, perform whatever calculations are necessary, and plot the results.  In the next section we will worry about the details of how the plot looks.
 
-As usual, think of a good name for your script and add it to the master list of special scripts under "Special cases" in `FDS_validation_script.m`.  While you are developing the script, it is usually helpful to comment out all the other calls above your script.  This allows you to run your script in "production mode" from exactly the directory where it will live permanently.  Mark my words: If you decide to do all your development offline in some other directory, you will have all kinds of trouble merging everything in once you _think_ you are finished.  Please, do not think that because you can generate an Excel plot that you are anywhere close to finished.
+As usual, think of a good name for your script and add it to the master list of special scripts under "Special cases" in `FDS_validation_script.py`.  While you are developing the script, it is usually helpful to comment out all the other calls above your script.  This allows you to run your script in "production mode" from exactly the directory where it will live permanently.  Mark my words: If you decide to do all your development offline in some other directory, you will have all kinds of trouble merging everything in once you _think_ you are finished.  Please, do not think that because you can generate an Excel plot that you are anywhere close to finished.
 
 ### Creating your own script
 
@@ -107,23 +107,20 @@ The best advice for creating your own script is to copy the format of one that a
 
 ### Generating the Plots 
 
-Before you commit all your new entries to `dataplot.m` or your new scripts, you should run the master Matlab script `FDS_validation_script.m` and inspect the plots. However, running this entire script takes a lot of time. To save time, comment out with a `%` all the scripts you don't need. Leave as is all the directory definitions. Change the line:
+Before you commit all your new entries to `FDS_validation_dataplot_inputs.csv` or your new scripts, you should run the master Matlab script `FDS_validation_script.py` and inspect the plots. However, running this entire script takes a lot of time. To save time, comment out all the scripts you don't need. Leave as is all the directory definitions. Add the case name to the list of plots to make, as in this example:
 ```
-[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Manuals_Dir);
-```
-to
-```
-[saved_data,drange] = dataplot(Dataplot_Inputs_File, Working_Dir, Manuals_Dir, 'My Tests');
-```
-where `My Tests` is the second column of `FDS_validation_dataplot_inputs.csv`, under the header `Dataname`. By doing this, only these plots will be processed.
+plot_range = ["CSTB Tunnel", "Steckler Compartment"]
 
-Remember to restore `FDS_validation_script.m` to its original form before committing.
+```
+By doing this, only these plots will be processed.
+
+Remember to restore `FDS_validation_script.py` to its original form before committing.
 
 ### Editing the Validation Guide
 
 The LaTeX source for the guide is located in `Manuals/FDS_Validation_Guide/FDS_Validation_Guide.tex`.  The source files for the guide are organized by chapter, like `HGL Temperature and Depth`. Edit this file with whatever editor you choose.  Decide where your section should reside.  Typically results are organized by output quantity, and test series names are often entered in alphabetical order. Follow the existing conventions.
 
-As with the Matlab script, conforming to the conventions we have established in the guide is basically a matter of copying and editing an existing section. 
+As with the Python script, conforming to the conventions we have established in the guide is basically a matter of copying and editing an existing section. 
 
 ### Compile the Document
 
