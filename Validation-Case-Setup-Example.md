@@ -83,9 +83,9 @@ The preferred method for plotting comparisons of experimental data and FDS predi
 
 In `fds/Utilities/Python` there is a file called `FDS_validation_dataplot_inputs.csv` which contains all of the information to make the majority of plots you find in the FDS Validation Guide. The entries are organized by the type of output quantity. The first rows are for HGL (Hot Gas Layer) temperature. Most compartment fire validation cases include a comparison of HGL temperature and depth. 
 
-A detailed explanation of the columns within the dataplot input file is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m)
+A detailed explanation of the columns within the dataplot input file is found in the wiki [Python-fdsplotlib-dataplot](https://github.com/firemodels/fds/wiki/Python-fdsplotlib-dataplot)
 
-### Adding Matlab Scripts 
+### Adding Special Python Scripts 
 
 If the plots produced by `dataplot` are not appropriate for your case, you might have to write your own Python script to process the data.  If you are Python savvy, this is not too hard.  If not, it is a great way to learn Python!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
 
@@ -107,7 +107,7 @@ The best advice for creating your own script is to copy the format of one that a
 
 ### Generating the Plots 
 
-Before you commit all your new entries to `FDS_validation_dataplot_inputs.csv` or your new scripts, you should run the master Matlab script `FDS_validation_script.py` and inspect the plots. However, running this entire script takes a lot of time. To save time, comment out all the scripts you don't need. Leave as is all the directory definitions. Add the case name to the list of plots to make, as in this example:
+Before you commit all your new entries to `FDS_validation_dataplot_inputs.csv` or your new scripts, you should run the master Python script `FDS_validation_script.py` and inspect the plots. However, running this entire script takes a lot of time. To save time, comment out all the scripts you don't need. Leave as is all the directory definitions. Add the case name to the list of plots to make, as in this example:
 ```
 plot_range = ["CSTB Tunnel", "Steckler Compartment"]
 

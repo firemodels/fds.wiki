@@ -89,7 +89,7 @@ The column labelled `Plot_Filename` in `FDS_verification_dataplot_inputs.csv` in
 
 Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`.  Other images that are needed in the guides are permanently archived in the `FIGURES` directory.
 
-Details of the structure of the file `FDS_verification_dataplot_inputs.csv` is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m).
+Details of the structure of the file `FDS_verification_dataplot_inputs.csv` is found in the wiki [Python-fdsplotlib-dataplot](https://github.com/firemodels/fds/wiki/Python-fdsplotlib-dataplot).
 
 
 ### Adding Special Python Scripts 
@@ -208,8 +208,7 @@ Here is a checklist of the files we committed for this example:
  * FDS input files, e.g., `fds/Verification/Turbulence/heated_channel_Pr_1p00_32.fds`
  * Experimental or analytical data files, e.g., `fds/Verification/Turbulence/heated_channel_dns_data.csv`
  * `fds/Verification/FDS_Cases.sh`
- * `fds/Utilities/Matlab/scripts/heated_channel.m` (or add line to `fds/Utilities/Matlab/FDS_verification_dataplot_inputs.csv`)
- * `fds/Utilities/Matlab/scripts/wall_model.m` (or add to master list in `fds/Utilities/Matlab/FDS_verification_script.m`)
+ * `fds/Utilities/Python/scripts/heated_channel.m` (or add line to `FDS_verification_dataplot_inputs.csv`)
  * `fds/Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex`
  * `fds/Manuals/Bibliography/FDS_general.bib`
 

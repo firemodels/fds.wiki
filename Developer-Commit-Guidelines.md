@@ -66,7 +66,7 @@ It is helpful is we all use the same conventions for commit messages as this aid
 * FDS Source
 * FDS User Guide, FDS Tech Guide, FDS Validation Guide, FDS Verification Guide, Biliography
 * FDS Validation, FDS Verification
-* Matlab
+* Python
 * [others]
 
 A couple of convenient ways to search the logs are by either `grep` or looking at particular directory.  For example, you could grep on `FDS Source` commit tag like this

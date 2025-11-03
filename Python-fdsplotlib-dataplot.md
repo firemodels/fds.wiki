@@ -46,7 +46,7 @@ If the `switch_id` is `f`, meaning that the current row is a continuation of the
 
 ***d1_Style***
 
-Matlab symbol indicating the style of the plot curve for the experimental data.
+Symbol indicating the style of the plot curve for the experimental data.
 
 If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the experimental data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to plot this curve. It is redundant.
 
@@ -98,7 +98,7 @@ If the `switch_id` is `f`, meaning that the current row is a continuation of the
 
 ***d2_Style***
 
-Matlab symbol indicating the style of the plot curve for the CFAST or FDS output.
+Symbol indicating the style of the plot curve for the CFAST or FDS output.
 
 If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the model data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to plot this data. It is redundant.
 
