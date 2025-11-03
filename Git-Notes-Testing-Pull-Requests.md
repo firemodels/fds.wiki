@@ -118,40 +118,34 @@ A guide to setting up and running the FDS continuous integration program "Firebo
 
 #### Manually Running FDS_Cases.sh
 
-A light weight alternative to running the complete Firebot process is to manually run the verification cases.  The list of cases in the FDS verification suite is in `Verification/FDS_Cases.sh`.  There are a few reasons why you may want to utilize this list for testing your pull request.  First, (at the time of writing) if you do your development on a machine other than `blaze` (I use `burn` or my laptop most of the time), it is a hassle to migrate your branch over to `blaze` for a full Firebot session.  Next, if your changes would pass a build, FDS run, and Matlab plot, then it should be reasonable to merge and let the full Firebot run overnight.  Last, it may be that you only want to run a subset of the cases, in which case you could comment out other cases in `FDS_Case.sh`, or modify `scripts/Run_FDS_Cases.sh` (which we will talk about next) to run your select cases.
+A light weight alternative to running the complete Firebot process is to manually run the verification cases.  The list of cases in the FDS verification suite is in `Verification/FDS_Cases.sh`. If your changes pass compilation and verification checks, then it should be reasonable to merge and let the full Firebot run overnight.  You may only want to run a subset of the cases, in which case you could comment out other cases in `FDS_Case.sh`, or modify `scripts/Run_FDS_Cases.sh` (which we will talk about next) to run your select cases.
 
 The downside of using `Run_FDS_Cases.sh` is that there are a few things you must do manually, but these are really not too onerous.
 
 Step 1: Do a clean compile of both MPI debug and MPI release versions of the code.  From the top level of the repo do
-
 ```
 $ cd Build/impi_intel_linux_64_db
 $ ./make_fds.sh --clean-fds # use --clean-all if you need to rebuild Hypre and Sundials libraries
 ...
 ```
-
 Obviously, if the code does not compile, fix the errors and repeat.  But in debug you may also get unused variable warnings.  Make sure you fix these too before going on.
 
 Next, compile the MPI release version.  Again, from the top level do
-
 ```
 $ cd Build/impi_intel_linux_64
 $ ./make_fds.sh --clean-fds # use --clean-all if you need to rebuild Hypre and Sundials libraries
 ...
 ```
-
 This will take a little longer to compile.  Notice that here we are compiling with Intel MPI ("impi").  This is the default for `Utilities/Scripts/qfds.sh` (which I alias to `qfds.sh`).  If you are using a different executable, run `qfds.sh -H` to see a list of options to `qfds.sh`.  You can change the executable with the `-e` option.  Make sure you can run a single case using `qfds.sh` before trying to launch the verification suite with `Run_FDS_Cases.sh`!
 
 Step 2: Check queue status and launch cases.
 
-To check queue status do `squeue` at the terminal command line (assuming you are using SLURM for job scheduling).  If the cluster looks reasonably open go ahead and launch cases.  CD into the Verification/scripts directory and type
-
+To check queue status do `squeue` at the terminal command line (assuming you are using Slurm for job scheduling).  If the cluster looks reasonably open go ahead and launch cases.  cd into the `Verification/scripts` directory and type
 ```
 $ cd Verification/scripts/
 $ ./Run_FDS_Cases.sh # note: use -d option for debug version of the code, -m 10 will run for 10 time steps, -q firebot will run in firebot queue
 ...
 ```
-
 Now do another `squeue` and you should see all the cases either in Q status or R status for "running".
 
 Note: For a complete run of the restart verification cases you will need to rerun `./Run_FDS_Cases.sh` with `-r` after the first cases have finished.
@@ -163,35 +157,23 @@ $ ./Run_FDS_Cases.sh -r
 Step 3: Check for errors and numerical instabilities.
 
 Once all the cases have cleared the queue (this may take an hour or several hours, depending on your system and how full the queue was to start with) you need to check for "forrtl" errors and "Numerical Instability" stops.  Assuming you are in the `Verification/scripts/` directory, do
-
 ```
 $ cd ..
 $ grep runtime */*.err
 $ grep forrtl */*.err
 $ grep Numerical */*.out
 ```
-
 Hopefully, you don't get any messages.  If you do, obviously, fix those cases before you proceed.
 
-Step 4: Run Matlab verification script
+Step 4: Run Python verification script
 
-Once the cases have run you can launch Matlab and run `FDS_verification_script.m`.  I run this from my desktop machine on a mapped drive to `burn`.  Once you start Matlab and cd to the `Utilities/Matlab/` directory, type
-
-```
->> FDS_verification_script
-...
->> verification scripts completed successfully!
-```
-
-If you get the above message without any warnings, then proceed to check the error tolerances.
+Once the cases have run you can run `python FDS_verification_script.py`.  If this completes without any warnings, then proceed to check the error tolerances.
 
 Step 5. Check verification error tolerances
 
 The output for each quantitative verification check is documented in a table that gets printed in the FDS Verification Guide.  There is a "Yes" or "No" column telling you whether the case passed the error tolerance metric.  You can either visually scan the file or grep for "No" in the last column of the table.  From the top level of the repo do
-
 ```
 $ cd Manuals/FDS_Verification_Guide/SCRIPT_FIGURES/Scatterplots/
 $ grep ' No ' ./verification_statistics.tex
 ```
-
 If everything has passed, you are OK to merge the pull request!
