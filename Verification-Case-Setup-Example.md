@@ -2,13 +2,13 @@ An example step-by-step procedure for authoring a verification case, from settin
 
 ### Prerequisites
 
-Before getting started, are you conversant in [Matlab](http://www.mathworks.com/help/techdoc/) and [LaTeX](http://www.latex-project.org/).  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
+Before getting started, are you conversant in Python and [LaTeX](http://www.latex-project.org/).  No?  Do yourself a favor: take a week out of your busy life and learn the basics of these tools.  I guarantee your investment will payoff a thousand fold!
 
 ### Introduction
 
 The purpose of this page is to document, through example, all of the steps required to get a verification case from conception to full automation, such that the FDS Verification Guide can be built using an automated script.  Similar procedures also apply to the FDS Validation Guide.  Here we will follow the development of the "heated channel" test case series developed by Kiyoung Moon of Yonsei University.
 
-One difference between the verification suite and the validation suite is that the user is expected to run all the verification cases in order to compile the guide.  That is, the output files necessary to generate the plots in the guide are not committed to the repository.  For validation this is not the case.  All necessary validation output files are committed and just need to be processed by the appropriate Matlab scripts.
+One difference between the verification suite and the validation suite is that the user is expected to run all the verification cases in order to compile the guide.  That is, the output files necessary to generate the plots in the guide are not committed to the repository.  For validation this is not the case.  All necessary validation output files are committed and just need to be processed by the appropriate Python scripts.
 
 Take note of the files that need to be committed.  In the text below, these files will be highlighted with a *(commit)* tag.  The most common problem we encounter when compiling the guides is that an author will assume their case is fully committed because they are able to compile the guide on their machine, but if they have not committed all the necessary files the guide will not compile for the other project members.
 
@@ -25,6 +25,7 @@ The first thing to think about is what the case names will be.  This is more imp
  * Do not use spaces in the names, use underscores instead: heated_channel, not heated channel.
  * If the case is a series, include the variable parameter in the name.
  * Use "p" for a decimal point: 0p71, not 0.71
+ * Do not use an = sign or characters like #, $, %, &, etc. Stick with letters, numbers, dashes and underscores.
  * If there are different grid resolutions in the series, include some description in the name.
  * Use "fds" as the filename extension.
 
@@ -68,7 +69,7 @@ Once you are happy with the input files *and they run with the debug version of 
 
 ### Post-processing
 
-In this section we will discuss the process of comparing the FDS results with an expected or (even better) analytical solution.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted with the `Utilities/Matlab/scripts/dataplot.m` Matlab script. This is usually the case if we are just looking at profiles.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Matlab script to generate the plots for the FDS Verification Guide.  Note that at present Matlab is the standard.  This is the only way we have to make everything look identical throughout the guides.
+In this section we will discuss the process of comparing the FDS results with an expected or (even better) analytical solution.  There are a few ways this can be done.  The easiest path is if the expected results and the FDS results can be plotted using the Python module `Utilities/Python/fdsplotlib.py` script. This is usually the case if we are just looking at profiles.  However, if a significant amount of post-processing calculations must be done before direct comparisons can be made, it may be necessary to create your own Python script to generate the plots for the FDS Verification Guide. This special python script will still invoke the `fdsplotlib.py` module to ensure consistency throughout the guides.
 
 ### Organize the Data File 
 
@@ -80,9 +81,9 @@ If you have an analytical solution or data for comparison, it is best to create 
 
 Because there are literally thousands of plots in the FDS guides, it is important that there exists some level of continuity for the reader and we are therefore very picky about how the plots look.  All the things you have heard over the years about high quality graphics and good presentations come into play here.  If you are rusty, have a look at [Edward Tufte's web site](http://www.edwardtufte.com/tufte/).
 
-### Using dataplot.m
+### Using the `dataplot` function within `fdsplotlib.py`
 
-The easiest thing to do when adding verification cases is to organize your output so that the `dataplot.m` script can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via dataplot, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv` in the `Utilities/Matlab` directory. The entries are listed in alphabetical order based on the name of the case in the second column. This name is important because you must use this exact name as the LaTeX section label in either the FDS Verification Guide or the FDS User's Guide. The reason for this is that there is a table in the Appendix of the FDS Verification Guide that lists all the verification cases processed by the dataplot script. The table contains links to the sections where the cases are described. So long as the LaTeX label is consistent with the entry in the column labelled `Dataname` in `FDS_verification_dataplot_inputs.csv`, the link will be created automatically. If it's not, you will get an error when you compile the manuals. 
+The easiest thing to do when adding verification cases is to organize your output so that the `dataplot` function within `fdsplotlib.py` can be used to generate the plots.  In this way, all the fonts, line widths, etc., are handled automatically.  To add a plot via `dataplot`, you must add a line to the spreadsheet `FDS_verification_dataplot_inputs.csv` in the `Utilities/Python` directory. The entries are listed in alphabetical order based on the name of the case in the second column. This name is important because you must use this exact name as the LaTeX section label in either the FDS Verification Guide or the FDS User's Guide. The reason for this is that there is a table in the Appendix of the FDS Verification Guide that lists all the verification cases processed by the `dataplot` script. The table contains links to the sections where the cases are described. So long as the LaTeX label is consistent with the entry in the column labelled `Dataname` in `FDS_verification_dataplot_inputs.csv`, the link will be created automatically. If it's not, you will get an error when you compile the manuals. 
 
 The column labelled `Plot_Filename` in `FDS_verification_dataplot_inputs.csv` indicates where you want the plot to be saved. It will be saved in the `Manuals` directory, NOT the `Verification` directory.  In our case, the plot should be printed to `FDS_Verification_Guide/SCRIPT_FIGURES/plotname`.  Do not commit this file to the `fds` repository.  It is generated automatically. 
 
@@ -91,76 +92,42 @@ Plots that may change when the code is modified are stored in `SCRIPT_FIGURES`. 
 Details of the structure of the file `FDS_verification_dataplot_inputs.csv` is found in the wiki [Using the Matlab script dataplot.m](https://github.com/firemodels/fds/wiki/Using-the-Matlab-script-dataplot.m).
 
 
+### Adding Special Python Scripts 
 
-### Adding Matlab Scripts 
-
-If the results of your calculations require additional post-processing beyond what can be done by FDS, you might need to write your own Matlab script rather than use dataplot. If you are Matlab savvy, this is not too hard.  If not, it is a great way to learn Matlab!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
-
-`Utilities/Matlab/scripts`
-
+If the results of your calculations require additional post-processing beyond what can be done by FDS, you might need to write your own Python script rather than use `dataplot`. If you are Python savvy, this is not too hard.  If not, it is a great way to learn Python!  The most difficult part of all this for the uninitiated seems to be keeping the repository directory structure straight in their heads while creating the plotting routines.  This is critical, because ultimately the script will live here:
+```
+Utilities/Python/scripts
+```
 But... it will be launched via the master script which lives here:
-
-`Utilities/Matlab/`
-
+```
+Utilities/Python/`
+```
 These relative directories can be confusing at first.  But follow this example, and you will get things right from here on.
 
 The first thing to do is read in the analytical (expected) data and the FDS data, perform whatever calculations are necessary, and plot the results.  In the next section we will worry about the details of how the plot looks.
 
-As usual, think of a good name for your script and add it to the master list of special scripts under "Special cases" in `FDS_verification_script.m`.  While you are developing the script, it is usually helpful to comment out all the other calls above your script.  This allows you to run your script in "production mode" from exactly the directory where it will live permanently.  Mark my words: If you decide to do all your development offline in some other directory, you will have all kinds of trouble merging everything in once you _think_ you are finished.  Please, do not think that because you can generate an Excel plot that you are anywhere close to finished.
+As usual, think of a good name for your script and add it to the master list of special scripts in `FDS_verification_script.py`.  While you are developing the script, it is usually helpful to comment out all the other calls above your script.  This allows you to run your script in quickly from exactly the directory where it will live permanently.  Mark my words: If you decide to do all your development offline in some other directory, you will have all kinds of trouble merging everything in once you _think_ you are finished.  Please, do not think that because you can generate an Excel plot that you are anywhere close to finished.
 
-We actually have a couple of options for where we could add the script.  If the type of problem you are working on is completely new, then adding the directly to the master list is probably best.  For example, we could add our new script `Utilities/Matlab/scripts/heated_channel.m heated_channel.m` to the master list as follows:
+Add the name of the new script `Utilities/Python/scripts/heated_channel.py` to `FDS_verification_script.py` as follows:
+```
+print("heated_channel...");                 runpy.run_path("./scripts/heated_channel.py", run_name="__main__")
+```
+Note how the scripts must be run when launched from within the master script since `heated_channel.py` lives a level below.
 
-    % Special cases
-    ... (other scripts, comment out during development)
-    run scripts/heated_channel
+Use an existing script within `Utilities/Python/scripts` as an example of how to write your script, in particular how to invoke `fdsplotlib.py` and how to use the plot template `plot_to_fig`.
 
-Note how the scripts must be run when launched from within the master script since `heated_channel.m` lives a level below.
-
-Our problem happens to fit nicely with the other scripts that are run in the special script called `wall_model.m`.  Therefore, we choose to add our script there:
-
-    % McDermott
-    % 5-20-2009
-    % wall_model.m
-    %
-    % This script generates all plots necessary for the wall model section
-    % of the verification guide.
-
-    law_of_the_wall          % Figure: The law of the wall
-    poiseuille_convergence   % Figure: Convergence for 2D Poiseuille flow
-    fds_moody_chart          % Figure: The FDS Moody chart
-    yplus                    % Figure: Title
-    heated_channel           % Figure: Heated Channel Flow
-
-In this example, we are going to write our own plotting script because some degree of post-processing calculations are necessary to non-dimensionalize the velocity and temperature results for comparison to the DNS data.  The script we created is `heated_channel.m`.
-
-Here are a few things to remember when creating your own script:
-
- * Add `Utilities/Matlab/scripts/plot_style.m` at the top of your script.  This sets many of the default Matlab parameters, like `FontSize` and `FontName`.  Refer to our example script to see how to use these parameters to control the axis fonts and so on.
-
- * Check to make sure any necessary files exist and exit gracefully if they do not.  This prevents subsequent cases from being omitted if one particular case fails in our nightly build.  Here is a basic example to follow:
-
-    if ~exist(filename)
-       display(['Error: File ' filename ' does not exist. Skipping case.'])
-       return
-    end
-
- * Add the git number to the top right of the plot.  The X_VerStr_Position and Y_VerStr_Position are set differently for linear, loglog, semilogx, and semilogy plots.  Browse the examples in the `Matlab/scripts` directory to find one that matches your situation and simply copy the syntax.  The only thing you should need to modify is the Git_Filename.  If you have a series of cases all on one plot, simple choose one of the case CHIDs as your filename.
-
- * Print the plot to pdf.  Here again, find an example in `Matlab/scripts` and copy it.
 
 ### Generating the Plots 
 
-Before you are done with Matlab, you should be able to delete all the files in the `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES` directory, cd (change directory) into the `Utilities/Matlab` directory within the Matlab Command Window and run `FDS_verification_script'.
+cd (change directory) into the `Utilities/Python` directory and run `FDS_verification_script.py'. A pdf of your plot should be created in `Manuals/FDS_Verification_Guide/SCRIPT_FIGURES`.  If you have gotten this far, congratulations, time to actually do some writing.
 
-A pdf of your plot should be created in `Manuals/FDS_Verification_Guide/SCRIPTS_FIGURES`.  If you have gotten this far, congratulations, time to actually do some writing.
-
-If your plot does not show up, or if Matlab chokes, the most likely culprit is the path, either the path you set to the data directory or the path you set to the output plot directory.
+If your plot does not show up, or if Python chokes, the most likely culprit is the path, either the path you set to the data directory or the path you set to the output plot directory.
 
 ### Editing the Verification Guide
 
 The LaTeX source for the guide is located in `Manuals/FDS_Verification_Guide/FDS_Verification_Guide.tex`.  Edit this file with whatever editor you choose (I use TeXShop on a Mac).  Decide where your section should reside.  In our case, we will add a section to the Wall Flows chapter called Heated Channel Flow.
 
-As with the Matlab script, conforming to the conventions we have established in the guide is basically a matter of copying and editing an existing section.  Here are a few things to look out for:
+As with the Python script, conforming to the conventions we have established in the guide is basically a matter of copying and editing an existing section.  Here are a few things to look out for:
 
  * Follow the [NIST Guide for the Use of the International System of Units (SI)](http://www.nist.gov/pml/pubs/sp811/index.cfm)  for mathematical style.
 
