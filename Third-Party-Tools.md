@@ -133,11 +133,11 @@ Docker images [at this link](https://hub.docker.com/r/openbcl/fds) are available
 
 ## FDS/Smokeview Training
 
-### [FDS/PyroSim Workshops](https://training.thunderheadeng.com/) - Thunderhead Engineering
+### [FDS/PyroSim Workshops](https://www.apexerudition.com) - Apex Erudition/Thunderhead Engineering - Bryan Klein
 
-Thunderhead Engineering offers a 2-day Introduction to FDS/PyroSim Workshop and a 2-day Advanced FDS/PyroSim Workshop. These workshops are offered at various locations throughout the world. These are hands-on workshops combining  a mixture of FDS theory and PyroSim practical skills. Participants bring their own laptops and the workshops are limited to ~ 20 participants. The fee includes a 3 month license for PyroSim. 
+Thunderhead Engineering partnered with Bryan Klein and his company Apex Erudition, LLC to offer training and consulting services to their global customer base. Online courses and workshops are offered through the Apex Erudition website and at various locations throughout the world. These are hands-on workshops combining a mixture of FDS theory and PyroSim practical skills. Participants bring their own laptops, and the fee includes a 3 month license for PyroSim. 
 
-email: training@thunderheadeng.com
+email: learn@apexerudition.com for training, consult@apexerudition.com for project consulting services.
 
 ### [SFPE](https://www.sfpe.org/events-education/liveeducation) - Society of Fire Protection Engineering
 
