@@ -5,7 +5,7 @@ To set it up:
 1. first download **FDS** following:  
 👉 [FDS Compilation Guide](https://github.com/firemodels/fds/wiki/FDS-Compilation)
 
-2. Then setup the FDS python environment following:  
+2. Then setup the FDS python environment (fds_python_env) following:  
 👉 [Python Setting Up Your Environment](https://github.com/firemodels/fds/wiki/Python-Setting-Up-Your-Environment)
 
 ## If you already have Spyder IDE installed:
