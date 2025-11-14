@@ -44,6 +44,13 @@ Follow [these instructions](https://www.liquidweb.com/kb/how-to-install-python-3
 > [!NOTE]
 > If Python 2.7 is still active on your Linux system, the preferred way to point "python" to "python3" is to simply use an alias, as discussed [here](https://askubuntu.com/questions/320996/how-to-make-python-program-command-execute-python-3).
 
+### (Windows)
+**Install Python** from [python.org](https://www.python.org/downloads/windows/).
+
+If you plan to use the Spyder IDE, install **Python 3.11 or earlier**, because **Python 3.12+ has a DLL compatibility issue with NumPy versions earlier than 2.0** (this will be addressed in a future update).
+
+Make sure that `python.exe` is added to your system **PATH**.
+
 ## Why Use a Python Environment?
 
 The simple answer to this question is that _environments_ avoid the "version hell" dilemma.  All the packages that you import, and their dependencies, must be compatible with the version of Python you are using to process your scripts.  The only sane way to accomplish this is with a package manager.  There is no need for a commercial package manager, pip (preferred installer program) works great, and if you include "ipython" in your requirements.txt file (which we do), then you will have the [IPython](https://ipython.org/) interactive shell and [Jupyter](https://docs.jupyter.org/en/latest/install.html) notebooks available.
