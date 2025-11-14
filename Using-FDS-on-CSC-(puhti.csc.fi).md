@@ -32,7 +32,7 @@ These notes provide basic information about using FDS on `puhti.csc.fi`, one of 
    #SBATCH --cpus-per-task=4
    #SBATCH --tasks-per-node=8
    export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
-   srun /projappl/project_xxx/firemodels/fds/Build/impi_intel_linux_64/fds_impi_intel_linux_64 duct_flow.fds
+   srun /projappl/project_xxx/firemodels/fds/Build/impi_intel_linux/fds_impi_intel_linux duct_flow.fds
 
    ```
    This script starts 8 tasks (8 mesh) and four OpenMP threads for each task. Puhti has 40 cores per node, so all tasks (i.e. 32 threads) can fit into a single node. One GB memory is reserved for each thread, and five hours for the whole thing.
