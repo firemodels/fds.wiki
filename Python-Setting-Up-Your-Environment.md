@@ -50,82 +50,42 @@ The simple answer to this question is that _environments_ avoid the "version hel
 
 ## Setting Up Your Environment
 
-> [!NOTE]
-> You only have to do this step once, not each time you use Python.  Subsequently, you either activate your environment on startup or whenever you decide (as discussed below).
+### One-time setup
+You only have to do this step once, not each time you use Python.  Subsequently, you either activate your environment on startup or whenever you decide (as discussed below).
 
-We want to process scripts in [Firebot](https://github.com/firemodels/bot/tree/master/Firebot), so it will be convenient to work inside the FDS project repository to ensure our environment works consistently for each user and with GitHub Actions.  If you do not have the repo, see [Git Notes: Getting Started](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
+1. first download **FDS** following:  
+👉 [FDS Compilation Guide](https://github.com/firemodels/fds/wiki/FDS-Compilation)
 
-First, `cd` to the top level of the FDS repository and into the `.github` subdirectory, which is where the `requirements.txt` file lives.  We will store our environment here, as this makes it convenient for use with GitHub Actions.
+2. Open a terminal (or command prompt) and go to the top level of the FDS repository and into the Utilities/Python subdirectory.  
 ```
-$ cd <path-to-repo>/fds/.github
+$ cd <path-to-repo>/fds/Utilities/Python
+$ source ./setup_python_env.sh  
+# For Windows: call setup_python_env.bat
 ```
-> [!NOTE]
-> If you are rebuilding your environment, first deactivate and remove the old one (or copy it to another name or use a new name for the new one),
->```
->deactivate
->rm -rf fds_python_env
->```
+### Next-time onwards
 
-Next, create your environment with this command:
+Activate the FDS python environment with
 ```
-$ python -m venv fds_python_env
-$ ls
-dependabot.yml  fds_python_env  ISSUE_TEMPLATE  requirements.txt  workflows
-```
-Doing an `ls` shows that you have just created the environment folder "fds_python_env".
-
-> [!NOTE]
-> The name of the environment (here "fds_python_env") is your choice, as is where you decide to store it.  In this example, we are creating an environment that will be used by everyone on the development team *and* GitHub Actions, so it makes sense that it lives inside our repository.
-
-Under linux or macOS, activate the environment with
-```
-$ source fds_python_env/bin/activate
-(fds_python_env) username@host .github (master) $
+$ source <path-to-repo>\fds\.github\fds_python_env/bin/activate
+# For Windows: call <path-to-repo>\fds\.github\fds_python_env\Scripts\activate
 ```
 You will notice your prompt now has the environment name prepended.
-
-Under Windows PowerShell (which comes with Git for Windows), activate the environment with
 ```
-$ .\fds_python_env\Scripts\activate
-```
-Finally, run `pip` to install the packages listed in the FDS `requirements.txt` file.
-```
-$ pip install -r requirements.txt
-Collecting numpy
-  Downloading numpy-1.26.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
-     |████████████████████████████████| 18.2 MB 109.1 MB/s
-
-.
-.
-.
-
-Successfully installed ... (lots of stuff)
-```
-If you get to this point without any errors (warnings are ok; for example, you might get a warning about pip version), then you are good to go.  You can use this Python to run any of the FDS scripts.
-
-If you get an error, it is likely related to the Python version.
-
-If you no longer want to use this environment, simply deactivate it by typing
-```
-$ deactivate
-username@host .github (master) $
-```
-and you will see the prompt return to normal.
-
-To reactivate your environment or to activate it manually at any time simply source your environment from where ever you are on the system using
-```
-$ source <path-to-env>/fds_python_env/bin/activate
 (fds_python_env) username@host <where ever you are> $
 ```
-
-
-## Activating Your Environment on Startup (optional)
-
-You can add the source command to your terminal startup script (`~/.bash_profile` on macOS or `~/.bashrc` on Linux).  Just make sure the path to the environment is correct.  For example, if your repo path is `~/GitHub/firemodels/` then add this to your startup.
+For Linux and MacOS, you can add the source command to your terminal startup script (`~/.bash_profile` on macOS or `~/.bashrc` on Linux).  Just make sure the path to the environment is correct.  For example, if your repo path is `~/GitHub/firemodels/` then add this to your startup.
 ```
 # Start Python environment
 source ~/GitHub/firemodels/fds/.github/fds_python_env/bin/activate
 ```
 
 
+### Deactivating Your Environment (optional)
+If you no longer want to use this environment, simply deactivate it by typing
+```
+$ deactivate
+```
+and you will see the prompt return to normal.
 
+### Using Spyder IDE with FDS python environment (optional)
+Follow this link: 👉 [Spyder IDE Setup for FDS Python Utilities](https://github.com/firemodels/fds/wiki/Spyder-IDE-Setup-for-FDS-Python-Utilities)
