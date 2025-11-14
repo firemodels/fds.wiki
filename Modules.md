@@ -23,7 +23,7 @@ where `$` refers to the command line prompt sign. It should return the location 
 ```
 $ which mpiexec
 ```
-And it should return the location of the bundles mpi launch executable (i.e. $HOME/FDS/FDS6/bin/openmpi_64/bin/mpiexec in macOS, or $HOME/FDS/FDS6/bin/mpiexec in Linux).
+And it should return the location of the bundles mpi launch executable (i.e. $HOME/FDS/FDS6/bin/openmpi_64/bin/mpiexec in macOS, or $HOME/FDS/FDS6/bin/Intel/bin/mpiexec in Linux).
 At this point you should be set to use the bundled fds on your Mac or Linux system.
 
 ### Using the repo FDS
@@ -37,7 +37,7 @@ Change the module line to the openmpi module you want to use.
 
 ### Installing the environment-modules package in your Mac through Homebrew
 
-If you haven't already installed the Homebrew package manager on you system, go to https://brew.sh and follow their installation guidelines. You need to open a terminal and paste the Homebrew install line they provide (using ruby). Run the command as `yourself` not as the Administrator.
+If you haven't already installed the Homebrew package manager on you system, go to `https://brew.sh` and follow their installation guidelines. You need to open a terminal and paste the Homebrew install line they provide (using ruby). Run the command as `yourself` not as the Administrator.
 Once Homebrew is installed, update, upgrade and install `modules`:
 ```
 $ brew update
@@ -48,7 +48,6 @@ Add the following source line to your startup environment initialization file:
 ```
 source /usr/local/opt/modules/Modules/init/bash
 ```
-
 If you have High Sierra you need to add the following line instead (remove Modules from the above line):
 ```
 source /usr/local/opt/modules/init/bash
