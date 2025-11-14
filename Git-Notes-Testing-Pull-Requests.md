@@ -124,7 +124,7 @@ The downside of using `Run_FDS_Cases.sh` is that there are a few things you must
 
 Step 1: Do a clean compile of both MPI debug and MPI release versions of the code.  From the top level of the repo do
 ```
-$ cd Build/impi_intel_linux_64_db
+$ cd Build/impi_intel_linux_db
 $ ./make_fds.sh --clean-fds # use --clean-all if you need to rebuild Hypre and Sundials libraries
 ...
 ```
@@ -132,7 +132,7 @@ Obviously, if the code does not compile, fix the errors and repeat.  But in debu
 
 Next, compile the MPI release version.  Again, from the top level do
 ```
-$ cd Build/impi_intel_linux_64
+$ cd Build/impi_intel_linux
 $ ./make_fds.sh --clean-fds # use --clean-all if you need to rebuild Hypre and Sundials libraries
 ...
 ```
