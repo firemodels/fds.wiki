@@ -49,7 +49,7 @@ sudo ln -s /usr/lib/libmpi.so.0 /usr/lib/libmpi.so.1
 4. Install Open MPI using the Intel compiler suite; configure and install using:
    ```
    source /opt/intel/composerxe/bin/compilervars.sh intel64
-   ./configure --prefix /shared/openmpi_64 CC=icc CXX=icpc F77=ifort FC=ifort CFLAGS=-m64 CXXFLAGS=-m64 FFLAGS=-m64 FCFLAGS=-m64
+   ./configure --prefix /shared/openmpi_64 CC=icc CXX=icpc F77=ifx FC=ifx CFLAGS=-m64 CXXFLAGS=-m64 FFLAGS=-m64 FCFLAGS=-m64
    ```
    then type
    ```
@@ -59,7 +59,7 @@ sudo ln -s /usr/lib/libmpi.so.0 /usr/lib/libmpi.so.1
 
 5. Build the FDS Linux version from the firemodels/fds repository:
    ```
-   cd Build/mpi_intel_linux_64
+   cd Build/ompi_intel_linux
    ./make_fds.sh
    ```
 
