@@ -14,7 +14,9 @@ To set it up:
    pip install spyder-kernels
    ```
 2. Open your "spyder" IDE and go to either Tools/Preferences or Python/Preferences and edit the "Python interpreter" to point the "python" under the fds_python_env folder, and apply.
-<img width="1013" height="751" alt="image" src="https://github.com/user-attachments/assets/3ea8f24a-468d-4d2a-ab75-eaf0a0b88824" />
+<img width="1122" height="853" alt="image" src="https://github.com/user-attachments/assets/34226535-2508-4632-a260-2cc88ec6d7df" />
+
+
 
 ## If you don't have Spyder IDE installed:
 
