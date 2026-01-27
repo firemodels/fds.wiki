@@ -4,6 +4,7 @@
 * Flux limiter overhaul
 * Mesh refinement with UGLMAT solver
 * New mixing and chemistry formulation
+* New treatment of corner boundary condition
 * And more...
 
 ### New Features
