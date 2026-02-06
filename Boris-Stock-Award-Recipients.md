@@ -24,7 +24,7 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2023      | KingCZE               | [#11430](https://github.com/firemodels/fds/issues/11430) |
 | 2024      | Vojtěch Šálek         | [#13361](https://github.com/firemodels/fds/issues/13361) and [#13516](https://github.com/firemodels/fds/issues/13516) |
 
-2025 nominees: Er9y714 (Discussion [#14186](https://github.com/firemodels/fds/discussions/14186)), rweisse (Issue [#14489](https://github.com/firemodels/fds/issues/14489)), cmckever (Issue [#15664] (https://github.com/firemodels/fds/issues/15664)
+2025 nominees: Er9y714 (Discussion [#14186](https://github.com/firemodels/fds/discussions/14186)), rweisse (Issue [#14489](https://github.com/firemodels/fds/issues/14489)), cmckever (Issue [#15664] (https://github.com/firemodels/fds/issues/15664))
 
 2024 nominees: Vojta-Salek (Issue [#13361](https://github.com/firemodels/fds/issues/13361) and Issue [#13516](https://github.com/firemodels/fds/issues/13516)), Er9y714 (Issue [#13673](https://github.com/firemodels/fds/pull/13673))
 
