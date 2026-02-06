@@ -15,11 +15,13 @@
 * Can now specify a `SPECIFIC_HEAT_RAMP` for a thermocouple output. Default thermocouple properties modified from pure nickel to a 50/50 mix of Chromel and Alumel.
 * Can now use `DRY` for HVAC outputs and for `SLCF` files.
 * Can now use `VEL_T` for a `SURF` with `MASS_FLUX`.
+* No longer need to give an XYZ location for a `TIME` `DEVC`
 
 ### Bug Fixes
 * Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
 * Fixes a bug for `LEAK_ENTHALPY=.TRUE.`.
 * Fixes a bug for the `ONLY` control function.
+* Fixed a big in HVAC setup when more than one pressure zone were connected in series by only leakage paths and in some cases when zone breaking occurred.
 
 ### Notes
 * Unstructured geometry, 3D heat transfer remain in Beta
