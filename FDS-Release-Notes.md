@@ -21,7 +21,8 @@
 * Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
 * Fixes a bug for `LEAK_ENTHALPY=.TRUE.`.
 * Fixes a bug for the `ONLY` control function.
-* Fixed a big in HVAC setup when more than one pressure zone were connected in series by only leakage paths and in some cases when zone breaking occurred.
+* Fixed a bug in HVAC setup when more than one pressure zone were connected in series by only leakage paths and in some cases when zone breaking occurred.
+* Water cooled gauges in a surface with `BLOWING=T` recompute the heat transfer coefficient without blowing correction.
 
 ### Notes
 * Unstructured geometry, 3D heat transfer remain in Beta
