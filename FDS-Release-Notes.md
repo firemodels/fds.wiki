@@ -1,4 +1,4 @@
-## FDS 6.10.0 (in preparation, planned Spring 2026)
+## FDS 6.11.0 (in preparation, planned Spring 2026)
 
 ### Major Changes
 * Flux limiter overhaul
