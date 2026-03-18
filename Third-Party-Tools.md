@@ -85,6 +85,28 @@ This is a free open source web-based Python tool to generate MULT lines based on
 - **T-squared fire growth**: HRR increases proportionally to the square of time since ignition, following standard patterns.
 - **Radially spreading fire**: Fire originates from a point on a vent and expands outward at a defined radial rate.
 
+### [FDS_Param](https://github.com/ghaffari-eng/fds-param) - M. Ghaffari
+
+Description:
+
+A Python utility for automating parametric studies with FDS. Takes a template FDS input file with tagged parameters ({{param_name}}), a YAML configuration defining parameter ranges, and runs the study automatically — generating input files, executing FDS (serial or parallel), collecting device output, and producing a summary CSV.
+
+Supports:
+
+* Parameter sweeps (linear range)
+* Parameter lists (explicit values)
+* Parallel execution via multiprocessing
+* Result extraction from _devc.csv (max, min, mean, final, time-to-threshold)
+* Optimization via scipy (Nelder-Mead, differential evolution)
+
+Technical Details:
+
+* Template engine replaces {{param}} tags and auto-generates unique CHIDs per run
+* YAML config defines parameter types (sweep, list, fixed), objectives, and study type
+* Runner creates isolated subdirectories per run, captures stdout/stderr, detects completion
+* Collector parses FDS _devc.csv format (skips unit row, reads headers, extracts requested quantities)
+* No modifications to FDS source code — purely additive utility
+
 ## Video and Image Tools
 
 ### [VideoEncoderGui](http://virtual.vtt.fi/veg/)  - VTT, Finland
