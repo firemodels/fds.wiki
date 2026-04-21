@@ -16,6 +16,7 @@
 * Can now use `DRY` for HVAC outputs and for `SLCF` files.
 * Can now use `VEL_T` for a `SURF` with `MASS_FLUX`.
 * No longer need to give an XYZ location for a `TIME` `DEVC`
+* Can add `CYCLING` to a time based `RAMP` to have the `RAMP` repeat for times outside the range of inputs.
 
 ### Bug Fixes
 * Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
