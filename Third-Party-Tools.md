@@ -26,6 +26,10 @@ WizFDS is Graphical User Interface for Fire Dynamics Simulator. The software is 
 
 _Fenix+ 3_ is an all-in-one software for fire simulation, evacuation and result analysis. It uses FDS for fire modeling and MSTSoft’s own model for evacuation. _Fenix+ 3_ acts as a graphical interface for FDS. It lets users easily build complex scenarios. These can include door and window leakages, wind, multiple buildings and complex MESH configurations. One key feature of Fenix+ 3 is its tightly connected modules. Simulation results from one module can be used in another. For example, evacuation can take into account fire events such as fire alarm activation. Fire simulation can also account for human behaviour, such as opening doors during evacuation.
 
+### [FDS Viewer](https://github.com/ProfRino/fds-viewer) - Prof. Rino Lovreglio, Massey University
+
+A browser-based 3D previewer for Fire Dynamics Simulator (FDS) input files. Drop in any `.fds` file and inspect meshes, obstructions, vents, holes, devices, slice planes, fire sources and HVAC networks before launching a multi-hour FDS simulation — catching geometry errors in seconds instead of after a failed run.
+
 ## CAD File Conversion Tools
 
 ### [3dsolid2fds](https://cas.net.nz/index.html#link) - J. Dimyadi (AutoCAD)
