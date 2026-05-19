@@ -1,11 +1,11 @@
-## FDS 6.11.0 (v7 beta) (in preparation, planned Spring 2026)
+## FDS 6.11.0 (v7 beta) (May 18, 2026)
 
 ### Major Changes
 * Flux limiter overhaul
 * Mesh refinement with UGLMAT solver
 * New mixing and chemistry formulation
 * New treatment of corner boundary condition
-* And more...
+* Change to the format of Smoke3d files
 
 ### New Features
 * `TOTAL_MASS_FLUX` devices in the gas phase can be used without `SPEC_ID`.
