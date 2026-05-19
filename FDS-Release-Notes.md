@@ -6,6 +6,7 @@
 * New mixing and chemistry formulation
 * New treatment of corner boundary condition
 * Change to the format of Smoke3d files
+* Interpolation of near-surface gas quantities for solid particles
 
 ### New Features
 * `TOTAL_MASS_FLUX` devices in the gas phase can be used without `SPEC_ID`.
@@ -17,6 +18,7 @@
 * Can now use `VEL_T` for a `SURF` with `MASS_FLUX`.
 * No longer need to give an XYZ location for a `TIME` `DEVC`
 * Can add `CYCLING` to a time based `RAMP` to have the `RAMP` repeat for times outside the range of inputs.
+* `VEG_LSET_WIND_HEIGHT` and `VEG_LSET_WIND_RAMP` allow custom wind speed functions for level set fire spread.
 
 ### Bug Fixes
 * Fixes a bug in applying `HEAT_TRANSFER_COEFFICIENT_BACK`.
