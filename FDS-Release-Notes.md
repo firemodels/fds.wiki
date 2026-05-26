@@ -28,6 +28,7 @@
 * Water cooled gauges in a surface with `BLOWING=T` recompute the heat transfer coefficient without blowing correction.
 
 ### Notes
+* Linux/OSX: SMV6VARS.sh was merged with FDS6VARS.sh. FDS6VARS.sh will add smokeview to your path.
 * Unstructured geometry, 3D heat transfer remain in Beta
 * Continuous integration migrated to Python
 
