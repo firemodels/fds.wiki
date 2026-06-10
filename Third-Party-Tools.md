@@ -48,6 +48,12 @@ _step2fds_ is a collection of scripts and programs that reads step files, and co
 
 _Roof Generator_ generates a symmetrical roof with curved edges.
 
+### [IFCtoFDS](https://github.com/ProfRino/IFCtoFDS) - Prof. Rino Lovreglio, Massey University
+
+IFCtoFDS turns an IFC building model — the format every modern BIM tool exports — into a ready-to-run Fire Dynamics Simulator (FDS) input file, so fire-safety engineers can move from architectural geometry to a simulation mesh without rebuilding the model by hand.
+
+The whole workbench runs entirely in your web browser. There is no installation, no backend, no Python environment, and no build step. 
+
 ## GIS Utilities
 
 ### [QGIS2FDS](https://github.com/firetools/qgis2fds) - E. Gissi and R. Poletto
