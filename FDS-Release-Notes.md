@@ -1,6 +1,6 @@
 ## FDS 6.11.1 (in preparation)
 
-* Fixed DEVC area calculation to subtract OBST area when using SPATIAL_STATISTIC='AREA'
+* Fixed DEVC area calculation to subtract OBST area when using SPATIAL_STATISTIC='AREA' ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
 * Made heat transfer backing boundary condition for GEOM work as in OBST, and in multiple meshes. 
 * Fixed several UGLMAT and GEOM issues in the presence of grid refinement.
 * Leaking wall with fixed temperature should not change temperature due to direction of leak ([Issue #16337](https://github.com/firemodels/fds/issues/16337))
