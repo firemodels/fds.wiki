@@ -1,3 +1,7 @@
+## FDS 6.11.1 (in preparation)
+
+* Fixed DEVC area calculation to subtract OBST area when using SPATIAL_STATISTIC='AREA'
+
 ## FDS 6.11.0 (v7 beta) (May 18, 2026)
 
 ### Major Changes
