@@ -1,6 +1,9 @@
 ## FDS 6.11.1 (in preparation)
 
 * Fixed DEVC area calculation to subtract OBST area when using SPATIAL_STATISTIC='AREA'
+* Made heat transfer backing boundary condition for GEOM work as in OBST, and in multiple meshes. 
+* Fixed several UGLMAT and GEOM issues in the presence of grid refinement.
+
 
 ## FDS 6.11.0 (v7 beta) (May 18, 2026)
 
