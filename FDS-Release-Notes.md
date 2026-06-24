@@ -4,7 +4,7 @@
 * Made heat transfer backing boundary condition for GEOM work as in OBST, and in multiple meshes. 
 * Fixed several UGLMAT and GEOM issues in the presence of grid refinement.
 * Leaking wall with fixed temperature should not change temperature due to direction of leak ([Issue #16337](https://github.com/firemodels/fds/issues/16337))
-* Fixed bugs caused by restarting cases involving 3-D heat conduction ([Issue #16334](https://github.com/firemodels/fds/issues/16343)
+* Fixed bugs caused by restarting cases involving 3-D heat conduction ([Issue #16343](https://github.com/firemodels/fds/issues/16343))
 
 
 ## FDS 6.11.0 (v7 beta) (May 18, 2026)
