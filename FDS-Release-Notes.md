@@ -1,12 +1,12 @@
 ## FDS 6.11.1 (in preparation)
 
-* Fixed DEVC area calculation to subtract OBST area when using SPATIAL_STATISTIC='AREA' ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
-* Made heat transfer backing boundary condition for GEOM work as in OBST, and in multiple meshes ([Discussion #16349](https://github.com/firemodels/fds/discussions/16349)) 
+* Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
+* Made heat transfer backing boundary condition for `GEOM` work as in `OBST`, and in multiple meshes ([Discussion #16349](https://github.com/firemodels/fds/discussions/16349)) 
 * Fixed several UGLMAT and GEOM issues in the presence of grid refinement.
 * Leaking wall with fixed temperature should not change temperature due to direction of leak ([Issue #16337](https://github.com/firemodels/fds/issues/16337))
 * Fixed bugs caused by restarting cases involving 3-D heat conduction ([Issue #16343](https://github.com/firemodels/fds/issues/16343))
-* Fixed bug for `PATH OBSCURATION` when any pair of `XB` values are listed with the larger value first.
-* Added fan affinty law for density with input `CURVE_TEMP` on a fan definition to set the assumed temperature for the fan curve.
+* Fixed bug for `PATH OBSCURATION` when any pair of `XB` values are listed with the larger value first. ([Issue #16338](https://github.com/firemodels/fds/issues/16338)
+* Added fan affinty law for density with input `CURVE_TEMP` on a fan definition to set the assumed temperature for the fan curve. ([Discussion #16364](https://github.com/firemodels/fds/discussions/16364))  
 
 ## FDS 6.11.0 (v7 beta) (May 18, 2026)
 
