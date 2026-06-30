@@ -1,3 +1,4 @@
+
 ## FDS 6.11.1 (in preparation)
 
 * Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
@@ -40,6 +41,10 @@
 ### Notes
 * Unstructured geometry, 3D heat transfer remain in Beta
 * Continuous integration migrated to Python
+
+### Known Issues
+
+* A bug was discovered in the HVAC solver where closing a damper connected to a `VENT` does not set the flow at the `VENT` to zero. ([Discussion #16377](https://github.com/firemodels/fds/discussions/16377)). This was fixed in FDS 6.11.1.
 
 ## FDS 6.10.1 (v7 beta) (April 4, 2025)
 
