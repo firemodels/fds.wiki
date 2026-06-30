@@ -8,6 +8,7 @@
 * Fixed bugs caused by restarting cases involving 3-D heat conduction ([Issue #16343](https://github.com/firemodels/fds/issues/16343))
 * Fixed bug for `PATH OBSCURATION` when any pair of `XB` values are listed with the larger value first. ([Issue #16338](https://github.com/firemodels/fds/issues/16338))
 * Added fan affinty law for density with input `CURVE_TEMP` on a fan definition to set the assumed temperature for the fan curve. ([Discussion #16364](https://github.com/firemodels/fds/discussions/16364))  
+* Fixed a bug in the HVAC solver where closing a damper connected to a `VENT` does not set the flow at the `VENT` to zero. ([Discussion #16377](https://github.com/firemodels/fds/discussions/16377)).
 
 ## FDS 6.11.0 (v7 beta) (May 18, 2026)
 
