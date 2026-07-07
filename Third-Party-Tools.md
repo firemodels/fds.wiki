@@ -6,7 +6,7 @@ The links and information below are provided as a convenience to the user commun
 
 _PyroSim_ is a graphical user interface for the Fire Dynamics Simulator (FDS). _PyroSim_ helps you quickly create and manage the details of complex fire models. Key Features: Import 2D/3D CAD and FDS files, MESH management tools, Integrated FDS simulation in Serial, Parallel and Cluster options, HVAC System GUI, Property Libraries, Interactive GUI for Object editing, 3D Modeling Tools, Integrated with Smokeview for Post-processing.
 
-### [FireFlow Studio for FDS](http://fireflowstudio.com.au) - FireFlow Studio for FDS
+### [FireFlow Studio for FDS](http://fireflowstudio.com.au) - FireFlow Studio
 
 _FireFlow Studio for FDS_ is a graphical user interface for the Fire Dynamics Simulator (FDS). FireFlow Studio lets you build, run and analyse complete FDS models in a single Windows application, taking a model from 3D geometry to results. Key Features: Import and edit existing FDS input files, Floor-plan underlay tracing, 3D modeling tools (obstructions, holes, vents, floors/roofs, walls, circles and arcs), Multi-mesh management with visible mesh cells and a D* flame-resolution calculator, Guided Fire Builder (heat release rate, ramps, surfaces, reactions), Scenario management and batch simulation runs, Integrated FDS simulation in Serial and Parallel (MPI/OpenMP) with live monitoring, Object and property libraries, Interactive GUI for object editing, Built-in 3D results viewer for post-processing (2D/3D slices, section box, X-ray, real-time playback, integrated plotting with CSV/PNG export), Built-in FEA thermal analysis with a live link to a running FDS simulation, Bundled FDS solver with turnkey Windows install.
 
