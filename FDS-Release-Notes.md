@@ -15,7 +15,7 @@
 ### Major Changes
 * Flux limiter overhaul
 * Mesh refinement with UGLMAT solver
-* New mixing and chemistry formulation
+* New mixing and chemistry formulation (for finite-rate chemistry)
 * New treatment of corner boundary condition
 * Change to the format of Smoke3d files
 * Interpolation of near-surface gas quantities for solid particles
