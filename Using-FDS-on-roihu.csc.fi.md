@@ -4,7 +4,7 @@ These notes provide basic information about using FDS on `roihu.csc.fi`, of [CSC
    ```
    ssh-keygen -t ed25519 -C "youremail@example.com" 
    ```
-and add the public key to your Github ssh keys. See [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
+   and add the public key to your Github ssh keys. See [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
 2. Clone the [firemodels/fds repo](https://github.com/firemodels/fds) to one of your `/projappl/project_xxx` folders. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). 
 
