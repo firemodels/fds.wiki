@@ -3,7 +3,7 @@ These notes provide basic information about using FDS on `roihu.csc.fi`, of [CSC
 1. Create ssh keys
    ```
    ssh-keygen -t ed25519 -C "youremail@example.com" 
- ```
+   ```
 and add the public key to your Github ssh keys. See [generating ssh keys](https://help.github.com/articles/generating-ssh-keys/).
 
 2. Clone the [firemodels/fds repo](https://github.com/firemodels/fds) to one of your `/projappl/project_xxx` folders. Use these [notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started). 
@@ -26,7 +26,6 @@ and add the public key to your Github ssh keys. See [generating ssh keys](https:
    #SBATCH --tasks-per-node=8
    export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
    srun /projappl/project_xxx/firemodels/fds/Build/ompi_gnu_linux/fds_ompi_gnu_linux duct_flow.fds
-
    ```
    This script starts 8 tasks (8 mesh) and four OpenMP threads for each task. Roihu has 486 CPU nodes, and 2 x 192 cores per node. All tasks (i.e. 32 threads) can fit into a single node. One GB memory is reserved for each thread, and five hours for the whole thing.
 
