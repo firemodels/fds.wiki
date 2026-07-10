@@ -1,5 +1,5 @@
 
-## FDS 6.11.1 (in preparation)
+## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
 * Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
 * Made heat transfer backing boundary condition for `GEOM` work as in `OBST`, and in multiple meshes ([Discussion #16349](https://github.com/firemodels/fds/discussions/16349)). Fixed several related issues ([Discussion #16395](https://github.com/firemodels/fds/discussions/16395), [Issue #16397](https://github.com/firemodels/fds/issues/16397), [PR #16399](https://github.com/firemodels/fds/pull/16399)) 
