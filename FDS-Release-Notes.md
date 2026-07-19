@@ -1,3 +1,6 @@
+## Upcomming release
+
+* `QUANTITY_RANGE` can now be used by all `SPATIAL_STATISTIC` except for `INTERPOLATION`.  ([Issue #16425)] https://github.com/firemodels/fds/issues/16425)
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
