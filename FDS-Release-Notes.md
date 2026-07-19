@@ -1,6 +1,7 @@
 ## Upcomming release
 
 * `QUANTITY_RANGE` can now be used by all `SPATIAL_STATISTIC` except for `INTERPOLATION`. ([Issue #16425](https://github.com/firemodels/fds/issues/16425))
+* Flux time product method added as an alternate to `IGNTION_TEMPERATURE` (PR #16427[](https://github.com/firemodels/fds/pull/16427))
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
