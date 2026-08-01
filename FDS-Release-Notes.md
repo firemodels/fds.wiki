@@ -3,6 +3,7 @@
 * `QUANTITY_RANGE` can now be used by all `SPATIAL_STATISTIC` except for `INTERPOLATION`. ([Issue #16425](https://github.com/firemodels/fds/issues/16425))
 * Flux time product method added as an alternate to `IGNTION_TEMPERATURE` ([PR #16427](https://github.com/firemodels/fds/pull/16427))
 * Fixed bug related to order of near-wall turbulent viscosity computation ([PR #16288](https://github.com/firemodels/fds/pull/16288))
+* Add the `SPATIAL_STATISTIC` of `VOLUME` which is the gas cell analog of `SURFACE AREA`.([PR #16463](https://github.com/firemodels/fds/pull/16463))
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
