@@ -5,7 +5,10 @@
 * Fixed bug related to order of near-wall turbulent viscosity computation ([PR #16288](https://github.com/firemodels/fds/pull/16288))
 * Add the `SPATIAL_STATISTIC` of `VOLUME` which is the gas cell analog of `SURFACE AREA`.([PR #16463](https://github.com/firemodels/fds/pull/16463))
 * Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. ([PR #16473](https://github.com/firemodels/fds/pull/16473))
+* Add `DRIP_DIAMETER` to set the diameter of a droplet dripping off of a surface. ([Discussion #16453](https://github.com/firemodels/fds/discussions/16453))
+
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
+
 
 * Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
 * Made heat transfer backing boundary condition for `GEOM` work as in `OBST`, and in multiple meshes ([Discussion #16349](https://github.com/firemodels/fds/discussions/16349)). Fixed several related issues ([Discussion #16395](https://github.com/firemodels/fds/discussions/16395), [Issue #16397](https://github.com/firemodels/fds/issues/16397), [PR #16399](https://github.com/firemodels/fds/pull/16399)) 
