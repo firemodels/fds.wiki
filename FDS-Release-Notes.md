@@ -6,6 +6,7 @@
 * Add the `SPATIAL_STATISTIC` of `VOLUME` which is the gas cell analog of `SURFACE AREA`.([PR #16463](https://github.com/firemodels/fds/pull/16463))
 * Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. ([PR #16473](https://github.com/firemodels/fds/pull/16473))
 * Add `DRIP_DIAMETER` to set the diameter of a droplet dripping off of a surface. ([Discussion #16453](https://github.com/firemodels/fds/discussions/16453))
+* Add option to have arbitrary number of discrete `DEPTHS` on the `PROF` line. ([PR #16504](https://github.com/firemodels/fds/pull/16504))
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
