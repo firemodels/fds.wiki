@@ -8,6 +8,7 @@
 * Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. ([PR #16473](https://github.com/firemodels/fds/pull/16473))
 * Add `DRIP_DIAMETER` to set the diameter of a droplet dripping off of a surface. ([Discussion #16453](https://github.com/firemodels/fds/discussions/16453))
 * Add option to have arbitrary number of discrete `DEPTHS` on the `PROF` line. ([PR #16504](https://github.com/firemodels/fds/pull/16504))
+* Fix a bug in the radiation output file `RADF` when multiple meshes share the same MPI process. ([Issue #16543](https://github.com/firemodels/fds/issues/16543))
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
