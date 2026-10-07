@@ -16,6 +16,7 @@
 * Fixed the radiation output file (`RADF`) when multiple meshes are assigned to the same MPI process. [Issue #16543](https://github.com/firemodels/fds/issues/16543)
 * Fixed `MASS FLUX` output on gas-phase cut faces. [PR #16610](https://github.com/firemodels/fds/pull/16610)
 * Fixed restart behavior for dynamically created and removed obstructions. In particular, obstructions that are initially hidden are now correctly restored to their appropriate state following a restart. [Issue #16608](https://github.com/firemodels/fds/issues/16608), [PR #16615](https://github.com/firemodels/fds/pull/16615)
+* Fixed divergence corrections if `STRATIFICATION=T` and removed support for `CFL_VELOCITY_NORM=3`. [Issue #16627](https://github.com/firemodels/fds/issues/16627)
 
 ### Performance and Parallel Processing
 
