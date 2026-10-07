@@ -1,14 +1,26 @@
-## Upcomming release
+## Upcoming release
 
-* The synthetic turbulence input of `VEL_RMS` has been replaced with `TURBULENT_INTENSITY`. ([PR #16448](https://github.com/firemodels/fds/pull/16448))
-* `QUANTITY_RANGE` can now be used by all `SPATIAL_STATISTIC` except for `INTERPOLATION`. ([Issue #16425](https://github.com/firemodels/fds/issues/16425))
-* Flux time product method added as an alternate to `IGNTION_TEMPERATURE` ([PR #16427](https://github.com/firemodels/fds/pull/16427))
-* Fixed bug related to order of near-wall turbulent viscosity computation ([PR #16288](https://github.com/firemodels/fds/pull/16288))
-* Add the `SPATIAL_STATISTIC` of `VOLUME` which is the gas cell analog of `SURFACE AREA`.([PR #16463](https://github.com/firemodels/fds/pull/16463))
-* Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. ([PR #16473](https://github.com/firemodels/fds/pull/16473))
-* Add `DRIP_DIAMETER` to set the diameter of a droplet dripping off of a surface. ([Discussion #16453](https://github.com/firemodels/fds/discussions/16453))
-* Add option to have arbitrary number of discrete `DEPTHS` on the `PROF` line. ([PR #16504](https://github.com/firemodels/fds/pull/16504))
-* Fix a bug in the radiation output file `RADF` when multiple meshes share the same MPI process. ([Issue #16543](https://github.com/firemodels/fds/issues/16543))
+### New Features and Enhancements
+
+* Replaced the synthetic turbulence input `VEL_RMS` with `TURBULENT_INTENSITY`. [PR #16448](https://github.com/firemodels/fds/pull/16448)
+* Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
+* Added the flux-time-product ignition model as an alternative to `IGNITION_TEMPERATURE`. [PR #16427](https://github.com/firemodels/fds/pull/16427)
+* Added `SPATIAL_STATISTIC='VOLUME'`, the gas-cell analog of `SURFACE AREA`. [PR #16463](https://github.com/firemodels/fds/pull/16463)
+* Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. [PR #16473](https://github.com/firemodels/fds/pull/16473)
+* Added `DRIP_DIAMETER` to specify the diameter of droplets dripping from a surface. [Discussion #16453](https://github.com/firemodels/fds/discussions/16453)
+* `PROF` output can now specify an arbitrary number of discrete `DEPTHS`. [PR #16504](https://github.com/firemodels/fds/pull/16504)
+
+### Bug Fixes
+
+* Fixed the order of the near-wall turbulent-viscosity calculation. [PR #16288](https://github.com/firemodels/fds/pull/16288)
+* Fixed the radiation output file (`RADF`) when multiple meshes are assigned to the same MPI process. [Issue #16543](https://github.com/firemodels/fds/issues/16543)
+* Fixed `MASS FLUX` output on gas-phase cut faces. [PR #16610](https://github.com/firemodels/fds/pull/16610)
+* Fixed restart behavior for dynamically created and removed obstructions. In particular, obstructions that are initially hidden are now correctly restored to their appropriate state following a restart. [Issue #16608](https://github.com/firemodels/fds/issues/16608), [PR #16615](https://github.com/firemodels/fds/pull/16615)
+
+### Performance and Parallel Processing
+
+* Improved the radiation solver by precomputing the angle-independent radiation source term once per spectral band and reusing it during the angular sweeps. This reduces the computational cost of the radiation calculation without changing the numerical result. [PR #16598](https://github.com/firemodels/fds/pull/16598)
+* Reduced MPI communication associated with wall boundary data, including separating communication of backing-wall information and reducing the size of `WALL` arrays exchanged between meshes. [PR #16605](https://github.com/firemodels/fds/pull/16605), [PR #16609](https://github.com/firemodels/fds/pull/16609)
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
