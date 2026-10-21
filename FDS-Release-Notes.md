@@ -9,6 +9,7 @@
 * Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. [PR #16473](https://github.com/firemodels/fds/pull/16473)
 * Added `DRIP_DIAMETER` to specify the diameter of droplets dripping from a surface. [Discussion #16453](https://github.com/firemodels/fds/discussions/16453)
 * `PROF` output can now specify an arbitrary number of discrete `DEPTHS`. [PR #16504](https://github.com/firemodels/fds/pull/16504)
+* For cells that burn away, rather than replacing with gas at the ambient temperature, FDS now replaces with the average gas temperature in the surrounding cells. [Issue #16537](https://github.com/firemodels/fds/issues/16537), [PR #16630](https://github.com/firemodels/fds/pull/16630)
 
 ### Bug Fixes
 
@@ -17,6 +18,7 @@
 * Fixed `MASS FLUX` output on gas-phase cut faces. [PR #16610](https://github.com/firemodels/fds/pull/16610)
 * Fixed restart behavior for dynamically created and removed obstructions. In particular, obstructions that are initially hidden are now correctly restored to their appropriate state following a restart. [Issue #16608](https://github.com/firemodels/fds/issues/16608), [PR #16615](https://github.com/firemodels/fds/pull/16615)
 * Fixed divergence corrections if `STRATIFICATION=T` and removed support for `CFL_VELOCITY_NORM=3`. [Issue #16627](https://github.com/firemodels/fds/issues/16627)
+* Fixed the divergence source term for a particle with a fixed temperature and a mass flux boundary condition.  [Issue #16674](https://github.com/firemodels/fds/issues/16674), [PR #16678](https://github.com/firemodels/fds/pull/16678)
 
 ### Performance and Parallel Processing
 
