@@ -22,6 +22,7 @@
 * Fixed bug in `FIRE ARRIVAL TIME` and `FIRE RESIDENCE TIME` outputs. [PR #16501](https://github.com/firemodels/fds/pull/16501)
 * Restored initial condition (`T_BEGIN`) write when using Plot3D. [PR #16580](https://github.com/firemodels/fds/pull/16580)
 * Fixed bugs in the Rothermel and Anderson level-set fuel models involving live-fuel moisture and fuel mass flux scaling. [PR #16483](https://github.com/firemodels/fds/pull/16483), [PR #16486](https://github.com/firemodels/fds/pull/16486)
+* Simplified HVAC ductrun discovery to avoid potential future issues  [PR #16500](https://github.com/firemodels/fds/pull/16500). 
 
 ### Performance and Parallel Processing
 
