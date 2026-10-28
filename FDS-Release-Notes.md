@@ -7,7 +7,7 @@
 * Added the flux-time-product ignition model as an alternative to `IGNITION_TEMPERATURE`. [PR #16427](https://github.com/firemodels/fds/pull/16427)
 * Added `SPATIAL_STATISTIC='VOLUME'`, the gas-cell analog of `SURFACE AREA`. [PR #16463](https://github.com/firemodels/fds/pull/16463)
 * Added five new control functions: `GREATER THAN`, `LESS THAN`, `EQUALS`, `STEADY`, and `MEMORY`. [PR #16473](https://github.com/firemodels/fds/pull/16473)
-* Added `DRIP_DIAMETER` to specify the diameter of droplets dripping from a surface. [Discussion #16453](https://github.com/firemodels/fds/discussions/16453)
+* Added `DRIP_DIAMETER` to specify the diameter of droplets dripping from a surface. [Discussion #16453](https://github.com/firemodels/fds/discussions/16453) [PR #16481](https://github.com/firemodels/fds/pull/16481]
 * `PROF` output can now specify an arbitrary number of discrete `DEPTHS`. [PR #16504](https://github.com/firemodels/fds/pull/16504)
 * For cells that burn away, rather than replacing with gas at the ambient temperature, FDS now replaces with the average gas temperature in the surrounding cells. [Issue #16537](https://github.com/firemodels/fds/issues/16537), [PR #16630](https://github.com/firemodels/fds/pull/16630)
 
