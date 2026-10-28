@@ -10,7 +10,7 @@
 * Added `DRIP_DIAMETER` to specify the diameter of droplets dripping from a surface. [Discussion #16453](https://github.com/firemodels/fds/discussions/16453) [PR #16481](https://github.com/firemodels/fds/pull/16481)
 * `PROF` output can now specify an arbitrary number of discrete `DEPTHS`. [PR #16504](https://github.com/firemodels/fds/pull/16504)
 * For cells that burn away, rather than replacing with gas at the ambient temperature, FDS now replaces with the average gas temperature in the surrounding cells. [Issue #16537](https://github.com/firemodels/fds/issues/16537), [PR #16630](https://github.com/firemodels/fds/pull/16630)
-* FDS can now be compiled with NVFORTRAN on Linux via CMake. [PR #16631]
+* FDS can now be compiled with NVFORTRAN on Linux via CMake. [PR #16631](https://github.com/firemodels/fds/pull/16631)
 
 ### Bug Fixes
 
