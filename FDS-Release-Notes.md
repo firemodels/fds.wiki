@@ -25,7 +25,7 @@
 * Fixed bugs in the Rothermel and Anderson level-set fuel models involving live-fuel moisture and fuel mass flux scaling. [PR #16483](https://github.com/firemodels/fds/pull/16483), [PR #16486](https://github.com/firemodels/fds/pull/16486)
 * Simplified HVAC ductrun discovery to avoid potential future issues  [PR #16500](https://github.com/firemodels/fds/pull/16500). 
 * Fixed MASS FLUX output for gas cut faces, indexing on geometry slices. [PR #16610](https://github.com/firemodels/fds/pull/16610),[PR #16668](https://github.com/firemodels/fds/pull/16668)
-* Fixed various geometry issues. [PR #16593](https://github.com/firemodels/fds/pull/16593), [PR #16659](https://github.com/firemodels/fds/pull/16659), [PR #16693](https://github.com/firemodels/fds/pull/16693)
+* Fixed various geometry issues. [PR #16593](https://github.com/firemodels/fds/pull/16593), [Issue #16641](https://github.com/firemodels/fds/issues/16641) [PR #16659](https://github.com/firemodels/fds/pull/16659), [PR #16693](https://github.com/firemodels/fds/pull/16693)
 
 ### Performance and Parallel Processing
 
