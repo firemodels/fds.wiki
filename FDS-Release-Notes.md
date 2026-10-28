@@ -2,7 +2,7 @@
 
 ### New Features and Enhancements
 
-* Replaced the synthetic turbulence input `VEL_RMS` with `TURBULENT_INTENSITY`. [PR #16448](https://github.com/firemodels/fds/pull/16448)
+* Replaced the synthetic turbulence input `VEL_RMS` with `TURBULENCE_INTENSITY`. [PR #16448](https://github.com/firemodels/fds/pull/16448)
 * Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
 * Added the flux-time-product ignition model as an alternative to `IGNITION_TEMPERATURE`. [PR #16427](https://github.com/firemodels/fds/pull/16427)
 * Added `SPATIAL_STATISTIC='VOLUME'`, the gas-cell analog of `SURFACE AREA`. [PR #16463](https://github.com/firemodels/fds/pull/16463)
