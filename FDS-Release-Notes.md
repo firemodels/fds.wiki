@@ -2,7 +2,7 @@
 
 ### New Features and Enhancements
 
-* Replaced the synthetic turbulence input `VEL_RMS` with `TURBULENCE_INTENSITY`. [PR #16448](https://github.com/firemodels/fds/pull/16448)
+* Updated the Synthetic Eddy Method to use a divergence-free formulation and support eddies across mesh boundaries on a single `VENT`. Replaced `VEL_RMS` and `L_EDDY_IJ` with `TURBULENCE_INTENSITY` and `EDDY_GAMMA2`. [PR #16448](https://github.com/firemodels/fds/pull/16448), [PR #16459](https://github.com/firemodels/fds/pull/16459)
 * Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
 * Added the flux-time-product ignition model as an alternative to `IGNITION_TEMPERATURE`. [PR #16427](https://github.com/firemodels/fds/pull/16427)
 * Added `SPATIAL_STATISTIC='VOLUME'`, the gas-cell analog of `SURFACE AREA`. [PR #16463](https://github.com/firemodels/fds/pull/16463)
@@ -19,6 +19,9 @@
 * Fixed restart behavior for dynamically created and removed obstructions. In particular, obstructions that are initially hidden are now correctly restored to their appropriate state following a restart. [Issue #16608](https://github.com/firemodels/fds/issues/16608), [PR #16615](https://github.com/firemodels/fds/pull/16615)
 * Fixed divergence corrections if `STRATIFICATION=T` and removed support for `CFL_VELOCITY_NORM=3`. [Issue #16627](https://github.com/firemodels/fds/issues/16627)
 * Fixed the divergence source term for a particle with a fixed temperature and a mass flux boundary condition.  [Issue #16674](https://github.com/firemodels/fds/issues/16674), [PR #16678](https://github.com/firemodels/fds/pull/16678)
+* Fixed bug in `FIRE ARRIVAL TIME` and `FIRE RESIDENCE TIME` outputs. [PR #16501](https://github.com/firemodels/fds/pull/16501)
+* Restored initial condition (`T_BEGIN`) write when using Plot3D. [PR #16580](https://github.com/firemodels/fds/pull/16580)
+* Fixed bugs in the Rothermel and Anderson level-set fuel models involving live-fuel moisture and fuel mass flux scaling. [PR #16483](https://github.com/firemodels/fds/pull/16483), [PR #16486](https://github.com/firemodels/fds/pull/16486)
 
 ### Performance and Parallel Processing
 
