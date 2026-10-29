@@ -12,6 +12,7 @@
 * For cells that burn away, rather than replacing with gas at the ambient temperature, FDS now replaces with the average gas temperature in the surrounding cells. [Issue #16537](https://github.com/firemodels/fds/issues/16537), [PR #16630](https://github.com/firemodels/fds/pull/16630)
 * FDS can now be compiled with NVFORTRAN on Linux via CMake. [PR #16631](https://github.com/firemodels/fds/pull/16631)
 * The Mac OS Bundle is built on an ARM Mac. From now on, users that work on Intel Macs will need to compile the FDS source code themselves. 
+* A new column called pack was added to the CHID_cpu.csv file. This column tracks the time used to setup MPI exchanges. [PR #16592](https://github.com/firemodels/fds/pull/16592).
 
 ### Bug Fixes
 
