@@ -28,6 +28,7 @@
 * Simplified HVAC ductrun discovery to avoid potential future issues  [PR #16500](https://github.com/firemodels/fds/pull/16500). 
 * Fixed MASS FLUX output for gas cut faces, indexing on geometry slices. [PR #16610](https://github.com/firemodels/fds/pull/16610),[PR #16668](https://github.com/firemodels/fds/pull/16668)
 * Fixed various geometry issues. [Issue #16581](https://github.com/firemodels/fds/issues/16581) [PR #16593](https://github.com/firemodels/fds/pull/16593), [Issue #16641](https://github.com/firemodels/fds/issues/16641) [PR #16659](https://github.com/firemodels/fds/pull/16659), [PR #16693](https://github.com/firemodels/fds/pull/16693)
+* Fixed a bug where a `RAMP` with a `DEVC_ID` or `CTRL_ID` was adjusted for `TIME_SHRINK_FACTOR`.  [Issue #16720](https://github.com/firemodels/fds/issues/16720) [PR #16731](https://github.com/firemodels/fds/pull/16731)
 
 ### Performance and Parallel Processing
 
