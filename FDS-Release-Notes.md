@@ -1,6 +1,6 @@
 ## Upcoming release
 
-### New Features and Enhancements
+#### New Features and Enhancements
 
 * Updated the Synthetic Eddy Method to use a divergence-free formulation and support eddies across mesh boundaries on a single `VENT`. Replaced `VEL_RMS` and `L_EDDY_IJ` with `TURBULENCE_INTENSITY` and `EDDY_GAMMA2`. [PR #16448](https://github.com/firemodels/fds/pull/16448), [PR #16459](https://github.com/firemodels/fds/pull/16459)
 * Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
@@ -15,7 +15,7 @@
 * A new column called pack was added to the CHID_cpu.csv file. This column tracks the time used to setup MPI exchanges. [PR #16592](https://github.com/firemodels/fds/pull/16592).
 * Modified handling of SPATIAL_STASTICS to allow for BULK DENSITY with a SPATIAL_STATISTIC. [PR #16739](https://github.com/firemodels/fds/pull/16739)
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed the order of the near-wall turbulent-viscosity calculation. [PR #16288](https://github.com/firemodels/fds/pull/16288)
 * Fixed the radiation output file (`RADF`) when multiple meshes are assigned to the same MPI process. [Issue #16543](https://github.com/firemodels/fds/issues/16543)
@@ -32,7 +32,7 @@
 * Fixed a bug where a `RAMP` with a `DEVC_ID` or `CTRL_ID` was adjusted for `TIME_SHRINK_FACTOR`.  [Issue #16720](https://github.com/firemodels/fds/issues/16720) [PR #16731](https://github.com/firemodels/fds/pull/16731)
 * Fixed an error with the SCREEN_DRAG correlation. [PR #16739](https://github.com/firemodels/fds/pull/16739)
 
-### Performance and Parallel Processing
+#### Performance and Parallel Processing
 
 * Improved the radiation solver by precomputing the angle-independent radiation source term once per spectral band and reusing it during the angular sweeps. This reduces the computational cost of the radiation calculation without changing the numerical result. [PR #16598](https://github.com/firemodels/fds/pull/16598)
 * Reduced MPI communication associated with wall boundary data, including separating communication of backing-wall information and reducing the size of `WALL` arrays exchanged between meshes. [PR #16605](https://github.com/firemodels/fds/pull/16605), [PR #16609](https://github.com/firemodels/fds/pull/16609)
