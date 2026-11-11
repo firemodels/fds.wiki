@@ -14,6 +14,7 @@
 * The Mac OS Bundle is built on an ARM Mac. From now on, users that work on Intel Macs will need to compile the FDS source code themselves. 
 * A new column called pack was added to the CHID_cpu.csv file. This column tracks the time used to setup MPI exchanges. [PR #16592](https://github.com/firemodels/fds/pull/16592).
 * Modified handling of SPATIAL_STASTICS to allow for BULK DENSITY with a SPATIAL_STATISTIC. [PR #16739](https://github.com/firemodels/fds/pull/16739)
+* Remove support for `VEL_BULK`
 
 #### Bug Fixes
 
