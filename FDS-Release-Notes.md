@@ -1,6 +1,6 @@
 ## Upcoming release
 
-#### New Features and Enhancements
+#### FDS 6.11.2 (v7 beta) (November 17, 2026)
 
 * Updated the Synthetic Eddy Method to use a divergence-free formulation and support eddies across mesh boundaries on a single `VENT`. Replaced `VEL_RMS` and `L_EDDY_IJ` with `TURBULENCE_INTENSITY` and `EDDY_GAMMA2`. [PR #16448](https://github.com/firemodels/fds/pull/16448), [PR #16459](https://github.com/firemodels/fds/pull/16459)
 * Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
