@@ -1,6 +1,6 @@
-## Upcoming release
+## FDS 6.11.2 (v7 beta) (November 17, 2026)
 
-#### FDS 6.11.2 (v7 beta) (November 17, 2026)
+#### New Features
 
 * Updated the Synthetic Eddy Method to use a divergence-free formulation and support eddies across mesh boundaries on a single `VENT`. Replaced `VEL_RMS` and `L_EDDY_IJ` with `TURBULENCE_INTENSITY` and `EDDY_GAMMA2`. [PR #16448](https://github.com/firemodels/fds/pull/16448), [PR #16459](https://github.com/firemodels/fds/pull/16459)
 * Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
@@ -39,7 +39,6 @@
 * Reduced MPI communication associated with wall boundary data, including separating communication of backing-wall information and reducing the size of `WALL` arrays exchanged between meshes. [PR #16605](https://github.com/firemodels/fds/pull/16605), [PR #16609](https://github.com/firemodels/fds/pull/16609)
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
-
 
 * Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
 * Made heat transfer backing boundary condition for `GEOM` work as in `OBST`, and in multiple meshes ([Discussion #16349](https://github.com/firemodels/fds/discussions/16349)). Fixed several related issues ([Discussion #16395](https://github.com/firemodels/fds/discussions/16395), [Issue #16397](https://github.com/firemodels/fds/issues/16397), [PR #16399](https://github.com/firemodels/fds/pull/16399)) 
