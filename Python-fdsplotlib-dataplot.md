@@ -46,9 +46,20 @@ If the `switch_id` is `f`, meaning that the current row is a continuation of the
 
 ***d1_Style***
 
-Symbol indicating the style of the plot curve for the experimental data.
+Symbol indicating the style of the plot curve for the experimental data, using Matlab notation. For example, `ko` means black dots, `r^` means red diamonds, etc.
 
 If the `switch_id` is `f`, meaning that the current row is a continuation of the row above, and the experimental data for this row has already been invoked on the previous row, then put the word `blank` in this field. This tells `dataplot` that it does not need to plot this curve. It is redundant.
+
+`d1_Style` and `d2_Style` may optionally start with `!n!`, where `n` is a positive integer. The remaining characters specify the usual curve style. For example, `!3!ko` gives black circles legend order 3. For multiple curves in a cell, prefix each style independently, such as `!3!ko|!1!rs`. Legend order applies to the whole plot, including curves added by subsequent `f` rows. For example, these three rows give the legend order Model B, Experiment A, Experiment C, Model A, Experiment B, Model C:
+
+| switch_id | d1_Key | d1_Style | d2_Key | d2_Style |
+| --- | --- | --- | --- | --- |
+| d | Experiment A | !2!ko | Model A | !4!k- |
+| f | Experiment B | !5!rs | Model B | !1!r- |
+| f | Experiment C | !3!b^ | Model C | !6!b- |
+
+Numbered entries appear first in ascending numerical order. Entries with the same number retain their plotting order. Unnumbered entries follow in their
+original order; plots without prefixes keep their existing legend order. Hidden labels (including `blank`) remain hidden. Curve drawing order is unchanged.
 
 ***d1_Start and d1_End***
 

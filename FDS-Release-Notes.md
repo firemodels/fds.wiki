@@ -1,6 +1,6 @@
-## Upcoming release
+## FDS 6.11.2 (v7 beta) (November 17, 2026)
 
-### New Features and Enhancements
+#### New Features
 
 * Updated the Synthetic Eddy Method to use a divergence-free formulation and support eddies across mesh boundaries on a single `VENT`. Replaced `VEL_RMS` and `L_EDDY_IJ` with `TURBULENCE_INTENSITY` and `EDDY_GAMMA2`. [PR #16448](https://github.com/firemodels/fds/pull/16448), [PR #16459](https://github.com/firemodels/fds/pull/16459)
 * Extended `QUANTITY_RANGE` so that it can be used with all `SPATIAL_STATISTIC` options except `INTERPOLATION`. [Issue #16425](https://github.com/firemodels/fds/issues/16425)
@@ -13,8 +13,10 @@
 * FDS can now be compiled with NVFORTRAN on Linux via CMake. [PR #16631](https://github.com/firemodels/fds/pull/16631)
 * The Mac OS Bundle is built on an ARM Mac. From now on, users that work on Intel Macs will need to compile the FDS source code themselves. 
 * A new column called pack was added to the CHID_cpu.csv file. This column tracks the time used to setup MPI exchanges. [PR #16592](https://github.com/firemodels/fds/pull/16592).
+* Modified handling of SPATIAL_STASTICS to allow for BULK DENSITY with a SPATIAL_STATISTIC. [PR #16739](https://github.com/firemodels/fds/pull/16739)
+* Remove support for `VEL_BULK`
 
-### Bug Fixes
+#### Bug Fixes
 
 * Fixed the order of the near-wall turbulent-viscosity calculation. [PR #16288](https://github.com/firemodels/fds/pull/16288)
 * Fixed the radiation output file (`RADF`) when multiple meshes are assigned to the same MPI process. [Issue #16543](https://github.com/firemodels/fds/issues/16543)
@@ -28,14 +30,15 @@
 * Simplified HVAC ductrun discovery to avoid potential future issues  [PR #16500](https://github.com/firemodels/fds/pull/16500). 
 * Fixed MASS FLUX output for gas cut faces, indexing on geometry slices. [PR #16610](https://github.com/firemodels/fds/pull/16610),[PR #16668](https://github.com/firemodels/fds/pull/16668)
 * Fixed various geometry issues. [Issue #16581](https://github.com/firemodels/fds/issues/16581) [PR #16593](https://github.com/firemodels/fds/pull/16593), [Issue #16641](https://github.com/firemodels/fds/issues/16641) [PR #16659](https://github.com/firemodels/fds/pull/16659), [PR #16693](https://github.com/firemodels/fds/pull/16693)
+* Fixed a bug where a `RAMP` with a `DEVC_ID` or `CTRL_ID` was adjusted for `TIME_SHRINK_FACTOR`.  [Issue #16720](https://github.com/firemodels/fds/issues/16720) [PR #16731](https://github.com/firemodels/fds/pull/16731)
+* Fixed an error with the SCREEN_DRAG correlation. [PR #16739](https://github.com/firemodels/fds/pull/16739)
 
-### Performance and Parallel Processing
+#### Performance and Parallel Processing
 
 * Improved the radiation solver by precomputing the angle-independent radiation source term once per spectral band and reusing it during the angular sweeps. This reduces the computational cost of the radiation calculation without changing the numerical result. [PR #16598](https://github.com/firemodels/fds/pull/16598)
 * Reduced MPI communication associated with wall boundary data, including separating communication of backing-wall information and reducing the size of `WALL` arrays exchanged between meshes. [PR #16605](https://github.com/firemodels/fds/pull/16605), [PR #16609](https://github.com/firemodels/fds/pull/16609)
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
-
 
 * Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
 * Made heat transfer backing boundary condition for `GEOM` work as in `OBST`, and in multiple meshes ([Discussion #16349](https://github.com/firemodels/fds/discussions/16349)). Fixed several related issues ([Discussion #16395](https://github.com/firemodels/fds/discussions/16395), [Issue #16397](https://github.com/firemodels/fds/issues/16397), [PR #16399](https://github.com/firemodels/fds/pull/16399)) 
