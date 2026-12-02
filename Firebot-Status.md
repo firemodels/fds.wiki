@@ -2,14 +2,14 @@
 
 ---
 
-### Status - Tue Dec  1 09:54:39 PM EST 2026
+### Status - Wed Dec  2 02:37:34 AM EST 2026
 
-:green_circle: **Build success!**
+:red_circle: **Build failure**
 
-- [FDS Revision: FDS-6.11.2-140-ge7182b1](https://github.com/firemodels/fds/commit/e7182b1ca0b788c56ebb7f6013eba07d1d00fbdf)
-- FDS Revision date: Mon Nov 30 18:33:31 2026
-- [SMV Revision: SMV-6.11.3-21-gb3cf093](https://github.com/firemodels/smv/commit/b3cf0933db0b15ab115502d86504cb4a07addd56)
-- SMV Revision date: Sun Nov 29 22:21:16 2026
+- [FDS Revision: FDS-6.11.2-158-gdf322d2](https://github.com/firemodels/fds/commit/df322d2bebcd6fa542be27f8843e5c0f62fe73b8)
+- FDS Revision date: Tue Dec 1 15:43:10 2026
+- [SMV Revision: SMV-6.11.3-22-gf54f66e](https://github.com/firemodels/smv/commit/f54f66edb4b17f06db032427cd021faaa89476e3)
+- SMV Revision date: Tue Dec 1 20:51:40 2026
 - Host: spark-login
 
 ### Time History
@@ -22,6 +22,14 @@
 [Nightly Bundles/Manuals](https://github.com/firemodels/test_bundles/releases/tag/FDS_TEST)
 
 ### Status History
+
+:red_circle: **Build failure**
+
+- [FDS Revision: FDS-6.11.2-158-gdf322d2](https://github.com/firemodels/fds/commit/df322d2bebcd6fa542be27f8843e5c0f62fe73b8)
+- FDS Revision date: Tue Dec 1 15:43:10 2026
+- [SMV Revision: SMV-6.11.3-22-gf54f66e](https://github.com/firemodels/smv/commit/f54f66edb4b17f06db032427cd021faaa89476e3)
+- SMV Revision date: Tue Dec 1 20:51:40 2026
+- Host: spark-login
 
 :green_circle: **Build success!**
 
@@ -1453,13 +1461,5 @@
 - FDS Revision date: Tue Mar 24 15:37:39 2026
 - [SMV Revision: SMV-6.10.6-237-g08a065e](https://github.com/firemodels/smv/commit/08a065e696a5d83507322b2a730cce0e74d22035)
 - SMV Revision date: Tue Mar 24 15:25:43 2026
-- Host: spark-login
-
-:green_circle: **Build success!**
-
-- [FDS Revision: FDS-6.10.1-2186-gf54d7fe](https://github.com/firemodels/fds/commit/f54d7fe9af029420b8bff7837c2cbf50dcfb2628)
-- FDS Revision date: Fri Mar 20 16:07:58 2026
-- [SMV Revision: SMV-6.10.6-219-g7be7a3c](https://github.com/firemodels/smv/commit/7be7a3c685b0298ecd03599eaf2b0120dcb33adc)
-- SMV Revision date: Fri Mar 20 14:14:07 2026
 - Host: spark-login
 
