@@ -12,11 +12,6 @@
 - SMV Revision date: Tue Dec 1 20:51:40 2026
 - Host: spark-login
 
-### Time History
-
-| FDS revision | Total time (s) |
-| --- | ---: |
-
 ### Nightly Bundles/Manuals
 
 [Nightly Bundles/Manuals](https://github.com/firemodels/test_bundles/releases/tag/FDS_TEST)
