@@ -1,10 +1,11 @@
-### Dec  3 18:11 EST 2026
+### Dec  4 02:27 EST 2026
 
 
 [Nightly Bundles/Manuals](https://github.com/firemodels/test_bundles/releases/tag/FDS_TEST)
 
 ### Status History
 
+:red_circle: **failure** [FDS-6.11.2-173-g384dca9](https://github.com/firemodels/fds/commit/384dca939d605278486471caf4f164cea5bac421)/Dec 3 16:05 2026, [SMV-6.11.3-24-g12c5109](https://github.com/firemodels/smv/commit/12c5109f421bfb5e24b03e1d30fb0a8337ee5c96)/Dec 2 17:42 2026<br>
 :red_circle: **failure** [FDS-6.11.2-168-gf3477f5](https://github.com/firemodels/fds/commit/f3477f5ebd3ddfe57c5a62574eed3e44b90d5371)/Dec 2 13:36 2026, [SMV-6.11.3-24-g12c5109](https://github.com/firemodels/smv/commit/12c5109f421bfb5e24b03e1d30fb0a8337ee5c96)/Dec 2 17:42 2026<br>
 :red_circle: **failure** [FDS-6.11.2-158-gdf322d2](https://github.com/firemodels/fds/commit/df322d2bebcd6fa542be27f8843e5c0f62fe73b8)/Dec 1 15:43 2026, [SMV-6.11.3-22-gf54f66e](https://github.com/firemodels/smv/commit/f54f66edb4b17f06db032427cd021faaa89476e3)/Dec 1 20:51 2026<br>
 :green_circle: **success** [FDS-6.11.2-140-ge7182b1](https://github.com/firemodels/fds/commit/e7182b1ca0b788c56ebb7f6013eba07d1d00fbdf)/Nov 30 18:33 2026, [SMV-6.11.3-21-gb3cf093](https://github.com/firemodels/smv/commit/b3cf0933db0b15ab115502d86504cb4a07addd56)/Nov 29 22:21 2026<br>
@@ -184,4 +185,3 @@
 :green_circle: **success** [FDS-6.10.1-2213-g4923e66](https://github.com/firemodels/fds/commit/4923e66f65c545469b845e34f962f1d40472dbe7)/Mar 27 17:29 2026, [SMV-6.10.6-244-g9ecd7d6](https://github.com/firemodels/smv/commit/9ecd7d6e2a022fa2d186fc20b3922b4ee84a0274)/Mar 27 22:24 2026<br>
 :green_circle: **success** [FDS-6.10.1-2211-g75c93c6](https://github.com/firemodels/fds/commit/75c93c62a4058c73f8feb94acd91d2d0bfcc40de)/Mar 27 11:56 2026, [SMV-6.10.6-241-gdd3769d](https://github.com/firemodels/smv/commit/dd3769d5e9a7d692f0edfda2dd1da2e91222bcab)/Mar 25 15:23 2026<br>
 :red_circle: **failure** [FDS-6.10.1-2205-g472f363](https://github.com/firemodels/fds/commit/472f36362021d429c072320ffea3838893149aee)/Mar 26 15:42 2026, [SMV-6.10.6-241-gdd3769d](https://github.com/firemodels/smv/commit/dd3769d5e9a7d692f0edfda2dd1da2e91222bcab)/Mar 25 15:23 2026<br>
-:red_circle: **failure** [FDS-6.10.1-2198-ga4a805b](https://github.com/firemodels/fds/commit/a4a805beef16707b494b8168e7198c5bbbaffbd8)/Mar 25 12:15 2026, [SMV-6.10.6-241-gdd3769d](https://github.com/firemodels/smv/commit/dd3769d5e9a7d692f0edfda2dd1da2e91222bcab)/Mar 25 15:23 2026<br>
