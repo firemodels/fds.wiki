@@ -15,6 +15,7 @@
 * A new column called pack was added to the CHID_cpu.csv file. This column tracks the time used to setup MPI exchanges. [PR #16592](https://github.com/firemodels/fds/pull/16592).
 * Modified handling of SPATIAL_STASTICS to allow for BULK DENSITY with a SPATIAL_STATISTIC. [PR #16739](https://github.com/firemodels/fds/pull/16739)
 * Remove support for `VEL_BULK`
+* `TMP_FRONT` can be combined with `EXTERNAL FLUX` [Issue #16879](https://github.com/firemodels/fds/issues/16879) [PR #16889](https://github.com/firemodels/fds/pull/16889)
 
 #### Bug Fixes
 
@@ -32,6 +33,7 @@
 * Fixed various geometry issues. [Issue #16581](https://github.com/firemodels/fds/issues/16581) [PR #16593](https://github.com/firemodels/fds/pull/16593), [Issue #16641](https://github.com/firemodels/fds/issues/16641) [PR #16659](https://github.com/firemodels/fds/pull/16659), [PR #16693](https://github.com/firemodels/fds/pull/16693)
 * Fixed a bug where a `RAMP` with a `DEVC_ID` or `CTRL_ID` was adjusted for `TIME_SHRINK_FACTOR`.  [Issue #16720](https://github.com/firemodels/fds/issues/16720) [PR #16731](https://github.com/firemodels/fds/pull/16731)
 * Fixed an error with the SCREEN_DRAG correlation. [PR #16739](https://github.com/firemodels/fds/pull/16739)
+* Fxied an error with `EXTERNAL FLUX` and `WIDE_BAND_MODEL` or `WSSG` [Issue #16879](https://github.com/firemodels/fds/issues/16879) [PR #16889](https://github.com/firemodels/fds/pull/16889)
 
 #### Performance and Parallel Processing
 
