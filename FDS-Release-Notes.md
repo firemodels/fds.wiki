@@ -40,6 +40,10 @@
 * Improved the radiation solver by precomputing the angle-independent radiation source term once per spectral band and reusing it during the angular sweeps. This reduces the computational cost of the radiation calculation without changing the numerical result. [PR #16598](https://github.com/firemodels/fds/pull/16598)
 * Reduced MPI communication associated with wall boundary data, including separating communication of backing-wall information and reducing the size of `WALL` arrays exchanged between meshes. [PR #16605](https://github.com/firemodels/fds/pull/16605), [PR #16609](https://github.com/firemodels/fds/pull/16609)
 
+### Removed Inputs
+
+* Removed `SQUARE` from `HVAC`. Now a round or rectangular duct is selected only by `ROUND` and specifying one or two duct dimensions. [Issue #16901](https://github.com/firemodels/fds/issues/16901) [PR #16094](https://github.com/firemodels/fds/pull/16904).
+
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
 * Fixed DEVC area calculation to subtract `OBST` area when using `SPATIAL_STATISTIC='AREA'` ([Discussion #16348](https://github.com/firemodels/fds/discussions/16348))
