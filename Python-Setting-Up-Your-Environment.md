@@ -73,7 +73,7 @@ $ source ./setup_python_env.sh
 
 Activate the FDS python environment with
 ```
-$ source <path-to-repo>\fds\.github\fds_python_env/bin/activate
+$ source <path-to-fds-repo>/.github/fds_python_env/bin/activate
 # For Windows: call <path-to-repo>\fds\.github\fds_python_env\Scripts\activate
 ```
 You will notice your prompt now has the environment name prepended.
