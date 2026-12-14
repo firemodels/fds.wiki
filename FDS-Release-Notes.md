@@ -6,9 +6,10 @@
 
 ### Bug Fixes
 
-* Fixed a bug where a `RAMP` with a `DEVC_ID` or `CTRL_ID` was adjusted for `TIME_SHRINK_FACTOR`.  [Issue #16720](https://github.com/firemodels/fds/issues/16720) [PR #16731](https://github.com/firemodels/fds/pull/16731)
 * Fixed an error with the SCREEN_DRAG correlation. [PR #16739](https://github.com/firemodels/fds/pull/16739)
-* Fxied an error with `EXTERNAL FLUX` and `WIDE_BAND_MODEL` or `WSSG` [Issue #16879](https://github.com/firemodels/fds/issues/16879) [PR #16889](https://github.com/firemodels/fds/pull/16889)
+* Fixed an error with `EXTERNAL FLUX` and `WIDE_BAND_MODEL` or `WSSG` [Issue #16879](https://github.com/firemodels/fds/issues/16879) [PR #16889](https://github.com/firemodels/fds/pull/16889)
+* Fixed a bug introduced in addressing [Issue #16720](https://github.com/firemodels/fds/issues/16720) that impacted cases using `TIME_SHRINK_FACTOR` and a `TIME` device with a `SETPOINT`. [Issue #16914](https://github.com/firemodels/fds/issues/16914)[PR #16918](https://github.com/firemodels/fds/pull/16918)
+
 ### Performance and Parallel Processing
 
 * Improved the radiation solver by precomputing the angle-independent radiation source term once per spectral band and reusing it during the angular sweeps. This reduces the computational cost of the radiation calculation without changing the numerical result. [PR #16598](https://github.com/firemodels/fds/pull/16598)
@@ -19,6 +20,10 @@
 * Removed `SQUARE` from `HVAC`. Now a round or rectangular duct is selected only by `ROUND` and specifying one or two duct dimensions. [Issue #16901](https://github.com/firemodels/fds/issues/16901) [PR #16094](https://github.com/firemodels/fds/pull/16904).
 
 ## FDS 6.11.2 (v7 beta) (November 17, 2026)
+
+### Known Issue
+
+* A bug exists when using `TIME_SHRINK_FACTOR` and a `TIME` device with a `SETPOINT`. As a workaroud when using 6.11.2, multiply the `SETPOINT` by `TIME_SHRINK_FACTOR`,
 
 ### New Features
 
@@ -50,6 +55,8 @@
 * Simplified HVAC ductrun discovery to avoid potential future issues  [PR #16500](https://github.com/firemodels/fds/pull/16500). 
 * Fixed MASS FLUX output for gas cut faces, indexing on geometry slices. [PR #16610](https://github.com/firemodels/fds/pull/16610),[PR #16668](https://github.com/firemodels/fds/pull/16668)
 * Fixed various geometry issues. [Issue #16581](https://github.com/firemodels/fds/issues/16581) [PR #16593](https://github.com/firemodels/fds/pull/16593), [Issue #16641](https://github.com/firemodels/fds/issues/16641) [PR #16659](https://github.com/firemodels/fds/pull/16659), [PR #16693](https://github.com/firemodels/fds/pull/16693)
+* Fixed a bug where a `RAMP` with a `DEVC_ID` or `CTRL_ID` was adjusted for `TIME_SHRINK_FACTOR`.  [Issue #16720](https://github.com/firemodels/fds/issues/16720) [PR #16731](https://github.com/firemodels/fds/pull/16731)
+
 
 ## FDS 6.11.1 (v7 beta) (July 10, 2026)
 
