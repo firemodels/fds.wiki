@@ -1,6 +1,6 @@
 The Boris Stock Award is an informal award that recognizes an important contribution or bug report from the FDS and Smokeview user community.  It is a way for us to say "thanks" to our users for taking the time to critically evaluate the code and their results.
 
-Boris is an engineer at [BFT Cognos GmbH](http://www.bft-cognos.de/).  He is renowned for doing his homework and simplifying the input files he submits to the [Issues](https://github.com/firemodels/fds/issues) website.  When a bug report comes in from Boris it gets our attention.  We have confidence that he has taken the time to check his inputs and provide **only** the essential aspects of the problem.
+Boris is a fire protection engineer in Germany.  He is renowned for doing his homework and simplifying the input files he submits to the [Issues](https://github.com/firemodels/fds/issues) website.  When a bug report comes in from Boris it gets our attention.  We have confidence that he has taken the time to check his inputs and provide **only** the essential aspects of the problem.
 
 In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/fds/issues/996), then to the Google Code Issue Tracker.  This bug showed conclusively, and in a very simple demonstration, that FDS had a problem with conservation of thermal energy in a compartment fire scenario with OPEN vents as convective flow boundaries.  The solution to this problem became the basis for the [Energy_Budget](https://github.com/firemodels/fds/tree/master/Verification/Energy_Budget) verification test series.  For this contribution (by no means his last), we give the inaugural award in his name.
 
@@ -24,6 +24,9 @@ In 2010, Boris submitted such a bug report [#996](https://github.com/firemodels/
 | 2023      | KingCZE               | [#11430](https://github.com/firemodels/fds/issues/11430) |
 | 2024      | Vojtěch Šálek         | [#13361](https://github.com/firemodels/fds/issues/13361) and [#13516](https://github.com/firemodels/fds/issues/13516) |
 | 2025      | cmckever              | [#15664](https://github.com/firemodels/fds/issues/15664) |
+| 2026      | ???                   |            |
+
+2026 nominees: a-sheff (numerous), in particular, sharing Issue [#16132](https://github.com/firemodels/fds/issues/16132) with Asher19000349.
 
 2025 nominees: Er9y714 (Discussion [#14186](https://github.com/firemodels/fds/discussions/14186)), rweisse (Issue [#14489](https://github.com/firemodels/fds/issues/14489)), cmckever (Issue [#15664](https://github.com/firemodels/fds/issues/15664))
 
