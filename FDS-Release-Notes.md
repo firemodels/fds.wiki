@@ -18,6 +18,7 @@
 ### Removed Inputs
 
 * Removed `SQUARE` from `HVAC`. Now a round or rectangular duct is selected only by `ROUND` and specifying one or two duct dimensions. [Issue #16901](https://github.com/firemodels/fds/issues/16901) [PR #16094](https://github.com/firemodels/fds/pull/16904).
+* Disallow XYZ or ZB on `DEVC` with `QUANTIY` of CONTROL` or `CONTROL VALUE` as this can lead to issues with multiple meshes and `SPATIAL STATISTIC`. [Issue #16814](https://github.com/firemodels/fds/issues/16814)[PR #16966](https://github.com/firemodels/fds/pull/16966).
 
 ## FDS 6.11.2 (v7 beta) (November 17, 2026)
 
