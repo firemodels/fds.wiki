@@ -3,6 +3,7 @@
 ### New Feautures
 
 * `TMP_FRONT` can be combined with `EXTERNAL FLUX` [Issue #16879](https://github.com/firemodels/fds/issues/16879) [PR #16889](https://github.com/firemodels/fds/pull/16889)
+* A `CUSTOM` control function can now take input from a control function with a numerical output. Previously this was limited to device output. [PR #17004](https://github.com/firemodels/fds/pull/17004)
 
 ### Bug Fixes
 
