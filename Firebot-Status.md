@@ -1,10 +1,11 @@
-### Status - Mon Dec 21 02:38:54 AM EST 2026
+### Status - Tue Dec 22 02:43:08 AM EST 2026
 
 
 [Nightly Bundles/Manuals](https://github.com/firemodels/test_bundles/releases/tag/FDS_TEST)
 
 ### Status History
 
+:red_circle: **failure** FDS-6.11.2-371-gdd79cee/Dec 21 17:34 2026, SMV-6.11.3-34-g53d7be1/Dec 14 11:53 2026<br>
 :red_circle: **failure** FDS-6.11.2-363-gf4fe649/Dec 20 09:07 2026, SMV-6.11.3-34-g53d7be1/Dec 14 11:53 2026<br>
 :red_circle: **failure** FDS-6.11.2-361-g3fd4f3d/Dec 19 13:51 2026, SMV-6.11.3-34-g53d7be1/Dec 14 11:53 2026<br>
 :red_circle: **failure** FDS-6.11.2-350-gecef8d4/Dec 18 19:50 2026, SMV-6.11.3-34-g53d7be1/Dec 14 11:53 2026<br>
